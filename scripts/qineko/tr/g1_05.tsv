@@ -1,0 +1,132 @@
+成品实际按蔬菜类食物处理；食谱登记的肉类属性不会保留到成品。食用恢复 46 点 <0/>生命、75 点 <1/>饥饿和 20 点 <2/>理智，没有额外效果。	Thành phẩm thực tế được xử lý như thức ăn loại rau; thuộc tính loại thịt đăng ký trong công thức không được giữ trên thành phẩm. Ăn hồi 46 điểm <0/>máu, 75 điểm <1/>độ no và 20 điểm <2/>tinh thần, không có hiệu ứng thêm.
+常温下 4800 秒后变为 <0/>腐烂物，约合 10 个游戏日；食谱登记的超慢腐烂时间不会保留到成品。蘑菇汤不使用模组材料“魔菇”。	Ở nhiệt độ thường, sau 4800 giây thành <0/>Thối, khoảng 10 ngày trong game; thời gian thối siêu chậm đăng ký trong công thức không được giữ trên thành phẩm. Súp Nấm không dùng vật liệu mod “Nấm Ma”.
+一种生长在洞穴腐化区的可采集植物，同时也是蔬菜类食材。新建洞穴中，模组会在原版蜈蚣洞穴区域加入 3 块腐化区；每块固定生成 3～4 株魔菇，并按区块分布规则继续随机生成。旧档若缺少模组洞穴区域，模组会尝试在洞穴虚空中补建独立腐化区并通过虫洞连接。	Thực vật thu hoạch được mọc ở vùng hủ hóa trong hang động, đồng thời cũng là nguyên liệu loại rau. Trong hang động mới tạo, mod thêm 3 vùng hủ hóa vào khu hang rết của game gốc; mỗi vùng sinh cố định 3～4 cây Nấm Ma, và tiếp tục sinh ngẫu nhiên theo quy tắc phân bố khối. Nếu bản lưu cũ thiếu khu hang của mod, mod sẽ thử xây bù vùng hủ hóa riêng trong khoảng trống của hang động và nối bằng hố sâu.
+每株成熟魔菇可采集 1 个魔菇，采下后经过 1200 秒重新成熟，约合 2.5 个游戏日。植株会在小地图上显示图标，但不能被挖起或移栽。	Mỗi cây Nấm Ma chín hái được 1 Nấm Ma, hái xong sau 1200 giây chín lại, khoảng 2,5 ngày trong game. Cây hiện biểu tượng trên bản đồ nhỏ nhưng không đào lên hay di thực được.
+游戏内的采下形态和烤熟形态都显示为“魔菇”，但图标、三维和腐烂时间不同：	Dạng mới hái và dạng nướng chín trong game đều hiển thị là “Nấm Ma”, nhưng biểu tượng, ba chỉ số và thời gian thối rữa khác nhau:
+<0>采下形态</0>	<0>Dạng mới hái</0>
+可堆叠至 40 个。食用损失 25 点 <0/>生命，恢复 15 点 <1/>饥饿和 33 点 <2/>理智；常温下 1200 秒后变为 <3/>腐烂物，约合 2.5 个游戏日。可在 <4/>营火等火源上烤熟，也可作为 1 点蔬菜度的锅料理食材。	Xếp chồng tối đa 40. Ăn mất 25 điểm <0/>máu, hồi 15 điểm <1/>độ no và 33 điểm <2/>tinh thần; ở nhiệt độ thường, sau 1200 giây thành <3/>Thối, khoảng 2,5 ngày trong game. Nướng chín được trên <4/>Lửa Trại hoặc nguồn lửa khác, cũng dùng làm nguyên liệu món nồi với 1 điểm độ rau.
+<0>烤熟形态</0>	<0>Dạng nướng chín</0>
+可堆叠至 40 个。食用损失 30 点生命，恢复 10 点饥饿和 66 点理智；常温下 800 秒后变为腐烂物，约合 1.67 个游戏日。也可作为 1 点蔬菜度的锅料理食材，没有额外食用效果。	Xếp chồng tối đa 40. Ăn mất 30 điểm máu, hồi 10 điểm độ no và 66 điểm tinh thần; ở nhiệt độ thường, sau 800 giây thành Thối, khoảng 1,67 ngày trong game. Cũng dùng làm nguyên liệu món nồi với 1 điểm độ rau, không có hiệu ứng ăn thêm.
+采下的魔菇	Nấm Ma mới hái
+烤熟的魔菇	Nấm Ma nướng chín
+烤熟会额外损失 5 点生命、少恢复 5 点饥饿，并将保质期缩短约 0.83 个游戏日，换取额外 33 点理智恢复。	Nướng chín làm mất thêm 5 điểm máu, hồi ít hơn 5 điểm độ no và rút ngắn hạn dùng khoảng 0,83 ngày trong game, đổi lại hồi thêm 33 điểm tinh thần.
+一种可堆叠至 40 个的矿物材料。获取方式包括：	Vật liệu khoáng xếp chồng tối đa 40. Cách nhận gồm:
+开采魔矿石时进行 6 次 100% 掉落判定，因此固定掉落 6 个；幸运值不会再提高数量。	Khai thác Quặng Ma Thạch xét rơi 100% 6 lần, nên rơi cố định 6; may mắn không tăng thêm số lượng.
+靠近提供 1 级泰拉科技的熔炉等科技站，在精炼栏消耗 <0/>石头×10和 <1/>噩梦燃料×10，一次制作 10 个。	Đứng gần Lò Nung hoặc trạm khoa học khác cung cấp công nghệ Terraria cấp 1, ở mục tinh luyện tốn <0/>Đá×10 và <1/>Nhiên Liệu Ác Mộng×10, chế một lần được 10.
+<0>绿洲匣</0>的单件权重池也可能开出 1 个。开启者未学会沙漠护目镜配方时，最终概率约为 3.7850%；已学会时约为 3.6873%。每个匣子只开出 1 件物品。	Bể trọng số một vật phẩm của <0>Rương Ốc Đảo</0> cũng có thể mở ra 1. Khi người mở chưa học công thức Kính Chắn Bụi, xác suất cuối khoảng 3,7850%; đã học thì khoảng 3,6873%. Mỗi rương chỉ mở ra 1 vật phẩm.
+直接食用恢复 1 点 <0/>生命和 4.6875 点 <1/>饥饿，不改变 <2/>理智；食物类型为粗食，没有腐烂时间或额外效果。	Ăn trực tiếp hồi 1 điểm <0/>máu và 4,6875 điểm <1/>độ no, không đổi <2/>tinh thần; loại thức ăn là thô xơ, không có thời gian thối rữa hay hiệu ứng thêm.
+靠近 1 级泰拉科技时，魔矿×4可精炼为魔矿锭×1。制作列表中还曾较早登记过一条消耗魔矿×4的金锭配方，但它被后注册的同名配方覆盖，当前游戏中不能用魔矿制作金锭。	Đứng gần công nghệ Terraria cấp 1, Quặng Quỷ×4 tinh luyện được thành Thỏi Quặng Quỷ×1. Trong danh sách chế tạo trước đó còn đăng ký một công thức Thỏi Vàng tốn Quặng Quỷ×4, nhưng bị công thức cùng tên đăng ký sau ghi đè, game hiện tại không chế được Thỏi Vàng bằng Quặng Quỷ.
+一种可堆叠至 40 个的精炼材料。靠近提供 1 级泰拉科技的熔炉等科技站，在精炼栏消耗<0>魔矿</0>×4制作 1 个。	Vật liệu tinh luyện xếp chồng tối đa 40. Đứng gần Lò Nung hoặc trạm khoa học khác cung cấp công nghệ Terraria cấp 1, ở mục tinh luyện tốn <0>Quặng Quỷ</0>×4 để chế 1.
+现行制作用途如下：	Công dụng chế tạo hiện hành như sau:
+魔矿锭消耗	Thỏi Quặng Quỷ tốn
+其他材料	Vật liệu khác
+制作科技	Công nghệ chế tạo
+一种可堆叠至 40 个的高阶材料。靠近激活探测器或完成三阶段组装的充能探测器时，在探测器制作栏消耗以下材料制作 1 个：	Vật liệu bậc cao xếp chồng tối đa 40. Đứng gần Máy Dò Đã Kích Hoạt hoặc Máy Dò Nạp Năng Lượng đã lắp xong ba giai đoạn, ở mục chế tạo của máy dò tốn các vật liệu sau để chế 1:
+现行制作用途如下，均需靠近上述任一完整探测器：	Công dụng chế tạo hiện hành như sau, đều phải đứng gần một trong các máy dò hoàn chỉnh nêu trên:
+魔力晶石消耗	Tinh Thạch Ma Lực tốn
+<0/>蜘蛛丝×99、<1/>蝴蝶翅膀×99、<2/>月蛾翅膀×99	<0/>Tơ×99, <1/>Cánh Bướm×99, <2/>Cánh Bướm Đêm×99
+神圣锭×200、<0/>绿宝石×100、<1/>充能火花柜×1	Thỏi Thần Thánh×200, <0/>Ngọc Lục×100, <1/>Hòm Thu Tia Sáng×1
+神圣胸甲×1	Giáp Ngực Thần Thánh×1
+冰雪刃×1、神圣锭×16	Kiếm Băng Tuyết×1, Thỏi Thần Thánh×16
+一种可堆叠至 40 个的消耗型药水。靠近炼药桌时，消耗 <0/>空瓶子×1、月光草×1、<1/>花瓣×1和 <2/>月岩×1制作。	Thuốc tiêu hao xếp chồng tối đa 40. Đứng gần Bàn Luyện Dược, tốn <0/>Chai Rỗng×1, Cỏ Ánh Trăng×1, <1/>Cánh Hoa×1 và <2/>Đá Mặt Trăng×1 để chế tạo.
+只有玩家饮用后会获得魔力再生状态；饮用本身不恢复 <0/>生命、<1/>饥饿或 <2/>理智。	Chỉ người chơi uống mới nhận trạng thái Tái Tạo Ma Lực; bản thân việc uống không hồi <0/>máu, <1/>độ no hay <2/>tinh thần.
+状态每秒恢复 5 点魔力，持续 300 秒，即 5 分钟或 0.625 个游戏日。完整持续期间理论上可恢复 1500 点魔力，但实际魔力不会超过角色当前上限，满魔力时的恢复量会被浪费。	Trạng thái hồi 5 điểm ma lực mỗi giây, kéo dài 300 giây, tức 5 phút hay 0,625 ngày trong game. Trọn thời gian về lý thuyết hồi được 1500 điểm ma lực, nhưng ma lực thực tế không vượt giới hạn hiện tại của nhân vật, phần hồi khi đầy ma lực bị lãng phí.
+状态仍存在时再次饮用只会把持续时间刷新为完整 300 秒，并重新开始每秒恢复，不会叠加成更高的恢复速度。玩家死亡会提前结束状态；复活后不会继续恢复。	Uống lại khi trạng thái còn thì chỉ làm mới thời gian thành đủ 300 giây và bắt đầu lại việc hồi mỗi giây, không cộng dồn thành tốc độ hồi cao hơn. Người chơi chết sẽ kết thúc trạng thái sớm; hồi sinh rồi không tiếp tục hồi.
+一种可堆叠至 40 个的消耗型药水。靠近炼药桌时，消耗 <0/>空瓶子×1、月光草×1、<1>死亡草</1>×1和 <2/>月岩×1制作。	Thuốc tiêu hao xếp chồng tối đa 40. Đứng gần Bàn Luyện Dược, tốn <0/>Chai Rỗng×1, Cỏ Ánh Trăng×1, <1>Cỏ Tử Vong</1>×1 và <2/>Đá Mặt Trăng×1 để chế tạo.
+只有玩家饮用后会获得魔能状态；饮用本身不恢复 <0/>生命、<1/>饥饿、<2/>理智或魔力。状态持续 900 秒，即 15 分钟或 1.875 个游戏日；重复饮用只刷新持续时间，不叠加倍率，死亡会提前结束状态。	Chỉ người chơi uống mới nhận trạng thái Ma Năng; bản thân việc uống không hồi <0/>máu, <1/>độ no, <2/>tinh thần hay ma lực. Trạng thái kéo dài 900 giây, tức 15 phút hay 1,875 ngày trong game; uống lặp lại chỉ làm mới thời gian, không cộng dồn hệ số, chết sẽ kết thúc trạng thái sớm.
+状态会持续检查手部物品：持有带有模组“魔法武器”标记的物品时，玩家攻击倍率变为 1.2 倍；换下后立即撤销。	Trạng thái liên tục kiểm tra vật phẩm cầm tay: khi cầm vật phẩm mang dấu “vũ khí phép” của mod, hệ số tấn công của người chơi thành 1,2 lần; đổi ra thì gỡ ngay.
+当前版本全量注册对象中，只有弱效魔力药水带有该标记，而它没有装备能力，正常流程无法放入手部装备栏。因此魔能状态虽然会正常附加和计时，但通常不会产生实际伤害增益。	Trong toàn bộ đối tượng đăng ký ở phiên bản hiện tại, chỉ Thuốc Ma Lực Yếu mang dấu đó, mà nó không có khả năng trang bị, quy trình bình thường không đưa vào ô cầm tay được. Vì vậy trạng thái Ma Năng tuy vẫn được gắn và tính giờ bình thường nhưng thường không tạo ra phần tăng sát thương thực tế.
+若其他内容额外提供可装备且带有相同标记的物品，状态结束或玩家死亡时不会主动清除已经加上的倍率；在这种兼容情形下可能残留 1.2 倍攻击，并可因后续状态使用不同来源而继续叠加。	Nếu nội dung khác cung thêm vật phẩm trang bị được và mang cùng dấu, khi trạng thái kết thúc hoặc người chơi chết sẽ không chủ động xóa hệ số đã cộng; trong trường hợp tương thích này có thể sót lại 1,2 lần tấn công, và có thể tiếp tục cộng dồn do các trạng thái sau dùng nguồn khác.
+一种可反复调配和饮用的奶茶容器，满杯容量为 100 点，每喝一口消耗 10 点，因此满杯可喝 10 口。新制成时固定为甜度 30%、茶味 30%、水量 40%、温度 25℃，每口恢复 30 点 <0/>生命、20 点 <1/>饥饿和 30 点 <2/>理智；六种制作配方的初始内容完全相同。	Cốc đựng trà sữa pha và uống lặp lại được, dung tích cốc đầy là 100 điểm, mỗi ngụm tốn 10 điểm, nên cốc đầy uống được 10 ngụm. Khi mới chế cố định là độ ngọt 30%, vị trà 30%, lượng nước 40%, nhiệt độ 25℃, mỗi ngụm hồi 30 điểm <0/>máu, 20 điểm <1/>độ no và 30 điểm <2/>tinh thần; nội dung ban đầu của sáu công thức chế tạo hoàn toàn giống nhau.
+靠近 <0/>炼金引擎，在烹饪栏使用 <1/>带电的羊奶×1、<2/>冰×5、<3/>莎草纸×4，再从太阳花、<4>死亡草</4>、寒颤棘、闪耀根、月光草或火焰花中选择一种并消耗 3 个，可制作 1 个奶茶杯。	Đứng gần <0/>Máy giả kim, ở mục nấu ăn dùng <1/>Sữa Điện×1, <2/>Băng×5, <3/>Giấy Cói×4, rồi chọn một loại trong Hoa Mặt Trời, <4>Cỏ Tử Vong</4>, Gai Rùng Mình, Rễ Lấp Lánh, Cỏ Ánh Trăng hoặc Hoa Lửa và tốn 3 cái, chế được 1 Cốc Trà Sữa.
+调配	Pha chế
+手持有效材料右键奶茶杯，每次消耗 1 个并改变容量和配比。满杯时除调味粉外不能继续加入材料；喝掉至少一口后才可继续调配。杯子喝空后会重置为甜度、茶味和水量均为 0%、25℃且不可饮用，只能先加入冰重新启用。	Cầm vật liệu hợp lệ và chuột phải vào Cốc Trà Sữa, mỗi lần tốn 1 và thay đổi dung lượng cùng tỷ lệ pha. Khi cốc đầy, ngoài bột gia vị thì không thêm vật liệu được nữa; uống ít nhất một ngụm mới pha tiếp được. Uống cạn cốc sẽ đặt lại độ ngọt, vị trà và lượng nước đều 0%, 25℃ và không uống được, chỉ có thể thêm băng trước để dùng lại.
+材料类别	Loại vật liệu
+每个增加容量	Mỗi cái tăng dung lượng
+配比变化	Thay đổi tỷ lệ
+水量+4，甜度-2，茶味-2；温度-10℃	Lượng nước+4, độ ngọt-2, vị trà-2; nhiệt độ-10℃
+太阳花、死亡草、寒颤棘、闪耀根、月光草、火焰花或 <0/>必忘我	Hoa Mặt Trời, Cỏ Tử Vong, Gai Rùng Mình, Rễ Lấp Lánh, Cỏ Ánh Trăng, Hoa Lửa hoặc <0/>Hoa Lưu Ly
+茶味+4，甜度-2，水量-2	Vị trà+4, độ ngọt-2, lượng nước-2
+具有甜味剂或乳制品属性的食材	Nguyên liệu mang thuộc tính chất tạo ngọt hoặc chế phẩm sữa
+通常为4	Thường là 4
+甜度+4，茶味-2，水量-2	Độ ngọt+4, vị trà-2, lượng nước-2
+蜂王浆或黄油	Sữa Ong Chúa hoặc Bơ
+甜度+12，茶味-6，水量-6	Độ ngọt+12, vị trà-6, lượng nước-6
+具有水果属性的食材	Nguyên liệu mang thuộc tính trái cây
+甜度+2，水量+2，茶味-4	Độ ngọt+2, lượng nước+2, vị trà-4
+“棱镜”联动的 8 种茶	8 loại trà liên động “Lăng Kính”
+茶味+5，水量+5，甜度-10	Vị trà+5, lượng nước+5, độ ngọt-10
+所有配比都会限制在 0%～100%，总和超过 100% 时优先从本次未增加的最高项目逐点扣除；总和不足 100% 时自动用水量补足。火焰花另使温度升高 15℃，寒颤棘另使温度降低 15℃；温度始终限制在 -20℃～90℃。	Mọi tỷ lệ pha đều bị giới hạn trong 0%～100%, khi tổng vượt 100% thì trừ từng điểm ưu tiên từ mục cao nhất không được tăng lần này; khi tổng chưa đủ 100% thì tự bù bằng lượng nước. Hoa Lửa còn làm nhiệt độ tăng 15℃, Gai Rùng Mình làm giảm 15℃; nhiệt độ luôn bị giới hạn trong -20℃～90℃.
+奶茶会持续自然降温，每次降低 1℃：冬季每 120 秒一次，夏季每 480 秒一次，其他季节每 240 秒一次，最低降至 -20℃。饮用时若奶茶温度高于角色当前体温，会获得持续 20 秒的 20℃暖腹效果；否则获得持续 20 秒的 -20℃冷腹效果。	Trà sữa liên tục nguội tự nhiên, mỗi lần giảm 1℃: mùa đông mỗi 120 giây một lần, mùa hè mỗi 480 giây một lần, các mùa khác mỗi 240 giây, thấp nhất xuống -20℃. Khi uống, nếu trà nóng hơn thân nhiệt hiện tại của nhân vật thì được hiệu ứng ấm bụng 20℃ kéo dài 20 giây; nếu không thì được hiệu ứng lạnh bụng -20℃ kéo dài 20 giây.
+恢复数值	Giá trị hồi phục
+每口的基础恢复按当前配比计算：生命等于甜度，理智等于茶味，饥饿为 <0>max(0, 80-甜度-茶味)</0>。甜度达到 90% 时生命恢复乘以 0.8，茶味达到 90% 时理智恢复乘以 0.8，水量达到 90% 时饥饿恢复乘以 0.8，最终四舍五入为整数。	Hồi phục cơ bản mỗi ngụm tính theo tỷ lệ pha hiện tại: máu bằng độ ngọt, tinh thần bằng vị trà, độ no là <0>max(0, 80-độ ngọt-vị trà)</0>. Khi độ ngọt đạt 90% thì hồi máu nhân 0,8, vị trà đạt 90% thì hồi tinh thần nhân 0,8, lượng nước đạt 90% thì hồi độ no nhân 0,8, cuối cùng làm tròn thành số nguyên.
+调味	Nêm gia vị
+杯中仍有饮用次数时可加入 1 份调味粉；新调味会覆盖旧调味，加入调味后的第 2 块冰会清除调味。每口都会重新触发当前调味效果：	Khi trong cốc còn lượt uống, thêm được 1 phần bột gia vị; gia vị mới ghi đè gia vị cũ, viên băng thứ 2 sau khi nêm sẽ xóa gia vị. Mỗi ngụm đều kích hoạt lại hiệu ứng gia vị hiện tại:
+调味粉	Bột gia vị
+每口效果	Hiệu ứng mỗi ngụm
+蒜粉、蜂蜜水晶、辣椒粉	Tỏi Bột, Pha Lê Mật Ong, bột ớt
+分别触发原版减伤、工作效率和攻击增益	Lần lượt kích hoạt hiệu ứng giảm sát thương, hiệu suất làm việc và tăng tấn công của game gốc
+盐	Muối
+本口生命恢复乘以 1.25	Hồi máu của ngụm này nhân 1,25
+果冻粉、带电果冻粉、月树花粉、仙人掌花粉、土豆淀粉	Bột thạch, thạch điện, bột hoa nguyệt phong, bột hoa xương rồng, tinh bột khoai tây
+仅在勋章联动接口可用时，分别触发防潮、电击攻击、理智恢复、移速和减缓饥饿增益	Chỉ khi giao diện liên động huân chương khả dụng, lần lượt kích hoạt hiệu ứng chống ẩm, tấn công giật điện, hồi tinh thần, tốc độ chạy và làm chậm đói
+荧光粉	Bột huỳnh quang
+赋予强效发光效果；已有发光效果时会替换或刷新	Cho hiệu ứng phát sáng mạnh; nếu đã có hiệu ứng phát sáng thì thay thế hoặc làm mới
+容量、配比、温度和调味状态均会保存。杯子喝空后不会消失，可继续用冰重新调配。	Dung lượng, tỷ lệ pha, nhiệt độ và trạng thái gia vị đều được lưu. Cốc uống cạn không biến mất, có thể tiếp tục dùng băng để pha lại.
+一种可堆叠至 40 个的消耗型药水。靠近炼药桌时，消耗 <0/>空瓶子×1、装甲洞穴鱼×1和闪耀根×1制作；装甲洞穴鱼可从洞穴池塘钓得。	Thuốc tiêu hao xếp chồng tối đa 40. Đứng gần Bàn Luyện Dược, tốn <0/>Chai Rỗng×1, Cá Hang Bọc Giáp×1 và Rễ Lấp Lánh×1 để chế tạo; Cá Hang Bọc Giáp câu được ở ao hang động.
+只有玩家饮用后会获得耐力状态；饮用本身不恢复 <0/>生命、<1/>饥饿或 <2/>理智。	Chỉ người chơi uống mới nhận trạng thái Bền Bỉ; bản thân việc uống không hồi <0/>máu, <1/>độ no hay <2/>tinh thần.
+状态提供额外 10% 伤害吸收，持续 600 秒，即 10 分钟或 1.25 个游戏日。状态仍存在时再次饮用只会把持续时间刷新为完整 600 秒，不会立即叠加更高减伤；正常计时结束会清除该增益。	Trạng thái cho thêm 10% hấp thụ sát thương, kéo dài 600 giây, tức 10 phút hay 1,25 ngày trong game. Uống lại khi trạng thái còn thì chỉ làm mới thời gian thành đủ 600 giây, không cộng dồn ngay mức giảm sát thương cao hơn; hết giờ bình thường sẽ xóa hiệu ứng tăng.
+当前版本在持续期间死亡时会提前移除状态，却不会同步清除 10% 伤害吸收，因此同一角色实体复活后可能继续保留减伤。此时再次饮用会使用新的增益来源，可能与残留值继续叠加；新状态正常结束时只会清除新来源。	Ở phiên bản hiện tại, chết trong thời gian hiệu ứng sẽ gỡ trạng thái sớm nhưng không đồng thời xóa 10% hấp thụ sát thương, nên cùng thực thể nhân vật đó hồi sinh có thể vẫn giữ giảm sát thương. Lúc này uống lại sẽ dùng nguồn tăng mới, có thể cộng dồn với giá trị còn sót; trạng thái mới kết thúc bình thường chỉ xóa nguồn mới.
+一种可堆叠至 40 个的锅料理。放入 <0/>烹饪锅或 <1/>便携烹饪锅制作，烹饪时间约 44 秒；该食谱没有注册到远古烹饪锅。	Món nấu bằng nồi, xếp chồng tối đa 40. Bỏ vào <0/>Nồi Hầm hoặc <1/>Nồi Hầm Di Động để nấu, thời gian nấu khoảng 44 giây; công thức này không đăng ký vào nồi hầm cổ đại.
+实际最低条件是锅内至少含有 1 个 <0/>烤南瓜和 1 个 <1/>蜂蜜，剩余两格可放任意可入锅食材。食谱优先级为 20、权重为 1；若剩余材料让组合同时满足优先级更高的料理，会优先产出后者；若同时满足其他优先级 20、权重相同的料理，则结果会在候选间随机选择。使用烤南瓜×2、蜂蜜×2可以稳定满足当前食谱。	Điều kiện tối thiểu thực tế là trong nồi có ít nhất 1 <0/>Bí Ngô Nóng và 1 <1/>Mật Ong, hai ô còn lại bỏ nguyên liệu nấu được bất kỳ. Độ ưu tiên công thức là 20, trọng số 1; nếu nguyên liệu còn lại làm tổ hợp đồng thời thỏa món có độ ưu tiên cao hơn thì ra món đó trước; nếu đồng thời thỏa các món khác cùng độ ưu tiên 20, cùng trọng số, kết quả chọn ngẫu nhiên giữa các ứng viên. Dùng Bí Ngô Nóng×2, Mật Ong×2 sẽ ổn định thỏa công thức này.
+成品实际按蔬菜类食物处理；食谱登记的肉类属性不会保留到成品。食用恢复 66 点 <0/>生命、150 点 <1/>饥饿和 33 点 <2/>理智，没有额外效果。	Thành phẩm thực tế được xử lý như thức ăn loại rau; thuộc tính loại thịt đăng ký trong công thức không được giữ trên thành phẩm. Ăn hồi 66 điểm <0/>máu, 150 điểm <1/>độ no và 33 điểm <2/>tinh thần, không có hiệu ứng thêm.
+常温下 5000 秒后变为 <0/>腐烂物，约合 10.42 个游戏日；食谱登记的超慢腐烂时间不会保留到成品。	Ở nhiệt độ thường, sau 5000 giây thành <0/>Thối, khoảng 10,42 ngày trong game; thời gian thối siêu chậm đăng ký trong công thức không được giữ trên thành phẩm.
+一种可堆叠至 40 个的消耗型药水。靠近炼药桌时，消耗 <0/>空瓶子×1、<1>黑檀锦鲤</1>×1和<2>死亡草</2>×1制作。	Thuốc tiêu hao xếp chồng tối đa 40. Đứng gần Bàn Luyện Dược, tốn <0/>Chai Rỗng×1, <1>Cá Chép Gỗ Mun</1>×1 và <2>Cỏ Tử Vong</2>×1 để chế tạo.
+只有玩家饮用后会获得怒气状态；饮用本身不恢复 <0/>生命、<1/>饥饿或 <2/>理智。	Chỉ người chơi uống mới nhận trạng thái Nộ Khí; bản thân việc uống không hồi <0/>máu, <1/>độ no hay <2/>tinh thần.
+状态使攻击伤害变为 1.1 倍，持续 480 秒，即 8 分钟或 1 个游戏日。状态仍存在时再次饮用只会把持续时间刷新为完整 480 秒，不会立即叠加更高倍率；正常计时结束会清除该增益。	Trạng thái làm sát thương tấn công thành 1,1 lần, kéo dài 480 giây, tức 8 phút hay 1 ngày trong game. Uống lại khi trạng thái còn thì chỉ làm mới thời gian thành đủ 480 giây, không cộng dồn ngay hệ số cao hơn; hết giờ bình thường sẽ xóa hiệu ứng tăng.
+当前版本在持续期间死亡时会提前移除状态，却不会同步清除 1.1 倍攻击倍率，因此同一角色实体复活后可能继续保留增益。此时再次饮用会使用新的增益来源，可能与残留倍率继续相乘；新状态正常结束时只会清除新来源。	Ở phiên bản hiện tại, chết trong thời gian hiệu ứng sẽ gỡ trạng thái sớm nhưng không đồng thời xóa hệ số tấn công 1,1 lần, nên cùng thực thể nhân vật đó hồi sinh có thể vẫn giữ hiệu ứng tăng. Lúc này uống lại sẽ dùng nguồn tăng mới, có thể nhân tiếp với hệ số còn sót; trạng thái mới kết thúc bình thường chỉ xóa nguồn mới.
+一种可堆叠至 40 个的锅料理。放入 <0/>烹饪锅或 <1/>便携烹饪锅制作，烹饪时间约 60 秒；该食谱没有注册到远古烹饪锅。	Món nấu bằng nồi, xếp chồng tối đa 40. Bỏ vào <0/>Nồi Hầm hoặc <1/>Nồi Hầm Di Động để nấu, thời gian nấu khoảng 60 giây; công thức này không đăng ký vào nồi hầm cổ đại.
+实际最低条件是锅内总肉度大于 0，并至少含有 1 个 <0/>花瓣，剩余材料不作限制。食谱优先级为 20、权重为 1；若材料组同时满足优先级更高的料理，会优先产出后者；若同时满足其他优先级 20、权重相同的料理，则结果会在候选间随机选择。使用 <1/>肉×1、花瓣×3可以稳定满足当前食谱。	Điều kiện tối thiểu thực tế là tổng độ thịt trong nồi lớn hơn 0 và có ít nhất 1 <0/>Cánh Hoa, nguyên liệu còn lại không giới hạn. Độ ưu tiên công thức là 20, trọng số 1; nếu bộ nguyên liệu đồng thời thỏa món có độ ưu tiên cao hơn thì ra món đó trước; nếu đồng thời thỏa các món khác cùng độ ưu tiên 20, cùng trọng số, kết quả chọn ngẫu nhiên giữa các ứng viên. Dùng <1/>thịt×1, Cánh Hoa×3 sẽ ổn định thỏa công thức này.
+食物类型为肉类。食用恢复 15 点 <0/>生命、20 点 <1/>饥饿和 33 点 <2/>理智，没有额外效果。	Loại thức ăn là thịt. Ăn hồi 15 điểm <0/>máu, 20 điểm <1/>độ no và 33 điểm <2/>tinh thần, không có hiệu ứng thêm.
+常温下 8000 秒后变为 <0/>腐烂物，约合 16.67 个游戏日；食谱登记的超慢腐烂时间不会保留到成品。	Ở nhiệt độ thường, sau 8000 giây thành <0/>Thối, khoảng 16,67 ngày trong game; thời gian thối siêu chậm đăng ký trong công thức không được giữ trên thành phẩm.
+一种可堆叠至 40 个的锅料理。放入 <0/>烹饪锅或 <1/>便携烹饪锅制作，烹饪时间约 100 秒；该食谱没有注册到远古烹饪锅。	Món nấu bằng nồi, xếp chồng tối đa 40. Bỏ vào <0/>Nồi Hầm hoặc <1/>Nồi Hầm Di Động để nấu, thời gian nấu khoảng 100 giây; công thức này không đăng ký vào nồi hầm cổ đại.
+实际最低条件是锅内至少含有 1 个 <0/>玉米和 1 个 <1/>空瓶子，剩余两格可放任意可入锅食材。食谱优先级为 20、权重为 1；若剩余材料让组合同时满足优先级更高的料理，会优先产出后者；若同时满足其他优先级 20、权重相同的料理，则结果会在候选间随机选择。使用玉米×3、空瓶子×1可以稳定满足当前食谱。	Điều kiện tối thiểu thực tế là trong nồi có ít nhất 1 <0/>Ngô và 1 <1/>Chai Rỗng, hai ô còn lại bỏ nguyên liệu nấu được bất kỳ. Độ ưu tiên công thức là 20, trọng số 1; nếu nguyên liệu còn lại làm tổ hợp đồng thời thỏa món có độ ưu tiên cao hơn thì ra món đó trước; nếu đồng thời thỏa các món khác cùng độ ưu tiên 20, cùng trọng số, kết quả chọn ngẫu nhiên giữa các ứng viên. Dùng Ngô×3, Chai Rỗng×1 sẽ ổn định thỏa công thức này.
+食物类型为好东西；食谱登记的肉类属性不会保留到成品。食用恢复 10 点 <0/>生命、12 点 <1/>饥饿和 133 点 <2/>理智。	Loại thức ăn là đồ ngon; thuộc tính loại thịt đăng ký trong công thức không được giữ trên thành phẩm. Ăn hồi 10 điểm <0/>máu, 12 điểm <1/>độ no và 133 điểm <2/>tinh thần.
+玩家饮用后会进入醉酒状态，攻击伤害变为 1.5 倍，持续 480 秒，即 8 分钟或 1 个游戏日。状态仍存在时再次饮用会把持续时间重置为完整 480 秒，不叠加倍率；正常结束或玩家死亡都会正确清除增益。	Người chơi uống xong sẽ vào trạng thái say, sát thương tấn công thành 1,5 lần, kéo dài 480 giây, tức 8 phút hay 1 ngày trong game. Uống lại khi trạng thái còn sẽ đặt lại thời gian thành đủ 480 giây, không cộng dồn hệ số; kết thúc bình thường hoặc người chơi chết đều xóa hiệu ứng tăng đúng cách.
+常温下 36000 秒后变为 <0/>腐烂物，约合 75 个游戏日；食谱登记的超慢腐烂时间不会保留到成品。	Ở nhiệt độ thường, sau 36000 giây thành <0/>Thối, khoảng 75 ngày trong game; thời gian thối siêu chậm đăng ký trong công thức không được giữ trên thành phẩm.
+一种可堆叠至 40 个的锅料理。将活体 <0/>蜜蜂×1、活体 <1/>蝴蝶×1、活体 <2/>月蛾×1和 <3/>冰×1放入 <4/>烹饪锅或 <5/>便携烹饪锅制作，约 24 秒完成；该食谱没有注册到远古烹饪锅。	Món nấu bằng nồi, xếp chồng tối đa 40. Bỏ <0/>Ong sống×1, <1/>Bướm sống×1, <2/>Bướm Đêm sống×1 và <3/>Băng×1 vào <4/>Nồi Hầm hoặc <5/>Nồi Hầm Di Động, khoảng 24 giây thì xong; công thức này không đăng ký vào nồi hầm cổ đại.
+食谱优先级为 20、权重为 1。材料要求使用三种活体生物本身，不能用蜂蜜、蝴蝶翅膀或月蛾翅膀替代。	Độ ưu tiên công thức là 20, trọng số 1. Yêu cầu nguyên liệu phải dùng chính ba sinh vật sống, không thay bằng Mật Ong, Cánh Bướm hay Cánh Bướm Đêm được.
+食物类型为好东西；食谱登记的肉类属性不会保留到成品。食用恢复 56 点 <0/>生命和 70 点 <1/>饥饿，同时损失 12 点 <2/>理智。	Loại thức ăn là đồ ngon; thuộc tính loại thịt đăng ký trong công thức không được giữ trên thành phẩm. Ăn hồi 56 điểm <0/>máu và 70 điểm <1/>độ no, đồng thời mất 12 điểm <2/>tinh thần.
+玩家食用后还会在接下来的 45 秒内每 3 秒排出 1 个 <0/>粪肥并损失 5 点生命，共触发 15 次，合计生成 15 个粪肥并损失 75 点生命。效果存在时再次食用会把剩余次数重置为 15，不会叠加多个独立效果；玩家死亡会提前终止效果。	Người chơi ăn xong còn trong 45 giây tiếp theo cứ mỗi 3 giây thải ra 1 <0/>Phân và mất 5 điểm máu, kích hoạt tổng cộng 15 lần, tạo tổng 15 Phân và mất 75 điểm máu. Ăn lại khi hiệu ứng còn sẽ đặt lại số lần còn lại thành 15, không cộng dồn nhiều hiệu ứng độc lập; người chơi chết sẽ chấm dứt hiệu ứng sớm.
+常温下 6000 秒后变为 <0/>腐烂物，约合 12.5 个游戏日；食谱登记的超慢腐烂时间不会保留到成品。	Ở nhiệt độ thường, sau 6000 giây thành <0/>Thối, khoảng 12,5 ngày trong game; thời gian thối siêu chậm đăng ký trong công thức không được giữ trên thành phẩm.
+一种可堆叠至 40 个的消耗型药水。靠近 <0/>暗影操控器时，消耗 <1/>空瓶子×1和 <2/>采摘的蓝蘑菇×1制作。	Thuốc tiêu hao xếp chồng tối đa 40. Đứng gần <0/>Tay Máy Bóng Tối, tốn <1/>Chai Rỗng×1 và <2/>Mũ Nấm Lam×1 để chế tạo.
+玩家饮用后立即恢复 50 点魔力，不恢复生命、饥饿或理智。恢复量不会超过当前魔力上限；默认魔力上限为 200，满魔力时饮用仍会消耗药水，但实际恢复量为 0。	Người chơi uống xong hồi ngay 50 điểm ma lực, không hồi máu, độ no hay tinh thần. Lượng hồi không vượt giới hạn ma lực hiện tại; giới hạn ma lực mặc định là 200, uống khi đầy ma lực vẫn tốn thuốc nhưng lượng hồi thực tế là 0.
+所有玩家角色都会获得魔力值，因此该效果不限定特定角色。药水没有持续状态、冷却或额外增益。	Mọi nhân vật người chơi đều có ma lực, nên hiệu ứng này không giới hạn ở nhân vật riêng nào. Thuốc không có trạng thái kéo dài, hồi chiêu hay hiệu ứng tăng thêm.
+弱效魔力药水还是制作材料：制作魔力花消耗 1 瓶，制作奥术水晶消耗 5 瓶。	Thuốc Ma Lực Yếu còn là vật liệu chế tạo: chế Hoa Ma Lực tốn 1 bình, chế Pha Lê Bí Thuật tốn 5 bình.
+一种可堆叠至 40 个的消耗型药水。靠近 <0/>炼金引擎时，消耗 <1/>花瓣×2和 <2/>空瓶子×1制作。	Thuốc tiêu hao xếp chồng tối đa 40. Đứng gần <0/>Máy giả kim, tốn <1/>Cánh Hoa×2 và <2/>Chai Rỗng×1 để chế tạo.
+还可通过以下方式获得：	Còn nhận được qua các cách sau:
+开启<0><1/></0><2>光之女皇宝藏袋</2>，固定获得 3–5 瓶，数量在开袋时抽取。	Mở <0><1/></0><2>Túi Báu Nữ Hoàng Ánh Sáng</2> cố định nhận 3–5 bình, số lượng rút khi mở túi.
+开启宝藏袋-史莱姆王固定获得 5 瓶。	Mở Túi Báu - Vua Slime cố định nhận 5 bình.
+开启黑曜石匣时，每个匣子只抽取 1 件物品；开启者已学会沙漠护目镜配方时，抽中弱效治疗药水的概率约为 7.4627%，未学会时约为 7.8740%。	Khi mở Rương Hắc Diệu Thạch, mỗi rương chỉ rút 1 vật phẩm; khi người mở đã học công thức Kính Chắn Bụi, xác suất trúng Thuốc Hồi Máu Yếu khoảng 7,4627%, chưa học thì khoảng 7,8740%.
+食用后立即恢复 50 点 <0/>生命和 1 点 <1/>饥饿，理智不变。治疗量不会超过生命上限；满生命时食用仍会消耗药水，但只有 1 点饥饿恢复实际生效。	Dùng xong hồi ngay 50 điểm <0/>máu và 1 điểm <1/>độ no, tinh thần không đổi. Lượng trị liệu không vượt giới hạn máu; dùng khi đầy máu vẫn tốn thuốc, chỉ có 1 điểm hồi độ no thực sự có hiệu lực.
+该效果适用于任何能够食用它且具有生命值的目标，不只限玩家；药水没有持续状态或冷却。	Hiệu ứng này áp dụng cho mọi mục tiêu ăn được nó và có máu, không chỉ người chơi; thuốc không có trạng thái kéo dài hay hồi chiêu.
+一种兼具海钓诱饵与首领召唤用途的物品，不可堆叠，也没有制作配方。可通过以下方式获得：	Vật phẩm vừa làm mồi câu biển vừa dùng triệu hồi trùm, không xếp chồng, cũng không có công thức chế tạo. Nhận được qua các cách sau:
+每名玩家累计完成寄居蟹隐士的钓鱼任务 70 次后，可领取一次对应里程碑礼包，获得 1 个。	Mỗi người chơi hoàn thành tích lũy 70 lần nhiệm vụ câu cá của Cua Ẩn Sĩ thì nhận được một lần gói quà mốc tương ứng, trong đó có 1 cái.
+章鱼王每轮 50 次成功交易中的第 30 次固定奖励 1 个；交易计数循环后可再次获得。	Lần thứ 30 trong mỗi vòng 50 giao dịch thành công của Vua Bạch Tuộc thưởng cố định 1; sau khi bộ đếm giao dịch quay vòng có thể nhận lại.
+装在 <0/>海钓竿上时，白天、黄昏和夜晚都能在 15 范围内吸引鱼，常态与收线时的吸引力均为 0.9；还会使最大抛投距离增加 1，并使鱼额外消耗 5 点体力。该诱饵没有耐久，也未设为单次使用，正常抛竿、收线和钓获不会消耗它。	Khi gắn vào <0/>Cần Câu Biển, ban ngày, hoàng hôn và đêm đều thu hút cá trong phạm vi 15, sức hút lúc thường và lúc thu dây đều là 0,9; còn làm khoảng cách quăng tối đa tăng 1, và khiến cá tốn thêm 5 điểm thể lực. Mồi này không có độ bền, cũng không đặt là dùng một lần, quăng cần, thu dây và câu được cá bình thường không làm tiêu hao nó.
+将其直接丢入粗糙海域或深海会立即消耗，并在落点持续冒出气泡；30 秒后召唤 1 只海妖。浅海及其他未被判定为这两类地皮的水域不会触发召唤，物品会继续漂浮。召唤没有冷却、现存海妖检查或数量上限，每个成功投入的饵料都会独立安排一次召唤。	Ném thẳng nó xuống vùng biển động hoặc biển sâu sẽ tiêu hao ngay và liên tục sủi bọt tại điểm rơi; sau 30 giây triệu hồi 1 Hải Yêu. Vùng biển nông và các vùng nước không được tính là hai loại nền này sẽ không kích hoạt triệu hồi, vật phẩm tiếp tục nổi. Triệu hồi không có hồi chiêu, không kiểm tra Hải Yêu đang tồn tại hay giới hạn số lượng, mỗi mồi ném thành công sẽ tự hẹn một lần triệu hồi.
+该物品也属于粗饲料。能够食用粗饲料的目标可直接吃掉它，恢复 1 点 <0/>生命和 6.25 点 <1/>饥饿，理智不变。	Vật phẩm này cũng thuộc thức ăn thô. Mục tiêu ăn được thức ăn thô có thể ăn trực tiếp, hồi 1 điểm <0/>máu và 6,25 điểm <1/>độ no, tinh thần không đổi.
+一种可堆叠至 40 个的高级制作材料，没有直接制作配方。2.4.2 将原来的“神圣碎块”更名为“神圣锭”。主要获取方式如下：	Vật liệu chế tạo cao cấp xếp chồng tối đa 40, không có công thức chế tạo trực tiếp. 2.4.2 đổi tên “mảnh vụn thần thánh” cũ thành “Thỏi Thần Thánh”. Cách nhận chính như sau:
+开启<0><1/></0><2>机械骷髅王宝藏袋</2>，固定获得 10–15 个。	Mở <0><1/></0><2>Túi Báu Vua Bộ Xương Cơ Khí</2> cố định nhận 10–15.
+开启<0><1/></0><2>毁灭者宝藏袋</2>，固定获得 8 个，另作 5 次独立的 50% 判定，每次成功追加 1 个。	Mở <0><1/></0><2>Túi Báu Kẻ Hủy Diệt</2> cố định nhận 8, thêm 5 lần xét độc lập 50%, mỗi lần thành công thêm 1.
+毁灭者死亡时，每个当时仍存在的可见体节固定掉落 2 个，并作 2 次独立的 50% 判定。尾部会重复结算掉落，固定掉落 4 个，并作 2 次独立的 50% 判定。这些地面掉落的概率读取击杀者幸运值；总量还取决于死亡时活跃的体节数量。	Khi Kẻ Hủy Diệt chết, mỗi đốt thân nhìn thấy còn tồn tại lúc đó rơi cố định 2, và xét 2 lần độc lập 50%. Đuôi kết toán rơi đồ lặp lại, rơi cố định 4 và xét 2 lần độc lập 50%. Xác suất các lần rơi xuống đất này đọc giá trị may mắn của người hạ gục; tổng số còn phụ thuộc số đốt thân hoạt động lúc chết.
+开启<0>宝藏袋-激光眼</0>，固定获得 11 个；另有 20% 概率追加 5 个。	Mở <0>Túi Báu - Mắt Laser</0> cố định nhận 11; thêm 20% xác suất nhận thêm 5.
+开启<0>宝藏袋-魔焰眼</0>，固定获得 16 个；另有 80% 概率追加 5 个。	Mở <0>Túi Báu - Mắt Ma Diễm</0> cố định nhận 16; thêm 80% xác suất nhận thêm 5.
+所有宝藏袋在打开时才抽取内容，不受幸运值影响；双子魔眼袋的额外奖励也不再取决于是否学会沙漠护目镜配方。	Mọi Túi Báu chỉ rút nội dung khi mở, không chịu ảnh hưởng may mắn; phần thưởng thêm của túi Song Sinh Ma Nhãn cũng không còn phụ thuộc việc đã học công thức Kính Chắn Bụi hay chưa.
+基础 50% 掉落判定在击杀者总幸运值为 <0/> 时变为：	Lượt xét rơi cơ bản 50% khi tổng giá trị may mắn của người hạ gục là <0/> trở thành:
+当 <0/> 时仍为 50%；修正结果达到或超过 100% 时必定掉落。	Khi <0/> vẫn là 50%; kết quả sau điều chỉnh đạt hoặc vượt 100% thì chắc chắn rơi.
+神圣锭用于制作：	Thỏi Thần Thánh dùng để chế tạo:
+消耗数量	Số lượng tốn
+<0>天堂之风</0>、<1>归墟之灵</1>与<2>星神之杀</2>的条件配方还各需 45 个神圣锭；是否启用及额外材料取决于“星流武器配方”配置，详见对应武器。	Công thức theo điều kiện của <0>Gió Thiên Đường</0>, <1>Linh Hồn Quy Khư</1> và <2>Tinh Thần Chi Sát</2> mỗi món còn cần 45 Thỏi Thần Thánh; có bật hay không và vật liệu thêm tùy cấu hình “Công thức vũ khí Tinh Lưu”, xem vũ khí tương ứng.
+一种可堆叠至 40 个的锅料理。放入 <0/>烹饪锅或 <1/>便携烹饪锅制作，烹饪时间约 4 秒；该食谱没有注册到远古烹饪锅。	Món nấu bằng nồi, xếp chồng tối đa 40. Bỏ vào <0/>Nồi Hầm hoặc <1/>Nồi Hầm Di Động để nấu, thời gian nấu khoảng 4 giây; công thức này không đăng ký vào nồi hầm cổ đại.
+实际最低条件是锅内至少含有 1 个 <0/>小鱼块和 1 个 <1/>冰，剩余两格可放任意可入锅食材。食谱优先级为 20、权重为 1；若剩余材料让组合同时满足优先级更高的料理，会优先产出后者；若同时满足其他优先级 20、权重相同的料理，则结果会在候选间随机选择。使用小鱼块×2、冰×2可以稳定满足当前食谱。	Điều kiện tối thiểu thực tế là trong nồi có ít nhất 1 <0/>Thịt Cá Nhỏ và 1 <1/>Băng, hai ô còn lại bỏ nguyên liệu nấu được bất kỳ. Độ ưu tiên công thức là 20, trọng số 1; nếu nguyên liệu còn lại làm tổ hợp đồng thời thỏa món có độ ưu tiên cao hơn thì ra món đó trước; nếu đồng thời thỏa các món khác cùng độ ưu tiên 20, cùng trọng số, kết quả chọn ngẫu nhiên giữa các ứng viên. Dùng Thịt Cá Nhỏ×2, Băng×2 sẽ ổn định thỏa công thức này.

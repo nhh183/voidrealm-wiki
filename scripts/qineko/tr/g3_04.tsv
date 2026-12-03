@@ -1,0 +1,175 @@
+基础售价按本体伤害计算为 <0/> 回廊金币，再受契约与商店倍率影响。回廊版本同样无耐久，且不能带出回廊。	Giá bán cơ bản tính theo sát thương bản thân là <0/> Tiền Vàng Hành Lang, còn chịu ảnh hưởng của khế ước và hệ số cửa hàng. Bản trong hành lang cũng không độ bền, và không mang ra khỏi hành lang được.
+一件兼具 24 格背包、快速返鲜与限时飞行的背部装备。装备时移动速度变为 1.35 倍，使用可在飞行和普通移动之间切换。	Trang bị trên lưng gồm balo 24 ô, hồi tươi nhanh và bay có thời hạn. Khi trang bị tốc độ chạy thành 1,35 lần, dùng để chuyển giữa bay và di chuyển thường.
+靠近炼金引擎时，使用以下材料制作：	Đứng gần Máy giả kim, chế tạo bằng các nguyên liệu sau:
+<0/>纯粹辉煌×8。	<0/>Quang Thạch Tinh Khiết×8.
+<0/>蓝色羽毛×20。	<0/>Lông Xanh Trong×20.
+天使之翼占用背部栏，装备后打开 3×8、共 24 格容器。它不能放入其他容器。	Cánh Thiên Thần chiếm ô lưng, khi trang bị mở hộp 3×8, tổng 24 ô. Nó không bỏ vào hộp chứa khác được.
+内部可腐烂物品的腐烂倍率为 −2：物品会以常规腐烂速度的两倍反向恢复新鲜度，并在恢复至完全新鲜时停止。它不会降低热食温度，也没有防水或护甲。	Hệ số thối rữa của vật phẩm thối được bên trong là −2: vật phẩm hồi độ tươi ngược lại với tốc độ gấp đôi tốc độ thối thông thường, và dừng khi tươi hoàn toàn. Nó không hạ nhiệt thức ăn nóng, cũng không có chống nước hay giáp.
+作祟天使之翼会将容器第一格物品掉出，然后弹飞装备本身。	Ám Cánh Thiên Thần sẽ làm vật phẩm ô đầu của hộp rơi ra, rồi làm văng chính trang bị.
+装备后使用天使之翼可切换飞行。开启后会在约 0.4 秒后修改海岸碰撞并关闭落水判定，使角色可以跨越海面与地皮边界，同时使用飞行动画。	Sau khi trang bị, dùng Cánh Thiên Thần để bật tắt bay. Bật xong, sau khoảng 0,4 giây sẽ sửa va chạm bờ biển và tắt phép xét rơi xuống nước, giúp nhân vật vượt mặt biển và ranh giới ô đất, đồng thời dùng hoạt ảnh bay.
+普通飞行持续 30 秒；计时结束时自动移除飞行状态并恢复碰撞。玩家可随时再次使用以手动停止，手动停止会把计时改为 1 秒，但不会阻止立即重新开启，因此这 1 秒不是强制冷却。	Bay thường kéo dài 30 giây; hết giờ tự gỡ trạng thái bay và khôi phục va chạm. Người chơi có thể dùng lần nữa bất cứ lúc nào để dừng thủ công, dừng thủ công đổi bộ đếm thành 1 giây nhưng không ngăn bật lại ngay, nên 1 giây này không phải hồi chiêu bắt buộc.
+新制作的天使之翼会先启动一次 3 秒充能显示，但使用动作本身不检查充能是否完成，仍可立即开启飞行；开启时会把计时改为 30 秒。	Cánh Thiên Thần mới chế tạo sẽ chạy hiển thị nạp năng lượng 3 giây trước, nhưng bản thân động tác sử dụng không kiểm tra nạp xong hay chưa, vẫn bật bay ngay được; khi bật sẽ đổi bộ đếm thành 30 giây.
+装备翱翔之证，或获得<0>海克斯</0>“翱翔法则”时，飞行计时保持满充能，不会在 30 秒后自动结束。“翱翔法则”飞行期间每秒消耗 2 魔力；魔力耗尽后仍可飞行，但伤害降低 30%。	Khi trang bị Chứng Chỉ Bay Lượn, hoặc có <0>Hextech</0> “Pháp Tắc Bay Lượn”, bộ đếm bay giữ đầy năng lượng, không tự kết thúc sau 30 giây. Khi bay bằng “Pháp Tắc Bay Lượn” tốn 2 ma lực mỗi giây; hết ma lực vẫn bay được nhưng sát thương giảm 30%.
+状态边界	Giới hạn trạng thái
+正常手动停止或 30 秒自动结束时，会减少一次踏水计数；只有没有其他踏水装备时才恢复默认海岸碰撞与落水判定。	Dừng thủ công bình thường hoặc tự kết thúc sau 30 giây sẽ giảm một lần bộ đếm đi trên nước; chỉ khi không còn trang bị đi trên nước nào khác mới khôi phục va chạm bờ biển và phép xét rơi xuống nước mặc định.
+如果在飞行中直接卸下天使之翼，卸下逻辑只移除飞行标签并启动 1 秒计时，没有减少踏水计数，也没有恢复碰撞和落水判定。角色可能因此在没有翅膀和飞行动画时仍能跨海，且残留计数会干扰后续踏水装备，通常要角色重载或其他逻辑显式清理才会恢复。	Nếu tháo thẳng Cánh Thiên Thần khi đang bay, logic tháo chỉ gỡ nhãn bay và khởi động bộ đếm 1 giây, không giảm bộ đếm đi trên nước, cũng không khôi phục va chạm và phép xét rơi xuống nước. Vì vậy nhân vật có thể vẫn vượt biển được khi không có cánh và hoạt ảnh bay, và bộ đếm còn sót sẽ làm nhiễu trang bị đi trên nước sau đó, thường phải tải lại nhân vật hoặc logic khác dọn rõ ràng mới khôi phục.
+在飞行开启后的约 0.4 秒延迟内立即停止或卸下，延迟任务仍可能随后再次写入飞行碰撞与落水免疫。	Dừng hoặc tháo ngay trong độ trễ khoảng 0,4 giây sau khi bật bay, tác vụ trễ vẫn có thể ghi lại va chạm bay và miễn rơi xuống nước sau đó.
+皮肤	Skin
+三款皮肤只改变物品图标与背部羽翼特效，不改变容量、飞行时间、移速或返鲜倍率。	Ba skin chỉ đổi biểu tượng vật phẩm và hiệu ứng cánh trên lưng, không đổi sức chứa, thời gian bay, tốc độ chạy hay hệ số hồi tươi.
+<0>金翎霓裳</0>	<0>Kim Linh Nghê Thường</0>
+白金羽翼外观。	Ngoại hình cánh vàng trắng.
+<0>花翎</0>	<0>Hoa Linh</0>
+粉色羽翼外观。	Ngoại hình cánh hồng.
+<0>碧空青霄</0>	<0>Bích Không Thanh Tiêu</0>
+青金羽翼外观。	Ngoại hình cánh vàng xanh.
+金翎霓裳	Kim Linh Nghê Thường
+花翎	Hoa Linh
+碧空青霄	Bích Không Thanh Tiêu
+天使之翼没有耐久、主动攻击或重铸支持。	Cánh Thiên Thần không có độ bền, đòn tấn công chủ động hay hỗ trợ rèn đúc.
+一把获得专属权限后才能制作和装备的无耐久远程弓。每次攻击发射 1 枚主弹和 9 枚延迟追加弹，并根据持弓蓄力层数为最先命中的箭附加特殊效果。	Cung tầm xa không độ bền, phải có quyền riêng mới chế tạo và trang bị được. Mỗi đòn bắn 1 đạn chính và 9 đạn bổ sung trễ, và tùy số tầng tụ lực khi cầm cung mà thêm hiệu ứng đặc biệt cho mũi tên trúng đầu tiên.
+天堂之风只在“沉浸模式”关闭时注册配方，制作前还会核验玩家权限。星流武器配方默认为“普通”：	Gió Thiên Đường chỉ đăng ký công thức khi “Chế độ nhập vai” tắt, trước khi chế tạo còn kiểm tra quyền người chơi. Công thức vũ khí Tinh Lưu mặc định là “Thường”:
+配方档位	Mức công thức
+灵晔天光×1、神圣锭×45、<0/>火花柜×15	Linh Diệp Thiên Quang×1, Thỏi Thần Thánh×45, <0/>Hòm Thu Tia Sáng×15
+成功制作的物品会记录制作标记。没有该标记的天堂之风在尝试装备时直接消失；有标记但装备者失去权限时，会在装备后短暂延迟并掉回地面。“沉浸模式”开启时没有替代配方。	Vật phẩm chế tạo thành công sẽ ghi dấu chế tạo. Gió Thiên Đường không có dấu này biến mất ngay khi thử trang bị; có dấu nhưng người trang bị mất quyền thì sau độ trễ ngắn kể từ lúc trang bị sẽ rơi lại xuống đất. Khi bật “Chế độ nhập vai” không có công thức thay thế.
+面板普通伤害	Sát thương thường trên bảng
+面板位面伤害	Sát thương vị diện trên bảng
+实际单箭基础伤害	Sát thương cơ bản thực của một tên
+10 常规伤害 + 30 直接扣血	10 sát thương thường + 30 trừ máu trực tiếp
+每次攻击箭数	Số tên mỗi đòn
+攻击距离加成	Cộng tầm đánh
+11；标准玩家总距离约 14	11; tổng khoảng cách của người chơi tiêu chuẩn khoảng 14
+耐久与弹药	Độ bền và đạn
+均不消耗	Đều không tiêu hao
+弹体强制使用自身武器数值，而其自身保持默认 10 点伤害且没有位面伤害。因此弓面板的 215 普通伤害和 30 位面伤害不会进入箭矢命中，也不会因直接修改弓面板而改变。	Đạn buộc dùng giá trị vũ khí của chính nó, mà nó giữ sát thương mặc định 10 và không có sát thương vị diện. Vì vậy 215 sát thương thường và 30 sát thương vị diện trên bảng cung không đi vào đòn trúng của mũi tên, cũng không đổi khi sửa trực tiếp bảng cung.
+每枚箭的 10 点常规伤害读取玩家伤害倍率并正常经过目标防护；随后额外扣除 30 点生命，这部分无视护甲与伤害吸收，但仍会被无敌状态阻止。默认 10 枚箭全部命中时，共造成 100 点常规伤害与 300 点直接扣血。	10 sát thương thường của mỗi mũi tên đọc hệ số sát thương người chơi và đi qua phòng hộ mục tiêu bình thường; sau đó trừ thêm 30 máu, phần này bỏ qua giáp và hấp thụ sát thương, nhưng vẫn bị trạng thái vô địch chặn. Khi mặc định cả 10 tên đều trúng, tổng gây 100 sát thương thường và 300 trừ máu trực tiếp.
+沃尔特装备时获得 1.55 倍伤害倍率，但只会把每箭前 10 点提高至 15.5；后 30 点不变。全部命中且忽略目标减伤时，总量为 155 点常规伤害与 300 点直接扣血。	Walter trang bị nhận hệ số sát thương 1,55 lần, nhưng chỉ nâng 10 điểm đầu của mỗi tên lên 15,5; 30 điểm sau không đổi. Trúng hết và bỏ qua giảm sát thương của mục tiêu thì tổng là 155 sát thương thường và 300 trừ máu trực tiếp.
+追加弹会在攻击后 0–1 秒内从持有者附近随机位置发射，速度 22、最大飞行距离 30，不会追踪移动目标。	Đạn bổ sung được bắn từ vị trí ngẫu nhiên gần người cầm trong 0–1 giây sau đòn, tốc độ 22, khoảng bay tối đa 30, không truy đuổi mục tiêu di chuyển.
+蓄力	Tụ lực
+装备后约 2、4、6 秒依次进入一、二、三层蓄力。发射时会清除蓄力特效，但层数直到第一枚命中目标的箭才被消耗；若所有箭都落空，层数可能在无特效状态下继续保留。	Sau khi trang bị, khoảng 2, 4, 6 giây lần lượt vào tụ lực tầng một, hai, ba. Khi bắn sẽ xóa hiệu ứng tụ lực, nhưng số tầng đến khi mũi tên đầu tiên trúng mục tiêu mới bị tiêu hao; nếu mọi tên đều trượt, số tầng có thể tiếp tục được giữ trong trạng thái không có hiệu ứng.
+层数	Số tầng
+第一枚命中箭的额外效果	Hiệu ứng thêm của tên trúng đầu tiên
+只有该箭原有的 10 常规伤害与 30 直接扣血。	Chỉ có 10 sát thương thường và 30 trừ máu trực tiếp vốn có của mũi tên đó.
+在该箭完成常规伤害和 30 点扣血后，再无视吸收扣除 20 点加目标当时当前生命的 35%。只有最先命中的一枚箭触发。	Sau khi mũi tên đó tính xong sát thương thường và trừ 30 máu, lại bỏ qua hấp thụ mà trừ thêm 20 cộng 35% máu hiện tại của mục tiêu lúc đó. Chỉ một mũi tên trúng đầu tiên kích hoạt.
+对主目标之外 5 范围内对象造成 500 点常规伤害。效果不检查敌对关系，也未排除其他玩家，但排除攻击者、主目标、追随者、墙、阿比盖尔和暗影仆从。	Gây 500 sát thương thường cho các đối tượng trong phạm vi 5, trừ mục tiêu chính. Hiệu ứng không kiểm tra quan hệ thù địch, cũng không loại người chơi khác, nhưng loại người tấn công, mục tiêu chính, vật đi theo, tường, Abigail và bóng tối đầy tớ.
+不增加目标伤害；发射时持有者在随后 5 秒内每秒无视吸收损失 10 生命，共 50 点，并播放最高阶特效与音乐。附加的 5 秒状态没有实际属性效果。	Không tăng sát thương lên mục tiêu; khi bắn, người cầm trong 5 giây tiếp theo mỗi giây mất 10 máu bỏ qua hấp thụ, tổng 50, và phát hiệu ứng cùng nhạc bậc cao nhất. Trạng thái 5 giây kèm theo không có hiệu ứng thuộc tính thực.
+命中后若蓄力计时已经结束，会先等待约 8 秒进入一层，再各等待 2 秒进入二、三层，即约 8/10/12 秒。若在旧计时仍运行时提前发射，剩余计时不会重置，下一层出现时间可能明显缩短。	Sau khi trúng, nếu bộ đếm tụ lực đã kết thúc, sẽ chờ khoảng 8 giây vào tầng một, rồi chờ mỗi lần 2 giây vào tầng hai, ba, tức khoảng 8/10/12 giây. Nếu bắn sớm khi bộ đếm cũ còn chạy, thời gian còn lại không được đặt lại, thời điểm tầng kế xuất hiện có thể ngắn đi rõ rệt.
+第二层范围伤害使用常规受击结算，会受目标护甲与减伤影响。第一层追加扣血和第三层自伤均无视吸收。	Sát thương phạm vi của tầng hai dùng cách tính bị đánh thông thường, chịu ảnh hưởng của giáp và giảm sát thương của mục tiêu. Phần trừ máu thêm của tầng một và tự gây sát thương của tầng ba đều bỏ qua hấp thụ.
+其他限制	Giới hạn khác
+天堂之风支持武器重铸，但提高弓本体面板伤害不会改变弹体固定的 10+30 结算；其他非面板类词条仍按各自规则生效。它没有皮肤或箭槽。	Gió Thiên Đường hỗ trợ rèn đúc vũ khí, nhưng tăng sát thương bảng của bản thân cung không đổi cách tính cố định 10+30 của đạn; các dòng khác không thuộc loại bảng vẫn có hiệu lực theo quy tắc riêng. Nó không có skin hay ô tên.
+在<0>虚空回廊</0>商店中，它可能出现在弓位，单次商店生成的实际出现率约为 14.14%，基础标价为 1075 回廊金币。但商店生成的物品没有制作标记，装备时会立即消失，因此当前回廊版本实际不可用，且本来也不能带出回廊。	Trong cửa hàng <0>Hành Lang Hư Không</0>, nó có thể xuất hiện ở ô cung, tỉ lệ thực mỗi lần sinh cửa hàng khoảng 14,14%, giá niêm yết cơ bản 1075 Tiền Vàng Hành Lang. Nhưng vật phẩm do cửa hàng sinh không có dấu chế tạo, trang bị là biến mất ngay, nên bản trong hành lang hiện tại thực tế không dùng được, và vốn cũng không mang ra khỏi hành lang được.
+一把作为多数角色初始装备提供的基础近战武器，造成 45 点伤害，拥有 600 次耐久，并使装备者移动速度变为 1.1 倍。	Vũ khí cận chiến cơ bản được phát làm trang bị ban đầu cho đa số nhân vật, gây 45 sát thương, có 600 độ bền, và khiến tốc độ chạy của người trang bị thành 1,1 lần.
+模组会向角色初始物品列表加入铜制短剑。温蒂、旺达和沃拓克斯通常会分别把这把初始短剑替换为羲和之杖、警钟或普赛克；若对应替代物已提前存在于角色初始列表，铜制短剑可能仍被保留。	Mod thêm Đoản Kiếm Đồng vào danh sách vật phẩm ban đầu của nhân vật. Wendy, Wanda và Wortox thường lần lượt thay thanh đoản kiếm ban đầu này bằng Trượng Hy Hòa, Đồng Hồ Báo Động và Linh Hồn; nếu vật thay thế tương ứng đã có sẵn trong danh sách ban đầu của nhân vật, Đoản Kiếm Đồng có thể vẫn được giữ.
+靠近 <0/>科学机器时，也可使用 <1><2/></1><3>铜锭</3>×7 制作。	Khi đứng gần <0/>Máy Khoa Học, cũng có thể dùng <1><2/></1><3>Thỏi Đồng</3>×7 để chế tạo.
+600 次攻击	600 lần tấn công
+1；标准玩家总距离约 4	1; tổng khoảng cách của người chơi tiêu chuẩn khoảng 4
+1.1 倍	1,1 lần
+耐久耗尽时武器直接消失。它没有位面伤害、主动技能、范围伤害、照明或皮肤。铜制短剑支持武器重铸，重铸后的面板伤害会直接用于普通近战攻击。	Hết độ bền thì vũ khí biến mất ngay. Nó không có sát thương vị diện, kỹ năng chủ động, sát thương phạm vi, chiếu sáng hay skin. Đoản Kiếm Đồng hỗ trợ rèn đúc vũ khí, sát thương bảng sau rèn đúc được dùng trực tiếp cho đòn cận chiến thường.
+制作<0>天顶剑</0>时需要消耗铜制短剑×1。	Chế tạo <0>Kiếm Thiên Đỉnh</0> cần tốn Đoản Kiếm Đồng×1.
+一把基础近战武器，造成 48 点伤害，拥有 500 次耐久，并提供比铜制短剑更远的攻击距离。中文界面中也可能显示为“铜阔剑”。	Vũ khí cận chiến cơ bản, gây 48 sát thương, có 500 độ bền, và cho tầm đánh xa hơn Đoản Kiếm Đồng. Giao diện tiếng Trung cũng có thể hiển thị tên rút gọn của Kiếm Bản Rộng Đồng.
+靠近 <0/>科学机器时，可使用 <1><2/></1><3>铜锭</3>×8 制作。	Khi đứng gần <0/>Máy Khoa Học, có thể dùng <1><2/></1><3>Thỏi Đồng</3>×8 để chế tạo.
+进入<0>虚空回廊</0>并选择“战士”职业时，会额外获得一把铜制宽刃剑。回廊发放的版本会移除耐久限制，在该局内不会因攻击而损坏，也不能带出回廊。	Khi vào <0>Hành Lang Hư Không</0> và chọn nghề “Chiến Binh”, sẽ nhận thêm một Kiếm Bản Rộng Đồng. Bản do hành lang phát bị gỡ giới hạn độ bền, trong ván đó không hỏng do tấn công, cũng không mang ra khỏi hành lang được.
+普通版本	Bản thường
+回廊战士版本	Bản Chiến Binh trong hành lang
+500 次攻击	500 lần tấn công
+1.5；标准玩家总距离约 4.5	1,5; tổng khoảng cách của người chơi tiêu chuẩn khoảng 4,5
+普通版本耐久耗尽时会直接消失。它没有位面伤害、主动技能、范围伤害、照明或移动速度加成。	Bản thường hết độ bền sẽ biến mất ngay. Nó không có sát thương vị diện, kỹ năng chủ động, sát thương phạm vi, chiếu sáng hay tăng tốc chạy.
+铜制宽刃剑支持武器重铸，并按近战武器词条池抽取效果；改变面板伤害或攻击距离的词条会直接影响其普通攻击。	Kiếm Bản Rộng Đồng hỗ trợ rèn đúc vũ khí, và rút hiệu ứng theo bể dòng của vũ khí cận chiến; dòng đổi sát thương bảng hoặc tầm đánh ảnh hưởng trực tiếp đòn đánh thường của nó.
+<0>水晶剑</0>	<0>Kiếm Pha Lê</0>
+将剑身替换为紫色水晶外观，不改变伤害、耐久、攻击距离或其他效果。	Thay thân kiếm bằng ngoại hình pha lê tím, không đổi sát thương, độ bền, tầm đánh hay hiệu ứng khác.
+水晶剑	Kiếm Pha Lê
+占用饰品栏的攻击型饰品，装备后增加 0.15 破甲，使常规攻击忽略目标最多 15 个百分点的基础生命吸收，无耐久。	Phụ kiện loại tấn công chiếm ô phụ kiện, khi trang bị tăng 0,15 phá giáp, khiến đòn đánh thường bỏ qua tối đa 15 điểm phần trăm hấp thụ máu cơ bản của mục tiêu, không độ bền.
+靠近工匠作坊，用 <0/>蓝色孢子×5、<1/>蓝宝石×6和 <2/>月亮碎片×12制作。	Đứng gần Xưởng Thủ Công, dùng <0/>Bào Tử Nấm Xanh×5, <1/>Ngọc Lam×6 và <2/>Đá Vụn Trăng×12 để chế tạo.
+穿透与升级	Xuyên giáp và nâng cấp
+目标的基础生命吸收最低降至 0，结算后恢复。例如目标有 40% 基础生命吸收，单独佩戴破障后按 25% 结算；原有吸收不高于 15% 时，这一层被完全穿透。	Hấp thụ máu cơ bản của mục tiêu thấp nhất giảm còn 0, tính xong thì khôi phục. Ví dụ mục tiêu có 40% hấp thụ máu cơ bản, chỉ đeo Phá Chướng thì tính theo 25%; khi hấp thụ vốn có không quá 15% thì tầng này bị xuyên hoàn toàn.
+佩戴者的召唤物通过统一召唤战斗结算命中时，也会读取主人的破甲。它不穿透装备护甲、外部减伤、位面防御、闪避或无敌；没有基础生命吸收的目标不会因这项效果额外受到伤害。	Khi vật triệu hồi của người đeo đánh trúng qua cách tính chiến đấu triệu hồi thống nhất, cũng đọc phá giáp của chủ. Nó không xuyên giáp trang bị, giảm sát thương bên ngoài, phòng thủ vị diện, né tránh hay vô địch; mục tiêu không có hấp thụ máu cơ bản không vì hiệu ứng này mà chịu thêm sát thương.
+制作<0>辉耀</0>需消耗破障×1。破障支持饰品重铸，默认最多 1 条词条，可配置为 1–10 条。	Chế tạo <0>Huy Diệu</0> cần tốn Phá Chướng×1. Phá Chướng hỗ trợ rèn đúc phụ kiện, mặc định tối đa 1 dòng, cấu hình được 1–10 dòng.
+一把兼顾近战输出与召唤增益的无耐久武器。它造成 180 点伤害，攻击距离较长，并能在攻击后短暂提高持有者的召唤伤害倍率。	Vũ khí không độ bền gồm đầu ra cận chiến và tăng ích triệu hồi. Nó gây 180 sát thương, tầm đánh khá dài, và sau khi tấn công tạm tăng hệ số sát thương triệu hồi của người cầm.
+开启<0><1/></0><2>光之女皇宝藏袋</2>时，有 50% 概率获得万花筒。袋子由光之女皇死亡时发给 30 距离内每名有效且可见的玩家；打开时才抽取，不受幸运值影响。	Mở <0><1/></0><2>Túi Báu Nữ Hoàng Ánh Sáng</2> có 50% xác suất nhận Kính Vạn Hoa. Túi được phát khi Nữ Hoàng Ánh Sáng chết cho mỗi người chơi hợp lệ và hiện hữu trong khoảng cách 30; lúc mở mới rút, không chịu ảnh hưởng may mắn.
+万花筒没有制作配方，也没有其他现行掉落、交易或生成入口。	Kính Vạn Hoa không có công thức chế tạo, cũng không có lối rơi đồ, trao đổi hay sinh ra nào khác hiện hành.
+4；标准玩家总距离约 7	4; tổng khoảng cách của người chơi tiêu chuẩn khoảng 7
+召唤倍率增益	Tăng ích hệ số triệu hồi
+基线 +0.2，持续 6 秒	Mức gốc +0,2, kéo dài 6 giây
+每次使用万花筒攻击后，会记录持有者当时的召唤伤害倍率基线，并把倍率设为“基线 +0.2”。这增加的是固定 0.2 点，而不是把当前倍率乘以 1.2。	Mỗi lần tấn công bằng Kính Vạn Hoa sẽ ghi lại mức gốc hệ số sát thương triệu hồi của người cầm lúc đó, và đặt hệ số thành “mức gốc +0,2”. Đây là cộng cố định 0,2, không phải nhân hệ số hiện tại với 1,2.
+例如首次触发时召唤倍率为 1.75，效果期间会变为 1.95。该倍率会进入模组召唤物的普通与位面伤害乘算。	Ví dụ lúc kích hoạt đầu hệ số triệu hồi là 1,75 thì trong thời gian hiệu ứng thành 1,95. Hệ số này đi vào phép nhân sát thương thường và vị diện của vật triệu hồi mod.
+效果持续期间再次攻击会刷新为 6 秒，但不会继续叠加。计时结束时会恢复首次触发时记录的基线；若这 6 秒内通过其他装备改变了召唤倍率，结束时仍会还原到旧基线。	Tấn công tiếp trong thời gian hiệu ứng sẽ làm mới thành 6 giây nhưng không cộng dồn. Hết giờ sẽ khôi phục mức gốc ghi ở lần kích hoạt đầu; nếu trong 6 giây này đổi hệ số triệu hồi bằng trang bị khác, khi kết thúc vẫn trả về mức gốc cũ.
+万花筒没有额外位面伤害、范围伤害、照明、移速或皮肤。	Kính Vạn Hoa không có sát thương vị diện thêm, sát thương phạm vi, chiếu sáng, tốc độ chạy hay skin.
+它支持武器重铸，重铸后的面板伤害会用于普通攻击。	Nó hỗ trợ rèn đúc vũ khí, sát thương bảng sau rèn đúc được dùng cho đòn đánh thường.
+犹格·索托斯之使的专属初始装备，兼具 12 格容器、返鲜、蓝图处理、知识点增益与复活能力。默认配置启用该角色时，每次新生都会随角色初始物品获得 1 件；没有制作配方或其他现行获取入口。	Trang bị ban đầu riêng của Sứ Giả Yog-Sothoth, gồm hộp chứa 12 ô, hồi tươi, xử lý bản thiết kế, tăng ích điểm tri thức và khả năng hồi sinh. Khi cấu hình mặc định bật nhân vật này, mỗi lần sinh mới sẽ nhận 1 món cùng vật phẩm ban đầu; không có công thức chế tạo hay cách nhận hiện hành nào khác.
+其他角色拾取或尝试装备它时会立即将其丢到地面。它默认占用身体装备栏，装备后使移动速度变为 1.15 倍。	Nhân vật khác nhặt hoặc thử trang bị nó sẽ lập tức ném nó xuống đất. Nó mặc định chiếm ô trang bị thân, khi trang bị tốc độ chạy thành 1,15 lần.
+容器与蓝图	Hộp chứa và bản thiết kế
+容器可放入任意物品。内部腐烂倍率为 −1，可腐烂物会以对应环境下的反向速度逐渐返鲜，最多恢复至完整新鲜度。	Hộp chứa bỏ được mọi vật phẩm. Hệ số thối rữa bên trong là −1, vật thối được sẽ hồi tươi dần với tốc độ ngược lại theo môi trường tương ứng, tối đa hồi đến độ tươi đầy.
+打开容器时，它会自动收取周围 30 范围内地面上的 <0/>蓝图，直到没有空位。关闭容器时，可学习且尚未掌握的蓝图会自动教学；容器随后会消耗其中所有蓝图，包括已经掌握或当前无法学习的蓝图。	Khi mở hộp, nó tự thu <0/>bản thiết kế trên mặt đất trong phạm vi 30, cho đến khi hết ô trống. Khi đóng hộp, các bản thiết kế học được và chưa nắm sẽ tự dạy; sau đó hộp tiêu thụ mọi bản thiết kế bên trong, kể cả bản đã nắm hoặc hiện không học được.
+蓝图	Bản thiết kế
+每个新日会依次处理前 3 个槽位。书籍、复活物、不可替代物和带新鲜度显示的物品不会被吸收；其他物品会被销毁并转为蓝图进度。绝大多数物品每件提供 1 点，部分材料提供 2 或 3 点，堆叠物按整组数量计算；每累计 30 点会生成 1 张随机蓝图，并优先尝试持有者尚未掌握的配方。	Mỗi ngày mới sẽ lần lượt xử lý 3 ô đầu. Sách, vật hồi sinh, vật không thể thay thế và vật phẩm có hiển thị độ tươi không bị hấp thụ; vật phẩm khác bị hủy và đổi thành tiến độ bản thiết kế. Đa số vật phẩm mỗi món cho 1 điểm, một số nguyên liệu cho 2 hoặc 3 điểm, vật xếp chồng tính theo số lượng cả chồng; cứ tích đủ 30 điểm sinh 1 bản thiết kế ngẫu nhiên, và ưu tiên thử công thức người cầm chưa nắm.
+物品放入容器时已经会先累计一次贡献点；到新日被销毁时又会按当时数量累计一次。因此未改变堆叠且成功被吸收的物品通常按两倍价值推进蓝图进度。	Khi vật phẩm được bỏ vào hộp đã tích một lần điểm đóng góp; đến ngày mới bị hủy lại tích thêm một lần theo số lượng lúc đó. Vì vậy vật phẩm không đổi chồng và được hấp thụ thành công thường đẩy tiến độ bản thiết kế theo gấp đôi giá trị.
+蓝图进度只保存在当前实体运行状态中，不写入存档；服务器重载后，尚未兑换的余数会归零。	Tiến độ bản thiết kế chỉ lưu trong trạng thái chạy của thực thể hiện tại, không ghi vào dữ liệu lưu; sau khi máy chủ tải lại, phần dư chưa đổi về 0.
+世界天数超过 21 天后，每个新日还会先尝试额外生成蓝图：70% 生成 1 张，30% 生成 2 张。若这些蓝图进入前 3 格，也可能在同一次新日处理中被吸收。	Khi số ngày thế giới vượt 21 ngày, mỗi ngày mới còn thử sinh thêm bản thiết kế trước: 70% sinh 1 bản, 30% sinh 2 bản. Nếu các bản này vào 3 ô đầu, cũng có thể bị hấp thụ trong cùng lần xử lý ngày mới.
+知识点增益	Tăng ích điểm tri thức
+角色学习新配方时获得 1 知识点；持续阅读支持的书籍时，每 5 秒再获得 1 点。无尽智慧的名称与检查信息会显示持有者当前知识点。	Nhân vật nhận 1 điểm tri thức khi học công thức mới; khi đọc liên tục sách được hỗ trợ, cứ 5 giây nhận thêm 1 điểm. Tên và thông tin kiểm tra của Trí Tuệ Vô Tận hiển thị điểm tri thức hiện tại của người cầm.
+装备时按当时知识点计算以下效果：	Khi trang bị tính các hiệu ứng sau theo điểm tri thức lúc đó:
+条件	Điều kiện
+任意知识点	Điểm tri thức bất kỳ
+每秒恢复“1 + 知识点 ÷ 100”向下取整后的魔力，按装备瞬间的知识点计算	Mỗi giây hồi ma lực bằng “1 + điểm tri thức ÷ 100” làm tròn xuống, tính theo điểm tri thức tại thời điểm trang bị
+每满 50 点	Mỗi 50 điểm
+制作材料需求减少 5%，最多减少 90%；四舍五入且每种消耗材料至少为 1 个	Giảm 5% nguyên liệu chế tạo cần dùng, tối đa giảm 90%; làm tròn và mỗi loại nguyên liệu tiêu hao ít nhất 1
+每满 100 点	Mỗi 100 điểm
+普通采集额外复制 1 轮产物；农作物使用其实际收获池，仙人掌开花时也复制仙人掌花	Thu hái thường được nhân thêm 1 lượt sản phẩm; cây trồng dùng bể thu hoạch thực của nó, khi xương rồng nở hoa cũng nhân đôi Hoa Xương Rồng
+制作材料倍率为 <0/>。50、100、500、900 知识点分别减少 5%、10%、50%、90% 材料；可与角色已有的材料倍率共同计算。卸下后撤销无尽智慧提供的减免。	Hệ số nguyên liệu chế tạo là <0/>. 50, 100, 500, 900 điểm tri thức lần lượt giảm 5%, 10%, 50%, 90% nguyên liệu; có thể tính cùng hệ số nguyên liệu sẵn có của nhân vật. Tháo ra thì thu hồi phần giảm do Trí Tuệ Vô Tận cho.
+魔力回复仍按装备时的知识点计算。装备期间知识点变化后，重新装备可按新知识点更新效果。	Hồi ma lực vẫn tính theo điểm tri thức lúc trang bị. Sau khi điểm tri thức đổi trong lúc trang bị, trang bị lại sẽ cập nhật hiệu ứng theo điểm mới.
+照明与打火机	Chiếu sáng và bật lửa
+在洞穴中，阶段更新时会维持随身照明。地表知识点至少为 4 时，白天和黄昏会维持照明，进入夜晚反而关闭；知识点不足 4 时关闭。知识点大于 4 时重新装备会立即点亮，即使当时处于夜晚，直到下次阶段更新再按上述规则处理。	Trong hang động, khi cập nhật giai đoạn sẽ duy trì chiếu sáng mang theo. Trên mặt đất, khi điểm tri thức ít nhất 4, ban ngày và hoàng hôn duy trì chiếu sáng, vào đêm lại tắt; điểm tri thức dưới 4 thì tắt. Khi điểm tri thức lớn hơn 4, trang bị lại sẽ sáng ngay, dù lúc đó là ban đêm, đến lần cập nhật giai đoạn kế mới xử lý theo quy tắc trên.
+容器内放入 <0/>薇洛的打火机时，可把持有者受到的火焰伤害倍率降为 0。移走最后一个打火机或卸下无尽智慧会移除此效果；若打火机仍在容器内，重新装备会再次获得火焰免疫。	Khi hộp có <0/>Bật Lửa của Willow, có thể đưa hệ số sát thương lửa người cầm phải chịu về 0. Lấy đi bật lửa cuối cùng hoặc tháo Trí Tuệ Vô Tận sẽ gỡ hiệu ứng này; nếu bật lửa vẫn trong hộp, trang bị lại sẽ nhận lại miễn nhiễm lửa.
+复活	Hồi sinh
+鬼魂可作祟已充能的无尽智慧复活。使用后的冷却为 <0/> 秒；知识点大于 0 时，复活后还获得 <1/> 秒无敌。知识点达到 240 后冷却会立即完成，但仍需再次作祟才能再次复活。	Hồn ma có thể ám Trí Tuệ Vô Tận đã nạp đầy để hồi sinh. Hồi chiêu sau khi dùng là <0/> giây; khi điểm tri thức lớn hơn 0, hồi sinh xong còn nhận <1/> giây vô địch. Điểm tri thức đạt 240 thì hồi chiêu xong ngay, nhưng vẫn cần ám lại mới hồi sinh lần nữa.
+无尽智慧初始视为已充能，冷却进度会随存档保存。复活不消耗知识点或容器物品。	Trí Tuệ Vô Tận ban đầu được coi là đã nạp đầy, tiến độ hồi chiêu được lưu theo dữ liệu lưu. Hồi sinh không tốn điểm tri thức hay vật phẩm trong hộp.
+<0>真我</0>	<0>Chân Ngã</0>
+将物品外观替换为粉色花形图案，不改变容器、知识点或复活机制。	Thay ngoại hình vật phẩm bằng họa tiết hoa màu hồng, không đổi hộp chứa, điểm tri thức hay cơ chế hồi sinh.
+<0>魔女的故事书</0>	<0>Truyện Cổ Tích Của Phù Thủy</0>
+将物品外观替换为故事书，不改变数值或机制；角色使用对应杜林外观时，装备任意无尽智慧还会显示专属翅膀特效。	Thay ngoại hình vật phẩm bằng sách truyện, không đổi chỉ số hay cơ chế; khi nhân vật dùng ngoại hình Durin tương ứng, trang bị bất kỳ Trí Tuệ Vô Tận nào còn hiện hiệu ứng cánh riêng.
+真我	Chân Ngã
+魔女的故事书	Truyện Cổ Tích Của Phù Thủy
+一把每次近战命中都会召唤追踪南瓜的无耐久武器。它本身造成 150 点普通伤害，并提供较长的攻击距离；部分中文界面也会显示为“无头骑士剑”。	Vũ khí không độ bền, mỗi lần cận chiến trúng sẽ triệu hồi bí ngô truy đuổi. Bản thân nó gây 150 sát thương thường, và cho tầm đánh khá dài; một số giao diện tiếng Trung cũng hiển thị tên rút gọn của Kiếm Kỵ Sĩ Không Đầu.
+靠近 <0/>炼金引擎时，使用 <1/>南瓜×3、<2/>活木头×2和 <3/>噩梦燃料×5 制作。	Đứng gần <0/>Máy giả kim, dùng <1/>Bí Ngô×3, <2/>Gỗ sống×2 và <3/>Nhiên Liệu Ác Mộng×5 để chế tạo.
+2；标准玩家总距离约 5	2; tổng khoảng cách của người chơi tiêu chuẩn khoảng 5
+理智变化	Thay đổi tinh thần
+每分钟约 −1.5625	Khoảng −1,5625 mỗi phút
+它没有位面伤害、移速加成、主动技能或皮肤，并支持武器重铸。	Nó không có sát thương vị diện, tăng tốc độ chạy, kỹ năng chủ động hay skin, và hỗ trợ rèn đúc vũ khí.
+追踪南瓜	Bí ngô truy đuổi
+每次普通攻击命中后，目标外侧随机 10–14 距离会生成 1 枚追踪南瓜。南瓜以速度 12 追踪目标，命中距离为 1.5，最大射程为 50，并在 10 秒后强制消失。	Sau mỗi đòn đánh thường trúng, tại khoảng cách ngẫu nhiên 10–14 phía ngoài mục tiêu sinh 1 bí ngô truy đuổi. Bí ngô đuổi theo mục tiêu với tốc độ 12, khoảng cách trúng 1,5, tầm bắn tối đa 50, và buộc biến mất sau 10 giây.
+南瓜命中造成 150 点普通伤害，攻击者仍视为持有者，因此会读取持有者的正常伤害倍率。它虽然具有火焰外观和照明，但不会附加燃烧、火焰持续伤害或位面伤害。	Bí ngô trúng gây 150 sát thương thường, người tấn công vẫn được coi là người cầm, nên đọc hệ số sát thương bình thường của người cầm. Nó tuy có ngoại hình lửa và chiếu sáng, nhưng không gây cháy, sát thương lửa liên tục hay sát thương vị diện.
+在近战与南瓜都命中同一目标、持有者伤害倍率为 1 时，一次攻击共造成 300 点普通伤害。重铸改变武器面板伤害时，只影响近战部分；南瓜仍固定为 150 点基础伤害。	Khi cận chiến và bí ngô cùng trúng một mục tiêu, hệ số sát thương người cầm là 1, một đòn gây tổng 300 sát thương thường. Khi rèn đúc đổi sát thương bảng vũ khí, chỉ ảnh hưởng phần cận chiến; bí ngô vẫn cố định 150 sát thương cơ bản.
+若原目标死亡，南瓜会每 0.5 秒尝试在自身 6 范围内寻找最近的怪物并改为追踪该目标。没有可替代目标时，它会继续飞行，直到超出射程、未命中或达到 10 秒寿命。	Nếu mục tiêu cũ chết, bí ngô cứ 0,5 giây thử tìm quái vật gần nhất trong phạm vi 6 quanh nó và chuyển sang đuổi mục tiêu đó. Không có mục tiêu thay thế thì nó tiếp tục bay đến khi vượt tầm bắn, trượt hoặc đạt tuổi thọ 10 giây.
+制作<0>天顶剑</0>时需要消耗无头骑士之刃×1。	Chế tạo <0>Kiếm Thiên Đỉnh</0> cần tốn Kiếm Kỵ Sĩ Không Đầu×1.
+一件为 <0/>温蒂提供的无耐久远程工具，可消耗召唤栏强化 <1/>阿比盖尔。它本身攻击伤害为 0，但具有较远攻击距离、快速采矿和砍伐、捕虫能力与移速加成。	Công cụ tầm xa không độ bền cho <0/>Wendy, có thể tiêu hao ô triệu hồi để cường hóa <1/>Abigail. Bản thân nó sát thương tấn công 0, nhưng có tầm đánh xa, đào mỏ và chặt nhanh, khả năng bắt côn trùng và tăng tốc độ chạy.
+模组通常会把温蒂初始物品中的铜制短剑替换为羲和之杖。它没有制作、掉落、交易或其他现行获取入口。	Mod thường thay Đoản Kiếm Đồng trong vật phẩm ban đầu của Wendy bằng Trượng Hy Hòa. Nó không có lối chế tạo, rơi đồ, trao đổi hay cách nhận hiện hành nào khác.
+若其他模组已提前改变温蒂的初始物品列表，使铜制短剑已存在或羲和之杖已被加入，替换流程可能不会执行或会保留铜制短剑。	Nếu mod khác đã đổi trước danh sách vật phẩm ban đầu của Wendy, khiến Đoản Kiếm Đồng đã có sẵn hoặc Trượng Hy Hòa đã được thêm, quy trình thay thế có thể không chạy hoặc giữ Đoản Kiếm Đồng.
+8；标准玩家总距离约 11	8; tổng khoảng cách của người chơi tiêu chuẩn khoảng 11
+砍伐效率	Hiệu suất chặt
+普通斧的 4 倍	Gấp 4 lần rìu thường
+采矿效率	Hiệu suất đào mỏ
+普通镐的 4 倍	Gấp 4 lần cuốc thường
+它也可作为捕虫网使用，并能处理要求高级工具的坚硬目标。羲和之杖支持武器重铸；距离词条会改变攻击距离，但由于基础伤害为 0，直接攻击不会因百分比伤害词条产生伤害。	Nó cũng dùng được làm Lưới Côn Trùng, và xử lý được mục tiêu cứng đòi hỏi công cụ cao cấp. Trượng Hy Hòa hỗ trợ rèn đúc vũ khí; dòng khoảng cách sẽ đổi tầm đánh, nhưng vì sát thương cơ bản là 0, tấn công trực tiếp không sinh sát thương nhờ dòng phần trăm sát thương.
+强化阿比盖尔	Cường hóa Abigail
+装备羲和之杖后，可对任意有效地面或水面位置快速施法。所选位置不影响效果；施法只检查阿比盖尔是否存在、仍属于施法者，以及当前是否有空闲召唤栏。	Sau khi trang bị Trượng Hy Hòa, có thể thi pháp nhanh vào vị trí hợp lệ bất kỳ trên đất hoặc mặt nước. Vị trí chọn không ảnh hưởng hiệu ứng; thi pháp chỉ kiểm tra Abigail có tồn tại không, còn thuộc người thi pháp không, và hiện có ô triệu hồi trống không.
+一次施法会消耗当前全部空闲召唤栏，并为阿比盖尔增加同等层数的强化。每层提供：	Một lần thi pháp tiêu hao toàn bộ ô triệu hồi đang trống, và thêm cho Abigail số tầng cường hóa tương ứng. Mỗi tầng cho:
+伤害变为 1.1 倍，多层按“1 + 0.1×层数”计算。	Sát thương thành 1,1 lần, nhiều tầng tính theo “1 + 0,1×số tầng”.
+体型变为 1.15 倍，多层按“1 + 0.15×层数”计算。	Kích thước thành 1,15 lần, nhiều tầng tính theo “1 + 0,15×số tầng”.
+攻击光环范围按体型倍率同步增加；基础范围 4，每层增加 15%。	Phạm vi hào quang tấn công tăng đồng bộ theo hệ số kích thước; phạm vi cơ bản 4, mỗi tầng tăng 15%.
+默认初始召唤栏为 1 且没有其他召唤物时，一次施法会强化 1 层：伤害变为 1.1 倍，体型变为 1.15 倍，光环范围变为 4.6。模组将阿比盖尔昼、昏、夜基础伤害设为 35、55、75，因此一层强化后分别为 38.5、60.5、82.5，再参与其他伤害乘算。	Khi ô triệu hồi ban đầu mặc định là 1 và không có vật triệu hồi khác, một lần thi pháp cường hóa 1 tầng: sát thương thành 1,1 lần, kích thước thành 1,15 lần, phạm vi hào quang thành 4,6. Mod đặt sát thương cơ bản ngày, hoàng hôn, đêm của Abigail là 35, 55, 75, nên sau một tầng cường hóa lần lượt là 38,5, 60,5, 82,5, rồi tham gia các phép nhân sát thương khác.
+若召唤栏上限为 3 且三格均空闲，一次施法会直接消耗 3 格并强化 3 层，而不是只消耗 1 格。已有召唤物占用的栏位不会被消耗；之后提高召唤栏上限，可再次施法补充新出现的空闲栏位。没有空闲栏位、阿比盖尔不存在或不属于施法者时，施法不会产生变化。	Nếu giới hạn ô triệu hồi là 3 và cả ba ô trống, một lần thi pháp tốn thẳng 3 ô và cường hóa 3 tầng, không phải chỉ tốn 1 ô. Ô đã bị vật triệu hồi khác chiếm không bị tiêu hao; sau này tăng giới hạn ô triệu hồi thì có thể thi pháp lại để bổ sung ô trống mới xuất hiện. Không có ô trống, Abigail không tồn tại hoặc không thuộc người thi pháp thì thi pháp không đổi gì.
+强化没有冷却、魔力或物品消耗，也不会因卸下羲和之杖、召回阿比盖尔或阿比盖尔死亡而自动解除。	Cường hóa không có hồi chiêu, tiêu hao ma lực hay vật phẩm, cũng không tự giải trừ khi tháo Trượng Hy Hòa, gọi Abigail về hay Abigail chết.
+解除强化	Giải trừ cường hóa
+使用界面的“清除随从”按钮会先移除该系统登记的其他召唤物，再清除阿比盖尔全部强化，归还被占用的召唤栏，并复原伤害、体型与光环范围。无法只归还羲和之杖占用的栏位而保留其他召唤物。	Dùng nút “Xóa tùy tùng” trên giao diện sẽ gỡ trước các vật triệu hồi khác được hệ thống đó ghi nhận, rồi xóa toàn bộ cường hóa của Abigail, trả lại ô triệu hồi bị chiếm, và khôi phục sát thương, kích thước, phạm vi hào quang. Không thể chỉ trả ô do Trượng Hy Hòa chiếm mà giữ vật triệu hồi khác.
+强化层数和召唤栏占用没有写入存档，服务器重载后会重置。羲和之杖没有皮肤。	Số tầng cường hóa và việc chiếm ô triệu hồi không ghi vào dữ liệu lưu, máy chủ tải lại sẽ đặt lại. Trượng Hy Hòa không có skin.
+一件拥有 80% 普通伤害减免和 650 耐久的身体护甲。游戏内实体也可能显示为“仙人掌胸甲”。	Giáp thân có 80% giảm sát thương thường và 650 độ bền. Thực thể trong game cũng có thể hiển thị là “Giáp Ngực Xương Rồng”.
+靠近 <0/>炼金引擎时，使用 <1/>仙人掌肉×8和 <2/>绳子×1 制作。	Đứng gần <0/>Máy giả kim, dùng <1/>Xác Xương Rồng×8 và <2/>Dây thừng×1 để chế tạo.
+普通伤害减免	Giảm sát thương thường
+650 点吸收伤害	Hấp thụ 650 sát thương
+燃料价值	Giá trị nhiên liệu
+180 秒	180 giây
+单独装备时没有反伤、位面防御、防水、保暖、移速或理智效果。护甲耐久耗尽后直接消失；作为唯一护甲承受普通伤害时，650 点耐久约可覆盖 812.5 点减伤前伤害。	Mặc riêng không có phản sát thương, phòng thủ vị diện, chống nước, giữ ấm, tốc độ chạy hay hiệu ứng tinh thần. Hết độ bền giáp thì biến mất ngay; khi là món giáp duy nhất chịu sát thương thường, 650 độ bền đỡ được khoảng 812,5 sát thương trước giảm.
+它可作为大型燃料投入火源，也会被点燃并传播火焰。被攻击时播放护甲格挡音效，但该音效本身不代表反伤。	Nó dùng làm nhiên liệu lớn bỏ vào nguồn lửa được, cũng bị đốt cháy và lan lửa. Khi bị tấn công phát âm thanh đỡ giáp, nhưng bản thân âm thanh đó không có nghĩa là phản sát thương.
+同时装备仙人掌头盔后会激活仙人掌套装。套装反击实际由头盔在承受护甲损耗时触发：释放一圈荆棘，对约 3 范围内每个有效敌人最多命中一次，造成约 22.67 点普通伤害。只有胸甲时不会触发。	Trang bị cùng Mũ Xương Rồng sẽ kích hoạt bộ Xương Rồng. Đòn phản của bộ thực ra do mũ kích hoạt khi chịu hao giáp: phóng một vòng gai, đánh mỗi kẻ địch hợp lệ trong phạm vi khoảng 3 tối đa một lần, gây khoảng 22,67 sát thương thường. Chỉ có giáp ngực thì không kích hoạt.
+仙人掌护甲位于护甲商店池。每次商店从 15 件护甲中无放回抽取 5 件，因此基础出现率为 <0/>；基础售价为 8 回廊金币，再受契约与商店倍率影响。	Giáp Ngực Xương Rồng nằm trong bể cửa hàng giáp. Mỗi cửa hàng rút không hoàn lại 5 từ 15 món giáp, nên tỉ lệ xuất hiện cơ bản là <0/>; giá bán cơ bản 8 Tiền Vàng Hành Lang, còn chịu ảnh hưởng của khế ước và hệ số cửa hàng.
+回廊购买版仍有 650 耐久，不会自动变为无限耐久；同一轮可重复购买，且不能带出回廊。仙人掌护甲没有皮肤。	Bản mua trong hành lang vẫn có 650 độ bền, không tự thành độ bền vô hạn; cùng một lượt mua lặp được, và không mang ra khỏi hành lang được. Giáp Ngực Xương Rồng không có skin.
+一把每次命中都会释放范围荆棘的近战武器。它造成 42 点普通伤害，拥有 300 次耐久。	Vũ khí cận chiến, mỗi lần trúng phóng ra gai phạm vi. Nó gây 42 sát thương thường, có 300 độ bền.

@@ -1,0 +1,113 @@
+枪械特殊弹药，提供 15 点基础普通伤害。命中时额外扣除目标 5 点生命，忽略目标的普通生命减伤，但仍受无敌等规则限制。	Đạn đặc biệt cho súng, gây 15 sát thương thường cơ bản. Khi trúng đích trừ thêm 5 máu của mục tiêu, bỏ qua giảm sát thương máu thông thường của mục tiêu, nhưng vẫn chịu các quy tắc như vô địch.
+靠近 <0/>科学机器，用<1>机枪子弹</1>×200和<2>宝石晶簇</2>×1制作宝石弹×200。	Đứng gần <0/>Máy Khoa Học, dùng <1>Đạn Súng Máy</1>×200 và <2>Cụm Tinh Thể Đá Quý</2>×1 để chế tạo Đạn Đá Quý×200.
+装入<0>迷你鲨</0>时每发基础普通伤害为 21；装入<1>维纳斯万能枪</1>时每颗为 65。额外的 5 点扣血在命中后另行结算，不计入这两个基础值。	Khi nạp vào <0>Cá Mập Mini</0>, sát thương thường cơ bản mỗi viên là 21; khi nạp vào <1>Súng Venus Vạn Năng</1> là 65 mỗi viên. 5 máu trừ thêm được tính riêng sau khi trúng đích, không cộng vào hai giá trị cơ bản này.
+附带范围伤害和减速的枪械弹药，提供 12 点基础普通伤害。命中后对目标及其周围 3 距离内的可攻击非友方目标，额外造成子弹当前普通伤害 80% 的范围伤害，并降低移动速度 50%，持续 5 秒；再次命中刷新减速时间。	Đạn súng kèm sát thương diện rộng và làm chậm, gây 12 sát thương thường cơ bản. Sau khi trúng đích, gây thêm sát thương diện rộng bằng 80% sát thương thường hiện tại của viên đạn lên mục tiêu và các mục tiêu không thân thiện có thể tấn công trong phạm vi 3 quanh nó, đồng thời giảm 50% tốc độ chạy trong 5 giây; trúng lại sẽ làm mới thời gian làm chậm.
+靠近 <0/>科学机器，使用<1>机枪子弹</1>×200和 <2/>恶液罐×1，制作恶液弹×200。	Đứng gần <0/>Máy Khoa Học, dùng <1>Đạn Súng Máy</1>×200 và <2/>Lọ Dịch Nhầy×1 để chế tạo Đạn Dịch Độc×200.
+可装入<0>迷你鲨</0>或<1>维纳斯万能枪</1>的弹仓。两把枪的每颗基础普通伤害分别为 18 和 62，范围伤害另行结算。	Có thể nạp vào băng đạn của <0>Cá Mập Mini</0> hoặc <1>Súng Venus Vạn Năng</1>. Sát thương thường cơ bản mỗi viên của hai khẩu lần lượt là 18 và 62, sát thương diện rộng tính riêng.
+用废料加工的枪械弹药，提供 10 点基础普通伤害，没有额外命中效果。	Đạn súng làm từ phế liệu, gây 10 sát thương thường cơ bản, không có hiệu ứng trúng đích bổ sung.
+在 <0/>科学机器附近，消耗<1>机枪子弹</1>×200和 <2/>废料×1，制作废料弹×200。	Ở gần <0/>Máy Khoa Học, tiêu hao <1>Đạn Súng Máy</1>×200 và <2/>Sắt Vụn×1 để chế tạo Đạn Phế Liệu×200.
+装入<0>迷你鲨</0>时，每发基础普通伤害为 16；装入<1>维纳斯万能枪</1>时，每颗为 60。消耗与节省弹药规则按所用枪械和装备结算。	Khi nạp vào <0>Cá Mập Mini</0>, sát thương thường cơ bản mỗi viên là 16; khi nạp vào <1>Súng Venus Vạn Năng</1> là 60 mỗi viên. Quy tắc tiêu hao và tiết kiệm đạn tính theo khẩu súng và trang bị đang dùng.
+获取	Cách nhận
+炼金引擎	Máy giả kim
+一种可长期积累的随机强化系统。获得选择次数后，界面会给出 3 张同品阶卡片；选择其中一项后立即获得对应效果，并消耗 1 次选择次数。效果、待选次数、刷新次数、历史记录与已停用状态都会随玩家存档保存。	Hệ thống cường hóa ngẫu nhiên có thể tích lũy lâu dài. Khi có lượt chọn, giao diện đưa ra 3 thẻ cùng bậc; chọn một thẻ sẽ nhận hiệu ứng ngay và tốn 1 lượt chọn. Hiệu ứng, số lượt chờ chọn, số lần làm mới, lịch sử và trạng thái tạm tắt đều được lưu cùng dữ liệu người chơi.
+当前共有 411 项海克斯，包括 108 项基础效果和 303 项扩展效果。	Hiện có tổng cộng 411 Hextech, gồm 108 hiệu ứng cơ bản và 303 hiệu ứng mở rộng.
+基础权重最高，包含 134 项效果。	Trọng số cơ bản cao nhất, gồm 134 hiệu ứng.
+包含 132 项效果。	Gồm 132 hiệu ứng.
+包含 139 项效果。	Gồm 139 hiệu ứng.
+品阶	Bậc
+基础效果	Hiệu ứng cơ bản
+扩展效果	Hiệu ứng mở rộng
+合计	Tổng
+<0>总计</0>	<0>Tổng cộng</0>
+获得选择次数	Nhận lượt chọn
+常驻海克斯默认开启，奖励方式由世界配置决定：	Hextech thường trực được bật mặc định, cách thưởng do cấu hình thế giới quyết định:
+<0>生存模式</0>：默认每生存 10 天获得 1 次，配置可改为每 5、10、15、20 或 30 天。系统按角色累计存活天数计算，跨过多个里程碑时会一次补发差额。	<0>Chế độ Sinh tồn</0>: mặc định cứ sống sót 10 ngày nhận 1 lượt, có thể cấu hình thành mỗi 5, 10, 15, 20 hoặc 30 ngày. Hệ thống tính theo số ngày sống sót tích lũy của nhân vật, khi vượt qua nhiều mốc sẽ phát bù phần chênh lệch một lần.
+<0>首领模式</0>：每名玩家首次记录一种首领击杀时获得 1 次。同一首领的多阶段形态会合并计算，暗影三基佬、双子魔眼等组合也按同一首领种类处理；虚空回廊中的敌人不计入常驻首领奖励。	<0>Chế độ Boss</0>: mỗi người chơi nhận 1 lượt khi lần đầu ghi nhận hạ gục một loại boss. Các giai đoạn của cùng một boss được gộp chung, các nhóm như Tam Quái Bóng Tối, Cặp Mắt Song Sinh cũng tính là cùng một loại boss; kẻ địch trong Hành Lang Hư Không không tính vào phần thưởng boss thường trực.
+<0>虚空回廊</0>会暂时停用并清空本局外的海克斯效果，按配置在开局和每 5 波发放回廊专用选择次数。离开回廊后恢复进入前的常驻记录。	<0>Hành Lang Hư Không</0> sẽ tạm tắt và xóa hiệu ứng Hextech ngoài lượt chơi này, đồng thời phát lượt chọn riêng của hành lang khi bắt đầu và mỗi 5 đợt theo cấu hình. Sau khi rời hành lang, bản ghi thường trực trước khi vào được khôi phục.
+品阶概率	Xác suất bậc
+首次获得海克斯时不会出现银色品阶。其余三个权重按原权重重新归一化，因此首次品阶概率与后续不同。	Lần đầu nhận Hextech sẽ không xuất hiện Bậc Bạc. Ba trọng số còn lại được chuẩn hóa lại theo trọng số gốc, nên xác suất bậc lần đầu khác với các lần sau.
+首次选择	Lần chọn đầu
+后续选择	Các lần sau
+一次选择的 3 张卡片共享同一品阶。角色专属海克斯只会在当前角色满足限制时进入候选池；同一轮不会主动给出重复卡片，也会优先排除已经拥有的效果。若某一品阶的可用效果被大量耗尽，系统会重新抽取品阶或放宽排除范围，避免出现空白卡片。	3 thẻ trong một lượt chọn có cùng một bậc. Hextech riêng của nhân vật chỉ vào danh sách khi nhân vật hiện tại đáp ứng giới hạn; trong cùng một vòng sẽ không chủ động đưa ra thẻ trùng, đồng thời ưu tiên loại các hiệu ứng đã sở hữu. Nếu hiệu ứng khả dụng của một bậc đã cạn nhiều, hệ thống sẽ rút lại bậc hoặc nới phạm vi loại trừ để tránh xuất hiện thẻ trống.
+刷新与选择	Làm mới và chọn
+每张卡片初始各有 3 次独立刷新次数。刷新只替换当前卡片，仍保持本轮品阶，并排除当前三张卡片和已经拥有的效果；成功刷新后，该卡片次数减 1。	Ban đầu mỗi thẻ có 3 lần làm mới riêng. Làm mới chỉ thay thẻ hiện tại, vẫn giữ bậc của vòng này và loại trừ ba thẻ đang có cùng các hiệu ứng đã sở hữu; làm mới thành công thì số lần của thẻ đó giảm 1.
+选择成功后，系统会记录效果名称、品阶和获得时的生存天数，并立即生成下一次待选内容。部分海克斯会改变这套流程，例如额外获得刷新次数、一次取得多张卡片、随机移除已有银色效果，或直接给予其他品阶效果；这些变化会在对应卡片描述中明确写出。	Sau khi chọn thành công, hệ thống ghi lại tên hiệu ứng, bậc và số ngày sống sót lúc nhận, rồi tạo ngay nội dung chờ chọn tiếp theo. Một số Hextech thay đổi quy trình này, ví dụ nhận thêm lượt làm mới, lấy nhiều thẻ một lần, xóa ngẫu nhiên hiệu ứng Bạc đang có, hoặc trao thẳng hiệu ứng bậc khác; các thay đổi này được ghi rõ trong mô tả thẻ tương ứng.
+记录管理	Quản lý bản ghi
+玩家信息界面提供海克斯记录。单条记录可以暂时停用，也可以永久移除：	Giao diện thông tin người chơi cung cấp bản ghi Hextech. Từng bản ghi có thể tạm tắt hoặc xóa vĩnh viễn:
+<0>停用</0>只让该效果暂时不参与计算，记录仍保留，之后可以重新启用。	<0>Tạm tắt</0> chỉ khiến hiệu ứng đó tạm thời không được tính, bản ghi vẫn giữ và có thể bật lại sau.
+<0>移除</0>会删除该次获得记录并重建全部效果；如果同名效果仍有其他记录，其余层数继续保留。	<0>Xóa</0> sẽ xóa bản ghi nhận lần đó và dựng lại toàn bộ hiệu ứng; nếu hiệu ứng cùng tên còn bản ghi khác, các tầng còn lại vẫn được giữ.
+重建效果时会保留需要延续的计数与成长数据；不再存在的旧测试效果会在载入存档时丢弃。移除、停用或重新启用都只影响当前玩家。	Khi dựng lại hiệu ứng, các bộ đếm và dữ liệu tăng trưởng cần duy trì được giữ lại; hiệu ứng thử nghiệm cũ không còn tồn tại sẽ bị bỏ khi tải dữ liệu lưu. Việc xóa, tạm tắt hay bật lại chỉ ảnh hưởng đến người chơi hiện tại.
+效果范围	Phạm vi hiệu ứng
+海克斯覆盖直接攻击、弹道、技能、魔力、召唤、治疗、防御、控制、采集、制作、烹饪、航海、团队协作、季节和角色专属机制。描述中的“真实伤害”“技能强度”“冷却缩减”“星衍护盾”等数值按各自效果实现计算，不会自动套用到没有明确写出的伤害或行为。	Hextech bao quát đòn đánh trực tiếp, đạn đạo, kỹ năng, ma lực, triệu hồi, hồi máu, phòng thủ, khống chế, thu thập, chế tạo, nấu ăn, hàng hải, phối hợp đội, mùa và cơ chế riêng của nhân vật. Các giá trị như “sát thương chuẩn”, “sức mạnh kỹ năng”, “giảm hồi chiêu”, “Khiên Tinh Diễn” trong mô tả được tính theo cách cài đặt của từng hiệu ứng, không tự động áp dụng cho sát thương hay hành vi không được ghi rõ.
+主动能力	Năng lực chủ động
+六种对自身使用的主动海克斯互相排斥；已拥有其中一种后，不再抽取另一种同类主动能力。角色专属条件仍需满足。	Sáu Hextech chủ động dùng lên bản thân loại trừ lẫn nhau; đã sở hữu một loại thì không rút được loại chủ động cùng nhóm khác. Điều kiện riêng của nhân vật vẫn phải thỏa.
+名称	Tên
+操作与效果	Thao tác và hiệu ứng
+王车易位则对另一名玩家使用右键操作，交换双方位置，冷却 45 秒；不属于上述六种自身主动类型。技能处于冷却、角色忙碌或目标不符合条件时不会执行。	Nhập Thành thì dùng chuột phải lên một người chơi khác để đổi vị trí hai bên, hồi chiêu 45 giây; không thuộc sáu loại chủ động lên bản thân nói trên. Khi kỹ năng đang hồi, nhân vật đang bận hoặc mục tiêu không đủ điều kiện thì sẽ không thực thi.
+全部海克斯效果	Toàn bộ hiệu ứng Hextech
+以下目录按当前版本实际候选池列出全部 411 项效果。角色专属效果只会对对应角色出现；同名效果重复获得时，能否叠加以及叠加方式以描述和实际数值为准。	Danh mục dưới đây liệt kê toàn bộ 411 hiệu ứng theo danh sách thực tế của phiên bản hiện tại. Hiệu ứng riêng của nhân vật chỉ xuất hiện cho nhân vật tương ứng; khi nhận trùng hiệu ứng cùng tên, có cộng dồn được hay không và cộng dồn thế nào tùy theo mô tả và giá trị thực tế.
+银色品阶（134 项）	Bậc Bạc (134 hiệu ứng)
+类别或限制	Loại hoặc giới hạn
+效果	Hiệu ứng
+基础效果；沃尔夫冈专属	Hiệu ứng cơ bản; Riêng Wolfgang
+金色品阶（132 项）	Bậc Vàng (132 hiệu ứng)
+基础效果；威尔逊专属	Hiệu ứng cơ bản; Riêng Wilson
+基础效果；温蒂专属	Hiệu ứng cơ bản; Riêng Wendy
+棱彩品阶（139 项）	Bậc Lăng Sắc (139 hiệu ứng)
+基础效果；薇洛专属	Hiệu ứng cơ bản; Riêng Willow
+基础效果；WX-78专属	Hiệu ứng cơ bản; Riêng WX-78
+基础效果；旺达专属	Hiệu ứng cơ bản; Riêng Wanda
+基础效果；沃姆伍德专属	Hiệu ứng cơ bản; Riêng Wormwood
+基础效果；麦斯威尔专属	Hiệu ứng cơ bản; Riêng Maxwell
+基础效果；沃利专属	Hiệu ứng cơ bản; Riêng Warly
+手持任意工具时自动获得当前工作所需工具效果，效率为普通工具 8 倍；挖坑固定生成 3×3 土坑，额外产物生成缩小版 <0>fx_book_bees</0>。	Khi cầm công cụ bất kỳ, tự động có hiệu ứng công cụ cần cho công việc đang làm, hiệu suất gấp 8 lần công cụ thường; đào hố luôn tạo hố đất 3×3, sản phẩm phụ tạo bản thu nhỏ của <0>fx_book_bees</0>.
+虚空品阶（6 项）	Bậc Hư Không (6 hiệu ứng)
+外观	Ngoại hình
+基础属性	Thuộc tính cơ bản
+实际效果	Hiệu ứng thực tế
+犹格·索托斯之使的初始多形态武器。它本身是一把轻型近战武器，装备后可选择并转化为巨镰、重剑、弓箭或咒书。	Vũ khí đa hình thái ban đầu của Sứ Giả Yog-Sothoth. Bản thân nó là vũ khí cận chiến nhẹ, sau khi trang bị có thể chọn và biến thành Cự Liêm, Trọng Kiếm, Cung hoặc Chú Thư.
+默认启用犹格·索托斯之使时，该角色出生自带1把星衍。	Khi bật mặc định Sứ Giả Yog-Sothoth, nhân vật này sinh ra đã có sẵn 1 Tinh Diễn.
+犹格·索托斯之使还可靠近<0/>炼金引擎，使用<1/>月岩×8并消耗150点<2/>理智制作。制作时当前理智必须至少为150；正好150点时制作后会降至0。	Sứ Giả Yog-Sothoth còn có thể đứng gần <0/>Máy giả kim, dùng <1/>Đá Mặt Trăng×8 và tiêu 150 <2/>Tinh thần để chế tạo. Khi chế tạo, tinh thần hiện tại phải đạt ít nhất 150; nếu đúng 150 thì sau khi chế tạo sẽ tụt về 0.
+配方只允许带有犹格·索托斯之使身份的角色制作。其他角色无法制作，但可以拾取、装备和使用已经存在的星衍。	Công thức chỉ cho nhân vật mang thân phận Sứ Giả Yog-Sothoth chế tạo. Nhân vật khác không chế tạo được, nhưng có thể nhặt, trang bị và dùng Tinh Diễn đã tồn tại.
+星衍造成17点普通伤害，攻击距离为1。它没有耐久，装备时移动速度变为1.25倍。	Tinh Diễn gây 17 sát thương thường, tầm đánh 1. Nó không có độ bền, khi trang bị tốc độ chạy thành 1,25 lần.
+默认“仅兼容的武器重铸”设置下，星衍不属于兼容名单，不能重铸。服务器改为“让所有武器可重铸”后，它才会获得通用武器重铸能力。	Với thiết lập mặc định “chỉ rèn đúc vũ khí tương thích”, Tinh Diễn không nằm trong danh sách tương thích nên không rèn đúc được. Chỉ khi máy chủ đổi thành “cho phép rèn đúc mọi vũ khí” thì nó mới có khả năng rèn đúc vũ khí chung.
+形态转换	Chuyển đổi hình thái
+装备星衍后可打开形态菜单，选择巨镰、重剑、弓箭或咒书。确认目标点后，当前星衍会被删除，并在物品栏中生成对应的新武器；目标点本身不改变转换结果。	Sau khi trang bị Tinh Diễn có thể mở menu hình thái để chọn Cự Liêm, Trọng Kiếm, Cung hoặc Chú Thư. Sau khi xác nhận điểm mục tiêu, Tinh Diễn hiện tại bị xóa và vũ khí mới tương ứng được tạo trong kho đồ; bản thân điểm mục tiêu không làm thay đổi kết quả chuyển đổi.
+转换不消耗魔力、理智、材料或耐久，也没有冷却。由犹格·索托斯之使执行转换时，还会额外获得1把<0/>清洁扫把；其他角色转换不会获得扫把。	Chuyển đổi không tốn ma lực, tinh thần, nguyên liệu hay độ bền, cũng không có hồi chiêu. Khi Sứ Giả Yog-Sothoth thực hiện, còn nhận thêm 1 <0/>Gậy Tẩy Trang; nhân vật khác chuyển đổi sẽ không nhận được gậy.
+转换是不可逆的实例替换。派生武器没有返回星衍或继续切换其他形态的入口；若想选择另一形态，需要再取得一把星衍。	Chuyển đổi là thay thế vật phẩm không thể đảo ngược. Vũ khí phái sinh không có cách quay lại Tinh Diễn hay chuyển tiếp sang hình thái khác; muốn chọn hình thái khác thì cần kiếm thêm một Tinh Diễn.
+旧星衍上的皮肤、重铸词条及其他实例状态不会复制到新武器，转换前放在手中的星衍也不会保留。物品栏没有空位时，新武器会按普通给予物品规则落在角色附近。	Skin, dòng rèn đúc và các trạng thái khác trên Tinh Diễn cũ không được sao chép sang vũ khí mới, Tinh Diễn cầm trên tay trước khi chuyển cũng không được giữ lại. Khi kho đồ không còn ô trống, vũ khí mới rơi gần nhân vật theo quy tắc trao vật phẩm thông thường.
+星衍本体没有皮肤；两组专属外观只属于四种派生武器。	Bản thân Tinh Diễn không có skin; hai bộ ngoại hình riêng chỉ thuộc về bốn loại vũ khí phái sinh.
+由<0>星衍</0>转化而来的专属施法武器。它只能由犹格·索托斯之使持有和装备，提供1.35倍移动速度，并通过法术菜单使用七种以自身为中心的能力。	Vũ khí thi pháp chuyên dụng chuyển hóa từ <0>Tinh Diễn</0>. Chỉ Sứ Giả Yog-Sothoth mới cầm và trang bị được, cho 1,35 lần tốc độ chạy, và dùng bảy năng lực lấy bản thân làm tâm qua menu phép.
+获取与限制	Cách nhận và giới hạn
+装备星衍并选择“咒书”后，原星衍会被删除，随后生成星衍-咒书。该转换不可逆；咒书本身不能切换回星衍或其他形态。	Trang bị Tinh Diễn rồi chọn “Chú Thư” thì Tinh Diễn cũ bị xóa, sau đó sinh ra Tinh Diễn - Chú Thư. Chuyển đổi này không thể đảo ngược; bản thân Chú Thư không thể đổi về Tinh Diễn hay hình thái khác.
+其他角色拾取咒书时会立即将其掉回地面，尝试装备也会被强制卸下。咒书没有耐久，默认形态不能进行普通攻击，也不支持重铸。	Nhân vật khác nhặt Chú Thư sẽ lập tức làm rơi lại xuống đất, cố trang bị cũng bị ép tháo ra. Chú Thư không có độ bền, hình thái mặc định không thể đánh thường, cũng không hỗ trợ rèn đúc.
+法术都以施法者当前位置为中心，不使用鼠标选择世界落点。菜单显示的是标称魔力门槛；即使已有魔力消耗减免，当前魔力仍须达到标称值，实际扣除量才按减免比例降低。	Các phép đều lấy vị trí hiện tại của người thi triển làm tâm, không dùng chuột chọn điểm rơi trong thế giới. Menu hiển thị ngưỡng ma lực danh nghĩa; dù đã có giảm tiêu hao ma lực, ma lực hiện tại vẫn phải đạt giá trị danh nghĩa, lượng thực trừ mới giảm theo tỷ lệ.
+每50知识点使各法术冷却缩短5%，最多缩短90%；900知识点时达到上限。法术请求通过后会启动冷却，因此目标已达数量上限或其他状态导致技能没有产生效果时，仍可能进入冷却。	Cứ 50 điểm tri thức giảm 5% hồi chiêu của các phép, tối đa giảm 90%; đạt trần ở 900 điểm tri thức. Hồi chiêu bắt đầu ngay khi yêu cầu thi triển được chấp nhận, nên khi số lượng mục tiêu đã đạt trần hoặc trạng thái khác khiến kỹ năng không có hiệu quả, vẫn có thể vào hồi chiêu.
+法术	Phép
+魔力	Ma lực
+基础冷却	Hồi chiêu cơ bản
+2秒	2 giây
+召唤1只随机外观的<0>虚空的拟态猫猫</0>，最多同时追踪10只。它只有1点生命，只会采摘成熟可采集物，不会砍伐、采矿或挖掘；普通持续240秒，灌注时持续480秒。该法术不会消耗灌注。	Triệu hồi 1 <0>Mèo Mô Phỏng Hư Không</0> ngoại hình ngẫu nhiên, theo dõi tối đa 10 con cùng lúc. Nó chỉ có 1 máu, chỉ hái đồ thu hoạch được đã chín, không chặt cây, đào mỏ hay đào đất; bình thường tồn tại 240 giây, khi Rót Đầy tồn tại 480 giây. Phép này không tiêu hao trạng thái Rót Đầy.
+生灵回响	Sinh Linh Vang Vọng
+30秒	30 giây
+复活15范围内的玩家鬼魂并清除生命上限惩罚；同时为8范围内活着的玩家恢复25生命。灌注时，复活者额外无敌5秒，活着的玩家再恢复25理智并无敌3秒；随后消耗灌注。	Hồi sinh hồn ma người chơi trong phạm vi 15 và xóa hình phạt giới hạn máu; đồng thời hồi 25 máu cho người chơi còn sống trong phạm vi 8. Khi Rót Đầy, người được hồi sinh vô địch thêm 5 giây, người còn sống hồi thêm 25 tinh thần và vô địch 3 giây; sau đó tiêu hao Rót Đầy.
+腐殖滋生	Mùn Mục Sinh Sôi
+240秒	240 giây
+普通状态持续10秒，每2秒在10范围随机选择1至3个实体尝试推进生长，共5轮；灌注时持续15秒，每5秒对30范围全部实体执行更强的生长与巨大作物处理，共3轮，并消耗灌注。	Trạng thái thường kéo dài 10 giây, cứ 2 giây chọn ngẫu nhiên 1 đến 3 thực thể trong phạm vi 10 để thử thúc đẩy sinh trưởng, tổng 5 đợt; khi Rót Đầy kéo dài 15 giây, cứ 5 giây thực hiện xử lý sinh trưởng và cây trồng khổng lồ mạnh hơn lên toàn bộ thực thể trong phạm vi 30, tổng 3 đợt, rồi tiêu hao Rót Đầy.
+60秒	60 giây
+召唤1只持续120秒的灰烬之灵，并施加120秒唯一限制。其生命为向下取整的 <0>1500×(1+知识点/50)</0>；普通模式伤害为向下取整的 <1>50×(1+知识点/50)</1>。灌注时攻击距离增至16，并尝试吸引附近正在攻击玩家的敌人。成功施法后保留或获得灌注。	Triệu hồi 1 Linh Hồn Tro Tàn tồn tại 120 giây và áp giới hạn duy nhất 120 giây. Máu của nó là <0>1500×(1+điểm tri thức/50)</0> làm tròn xuống; sát thương chế độ thường là <1>50×(1+điểm tri thức/50)</1> làm tròn xuống. Khi Rót Đầy, tầm đánh tăng lên 16 và cố thu hút kẻ địch lân cận đang tấn công người chơi. Thi triển thành công sẽ giữ hoặc nhận Rót Đầy.
+魔力满溢	Ma Lực Tràn Trề
+5秒	5 giây
+为12范围内可施肥对象尝试施肥，并使自身进入灌注。若施法前已经灌注，则额外获得50%魔力消耗减免30秒；期间再次使用只刷新持续时间，不叠加减免。	Thử bón phân cho đối tượng bón được trong phạm vi 12 và đưa bản thân vào trạng thái Rót Đầy. Nếu trước khi thi triển đã Rót Đầy thì nhận thêm 50% giảm tiêu hao ma lực trong 30 giây; dùng lại trong thời gian này chỉ làm mới thời lượng, không cộng dồn mức giảm.
+以太之纱	Màn Che Ether
+120秒	120 giây
+为10范围内所有活着的玩家增加星衍护盾。普通单次增加 <0>floor((300+世界已完成天数)×0.15)</0>；灌注时范围20，单次增加改为 <1>floor((300+世界已完成天数)×0.45)</1>。总护盾上限为 <2>300+世界已完成天数</2>，护盾按点数抵消后续生命损失。施法后始终保持灌注。	Thêm Khiên Tinh Diễn cho mọi người chơi còn sống trong phạm vi 10. Mỗi lần thường tăng <0>floor((300+số ngày thế giới đã qua)×0.15)</0>; khi Rót Đầy phạm vi 20, mỗi lần tăng <1>floor((300+số ngày thế giới đã qua)×0.45)</1>. Giới hạn tổng khiên là <2>300+số ngày thế giới đã qua</2>, khiên triệt tiêu phần máu mất sau đó theo điểm. Sau khi thi triển luôn giữ Rót Đầy.
+使10范围玩家保持干燥、不会溺水并可踏水移动，持续480秒；灌注时范围20、持续960秒。施法后始终保持灌注。	Giữ người chơi trong phạm vi 10 khô ráo, không chết đuối và đi được trên mặt nước, kéo dài 480 giây; khi Rót Đầy phạm vi 20, kéo dài 960 giây. Sau khi thi triển luôn giữ Rót Đầy.
+灰烬之灵的60秒技能冷却短于120秒唯一限制；唯一限制尚未结束时再次选择法术不会召唤或扣除魔力，但仍会重新进入技能冷却。灰烬之灵在旅行、普通、专家、大师和天顶模式下，未计知识点的基础伤害依次为25、50、75、100和150。	Hồi chiêu 60 giây của Linh Hồn Tro Tàn ngắn hơn giới hạn duy nhất 120 giây; khi giới hạn duy nhất chưa hết, chọn lại phép sẽ không triệu hồi hay trừ ma lực, nhưng vẫn vào hồi chiêu kỹ năng. Sát thương cơ bản chưa tính điểm tri thức của Linh Hồn Tro Tàn ở chế độ du lịch, thường, chuyên gia, bậc thầy và thiên đỉnh lần lượt là 25, 50, 75, 100 và 150.
+灌注是保存在角色上的临时状态，不随咒书卸下而清除，但不会写入存档，重载后消失。装备咒书时会按当前皮肤显示对应灌注特效。	Rót Đầy là trạng thái tạm thời lưu trên nhân vật, không bị xóa khi tháo Chú Thư, nhưng không ghi vào dữ liệu lưu và mất sau khi tải lại. Khi trang bị Chú Thư sẽ hiện hiệu ứng Rót Đầy tương ứng theo skin hiện tại.
+魔力满溢会建立灌注；灰烬之灵、以太之纱和海之歌在成功施放后也会保持灌注。生灵回响与腐殖滋生会消耗已有灌注，虚空猫咪则只读取灌注来延长持续时间而不消耗。	Ma Lực Tràn Trề sẽ tạo Rót Đầy; Linh Hồn Tro Tàn, Màn Che Ether và Khúc Ca Biển Cả sau khi thi triển thành công cũng giữ Rót Đầy. Sinh Linh Vang Vọng và Mùn Mục Sinh Sôi tiêu hao Rót Đầy đang có, Mèo Hư Không chỉ đọc trạng thái này để kéo dài thời gian mà không tiêu hao.
+<0><1/></0>往世的飞花·爱之诗	<0><1/></0>Phi Hoa Kiếp Trước · Thơ Tình
+<0><1/></0>黑蚀	<0><1/></0>Hắc Thực
+往世的飞花·爱之诗	Phi Hoa Kiếp Trước · Thơ Tình
+黑蚀	Hắc Thực
+默认外观装备时召出1个无战斗能力的跟随视觉；“往世的飞花·爱之诗”召出左右各1个视觉跟随物；“黑蚀”不召出跟随物，而是显示为手持武器并允许进行0伤害普通攻击。三种外观的七种法术数值相同，护盾与灌注特效样式不同。	Ngoại hình mặc định khi trang bị sẽ gọi ra 1 hình ảnh đi theo không có khả năng chiến đấu; “Phi Hoa Kiếp Trước · Thơ Tình” gọi ra mỗi bên trái phải 1 vật đi theo; “Hắc Thực” không gọi vật đi theo mà hiển thị như vũ khí cầm tay và cho phép đánh thường 0 sát thương. Giá trị bảy phép của ba ngoại hình giống nhau, kiểu hiệu ứng khiên và Rót Đầy khác nhau.

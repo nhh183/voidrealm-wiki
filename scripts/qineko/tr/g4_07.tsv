@@ -1,0 +1,204 @@
+生命降至 0 后播放死亡动画并移除，不掉落任何物品。幼虫没有寿命计时，不会因对应蛾怪死亡而消失；未被击杀时会正常随存档保存。	Khi máu về 0, phát hoạt ảnh chết rồi bị gỡ, không rơi vật phẩm nào. Ấu trùng không có bộ đếm tuổi thọ, không biến mất vì Yêu Ngài tương ứng chết; khi chưa bị hạ sẽ được lưu bình thường theo bản lưu.
+这是栖息在洞穴地下丛林区生命树藤附近的敌对藤蔓。它平时缩在洞顶，玩家靠近后垂下攻击，会打落目标携带的物品；默认普通模式下不会使玩家中毒。	Đây là dây leo thù địch sống gần Dây Leo Cây Sự Sống ở khu rừng rậm ngầm trong hang. Bình thường nó co trên trần hang, người chơi đến gần thì thòng xuống tấn công, đánh rơi vật phẩm mục tiêu đang mang; ở chế độ thường mặc định không làm người chơi trúng độc.
+每株生命树藤最多维持 3 只愤怒捕手。新生成的生命树藤起始拥有 3 个待释放名额，所在区域处于活动状态后会很快放出首只，之后每次释放以 360 秒为基础间隔，并有 ±10% 浮动，即 324–396 秒。	Mỗi Dây Leo Cây Sự Sống duy trì tối đa 3 Thợ Săn Cuồng Nộ. Dây Leo Cây Sự Sống mới sinh ban đầu có 3 suất chờ thả, khi khu vực của nó ở trạng thái hoạt động sẽ nhanh chóng thả con đầu, sau đó mỗi lần thả có giãn cách cơ bản 360 giây, dao động ±10%, tức 324–396 giây.
+已释放的愤怒捕手死亡后，生命树藤也以 360 秒为基础周期恢复 1 个名额。生命树藤所在区域休眠时不会在画面外直接放出，待区域重新活动后继续处理。	Sau khi Thợ Săn Cuồng Nộ đã thả bị chết, Dây Leo Cây Sự Sống cũng hồi 1 suất theo chu kỳ cơ bản 360 giây. Khi khu vực của dây leo đang ngủ thì không thả trực tiếp ngoài màn hình, chờ khu vực hoạt động lại mới tiếp tục xử lý.
+最大命中距离	Khoảng cách trúng đòn xa nhất
+1 秒	1 giây
+主动索敌距离	Khoảng cách chủ động tìm địch
+玩家进入 10 距离后，愤怒捕手会从收起状态垂下；所有玩家离开 16 距离后，它重新缩回洞顶。收起时不能被普通攻击选中，垂下后才可受击。攻击动作开始约 0.5 秒后结算伤害。	Khi người chơi vào khoảng cách 10, Thợ Săn Cuồng Nộ từ trạng thái thu lại thòng xuống; khi mọi người chơi rời khoảng cách 16, nó co lại lên trần hang. Lúc thu lại không bị đòn thường chọn trúng, thòng xuống rồi mới bị đánh được. Khoảng 0,5 giây sau khi động tác tấn công bắt đầu thì tính sát thương.
+它只主动寻找 3 距离内拥有物品栏的活体，且不会把同类捕蝇草或植物阵营生物作为目标。受到攻击后会立即反击，并让 30 距离内至多 5 只存活<0/>青蛙一同攻击袭击者。	Nó chỉ chủ động tìm sinh vật sống có kho đồ trong khoảng cách 3, và không lấy Cây Bắt Ruồi đồng loại hay sinh vật phe thực vật làm mục tiêu. Bị tấn công sẽ phản đòn ngay, và khiến tối đa 5 <0/>Ếch còn sống trong khoảng cách 30 cùng tấn công kẻ đánh.
+偷取与进食	Trộm đồ và ăn
+每次成功命中后，它会从目标的主物品栏、鼠标携带物或背包中找到 1 件没有防偷标记的物品，并把整件或整叠打落到地面。装备栏物品不会被这次查找直接选中；防偷物品栏与明确不可偷的物品也不会被打落。	Sau mỗi lần trúng, nó tìm trong kho đồ chính, đồ trên con trỏ chuột hoặc ba lô của mục tiêu 1 vật không có dấu chống trộm, và đánh rơi cả món hoặc cả chồng xuống đất. Vật ở ô trang bị không bị lượt tìm này chọn trực tiếp; kho đồ chống trộm và vật ghi rõ không trộm được cũng không bị đánh rơi.
+垂下时，它优先寻找 5 距离内可食用的地面物品。发现食物后会暂时放弃攻击，移动过去并吃掉该物品；离出生点超过 1 距离时会返回原位。	Khi thòng xuống, nó ưu tiên tìm vật phẩm ăn được trên đất trong khoảng cách 5. Thấy thức ăn thì tạm bỏ tấn công, di chuyển tới ăn món đó; cách điểm sinh quá 1 thì trở về chỗ cũ.
+命中玩家时是否附加中毒取决于世界的“模式选择”。旅行、普通和专家模式完全不会触发；拥有中毒免疫的玩家也不会受到该效果。	Đánh trúng người chơi có kèm trúng độc hay không tùy “chọn chế độ” của thế giới. Chế độ du lịch, thường và chuyên gia hoàn toàn không kích hoạt; người chơi miễn nhiễm trúng độc cũng không chịu hiệu ứng này.
+每次命中概率	Xác suất mỗi lần trúng
+伤害频率	Tần suất sát thương
+单次生命损失	Máu mất mỗi lần
+持续时间	Thời gian kéo dài
+约合总量	Tổng xấp xỉ
+大师模式	Chế độ bậc thầy
+每 1/3 秒	Mỗi 1/3 giây
+最大生命的 0.6%	0,6% máu tối đa
+最大生命的 18%	18% máu tối đa
+天顶模式	Chế độ Thiên Đỉnh
+每 0.2 秒	Mỗi 0,2 giây
+最大生命的 1%	1% máu tối đa
+最大生命的 50%	50% máu tối đa
+中毒会把玩家染成绿色并显示毒泡效果。相同强度的后续命中不会重置现有伤害计时；效果结束后恢复正常颜色。	Trúng độc nhuộm người chơi thành màu lục và hiện hiệu ứng bong bóng độc. Đòn trúng sau cùng cường độ không đặt lại bộ đếm sát thương hiện có; hết hiệu ứng thì trở lại màu thường.
+死亡时会对下列 5 项分别判定，所有结果可以同时出现，没有固定掉落。表中为基础概率；每项均会读取有效击杀者的正幸运值并提高实际概率。	Khi chết phán định riêng cho 5 mục dưới đây, mọi kết quả có thể cùng xuất hiện, không có rơi cố định. Bảng ghi xác suất cơ bản; mỗi mục đều đọc may mắn dương của người hạ gục hợp lệ và nâng xác suất thực.
+这是由<0><1/></0> <2>海盗法杖</2>召唤的无敌战斗随从。它占用 1 个通用召唤栏，跟随主人并攻击与主人交战的敌人；当前版本只会出现普通狗狗跟班，不会召唤冰猎犬形态。	Đây là tùy tùng chiến đấu bất tử do <0><1/></0> <2>Trượng Hải Tặc</2> triệu hồi. Nó chiếm 1 ô triệu hồi chung, đi theo chủ nhân và tấn công kẻ địch đang giao chiến với chủ nhân; phiên bản hiện tại chỉ xuất hiện Chó Theo Đuôi thường, không triệu hồi dạng Chó Săn Băng.
+装备海盗法杖后对地面或水面施法，会在目标点附近召唤 1 只狗狗跟班，并消耗法杖 5 点耐久。玩家的通用召唤栏已满时不会生成随从，但这 5 点耐久仍会扣除。	Trang bị Trượng Hải Tặc rồi thi pháp xuống đất hoặc mặt nước sẽ triệu hồi 1 Chó Theo Đuôi gần điểm mục tiêu, và tốn 5 độ bền của trượng. Khi ô triệu hồi chung của người chơi đã đầy thì không sinh tùy tùng, nhưng 5 độ bền này vẫn bị trừ.
+每只狗狗跟班占用 1 个召唤栏。世界“初始召唤栏数”默认是 1，可配置为 1–3；装备和其他效果还能继续改变上限。	Mỗi Chó Theo Đuôi chiếm 1 ô triệu hồi. “Số ô triệu hồi ban đầu” của thế giới mặc định là 1, cấu hình được 1–3; trang bị và hiệu ứng khác còn đổi tiếp giới hạn được.
+名义生命	Máu danh nghĩa
+是否可受伤	Có thể bị thương không
+否，无敌	Không, bất tử
+攻击冷却	Hồi chiêu tấn công
+命中时点	Thời điểm trúng
+攻击开始约 0.53 秒后	Khoảng 0,53 giây sau khi bắt đầu tấn công
+完整攻击动作	Động tác tấn công trọn vẹn
+约 0.77 秒	Khoảng 0,77 giây
+陆地移动速度	Tốc độ chạy trên đất
+水中移动速度	Tốc độ chạy dưới nước
+闲置跟随距离	Khoảng cách đi theo khi rảnh
+目标 6，超过 8 时追赶	Mục tiêu 6, quá 8 thì đuổi theo
+40 点是进入召唤伤害、暴击和目标防御结算前的基础值。只考虑召唤栏成长时，设当前召唤栏上限比 1 多出的数量为 <0/>，默认栏位倍率为 <1/>：1、2、3 栏时单次基础伤害分别为 40、56.8、75.2。装备、重铸、咒术与其他召唤伤害来源会继续乘算；召唤暴击触发后再乘当前召唤暴击伤害，默认是 150%。	40 điểm là giá trị cơ bản trước khi vào phần tính sát thương triệu hồi, chí mạng và phòng thủ mục tiêu. Khi chỉ xét tăng trưởng ô triệu hồi, gọi số ô giới hạn hiện tại nhiều hơn 1 là <0/>, hệ số ô mặc định là <1/>: với 1, 2, 3 ô, sát thương cơ bản mỗi đòn lần lượt là 40, 56,8, 75,2. Trang bị, rèn đúc, chú thuật và nguồn sát thương triệu hồi khác tiếp tục nhân vào; khi chí mạng triệu hồi kích hoạt thì nhân tiếp sát thương chí mạng triệu hồi hiện tại, mặc định là 150%.
+攻击组件的冷却虽为 0.2 秒，但一次攻击动作约需 0.77 秒完成，因此连续攻击的实际间隔不会达到每秒 5 次。随从没有碰撞体，可在海陆移动、跨越平台边缘，并以 4 距离完成水陆跳跃。	Tuy hồi chiêu của thành phần tấn công là 0,2 giây, một động tác tấn công cần khoảng 0,77 giây mới xong, nên giãn cách thực của đòn liên tục không đạt 5 lần mỗi giây. Tùy tùng không có thể va chạm, di chuyển được trên biển lẫn đất, vượt qua mép sàn, và nhảy giữa nước và đất với khoảng cách 4.
+狗狗跟班优先攻击主人的当前目标，其次攻击主人最近 10 秒内主动攻击过的目标；没有这两类目标时，会在主人 30 距离内寻找正在攻击主人的敌人。它不会攻击主人、其他模组召唤物或无效目标。	Chó Theo Đuôi ưu tiên tấn công mục tiêu hiện tại của chủ nhân, kế đến mục tiêu chủ nhân chủ động đánh trong 10 giây gần nhất; không có hai loại này thì tìm trong khoảng cách 30 quanh chủ nhân kẻ địch đang tấn công chủ nhân. Nó không tấn công chủ nhân, vật triệu hồi khác của mod hay mục tiêu không hợp lệ.
+没有战斗目标时，它会保持在主人约 6 距离内。追击期间每次成功攻击都会重新计算追击时间；若 4 秒内始终无法攻击便暂时放弃，但只要目标仍满足上述条件，就可能在下一次索敌时重新追击。	Khi không có mục tiêu chiến đấu, nó giữ cách chủ nhân khoảng 6. Trong lúc truy đuổi, mỗi lần tấn công thành công tính lại thời gian truy đuổi; nếu 4 giây liền không đánh được thì tạm bỏ, nhưng chỉ cần mục tiêu vẫn thỏa các điều kiện trên, lần tìm địch sau có thể đuổi lại.
+每次命中都会把敌人的仇恨转向主人，而不是留在无敌随从身上。狗狗跟班本身带有不可点击状态，普通玩家攻击无法选中它。	Mỗi lần trúng đều chuyển thù hận của địch sang chủ nhân, chứ không để lại trên tùy tùng bất tử. Bản thân Chó Theo Đuôi mang trạng thái không nhấp được, đòn đánh thường của người chơi không chọn được nó.
+持续与消失	Duy trì và biến mất
+召唤系统会给它创建一个 30 秒倒计时，但狗狗跟班没有监听倒计时结束事件，因此 30 秒后不会自动消失。它没有自然寿命，在主人存活并留在当前世界时可以一直存在。	Hệ thống triệu hồi tạo cho nó một bộ đếm ngược 30 giây, nhưng Chó Theo Đuôi không lắng nghe sự kiện hết giờ, nên sau 30 giây không tự biến mất. Nó không có tuổi thọ tự nhiên, khi chủ nhân còn sống và ở trong thế giới hiện tại thì tồn tại mãi được.
+以下情况会移除狗狗跟班并释放召唤栏：	Các trường hợp sau sẽ gỡ Chó Theo Đuôi và nhả ô triệu hồi:
+玩家点击模组界面的“清除随从”。	Người chơi nhấn “Xóa tùy tùng” trên giao diện mod.
+主人死亡。	Chủ nhân chết.
+主人实体被移除，例如离开当前世界或迁移。	Thực thể chủ nhân bị gỡ, ví dụ rời thế giới hiện tại hoặc di chuyển phân vùng.
+其他效果直接移除该随从。	Hiệu ứng khác gỡ trực tiếp tùy tùng này.
+狗狗跟班不会写入存档。服务器保存并重载、主人离开世界或重新进入后，需要再次使用海盗法杖召唤。它没有掉落物。	Chó Theo Đuôi không ghi vào bản lưu. Sau khi máy chủ lưu và tải lại, chủ nhân rời thế giới hoặc vào lại, cần dùng Trượng Hải Tặc triệu hồi lần nữa. Nó không có vật rơi.
+这是击杀<0><1/></0> <2>七彩草蛉</2>后出现的飞行首领。她会把世界锁定在生成时的白天、黄昏或夜晚；白天战斗时，几乎所有招式命中普通目标都会直接击杀，而非造成固定数值伤害。	Đây là boss bay xuất hiện sau khi hạ <0><1/></0> <2>Chuồn Chuồn Cỏ Cầu Vòng</2>. Nàng khóa thế giới ở ngày, hoàng hôn hoặc đêm theo lúc sinh ra; khi đánh vào ban ngày, gần như mọi chiêu trúng mục tiêu thường đều hạ gục thẳng, chứ không gây sát thương giá trị cố định.
+召唤与时间	Triệu hồi và thời gian
+七彩草蛉死亡时固定生成 1 只光之女皇。使用<0/>捕虫网活捉草蛉不会触发；把携带态草蛉种成花也不会触发。召唤没有全局数量限制，多只光之女皇可以同时存在。	Khi Chuồn Chuồn Cỏ Cầu Vòng chết sẽ sinh cố định 1 Nữ Hoàng Ánh Sáng. Dùng <0/>Lưới Côn Trùng bắt sống chuồn chuồn cỏ không kích hoạt; trồng chuồn chuồn cỏ dạng mang theo thành hoa cũng không kích hoạt. Triệu hồi không giới hạn số lượng toàn cục, nhiều Nữ Hoàng Ánh Sáng có thể tồn tại cùng lúc.
+生成瞬间会记录当前时段，并将全天 16 格全部改为该时段：	Khoảnh khắc sinh ra sẽ ghi lại khung giờ hiện tại, và đổi cả 16 ô trong ngày thành khung giờ đó:
+生成时段	Khung giờ lúc sinh
+锁定后的时钟	Đồng hồ sau khi khóa
+白天	Ban ngày
+16 格白天、0 格黄昏、0 格夜晚	16 ô ngày, 0 ô hoàng hôn, 0 ô đêm
+黄昏	Hoàng hôn
+0 格白天、16 格黄昏、0 格夜晚	0 ô ngày, 16 ô hoàng hôn, 0 ô đêm
+夜晚	Ban đêm
+0 格白天、0 格黄昏、16 格夜晚	0 ô ngày, 0 ô hoàng hôn, 16 ô đêm
+只要女皇存在，她每 0.5 秒重新写入一次该时钟分配。死亡或直接退场时没有恢复原时钟的步骤，最后一次分配会保留，直到季节或其他世界机制再次改写昼夜长度。	Chỉ cần Nữ Hoàng còn tồn tại, cứ 0,5 giây nàng ghi lại phân bổ đồng hồ này một lần. Khi chết hoặc rời trận trực tiếp không có bước khôi phục đồng hồ cũ, phân bổ cuối cùng được giữ lại đến khi mùa hoặc cơ chế thế giới khác ghi lại độ dài ngày đêm.
+女皇每 5 秒检查一次附近玩家。若当时没有任何可见玩家位于 30 距离内，她会提示“光之女皇失去了对你的兴趣……”并直接移除；这种退场不算死亡，也不会发放奖励。	Nữ Hoàng cứ 5 giây kiểm tra người chơi gần đó một lần. Nếu lúc đó không có người chơi hiển thị nào trong khoảng cách 30, nàng sẽ báo “Nữ Hoàng Ánh Sáng đã mất hứng thú với bạn……” và bị gỡ thẳng; kiểu rời trận này không tính là chết, cũng không phát thưởng.
+常规攻击距离	Khoảng cách tấn công thường
+第一阶段攻击冷却	Hồi chiêu tấn công giai đoạn một
+第二阶段攻击冷却	Hồi chiêu tấn công giai đoạn hai
+第二阶段阈值	Ngưỡng giai đoạn hai
+50% 生命	50% máu
+下文列出的白天直接击杀与黄昏、夜晚招式伤害使用各自独立数值，不再乘“模式值+1”；模式仍会改变招式触发脉冲间隔。	Sát thương hạ gục thẳng ban ngày và sát thương chiêu lúc hoàng hôn, ban đêm liệt kê dưới đây dùng giá trị độc lập riêng, không nhân thêm “giá trị chế độ+1”; chế độ vẫn đổi giãn cách nhịp kích hoạt chiêu.
+女皇只把玩家设为主动攻击目标。当前玩家目标只要仍存活且可攻击，就不会因为超出 20 距离而自动丢失；她会长距离追击，但附近 30 距离内完全没有可见玩家时仍会退场。	Nữ Hoàng chỉ đặt người chơi làm mục tiêu chủ động tấn công. Mục tiêu người chơi hiện tại chỉ cần còn sống và tấn công được thì không tự mất do vượt khoảng cách 20; nàng truy đuổi đường dài, nhưng khi trong khoảng cách 30 quanh đó hoàn toàn không có người chơi hiển thị thì vẫn rời trận.
+除常规战斗判断外，女皇还有独立的招式触发脉冲。脉冲间隔随“模式选择”变化：	Ngoài phán định chiến đấu thường, Nữ Hoàng còn có nhịp kích hoạt chiêu độc lập. Giãn cách nhịp thay đổi theo “chọn chế độ”:
+触发间隔	Giãn cách kích hoạt
+4 秒	4 giây
+3.5 秒	3,5 giây
+3 秒	3 giây
+2.5 秒	2,5 giây
+首次脉冲延迟为 0–4 秒。脉冲会忽略常规攻击冷却，但忙碌中的招式不会被它强制打断；常规战斗判断也可能在冷却结束后触发下一招，因此实际出招间隔不是固定值。	Nhịp đầu trễ 0–4 giây. Nhịp bỏ qua hồi chiêu tấn công thường, nhưng chiêu đang bận không bị nó cưỡng ép ngắt; phán định chiến đấu thường cũng có thể kích chiêu tiếp theo sau khi hết hồi, nên giãn cách ra chiêu thực tế không cố định.
+招式伤害	Sát thương chiêu
+白天锁定下，以下招式命中有生命的普通目标时直接扣除其全部当前生命，忽略护甲与常规减伤；真正的无敌状态仍能阻止这次生命变化。黄昏或夜晚锁定下才使用表中的常规伤害，受目标护甲和减伤影响。	Khi khóa ban ngày, các chiêu sau trúng mục tiêu thường có máu sẽ trừ thẳng toàn bộ máu hiện tại của nó, bỏ qua giáp và giảm sát thương thường; trạng thái vô địch thực sự vẫn ngăn được thay đổi máu này. Chỉ khi khóa hoàng hôn hoặc ban đêm mới dùng sát thương thường trong bảng, chịu ảnh hưởng giáp và giảm sát thương của mục tiêu.
+招式	Chiêu
+黄昏/夜晚伤害	Sát thương hoàng hôn/đêm
+以 15 速度直线冲出，最多移动 20 距离或持续 2 秒；同一次冲撞对每个目标至多命中 1 次	Lao thẳng với tốc độ 15, di chuyển tối đa khoảng cách 20 hoặc kéo dài 2 giây; cùng một cú húc trúng mỗi mục tiêu tối đa 1 lần
+交叉光束	Tia sáng giao nhau
+每次 80	Mỗi lần 80
+在女皇周围展开横、竖和斜向光束，每 1/3 秒判定一次；效果最长 7.5 秒，但女皇开始下一招时会提前移除	Bung tia sáng ngang, dọc và chéo quanh Nữ Hoàng, cứ 1/3 giây phán định một lần; hiệu ứng dài nhất 7,5 giây, nhưng bị gỡ sớm khi Nữ Hoàng bắt đầu chiêu tiếp theo
+环形彩虹弹	Đạn cầu vồng hình vòng
+接触 210，终点命中 200	Chạm 210, trúng ở điểm cuối 200
+向 12 个方向发射大型弹体，速度 6，最长存在 12 秒	Bắn đạn cỡ lớn về 12 hướng, tốc độ 6, tồn tại dài nhất 12 giây
+追踪水晶弹	Đạn pha lê truy đuổi
+连续发射 12 枚小型追踪弹，速度 8；飞行 1.2 秒后停止追踪	Bắn liên tiếp 12 viên đạn truy đuổi nhỏ, tốc độ 8; bay 1,2 giây thì ngừng truy đuổi
+天界之矛	Ngọn Mâu Thiên Giới
+预警线出现 0.4 秒后，长矛以 15 速度沿预警方向穿行；每把命中第一个目标后消失	Vạch cảnh báo hiện 0,4 giây sau, Trường Thương lao dọc hướng cảnh báo với tốc độ 15; mỗi ngọn trúng mục tiêu đầu tiên thì biến mất
+交叉光束可以在持续期间反复伤害同一目标；彩虹弹、水晶弹和每把天界之矛命中后都会移除。招式判定不只影响当前玩家，路径上的其他可战斗生物也可能受伤或在白天被直接击杀。	Tia sáng giao nhau có thể gây sát thương lặp lên cùng một mục tiêu trong thời gian tồn tại; đạn cầu vồng, đạn pha lê và mỗi Ngọn Mâu Thiên Giới trúng rồi đều bị gỡ. Phán định chiêu không chỉ ảnh hưởng người chơi hiện tại, sinh vật chiến đấu được khác trên đường đi cũng có thể bị thương hoặc bị hạ gục thẳng vào ban ngày.
+天界之矛有 3 种编队：	Ngọn Mâu Thiên Giới có 3 loại đội hình:
+编队	Đội hình
+数量与方向	Số lượng và hướng
+后方追击	Truy kích phía sau
+1.67 秒内连续生成 20 把，从目标移动方向后方分 4 条侧向线路穿过	Trong 1,67 giây sinh liên tiếp 20 ngọn, xuyên qua theo 4 tuyến bên từ phía sau hướng di chuyển của mục tiêu
+交叉波次	Đợt giao nhau
+4 波，每波 7 把，共 28 把；依次从横向、反向与两条斜向穿过目标区域	4 đợt, mỗi đợt 7 ngọn, tổng 28 ngọn; lần lượt xuyên qua khu mục tiêu từ hướng ngang, hướng ngược và hai đường chéo
+瞄准追击	Ngắm truy kích
+1.67 秒内连续生成 16 把，从目标后方不同侧向位置瞄准目标前方	Trong 1,67 giây sinh liên tiếp 16 ngọn, từ các vị trí bên khác nhau phía sau mục tiêu ngắm vào phía trước mục tiêu
+攻击循环	Vòng tấn công
+生成后第一次进入攻击动作只播放待机表现，不产生招式；随后第一阶段按以下顺序循环：	Lần đầu vào động tác tấn công sau khi sinh chỉ phát màn chờ, không tạo chiêu; sau đó giai đoạn một lặp theo thứ tự:
+冲撞。	Húc.
+交叉光束。	Tia sáng giao nhau.
+环形彩虹弹。	Đạn cầu vồng hình vòng.
+追踪水晶弹。	Đạn pha lê truy đuổi.
+后方追击天界之矛。	Ngọn Mâu Thiên Giới truy kích phía sau.
+生命首次降至 50% 时，女皇重置招式序列并进入第二阶段。切换后的第一次攻击同样不产生招式，之后按以下顺序循环：	Khi máu lần đầu xuống 50%, Nữ Hoàng đặt lại chuỗi chiêu và vào giai đoạn hai. Lần tấn công đầu sau khi chuyển cũng không tạo chiêu, sau đó lặp theo thứ tự:
+交叉波次天界之矛。	Ngọn Mâu Thiên Giới đợt giao nhau.
+瞄准追击天界之矛。	Ngọn Mâu Thiên Giới ngắm truy kích.
+保存并重载会保留女皇剩余生命，但不会保存当前招式序号和阶段字段。重载后从第一阶段的初始空动作重新开始；若载入时生命已经低于 50%，不会仅因当前低血量立即切回第二阶段，需生命再次跨过 50% 阈值才会触发。	Lưu và tải lại giữ máu còn lại của Nữ Hoàng, nhưng không lưu số thứ tự chiêu và trường giai đoạn hiện tại. Sau khi tải lại, bắt đầu lại từ động tác rỗng ban đầu của giai đoạn một; nếu lúc tải máu đã dưới 50%, sẽ không chỉ vì máu thấp hiện tại mà chuyển ngay về giai đoạn hai, máu phải vượt qua ngưỡng 50% lần nữa mới kích hoạt.
+击败奖励	Phần thưởng khi hạ
+女皇自身的普通掉落表为空。死亡时，死亡位置 30 距离内每名有效且可见的玩家各收到 1 份独立礼物；不要求该玩家是击杀者。每份礼物完整包含下列内容：	Bảng rơi đồ thường của chính Nữ Hoàng trống. Khi chết, mỗi người chơi hợp lệ và hiển thị trong khoảng cách 30 quanh vị trí chết nhận 1 phần quà riêng; không yêu cầu người đó là người hạ gục. Mỗi phần quà gồm đủ nội dung sau:
+每名玩家的数量或概率	Số lượng hoặc xác suất mỗi người chơi
+固定 1	Cố định 1
+独立 50% 获得 1	50% độc lập nhận 1
+固定 3–5	Cố định 3–5
+仅白天锁定时固定 1	Chỉ khi khóa ban ngày mới cố định 1
+三项 50% 判定对每名玩家分别、彼此独立执行，使用直接随机判定，不受幸运值影响。由于女皇死亡时仍在持续写入生成时段，泰拉棱镜只由白天生成并击败的女皇发放；黄昏或夜晚生成的女皇不会发放。	Ba phán định 50% được thực hiện riêng và độc lập cho mỗi người chơi, dùng phán định ngẫu nhiên trực tiếp, không chịu ảnh hưởng của may mắn. Do khi Nữ Hoàng chết vẫn đang liên tục ghi khung giờ lúc sinh, Lăng Kính Terra chỉ được phát bởi Nữ Hoàng sinh ra và bị hạ vào ban ngày; Nữ Hoàng sinh lúc hoàng hôn hoặc đêm không phát.
+这是使用<0><1/></0> <2>深渊饵料</2>从深海召来的水域首领。当前版本的实际外观是一株大型花状生物；它本身不移动，依靠大范围落点弹、墨汁减速、水母和最多 35 根<3>海妖触手</3>作战。	Đây là boss vùng nước được gọi từ biển sâu bằng <0><1/></0> <2>Mồi Câu Vực Thẳm</2>. Ngoại hình thực tế ở phiên bản hiện tại là một cây dạng hoa cỡ lớn; bản thân nó không di chuyển, chiến đấu bằng đạn rơi phạm vi rộng, mực làm chậm, sứa và tối đa 35 <3>Xúc Tu Hải Yêu</3>.
+把深渊饵料直接丢在粗糙海域或深海地皮上时，饵料立即消耗并产生气泡。30 秒后，海妖在原投放位置出现。丢在浅海、陆地、<0/>船上或其他地皮时不会触发这套流程，饵料仍作为普通掉落物存在。	Vứt thẳng Mồi Câu Vực Thẳm lên mảng biển động hoặc biển sâu, mồi bị tiêu ngay và sủi bọt. 30 giây sau, Hải Yêu xuất hiện tại vị trí thả. Vứt ở biển nông, đất liền, trên <0/>thuyền hoặc mảng đất khác không kích hoạt quy trình này, mồi vẫn tồn tại như vật rơi thường.
+召唤没有全局数量限制，也不检查世界中是否已有海妖；多份饵料可以分别召来多只。	Triệu hồi không giới hạn số lượng toàn cục, cũng không kiểm tra thế giới đã có Hải Yêu chưa; nhiều phần mồi gọi riêng được nhiều con.
+属性与目标	Thuộc tính và mục tiêu
+本体直接攻击伤害	Sát thương đòn trực tiếp của bản thể
+攻击周期	Chu kỳ tấn công
+7.5 秒	7,5 giây
+索敌与保持目标距离	Khoảng cách tìm địch và giữ mục tiêu
+投掷攻击距离	Khoảng cách tấn công ném
+目标超过 5 距离	Mục tiêu quá khoảng cách 5
+0，无实际影响	0, thực tế không ảnh hưởng
+海妖本体的普通攻击为0；墨汁弹、水母弹和水母触电使用独立固定伤害，不乘“模式值+1”。海妖触手的普通攻击另按自身模式表结算。	Đòn đánh thường của bản thể Hải Yêu là 0; đạn mực, đạn sứa và điện giật của sứa dùng sát thương cố định độc lập, không nhân “giá trị chế độ+1”. Đòn đánh thường của Xúc Tu Hải Yêu tính riêng theo bảng chế độ của nó.
+海妖会在 40 距离内选择拥有战斗和生命能力的角色、生物或怪物，不只攻击玩家。目标进入 5 距离内时，它不会使用投掷攻击，也没有有效近战伤害。	Hải Yêu chọn nhân vật, sinh vật hoặc quái vật có năng lực chiến đấu và máu trong khoảng cách 40, không chỉ tấn công người chơi. Khi mục tiêu vào khoảng cách 5, nó không dùng đòn ném, cũng không có sát thương cận chiến hiệu lực.
+海妖每次受到能触发受击动作的攻击后，会先播放受击表现，再潜水约 4 秒；潜水期间无敌，随后在原地重新出现并产生 9 道向外扩散的海浪。	Mỗi lần Hải Yêu chịu đòn có thể kích động tác trúng đòn, nó phát màn trúng đòn trước rồi lặn khoảng 4 giây; trong lúc lặn thì vô địch, sau đó xuất hiện lại tại chỗ và tạo 9 đợt sóng lan ra ngoài.
+生命阶段与迁移	Giai đoạn máu và di chuyển
+海妖的生命依次锁在 80%、60%、40%、20% 和 10% 阈值，即 4800、3600、2400、1200 和 600。每次触及阈值时，当前伤害只能把生命降到该阈值，随后阶段推进并开始一次迁移：	Máu Hải Yêu lần lượt bị khóa ở các ngưỡng 80%, 60%, 40%, 20% và 10%, tức 4800, 3600, 2400, 1200 và 600. Mỗi lần chạm ngưỡng, sát thương hiện tại chỉ hạ máu đến ngưỡng đó, sau đó giai đoạn tiến lên và bắt đầu một lần di chuyển:
+在当前位置横纵各 ±40 距离内最多随机尝试 5 个点。	Thử ngẫu nhiên tối đa 5 điểm trong khoảng ±40 theo mỗi phương ngang dọc quanh vị trí hiện tại.
+只有点位恰好位于沿岸浅海地皮时才接受；全部失败则留在原位。	Chỉ nhận khi điểm đúng nằm trên mảng biển nông ven bờ; thất bại hết thì ở lại chỗ cũ.
+迁移期间潜水约 4 秒并保持无敌，全部现存海妖触手退场。	Trong lúc di chuyển lặn khoảng 4 giây và giữ vô địch, mọi Xúc Tu Hải Yêu đang tồn tại rút lui.
+在新位置出现后重新生成可用触手。	Xuất hiện ở vị trí mới rồi sinh lại xúc tu dùng được.
+第 5 次迁移把最低生命限制解除，此后才能被击杀。当前阶段与最低生命阈值随存档保存。	Lần di chuyển thứ 5 gỡ giới hạn máu thấp nhất, sau đó mới hạ được. Giai đoạn hiện tại và ngưỡng máu thấp nhất được lưu theo bản lưu.
+投掷攻击	Tấn công ném
+目标位于 5–40 距离时，海妖进入喷吐动作。动作开始约 0.17 秒后尝试补满触手，约 1.87 秒后完成一次 0 伤害的本体攻击，并以自身为中心向横纵各 ±24 距离的随机落点抛出：	Khi mục tiêu ở khoảng cách 5–40, Hải Yêu vào động tác phun. Khoảng 0,17 giây sau khi động tác bắt đầu thử bổ sung đầy xúc tu, khoảng 1,87 giây sau hoàn thành một đòn bản thể 0 sát thương, và lấy mình làm tâm ném đến các điểm rơi ngẫu nhiên trong khoảng ±24 theo mỗi phương ngang dọc:
+10 枚墨汁弹。	10 viên đạn mực.
+20 枚水母弹。	20 viên đạn sứa.
+每枚弹体落地时，对落点 1.5 距离内所有拥有战斗能力、且不是海妖触手的实体造成 50 点普通伤害。落点按海妖位置随机，而不是围绕当前目标；其他生物甚至海妖自身都可能被爆点波及。	Mỗi viên đạn khi chạm đất gây 50 sát thương thường lên mọi thực thể trong khoảng cách 1,5 quanh điểm rơi có năng lực chiến đấu và không phải Xúc Tu Hải Yêu. Điểm rơi ngẫu nhiên theo vị trí Hải Yêu, không quanh mục tiêu hiện tại; sinh vật khác, thậm chí chính Hải Yêu, đều có thể bị điểm nổ vạ lây.
+墨汁	Mực
+墨汁弹落地后留下半径 3 的墨池，持续约 6.5 秒。进入墨池且拥有移动能力的实体，奔跑速度会变为原来的 25%，每次减速持续 1 秒并在池内不断刷新；墨池约 3.5 秒后开始逐级缩小。	Đạn mực chạm đất để lại vũng mực bán kính 3, kéo dài khoảng 6,5 giây. Thực thể vào vũng mực và có khả năng di chuyển sẽ có tốc độ chạy còn 25% ban đầu, mỗi lần làm chậm kéo dài 1 giây và liên tục làm mới trong vũng; sau khoảng 3,5 giây vũng bắt đầu thu nhỏ từng cấp.
+水母	Sứa
+每枚水母弹落地后生成 1 只临时水母，因此一次完整攻击最多生成 20 只。落点位于有效水域时，水母具有 50 生命和 2 移动速度，约 10 秒后自行退场；落在陆地或不受支持的水域时会立即进入退场动画。	Mỗi viên đạn sứa chạm đất sinh 1 con sứa tạm thời, nên một đòn trọn vẹn sinh tối đa 20 con. Khi điểm rơi ở vùng nước hợp lệ, sứa có 50 máu và 2 tốc độ chạy, khoảng 10 giây sau tự rút lui; rơi trên đất hoặc vùng nước không được hỗ trợ thì vào ngay hoạt ảnh rút lui.
+水母会对 3 距离内最近玩家造成 5 点直接生命损失并触发触电动作；玩家主动攻击水母时，如果物品栏没有绝缘效果，也会受到 5 点反击并触电。	Sứa gây 5 điểm mất máu trực tiếp lên người chơi gần nhất trong khoảng cách 3 và kích động tác điện giật; khi người chơi chủ động tấn công sứa, nếu kho đồ không có hiệu ứng cách điện cũng chịu 5 điểm phản đòn và bị điện giật.
+每次出现或发动投掷攻击时，海妖会在周围有效水域尝试补满最多 35 根触手；船只占据的点位不会用于生成。<0>海妖触手</0>拥有 90 生命、50 攻击伤害、4 攻击距离和 8 秒攻击周期。	Mỗi lần xuất hiện hoặc phát đòn ném, Hải Yêu thử bổ sung tối đa 35 xúc tu ở vùng nước hợp lệ xung quanh; điểm bị thuyền chiếm không dùng để sinh. <0>Xúc Tu Hải Yêu</0> có 90 máu, 50 sát thương tấn công, 4 khoảng cách tấn công và 8 giây chu kỳ tấn công.
+海妖潜水迁移、死亡或被移除时，所属触手会逐只退场，不结算触手掉落。玩家单独击杀触手时才会分别判定<0/>触手皮 10% 与<1/>触手尖刺 5% 的基础掉率；两项受有效击杀者的正幸运值修正。	Khi Hải Yêu lặn di chuyển, chết hoặc bị gỡ, xúc tu thuộc về nó rút lui từng cái, không tính rơi đồ xúc tu. Chỉ khi người chơi hạ riêng xúc tu mới phán định riêng tỉ lệ rơi cơ bản <0/>Đốm Xúc Tu 10% và <1/>Chùy Gai Xúc Tu 5%; hai mục được điều chỉnh theo may mắn dương của người hạ gục hợp lệ.
+海妖死亡约 3 秒后在原位生成 1 个 9 格海妖宝箱，并在宝箱旁固定生成 <0/>珍珠的珍珠。宝箱先进行随机填充，最后固定尝试放入 2 条<1><2/></1> <3>深海触须</3>；箱内已满时，后续物品会掉在宝箱旁。	Khoảng 3 giây sau khi Hải Yêu chết, tại chỗ sinh 1 rương báu Hải Yêu 9 ô, và sinh cố định <0/>Ngọc Trai cạnh rương. Rương được lấp ngẫu nhiên trước, cuối cùng thử bỏ cố định 2 <1><2/></1> <3>Xúc Tu Biển Sâu</3>; khi rương đã đầy, vật phẩm sau rơi cạnh rương.
+死亡表还声明固定生成 1 个未注册的旧对象，因此实际没有这项地面掉落。宝箱另有 5 次和 4 次旧奖励判定，同样都指向未注册对象，均不会产生物品。	Bảng rơi khi chết còn khai báo sinh cố định 1 đối tượng cũ chưa đăng ký, nên thực tế không có vật rơi trên đất này. Rương còn có các phán định thưởng cũ 5 lần và 4 lần, cũng đều trỏ đến đối tượng chưa đăng ký, đều không sinh vật phẩm.
+宝箱另进行 6 次彼此独立的宝物判定。每次有 50% 概率进入 88 项等权池：其中 63 项当前可以生成，25 项未注册并会使本次判定落空。因此：	Rương còn tiến hành 6 lần phán định báu vật độc lập. Mỗi lần có 50% xác suất vào bể 88 mục trọng số bằng nhau: trong đó 63 mục hiện sinh được, 25 mục chưa đăng ký và sẽ khiến lần phán định này trượt. Vì vậy:
+每次得到任一有效宝物的概率为 <0/>。	Xác suất mỗi lần nhận được một báu vật hiệu lực bất kỳ là <0/>.
+任一指定有效宝物每次出现的概率均为 <0/>。	Xác suất mỗi lần xuất hiện của bất kỳ báu vật hiệu lực chỉ định nào đều là <0/>.
+6 次判定至少得到 1 件有效宝物的概率约为 92.9952%。	Xác suất 6 lần phán định nhận ít nhất 1 báu vật hiệu lực khoảng 92,9952%.
+同一物品可以重复出现；全部判定均使用直接随机，不受幸运值影响。	Cùng một vật phẩm có thể xuất hiện lặp lại; mọi phán định đều dùng ngẫu nhiên trực tiếp, không chịu ảnh hưởng của may mắn.
+当前 63 项有效候选如下。表中未命名旧物品确实能够生成，但没有注册玩家名称，因此不为它补造名称。	63 ứng viên hiệu lực hiện tại như sau. Vật phẩm cũ chưa đặt tên trong bảng thực sự sinh được, nhưng không đăng ký tên cho người chơi, nên không bịa tên cho nó.
+有效候选	Ứng viên hiệu lực
+<0><1/></0> 未命名旧物品	<0><1/></0> Vật phẩm cũ chưa đặt tên
+未命名旧物品	Vật phẩm cũ chưa đặt tên
+这是<0>海妖</0>在周围水域生成的固定水生随从。它不能移动，会在原地攻击附近角色、生物和怪物；只有被单独击杀时才判定掉落，随海妖潜水或死亡退场时不掉落。	Đây là tùy tùng thủy sinh cố định do <0>Hải Yêu</0> sinh ở vùng nước xung quanh. Nó không di chuyển được, tại chỗ tấn công nhân vật, sinh vật và quái vật gần đó; chỉ phán định rơi đồ khi bị hạ riêng, rút lui theo Hải Yêu lặn hoặc chết thì không rơi.
+海妖初次出现、每次迁移后重新出现，以及每次开始投掷攻击时，都会尝试在周围有效水域补满海妖触手。系统最多维护 35 根，但实际数量受附近有效水面限制；<0/>船只覆盖的点位不会用于生成。	Khi Hải Yêu xuất hiện lần đầu, xuất hiện lại sau mỗi lần di chuyển, và mỗi lần bắt đầu đòn ném, đều thử bổ sung đầy Xúc Tu Hải Yêu ở vùng nước hợp lệ xung quanh. Hệ thống duy trì tối đa 35 cái, nhưng số thực tế bị giới hạn bởi mặt nước hợp lệ gần đó; điểm bị <0/>thuyền che không dùng để sinh.
+触手没有自然世界生成、制作或其他独立召唤入口。它们归属于生成自己的海妖，并随首领关系保存。	Xúc tu không có đường sinh tự nhiên trong thế giới, chế tạo hay triệu hồi độc lập khác. Chúng thuộc về Hải Yêu đã sinh ra mình, và được lưu theo quan hệ với boss.
+8 秒	8 giây
+目标保持距离	Khoảng cách giữ mục tiêu
+模式选择同时放大普通攻击并提高减伤：	Chọn chế độ đồng thời khuếch đại đòn thường và tăng giảm sát thương:
+触手会选择附近拥有战斗和生命能力的角色、生物或怪物，不只攻击玩家。它不能移动；目标进入攻击距离后，攻击动作开始约 0.57 秒时结算 50 点普通伤害。	Xúc tu chọn nhân vật, sinh vật hoặc quái vật gần đó có năng lực chiến đấu và máu, không chỉ tấn công người chơi. Nó không di chuyển được; khi mục tiêu vào tầm đánh, khoảng 0,57 giây sau khi động tác tấn công bắt đầu thì tính 50 sát thương thường.
+待机动作结束后有 75% 概率播放摇晃表现，但当前版本不会因此生成海浪，相关波浪行为没有启用。	Sau khi động tác chờ kết thúc có 75% xác suất phát màn lắc lư, nhưng phiên bản hiện tại không vì thế mà sinh sóng biển, hành vi sóng liên quan chưa bật.
+退场与掉落	Rút lui và rơi đồ
+海妖开始生命阶段迁移、死亡或被直接移除时，所属触手会在短暂延迟后潜入水下并消失。这条退场路径不触发死亡，也不会掉落任何物品。	Khi Hải Yêu bắt đầu di chuyển theo giai đoạn máu, chết hoặc bị gỡ thẳng, xúc tu thuộc về nó sau một khoảng trễ ngắn sẽ lặn xuống nước và biến mất. Đường rút lui này không kích hoạt cái chết, cũng không rơi vật phẩm nào.
+玩家把触手生命降至 0 时，才会分别进行以下两项基础概率判定：	Chỉ khi người chơi hạ máu xúc tu về 0 mới tiến hành riêng hai phán định xác suất cơ bản sau:
+两项独立判定，可以同时掉落；均会读取有效击杀者的正幸运值并提高实际概率。	Hai phán định độc lập, có thể cùng rơi; đều đọc may mắn dương của người hạ gục hợp lệ và nâng xác suất thực.
+这是栖息在地表补建沙漠区的敌对生物。每个<0><1/></0> <2>半塌陷的沙坑</2>最多维持 1 只黑蝎子；它会主动追击角色与<3/>猪人，尾刺还能积累昏睡值。	Đây là sinh vật thù địch sống ở khu sa mạc dựng bù trên mặt đất. Mỗi <0><1/></0> <2>Hố Cát Sụt Một Nửa</2> duy trì tối đa 1 Bọ Cạp Đen; nó chủ động truy đuổi nhân vật và <3/>Người Lợn, ngòi đuôi còn tích được giá trị buồn ngủ.
+模组为旧世界补建的地表沙漠区固定放置 2 个半塌陷的沙坑。每个沙坑内部保存 1 只黑蝎子，并在非春季白天将其释放；黑蝎子死亡、被捕获或被移除后，沙坑以 4 个游戏日为基础再生时间补充下一只。	Khu sa mạc mặt đất mà mod dựng bù cho thế giới cũ đặt cố định 2 Hố Cát Sụt Một Nửa. Mỗi hố bên trong giữ 1 Bọ Cạp Đen, và thả nó vào ban ngày ngoài mùa xuân; khi Bọ Cạp Đen chết, bị bắt hoặc bị gỡ, hố cát bổ sung con tiếp theo với thời gian tái sinh cơ bản 4 ngày trong game.
+春季开始后，沙坑不会立即塌陷；首次降雨时再延迟 3–20 秒进入春季模式，停止释放内部黑蝎子。春季结束后，经过原版洞穴恢复延迟重新开放。鬼魂作祟可以在非春季时提前释放已经驻留在坑内的黑蝎子。	Sau khi mùa xuân bắt đầu, hố cát không sụt ngay; khi mưa lần đầu còn trễ 3–20 giây mới vào chế độ mùa xuân, ngừng thả Bọ Cạp Đen bên trong. Sau khi mùa xuân kết thúc, qua độ trễ hồi phục hang của game gốc thì mở lại. Ma quấy phá có thể thả sớm Bọ Cạp Đen đã ở trong hố vào thời gian ngoài mùa xuân.
+用<0/>铲子挖掉仍有生物驻留的沙坑时，当前行为会掉出 1 只<1/>兔子，而不是释放黑蝎子；沙坑随后消失。丛林树和砸罐还保留了一个未注册的旧版蝎子对象，因此这些流程不会生成黑蝎子。	Khi dùng <0/>Xẻng đào bỏ hố cát còn sinh vật trú bên trong, hành vi hiện tại sẽ rơi ra 1 con <1/>Thỏ thay vì thả Bọ Cạp Đen; sau đó hố cát biến mất. Cây Rừng Rậm và hũ đập vỡ còn giữ một đối tượng bọ cạp bản cũ chưa đăng ký, nên các quy trình này không sinh Bọ Cạp Đen.
+调查状态索敌距离	Khoảng cách tìm địch ở trạng thái điều tra
+钳击、尾刺与反跳伤害	Sát thương kẹp càng, ngòi đuôi và nhảy phản
+模式剧毒是独立的百分比生命损失，不再乘以上表攻击倍率。	Kịch Độc theo chế độ là phần mất máu theo phần trăm độc lập, không nhân thêm hệ số tấn công ở bảng trên.
+黑蝎子不会自然睡眠，但可以被冰冻或燃烧。它能食用地面上的肉类，包括怪物肉。	Bọ Cạp Đen không ngủ tự nhiên, nhưng bị đóng băng hoặc đốt cháy được. Nó ăn được thịt trên đất, gồm cả Thịt Quái.
+黑蝎子带有负面<0/>理智光环。与其贴近时最多约每分钟损失 25 点理智，影响在 10 距离外消失，并随距离平方快速减弱。	Bọ Cạp Đen mang hào quang <0/>tinh thần tiêu cực. Khi áp sát nó mất tối đa khoảng 25 tinh thần mỗi phút, ảnh hưởng biến mất ngoài khoảng cách 10, và yếu đi nhanh theo bình phương khoảng cách.
+每次主动攻击有 60% 使用钳击、40% 使用尾刺；两者都造成 20 点普通伤害。钳击在动作开始约 0.63 秒后命中，尾刺约 0.67 秒后命中。	Mỗi lần chủ động tấn công có 60% dùng kẹp càng, 40% dùng ngòi đuôi; cả hai đều gây 20 sát thương thường. Kẹp càng trúng sau khoảng 0,63 giây từ khi động tác bắt đầu, ngòi đuôi sau khoảng 0,67 giây.
+尾刺命中拥有昏睡积累机制、未骑乘且不在苏醒动作中的目标时，额外增加 2 点昏睡值，并把达到阈值后的击倒时长设为至少 6 秒。同一目标在 2 秒内不会再次获得这次尾刺昏睡积累；是否立即睡倒取决于目标自身的昏睡抗性与已有积累。	Khi ngòi đuôi trúng mục tiêu có cơ chế tích buồn ngủ, không đang cưỡi và không trong động tác tỉnh dậy, cộng thêm 2 điểm giá trị buồn ngủ, và đặt thời gian gục sau khi đạt ngưỡng ít nhất 6 giây. Cùng một mục tiêu trong 2 giây không nhận lại phần tích buồn ngủ này của ngòi đuôi; có ngủ gục ngay hay không tùy kháng buồn ngủ và lượng tích sẵn của mục tiêu.
+黑蝎子受到攻击后会立刻把袭击者设为目标，并让 30 距离内至多 1 只存活同类协同攻击。它随后向后闪避；若目标超过 3 距离，会向前跳跃并在约 0.63 秒时攻击。目标较近时，闪避结束后有 30% 使用尾刺、70% 使用钳击。	Bọ Cạp Đen bị tấn công sẽ lập tức đặt kẻ đánh làm mục tiêu, và khiến tối đa 1 con đồng loại còn sống trong khoảng cách 30 hợp lực tấn công. Sau đó nó né lùi; nếu mục tiêu quá khoảng cách 3 thì nhảy tới và tấn công ở khoảng 0,63 giây. Khi mục tiêu ở gần, né xong có 30% dùng ngòi đuôi, 70% dùng kẹp càng.
+模式剧毒	Kịch Độc theo chế độ
+所有成功命中玩家的攻击还会尝试附加模式剧毒。这与尾刺昏睡独立：钳击、尾刺和反跳攻击都可能触发。拥有中毒免疫的玩家不受影响。	Mọi đòn trúng người chơi thành công còn thử gắn Kịch Độc theo chế độ. Hiệu ứng này độc lập với buồn ngủ từ ngòi đuôi: kẹp càng, ngòi đuôi và đòn nhảy phản đều có thể kích. Người chơi miễn nhiễm trúng độc không bị ảnh hưởng.
+旅行、普通、专家	Du lịch, thường, chuyên gia
+中毒会把玩家染成绿色并显示毒泡效果。相同强度的后续命中不会重置现有周期伤害任务；10 秒后恢复正常。	Trúng độc nhuộm người chơi thành màu lục và hiện hiệu ứng bong bóng độc. Đòn trúng sau cùng cường độ không đặt lại tác vụ sát thương chu kỳ hiện có; 10 giây sau trở lại bình thường.
+基础数量或概率	Số lượng hoặc xác suất cơ bản
+30% 获得 1	30% nhận 1
+独立 4% 判定 1 次，再独立 3% 判定 1 次	Phán định 1 lần 4% độc lập, rồi 1 lần 3% độc lập
+针刺与两次大力士甲虫判定均会读取有效击杀者的正幸运值。无幸运值时，大力士甲虫至少出现 1 只的概率为 6.88%，同时出现 2 只的概率为 0.12%；怪物肉是固定掉落，不受幸运值影响。	Nọc và hai lần phán định Bọ Hung Lực Sĩ đều đọc may mắn dương của người hạ gục hợp lệ. Khi không có may mắn, xác suất xuất hiện ít nhất 1 Bọ Hung Lực Sĩ là 6,88%, xuất hiện cùng lúc 2 con là 0,12%; Thịt Quái là rơi cố định, không chịu ảnh hưởng của may mắn.

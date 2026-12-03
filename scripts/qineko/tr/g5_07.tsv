@@ -1,0 +1,178 @@
+击败双子魔眼中的激光眼时，30 距离内每名可见玩家各获得 1 个。右键打开后才抽取奖励，袋子随之消耗，开袋概率不受幸运值影响。	Khi đánh bại Mắt Laser trong Song Sinh Ma Nhãn, mỗi người chơi nhìn thấy được trong khoảng cách 30 nhận 1 cái. Nhấp chuột phải mở mới quay phần thưởng, túi bị tiêu theo, xác suất mở túi không bị may mắn ảnh hưởng.
+固定获得<0>视域之魂</0>×15和<1>神圣锭</1>×11，再从以下两项中抽取一项：	Nhận cố định <0>Linh Hồn Thị Giới</0>×15 và <1>Thỏi Thần Thánh</1>×11, rồi rút thêm một mục từ hai mục sau:
+额外内容	Nội dung thêm
+两个额外奖励互斥，不再根据是否学会沙漠护目镜配方改变奖励池。	Hai phần thưởng thêm loại trừ nhau, không còn đổi nhóm thưởng theo việc đã học công thức Kính Chắn Bụi hay chưa.
+击败双子魔眼中的魔焰眼时，30 距离内每名可见玩家各获得 1 个。右键打开时抽取战利品并消耗袋子，概率不受幸运值影响。	Khi đánh bại Mắt Ma Diễm trong Song Sinh Ma Nhãn, mỗi người chơi nhìn thấy được trong khoảng cách 30 nhận 1 cái. Nhấp chuột phải mở thì quay chiến lợi phẩm và tiêu túi, xác suất không bị may mắn ảnh hưởng.
+固定获得<0>视域之魂</0>×10和<1>神圣锭</1>×16，再作一次互斥抽取：	Nhận cố định <0>Linh Hồn Thị Giới</0>×10 và <1>Thỏi Thần Thánh</1>×16, rồi thực hiện một lần rút loại trừ nhau:
+学习沙漠护目镜配方不会改变当前奖励池。袋子可以堆叠，可留待之后打开。	Học công thức Kính Chắn Bụi không đổi nhóm thưởng hiện tại. Túi chồng được, có thể để dành mở sau.
+白羽是集远程攻击、批量工作、采集、捕鱼、传送和辅助法术于一体的无耐久手持工具。装备后移动速度变为1.25倍，并开启专用法术轮盘与地图传送。	Bạch Vũ là công cụ cầm tay không độ bền, gộp tấn công tầm xa, làm việc hàng loạt, thu hái, bắt cá, dịch chuyển và phép hỗ trợ. Sau khi trang bị, tốc độ chạy thành 1,25 lần, đồng thời mở vòng quay phép chuyên dụng và dịch chuyển trên bản đồ.
+获取与权限	Cách nhận và quyền hạn
+关闭“沉浸模式”时会注册白羽配方：无需科技，消耗<0/>彩虹宝石×1和<1/>蓝色羽毛×12。配方还要求玩家通过白羽的服务器权限检查；未通过时无法制作，已有白羽也会在装备约0.1秒后被强制丢下。开启沉浸模式后配方不注册。	Khi tắt “chế độ nhập vai” sẽ đăng ký công thức Bạch Vũ: không cần khoa học, tốn <0/>Đá Quý Ánh Kim×1 và <1/>Lông Xanh Trong×12. Công thức còn yêu cầu người chơi qua được kiểm tra quyền Bạch Vũ của máy chủ; không qua thì không chế được, Bạch Vũ đã có cũng bị ép vứt xuống sau khi trang bị khoảng 0,1 giây. Bật chế độ nhập vai thì công thức không đăng ký.
+攻击与照明	Tấn công và chiếu sáng
+攻击距离为8，命中距离为10，发射非追踪辉煌弹体。命中后直接扣除68生命，并主动触发受击事件；这段扣血跳过护甲、普通伤害吸收和无敌检查，因此真正的无敌状态也不能阻止，但目标必须同时具有生命与战斗能力。	Tầm đánh 8, khoảng cách trúng 10, bắn đạn quang không đuổi mục tiêu. Sau khi trúng trừ trực tiếp 68 máu và chủ động kích hoạt sự kiện bị đánh; đoạn trừ máu này bỏ qua giáp, hấp thụ sát thương thường và kiểm tra bất tử, nên cả trạng thái bất tử thật sự cũng không chặn được, nhưng mục tiêu phải đồng thời có máu và khả năng chiến đấu.
+白天不发光；黄昏装备时光照半径5，夜晚半径10。未装备但仍被携带或放在地面时，黄昏和夜晚半径减半为2.5与5。	Ban ngày không phát sáng; trang bị lúc hoàng hôn có bán kính chiếu sáng 5, ban đêm 10. Không trang bị nhưng vẫn mang theo hoặc đặt trên đất thì bán kính hoàng hôn và đêm giảm nửa còn 2,5 và 5.
+法术轮盘	Vòng quay phép
+装备后可切换九种功能：	Sau khi trang bị có thể đổi chín chức năng:
+<0>采集与拾取</0>：指定地面时收取5范围内可进入容器的地面物品；指定对象时，对5范围内同 prefab 对象执行拾取、采摘、收获、晒制品或锅具成品收取。装备期间普通采集事件还会把产物数量复制为2倍；不可替代物品不复制。	<0>Thu hái và nhặt</0>: khi chỉ định mặt đất, thu các vật trên đất bỏ được vào vật chứa trong phạm vi 5; khi chỉ định đối tượng, thực hiện nhặt, hái, thu hoạch, thu đồ phơi hoặc thành phẩm trong nồi lên các đối tượng cùng prefab trong phạm vi 5. Trong lúc trang bị, sự kiện thu hái thường còn nhân số sản phẩm thành 2 lần; vật không thể thay thế không được nhân.
+<0>工具</0>：指定可工作对象时，在8范围内一次完成同 prefab、同工作类型目标；锤击始终只处理单体。按住左Ctrl也改为单体。指定动物、鸟或蜘蛛类地面实体时可直接收入物品栏；指定空地时按中心与周围8点尝试生成最多9个耕地穴。	<0>Công cụ</0>: khi chỉ định đối tượng làm việc được, hoàn thành một lần các mục tiêu cùng prefab, cùng loại công việc trong phạm vi 8; đập luôn chỉ xử lý một mục tiêu. Giữ Ctrl trái cũng đổi thành một mục tiêu. Khi chỉ định động vật, chim hoặc thực thể loại nhện trên đất thì thu thẳng vào kho đồ; khi chỉ định đất trống, thử sinh tối đa 9 hố trồng theo tâm và 8 điểm xung quanh.
+<0>捕鱼</0>：对池塘直接取出1条现有鱼；对海面点位收取海鱼与漂浮物，并在周围生成4处水柱表现。	<0>Bắt cá</0>: với ao, lấy trực tiếp 1 con cá hiện có; với điểm trên biển, thu cá biển và vật trôi nổi, đồng thời tạo hiệu ứng 4 cột nước xung quanh.
+<0>护盾</0>：指定玩家，或为目标点5范围内玩家提供15秒无敌。对已有白羽护盾的目标只把持续时间重置为15秒；首次成功施加后进入60秒冷却。	<0>Khiên</0>: chỉ định người chơi, hoặc cho người chơi trong phạm vi 5 quanh điểm đích 15 giây bất tử. Với mục tiêu đã có khiên Bạch Vũ chỉ đặt lại thời gian thành 15 giây; lần đầu áp thành công thì vào hồi chiêu 60 giây.
+<0>瞬移</0>：使用橙宝石法杖式闪现组件，没有白羽专属冷却。装备白羽时，还可在地图上右键可见陆地或有效船只位置，建立旺达式传送门前往目标点。	<0>Dịch chuyển tức thời</0>: dùng thành phần chớp nhoáng kiểu trượng Ngọc Cam, không có hồi chiêu riêng của Bạch Vũ. Khi trang bị Bạch Vũ còn có thể nhấp chuột phải trên bản đồ vào đất liền nhìn thấy được hoặc vị trí thuyền hợp lệ, dựng cổng dịch chuyển kiểu Wanda đến điểm đích.
+<0>分解</0>：分解具有有效制作配方且未禁止拆解的目标，按当前耐久或燃料比例返还材料，非宝石材料至少返还1个，并把数量乘以2；成功后冷却480秒。	<0>Phân giải</0>: phân giải mục tiêu có công thức chế tạo hợp lệ và không cấm tháo, hoàn lại vật liệu theo tỉ lệ độ bền hoặc nhiên liệu hiện tại, vật liệu không phải đá quý hoàn ít nhất 1, và nhân số lượng với 2; thành công rồi hồi chiêu 480 giây.
+<0>返鲜</0>：把目标点4范围内物品以及容器槽位中的易腐物恢复至100%新鲜度。	<0>Làm tươi</0>: khôi phục đồ dễ hỏng trong phạm vi 4 quanh điểm đích, kể cả trong ô vật chứa, về độ tươi 100%.
+<0>催熟</0>：以持有者为中心，对10范围内可魔法生长的目标推进1个生长阶段；树精会改为长时间睡眠。	<0>Thúc chín</0>: lấy người cầm làm tâm, đẩy 1 giai đoạn sinh trưởng cho mục tiêu sinh trưởng bằng phép được trong phạm vi 10; Thần Rừng thì đổi thành ngủ thời gian dài.
+<0>打包</0>：把允许的目标封装保存。玩家、同伴、跟随者、不可替代物、不可打包物、已包装物，以及绚丽之门、洞穴入口、远古大门等特殊世界入口均被拒绝。	<0>Đóng gói</0>: gói và lưu mục tiêu được phép. Người chơi, đồng đội, kẻ đi theo, vật không thể thay thế, vật không thể gói, vật đã gói, cùng các lối vào thế giới đặc biệt như cổng rực rỡ, lối vào hang, cổng cổ đại đều bị từ chối.
+当前选择的法术与护盾、分解的剩余冷却会随白羽保存。	Phép đang chọn cùng hồi chiêu còn lại của khiên và phân giải được lưu theo Bạch Vũ.
+内置容器	Vật chứa tích hợp
+白羽有1格专用容器，不参与制作材料搜索且不接受堆叠占位。每10秒检查槽内物品：若其燃料或有限耐久低于200%，便增加最大值的1%。因为判断发生在增加前，数值可从略低于200%恢复到略高于200%，随后停止。	Bạch Vũ có 1 ô chứa chuyên dụng, không tham gia tìm vật liệu chế tạo và không nhận chồng chiếm chỗ. Cứ 10 giây kiểm tra vật trong ô: nếu nhiên liệu hoặc độ bền hữu hạn của nó thấp hơn 200% thì tăng 1% giá trị tối đa. Vì phép xét diễn ra trước khi tăng, trị số có thể hồi từ hơi dưới 200% lên hơi trên 200% rồi dừng.
+海星魔尊是具备成长、三形态、地图跳跃和踏水能力的无耐久近战武器。基础攻击距离为2、命中距离为3.5，装备后移动速度变为1.25倍。	Ma Tôn Sao Biển là vũ khí cận chiến không độ bền có khả năng trưởng thành, ba hình thái, nhảy trên bản đồ và đạp nước. Tầm đánh cơ bản 2, khoảng cách trúng 3,5, sau khi trang bị tốc độ chạy thành 1,25 lần.
+关闭“沉浸模式”时注册配方：无需科技，消耗<0/>树枝×10。配方要求玩家通过海星魔尊的服务器权限检查；制作事件会给成品写入有效标记。未标记的管理员生成或异常旧副本在装备时会立即被删除；失去权限的玩家装备后会在约0.1秒被强制丢下。开启沉浸模式后配方不注册。	Khi tắt “chế độ nhập vai” thì đăng ký công thức: không cần khoa học, tốn <0/>Cành cây×10. Công thức yêu cầu người chơi qua được kiểm tra quyền Ma Tôn Sao Biển của máy chủ; sự kiện chế tạo ghi dấu hợp lệ lên thành phẩm. Bản do quản trị viên sinh không có dấu hoặc bản sao cũ bất thường bị xóa ngay khi trang bị; người chơi mất quyền sau khi trang bị khoảng 0,1 giây bị ép vứt xuống. Bật chế độ nhập vai thì công thức không đăng ký.
+通用攻击	Tấn công chung
+每次有效攻击先按当前面板伤害正常结算，再固定增加5点剑意，并直接扣除目标最大生命的3%。这段百分比伤害跳过护甲和普通吸收，但仍会被无敌等生命规则阻止。	Mỗi đòn hợp lệ trước hết tính bình thường theo sát thương bảng hiện tại, rồi cộng cố định 5 điểm kiếm ý, và trừ trực tiếp 3% máu tối đa của mục tiêu. Đoạn sát thương phần trăm này bỏ qua giáp và hấp thụ thường, nhưng vẫn bị các quy tắc máu như bất tử chặn.
+形态额外效果如下：	Hiệu ứng thêm theo hình thái như sau:
+形态	Hình thái
+命中追加	Thêm khi trúng
+第一形态	Hình thái thứ nhất
+再直接扣除34生命，并施加群聚恐怖效果	Trừ trực tiếp thêm 34 máu, và áp hiệu ứng khủng bố tụ bầy
+第二形态	Hình thái thứ hai
+再直接扣除40生命；装备时召唤3把飞剑环绕协战	Trừ trực tiếp thêm 40 máu; khi trang bị triệu hồi 3 phi kiếm bay quanh cùng chiến đấu
+第三形态	Hình thái thứ ba
+再直接扣除100生命，并对使用者周围5距离内有效目标各造成一次“当前面板伤害×使用者外部伤害倍率”的普通伤害	Trừ trực tiếp thêm 100 máu, và gây lên mỗi mục tiêu hợp lệ trong khoảng cách 5 quanh người dùng một lần sát thương thường bằng “sát thương bảng hiện tại × hệ số sát thương bên ngoài của người dùng”
+额外直接扣血不继承面板伤害或攻击倍率。第三形态范围攻击排除玩家、墙、同伴、阿比盖尔、蜘蛛巢和蜂巢，但可能命中其他中立生物。	Máu trừ trực tiếp thêm không kế thừa sát thương bảng hay hệ số tấn công. Đòn diện rộng của hình thái thứ ba loại trừ người chơi, tường, đồng đội, Abigail, tổ nhện và tổ ong, nhưng có thể trúng sinh vật trung lập khác.
+成长与形态	Trưởng thành và hình thái
+武器初始为第一形态。普通成长材料包括树枝、采下的草、石头和蜘蛛丝各1点，蜂刺2点，活木5点；晶洞果的测试值极高，会迅速填满进度。累计点数按每100点约1级计算，但当前等级只在下一次给予物品开始时根据旧累计值刷新，因此显示与面板更新存在一笔交易的延迟。	Vũ khí ban đầu ở hình thái thứ nhất. Vật liệu trưởng thành thường gồm cành cây, cỏ cắt, đá và tơ mỗi thứ 1 điểm, nọc 2 điểm, gỗ sống 5 điểm; giá trị thử của Quả Đá cực cao, lấp đầy tiến độ rất nhanh. Điểm tích lũy tính khoảng mỗi 100 điểm 1 cấp, nhưng cấp hiện tại chỉ làm mới theo giá trị tích lũy cũ khi lần đưa vật phẩm kế tiếp bắt đầu, nên hiển thị và cập nhật bảng trễ một lần giao.
+达到30级后，需累计给予<0/>鳞片×3、<1>猩红矿</1>×5和<2/>独眼巨鹿眼球×2，解锁第二形态。旧资料中的“猩红矿×10、眼球×1”与当前实现不符。	Đạt cấp 30 xong, cần đưa tích lũy <0/>Vảy×3, <1>Quặng Huyết Hồng</1>×5 và <2/>Cầu Mắt Deerclops×2 để mở hình thái thứ hai. “Quặng Huyết Hồng×10, cầu mắt×1” trong tài liệu cũ không khớp bản cài đặt hiện tại.
+第二形态继续接受树枝、采下的草、蜘蛛丝、蜂刺、活木和晶洞果；其中实现写成单数 rock，正常物品“石头”无法作为第二形态材料。达到60级后，需分别给予<0>力量之魂</0>、<1>视域之魂</1>、<2>恐惧之魂</2>各10个，解锁第三形态。第三形态可继续给予力量之魂，每个永久增加20点面板伤害，没有硬上限。	Hình thái thứ hai tiếp tục nhận cành cây, cỏ cắt, tơ, nọc, gỗ sống và Quả Đá; trong đó mã viết là rock số ít, nên vật phẩm “Đá” bình thường không làm được vật liệu hình thái thứ hai. Đạt cấp 60 xong, cần đưa riêng <0>Linh Hồn Sức Mạnh</0>, <1>Linh Hồn Thị Giới</1>, <2>Linh Hồn Sợ Hãi</2> mỗi thứ 10 cái để mở hình thái thứ ba. Hình thái thứ ba đưa tiếp được Linh Hồn Sức Mạnh, mỗi cái tăng vĩnh viễn 20 sát thương bảng, không có giới hạn cứng.
+当前面板成长混用了多套公式：普通喂养、形态解锁、加载和手动切换可能得到不同结果。尤其解锁第二形态时会按“340基础+等级×5+力量之魂×20”重算；在形态一与二之间切换本身不重新计算伤害。第三形态切换才会明确设为“340+力量之魂数量×20”。因此不应把78、178、340理解为三个形态稳定固定伤害。	Việc tăng sát thương bảng hiện tại dùng lẫn nhiều công thức: cho ăn thường, mở hình thái, tải lại và đổi thủ công có thể cho kết quả khác nhau. Nhất là khi mở hình thái thứ hai sẽ tính lại theo “340 cơ bản+cấp×5+Linh Hồn Sức Mạnh×20”; bản thân việc đổi qua lại giữa hình thái một và hai không tính lại sát thương. Đổi sang hình thái ba mới đặt rõ thành “340+số Linh Hồn Sức Mạnh×20”. Vì vậy không nên hiểu 78, 178, 340 là sát thương cố định ổn định của ba hình thái.
+剑意与大灭	Kiếm ý và Đại Diệt
+所有玩家初始拥有1点剑意，上限100；海星魔尊每次命中增加5点。剑意满值时右键自己可开启大灭：普通伤害变为1.25倍，移动速度变为1.1倍，并显示三组羽翼特效。	Mọi người chơi ban đầu có 1 điểm kiếm ý, giới hạn 100; mỗi lần Ma Tôn Sao Biển đánh trúng tăng 5 điểm. Khi kiếm ý đầy, nhấp chuột phải vào bản thân mở được Đại Diệt: sát thương thường thành 1,25 lần, tốc độ chạy thành 1,1 lần, và hiện ba bộ hiệu ứng cánh.
+大灭每秒尝试减少7点剑意。第一、第二形态约15秒耗尽后结束；第三形态不扣剑意，因此一旦开启，大灭不会自行结束，卸下武器也没有清理这项任务与倍率的逻辑，可能持续残留。切换到第三形态时还会执行“剑意+100”，实际是直接补满，而不是消耗。	Đại Diệt mỗi giây thử giảm 7 điểm kiếm ý. Hình thái một, hai khoảng 15 giây cạn thì kết thúc; hình thái ba không trừ kiếm ý, nên một khi đã mở, Đại Diệt không tự kết thúc, tháo vũ khí cũng không có logic dọn tác vụ và hệ số này, có thể tồn đọng liên tục. Khi đổi sang hình thái ba còn thực hiện “kiếm ý+100”, thực chất là nạp đầy ngay chứ không tiêu hao.
+移动能力	Khả năng di chuyển
+装备任意形态后即关闭溺水并修改碰撞，可直接在水面行走；卸下时恢复。第三形态解锁后按R键还可切换另一套踏水状态，但该开关使用玩家身体装备或玩家自身保存状态，与武器装备任务并非同一套，可能产生叠加或清理不一致。	Trang bị bất kỳ hình thái nào là tắt chết đuối và sửa va chạm, đi thẳng trên mặt nước được; tháo ra thì khôi phục. Sau khi mở hình thái ba, nhấn phím R còn đổi được một bộ trạng thái đạp nước khác, nhưng công tắc này dùng trạng thái trang bị thân hoặc trạng thái tự lưu của người chơi, không cùng bộ với tác vụ trang bị vũ khí, có thể sinh cộng dồn hoặc dọn dẹp không nhất quán.
+装备海星魔尊时，可在地图上右键可见陆地或平台位置进行瞬时地图跳跃，没有资源消耗或冷却。轮盘仅显示已解锁形态，用于切换外观与形态能力；解锁进度、材料、力量之魂数量和标签状态会随物品保存。	Khi trang bị Ma Tôn Sao Biển, nhấp chuột phải trên bản đồ vào đất liền hoặc nền nhìn thấy được để nhảy tức thời trên bản đồ, không tốn tài nguyên hay có hồi chiêu. Vòng quay chỉ hiện các hình thái đã mở, dùng để đổi ngoại hình và năng lực hình thái; tiến độ mở, vật liệu, số Linh Hồn Sức Mạnh và trạng thái thẻ được lưu theo vật phẩm.
+犹格·索托斯之使是以“储备知识”成长的可选角色。角色配置默认开启；服务器关闭“是否启用犹格·索托斯之使”后不会加入选角列表。	Sứ Giả Yog-Sothoth là nhân vật tùy chọn trưởng thành bằng “tri thức dự trữ”. Cấu hình nhân vật mặc định bật; khi máy chủ tắt “có bật Sứ Giả Yog-Sothoth hay không” thì không được thêm vào danh sách chọn nhân vật.
+1.15倍	1,15 lần
+饥饿消耗	Tiêu hao độ no
+威尔逊的75%	75% của Wilson
+死亡不会降低最大生命上限。角色具有快速采集、快速制作、书籍制作、灵魂食用和大厨身份；最爱食物是香蕉冻，食用时获得角色偏好加成。	Cái chết không giảm giới hạn máu tối đa. Nhân vật có thân phận thu hái nhanh, chế tạo nhanh, chế tạo sách, ăn linh hồn và đầu bếp lớn; món yêu thích nhất là Kem Chuối, ăn vào được cộng theo sở thích nhân vật.
+初始携带<0>无尽智慧</0>、<1>星衍</1>和<2/>万物百科。	Ban đầu mang theo <0>Trí Tuệ Vô Tận</0>, <1>Tinh Diễn</1> và <2/>Bách Khoa Toàn Thư.
+储备知识与伤害	Tri thức dự trữ và sát thương
+储备知识初始为0，并随角色存档。学习一个此前未掌握的制作配方会增加1点并立即重算伤害。伤害倍率公式为：	Tri thức dự trữ ban đầu bằng 0 và được lưu theo nhân vật. Học một công thức chế tạo trước đó chưa nắm sẽ tăng 1 điểm và tính lại sát thương ngay. Công thức hệ số sát thương là:
+其中<0/>为当前世界天数（第一天为1），<1/>为储备知识。第一天、0知识时倍率为0.208；每100知识增加0.5倍率。世界从白天、黄昏或夜晚切换到下一时段时也会按当前天数和知识重算。	Trong đó <0/> là số ngày hiện tại của thế giới (ngày đầu là 1), <1/> là tri thức dự trữ. Ngày đầu, 0 tri thức thì hệ số là 0,208; mỗi 100 tri thức tăng 0,5 hệ số. Khi thế giới chuyển từ ban ngày, hoàng hôn hoặc đêm sang khung giờ kế tiếp cũng tính lại theo số ngày và tri thức hiện tại.
+持续阅读增加的知识不会立即重算伤害；要等到下次时段变化或学习新配方后才反映到倍率。	Tri thức tăng nhờ đọc liên tục không khiến sát thương tính lại ngay; phải đến lần đổi khung giờ kế tiếp hoặc học công thức mới thì mới phản ánh vào hệ số.
+阅读	Đọc sách
+角色拾取支持的17种书籍时，会临时为该书添加持续阅读能力；包括原版鸟类、园艺、造林、睡眠、末日、触手、钓鱼、控火、蛛网、控温、照明、求雨、月亮、养蜂、万物百科，以及两本升级书。丢弃书籍会移除该能力并停止当前阅读任务。	Khi nhân vật nhặt 17 loại sách được hỗ trợ, tạm thời thêm cho sách đó khả năng đọc liên tục; gồm các sách chim, làm vườn, trồng rừng, ngủ, tận thế, xúc tu, câu cá, khống chế lửa, mạng nhện, điều nhiệt, chiếu sáng, cầu mưa, mặt trăng, nuôi ong của game gốc, Bách Khoa Toàn Thư và hai cuốn sách nâng cấp. Vứt sách sẽ gỡ khả năng này và dừng tác vụ đọc hiện tại.
+保持阅读动作时，每5秒增加1点储备知识，并扣除书籍最大耐久的“2%乘以（1加知识除以10后向下取整）”。知识使用本次增加后的数值：0至9知识每次2%，10至19知识每次4%，依此类推。耐久耗尽、书籍失效或离开阅读循环都会停止。	Khi giữ động tác đọc, cứ 5 giây tăng 1 điểm tri thức dự trữ, và trừ của sách “2% nhân với (1 cộng tri thức chia 10 rồi làm tròn xuống)” độ bền tối đa. Tri thức dùng giá trị sau lần tăng này: 0 đến 9 tri thức mỗi lần 2%, 10 đến 19 tri thức mỗi lần 4%, cứ thế suy ra. Hết độ bền, sách mất hiệu lực hoặc rời vòng đọc đều dừng.
+烹饪图鉴	Đồ giám nấu ăn
+首次学习一种料理图鉴时，额外生成“知识除以20后向下取整”份该料理并直接给予角色。低于20知识时没有额外产物；不可堆叠料理的额外生成分支为空，因此只有可堆叠料理稳定获得奖励。	Lần đầu học đồ giám của một món ăn, sinh thêm “tri thức chia 20 rồi làm tròn xuống” phần món đó và đưa thẳng cho nhân vật. Dưới 20 tri thức không có sản phẩm thêm; nhánh sinh thêm cho món không chồng được là rỗng, nên chỉ món chồng được mới nhận thưởng ổn định.
+低饥饿	Độ no thấp
+每5秒检查一次饥饿。低于30%时损失10理智并进入虚化外观；恢复到30%及以上后解除虚化。理智损失会持续到饥饿恢复，没有额外宽限。	Cứ 5 giây kiểm tra độ no một lần. Dưới 30% thì mất 10 tinh thần và vào ngoại hình hư hóa; hồi lên 30% trở lên thì gỡ hư hóa. Việc mất tinh thần kéo dài đến khi độ no hồi lại, không có thời gian ân hạn thêm.
+灵魂护盾	Khiên linh hồn
+受到带有明确伤害来源的负生命变化时，角色会搜索物品栏中的<0/>沃拓克斯的灵魂。令原始伤害绝对值为A、知识为K、灵魂数为N：代码先以“每颗最多覆盖10+K点”估算所需数量C，最多使用现有N颗；随后消耗C颗灵魂，却固定把本次生命变化增加20C，而不是增加估算覆盖值。 随后消耗<1/>个灵魂，却固定把本次生命变化增加<2/>，而不是增加<3/>。因此知识只影响要消耗多少灵魂，每个实际仍固定抵消20点；低知识时可能消耗多颗并把伤害反转为治疗，高知识时也可能只消耗1颗却不足以抵消按公式预估的伤害。没有伤害来源的饥饿、温度等生命损失不会进入该护盾分支。	Khi chịu biến đổi máu âm có nguồn sát thương rõ ràng, nhân vật tìm <0/>Linh Hồn của Wortox trong kho đồ. Gọi giá trị tuyệt đối của sát thương gốc là A, tri thức là K, số linh hồn là N: mã trước tiên ước lượng số cần C theo “mỗi viên che tối đa 10+K điểm”, dùng tối đa N viên đang có; sau đó tiêu C linh hồn, nhưng lại cố định cộng thêm 20C vào lần biến đổi máu này, chứ không cộng giá trị che đã ước lượng. Sau đó tiêu <1/> linh hồn, nhưng lại cố định cộng <2/> vào lần biến đổi máu này, chứ không cộng <3/>. Vì vậy tri thức chỉ ảnh hưởng số linh hồn phải tiêu, mỗi viên thực tế vẫn cố định triệt tiêu 20 điểm; tri thức thấp có thể tiêu nhiều viên và đảo sát thương thành hồi máu, tri thức cao cũng có thể chỉ tiêu 1 viên mà không đủ triệt tiêu sát thương công thức đã ước lượng. Mất máu không có nguồn sát thương như đói, nhiệt độ không vào nhánh khiên này.
+专属装备	Trang bị riêng
+储备知识会继续强化星衍四形态与无尽智慧的恢复、制作、采集、照明和复活能力；具体公式及实现缺陷见两件装备各自词条。	Tri thức dự trữ còn tiếp tục cường hóa bốn hình thái Tinh Diễn và khả năng hồi phục, chế tạo, thu hái, chiếu sáng, hồi sinh của Trí Tuệ Vô Tận; công thức cụ thể và lỗi cài đặt xem mục riêng của hai trang bị.
+装备在饰品栏后，可让恶魔之翼、精灵之翼、天使之翼和猪鲨翅膀持续飞行，不再因 30 秒飞行时间耗尽而自动落地。	Trang bị vào ô phụ kiện, cho Cánh Ác Quỷ, Cánh Tinh Linh, Cánh Thiên Thần và Cánh Cá Mập Heo bay liên tục, không còn tự rơi xuống vì hết 30 giây bay.
+开启<0><1/></0><2>光之女皇宝藏袋</2>，固定获得 1 枚翱翔之证。袋子由光之女皇死亡时发给 30 距离内每名有效且可见的玩家。	Mở <0><1/></0><2>Túi Báu Nữ Hoàng Ánh Sáng</2> nhận cố định 1 Chứng Chỉ Bay Lượn. Túi được phát khi Nữ Hoàng Ánh Sáng chết cho mỗi người chơi hợp lệ và nhìn thấy được trong khoảng cách 30.
+装备后，使用<0><1/></0>恶魔之翼、<2><3/></2>精灵之翼或<4><5/></4>天使之翼开始飞行时，会立即把当前翅膀的充能恢复至 100%，并在飞行期间阻止充能结束。	Sau khi trang bị, khi dùng <0><1/></0>Cánh Ác Quỷ, <2><3/></2>Cánh Tinh Linh hoặc <4><5/></4>Cánh Thiên Thần bắt đầu bay, sẽ lập tức hồi nạp năng lượng của cánh hiện tại lên 100%, và ngăn việc nạp kết thúc trong lúc bay.
+2.4.2 起<0><1/></0><2>猪鲨翅膀</2>也支持同一无限飞行效果。	Từ bản 2.4.2, <0><1/></0><2>Cánh Cá Mập Heo</2> cũng hỗ trợ hiệu ứng bay vô hạn tương tự.
+卸下最后一枚翱翔之证时，如果角色仍在飞行，当前翅膀会进入 30 秒放电冷却，恢复正常飞行限制。	Khi tháo Chứng Chỉ Bay Lượn cuối cùng, nếu nhân vật vẫn đang bay, cánh hiện tại vào hồi chiêu xả điện 30 giây, trở lại giới hạn bay bình thường.
+多枚翱翔之证的效果可以共同维持；只有卸下最后一枚时才会恢复正常限制。该效果只支持上述四种翅膀。	Hiệu ứng của nhiều Chứng Chỉ Bay Lượn cùng duy trì được; chỉ khi tháo cái cuối cùng mới khôi phục giới hạn bình thường. Hiệu ứng này chỉ hỗ trợ bốn loại cánh trên.
+由历战激光眼与历战魔焰眼组成的双首领，总生命值为 705000。历战激光眼拥有 360000 生命，历战魔焰眼拥有 345000 生命。	Thủ lĩnh đôi gồm Mắt Laser Bách Chiến và Mắt Ma Diễm Bách Chiến, tổng máu 705000. Mắt Laser Bách Chiến có 360000 máu, Mắt Ma Diễm Bách Chiến có 345000 máu.
+向 <0/>盒中泰拉给予<1><2/></1>，再右键激活。战斗结束后，盒中泰拉会进入原版召唤恐怖之眼所用的冷却。	Đưa <1><2/></1> cho <0/>Terrarium, rồi nhấp chuột phải kích hoạt. Sau khi chiến đấu kết thúc, Terrarium vào hồi chiêu mà game gốc dùng cho việc triệu hồi Nhãn Cầu Khiếp Đảm.
+阶段机制	Cơ chế giai đoạn
+第一阶段中，两只眼在射击与冲刺之间交替，有时会在射击期间追加冲刺：	Ở giai đoạn một, hai con mắt luân phiên giữa bắn và lao húc, đôi khi chen thêm lao húc trong lúc bắn:
+历战激光眼交替发射一条正对目标的激光，或两条呈夹角散开的激光。	Mắt Laser Bách Chiến luân phiên bắn một tia laser nhắm thẳng mục tiêu, hoặc hai tia laser tỏa ra tạo góc.
+历战魔焰眼发射会加速并轻微追踪目标的魔焰球。	Mắt Ma Diễm Bách Chiến bắn cầu ma diễm biết tăng tốc và đuổi nhẹ mục tiêu.
+冲刺前，两只眼会短暂停顿；一次可能只有一只眼冲刺，也可能两只同时冲刺。	Trước khi lao húc, hai con mắt dừng ngắn; một lượt có thể chỉ một con lao, cũng có thể cả hai cùng lao.
+满足以下任一条件时，两只眼会同时转入第二阶段：	Thỏa bất kỳ điều kiện nào dưới đây thì hai con mắt đồng thời sang giai đoạn hai:
+两只眼的合计生命降至总生命上限的 75%。	Tổng máu hai con mắt giảm còn 75% giới hạn tổng máu.
+历战激光眼的生命降至自身上限的 50%。	Máu của Mắt Laser Bách Chiến giảm còn 50% giới hạn của nó.
+历战魔焰眼的生命降至自身上限的 50%。	Máu của Mắt Ma Diễm Bách Chiến giảm còn 50% giới hạn của nó.
+阶段转换期间，两只眼均获得 50% 伤害减免。	Trong lúc chuyển giai đoạn, cả hai con mắt được giảm 50% sát thương.
+历战激光眼	Mắt Laser Bách Chiến
+第二阶段中，历战激光眼以黄色电球替代普通激光，并持续用反向力场限制战斗区域。玩家越过力场边界时会被拉回区域内，并获得“浸油”。	Ở giai đoạn hai, Mắt Laser Bách Chiến thay laser thường bằng cầu điện vàng, và liên tục dùng lực trường đẩy ngược để giới hạn khu vực chiến đấu. Người chơi vượt biên lực trường sẽ bị kéo về trong khu vực và nhận “Tẩm Dầu”.
+进入第二阶段一段时间后，它会周期性施放炽热死亡射线：先显示大范围红色预警和射线方向，再绕场旋转扫射一周。射线旋转期间，两只眼均获得 50% 伤害减免；反向力场的范围也会缩小。	Vào giai đoạn hai một thời gian, nó định kỳ thi triển tia tử thần nóng rực: trước hết hiện cảnh báo đỏ phạm vi lớn và hướng tia, rồi quay quanh sân quét một vòng. Trong lúc tia xoay, cả hai con mắt được giảm 50% sát thương; phạm vi lực trường đẩy ngược cũng thu hẹp.
+历战魔焰眼	Mắt Ma Diễm Bách Chiến
+第二阶段中，历战魔焰眼会反复冲刺，并在冲刺时持续喷吐诅咒焰。它的生命越低，火焰喷射距离越长。	Ở giai đoạn hai, Mắt Ma Diễm Bách Chiến lao húc liên tục, và phun lửa nguyền không ngừng khi lao. Máu càng thấp, tầm phun lửa càng dài.
+历战激光眼施放死亡射线时，历战魔焰眼会配合绕场旋转，并持续发射成束的绿色电球。电球束从 2 股起步，随其生命降低逐渐增加，最多为 5 股。	Khi Mắt Laser Bách Chiến thi triển tia tử thần, Mắt Ma Diễm Bách Chiến phối hợp quay quanh sân và liên tục bắn từng chùm cầu điện xanh lục. Chùm cầu điện bắt đầu từ 2 luồng, tăng dần khi máu giảm, nhiều nhất 5 luồng.
+死亡射线宽度提高 50%，持续 12 秒并旋转两周。	Độ rộng tia tử thần tăng 50%, kéo dài 12 giây và quay hai vòng.
+历战魔焰眼的火焰喷射距离从更高的基础值开始增长。	Tầm phun lửa của Mắt Ma Diễm Bách Chiến bắt đầu tăng từ giá trị cơ bản cao hơn.
+绿色电球束从 4 股起步，最多为 7 股。	Chùm cầu điện xanh lục bắt đầu từ 4 luồng, nhiều nhất 7 luồng.
+历战魔焰眼会沿死亡射线的相反方向旋转。	Mắt Ma Diễm Bách Chiến sẽ quay theo hướng ngược với tia tử thần.
+攻击与减益	Đòn tấn công và hiệu ứng xấu
+附加效果	Hiệu ứng kèm
+冲刺接触	Va chạm khi lao húc
+脓血	Mủ Máu
+普通激光	Laser thường
+魔焰球	Cầu ma diễm
+诅咒狱火	Hỏa Ngục Nguyền Rủa
+黄色电球	Cầu điện vàng
+绿色电球	Cầu điện xanh lục
+火焰吐息	Hơi thở lửa
+诅咒狱火，并点燃目标	Hỏa Ngục Nguyền Rủa, và đốt mục tiêu
+炽热死亡射线	Tia tử thần nóng rực
+每次命中 110	Mỗi lần trúng 110
+脓血，并点燃目标；同一玩家最快每 0.7 秒受到一次命中	Mủ Máu, và đốt mục tiêu; cùng một người chơi nhanh nhất mỗi 0,7 giây chịu một lần trúng
+<0>脓血</0>持续 6 秒，使受到的伤害提高 25%。	<0>Mủ Máu</0> kéo dài 6 giây, làm sát thương phải chịu tăng 25%.
+<0>浸油</0>持续 4 秒，使移动速度降低 20%。	<0>Tẩm Dầu</0> kéo dài 4 giây, làm tốc độ chạy giảm 20%.
+<0>诅咒狱火</0>持续 5 秒，每秒失去 8 生命。	<0>Hỏa Ngục Nguyền Rủa</0> kéo dài 5 giây, mỗi giây mất 8 máu.
+重复命中会刷新对应减益的持续时间。	Trúng lặp sẽ làm mới thời gian kéo dài của hiệu ứng xấu tương ứng.
+共同存活机制	Cơ chế cùng sống
+任意一只眼降至 1 生命时会进入无敌状态。只有两只眼都降至 1 生命后，它们才会同时死亡，因此应控制两者的剩余生命，避免过早把伤害集中在单个目标上。	Bất kỳ con mắt nào giảm còn 1 máu sẽ vào trạng thái bất tử. Chỉ khi cả hai con đều giảm còn 1 máu, chúng mới cùng chết, nên cần kiểm soát máu còn lại của cả hai, tránh dồn sát thương vào một mục tiêu quá sớm.
+两只眼分别固定掉落：	Hai con mắt lần lượt rơi cố định:
+历战激光眼：<0/>黄宝石 ×1、<1/>齿轮 ×2、<2/>噩梦燃料 ×1、机械角铁 ×1。	Mắt Laser Bách Chiến: <0/>Ngọc Vàng ×1, <1/>Bánh Răng ×2, <2/>Nhiên Liệu Ác Mộng ×1, Thép Góc Cơ Khí ×1.
+历战魔焰眼：<0/>绿宝石 ×1、<1/>齿轮 ×2、<2/>噩梦燃料 ×1、机械角铁 ×1。	Mắt Ma Diễm Bách Chiến: <0/>Ngọc Lục ×1, <1/>Bánh Răng ×2, <2/>Nhiên Liệu Ác Mộng ×1, Thép Góc Cơ Khí ×1.
+两只眼均被击败后，还会固定生成 1 个机械虹膜。	Sau khi cả hai con mắt bị đánh bại, còn sinh cố định 1 Mống Mắt Cơ Khí.
+机械虹膜是饰品，装备后常驻提高 100% 暴击伤害，并以 5 秒为一个结算周期记录输出伤害与承受伤害。	Mống Mắt Cơ Khí là phụ kiện, khi trang bị thường trực tăng 100% sát thương chí mạng, và lấy 5 giây làm một chu kỳ kết toán để ghi sát thương gây ra và sát thương phải chịu.
+<0>输出记录</0>：通常记录实际造成伤害的 35%；持续锁定同一目标满 3 秒后，记录比例提高至 70%。每次正常结算会把记录值存为下一次攻击的附加真实伤害；该伤害无视减伤与位面抵抗，并在命中后一次性消耗。	<0>Ghi sát thương gây ra</0>: thường ghi 35% sát thương thực gây; sau khi liên tục khóa cùng một mục tiêu đủ 3 giây, tỉ lệ ghi tăng lên 70%. Mỗi lần kết toán bình thường lưu giá trị ghi làm sát thương chuẩn đính kèm cho đòn kế tiếp; sát thương này phớt lờ giảm sát thương và kháng vị diện, và tiêu hết một lần sau khi trúng.
+<0>承伤债务</0>：受到攻击时仅立即承受 30% 伤害，其余 70% 记为债务。结算时，若债务不超过当前生命上限，债务会被清除并触发短时增益。	<0>Nợ chịu đòn</0>: khi bị tấn công chỉ chịu ngay 30% sát thương, 70% còn lại ghi thành nợ. Khi kết toán, nếu nợ không vượt giới hạn máu hiện tại thì nợ được xóa và kích hoạt tăng lợi ngắn hạn.
+<0>正常结算增益</0>：伤害提高 25%，持续 2.5 秒；召唤栏上限增加 3，持续 2.5 秒；魔力恢复速度增加 300%，持续 3 秒。	<0>Tăng lợi khi kết toán bình thường</0>: sát thương tăng 25% trong 2,5 giây; giới hạn ô triệu hồi tăng 3 trong 2,5 giây; tốc độ hồi ma lực tăng 300% trong 3 giây.
+<0>过载</0>：若结算时承伤债务超过当前生命上限，会进入 15 秒过载，并在前 5 秒内承受与债务等量的无视减伤伤害。过载期间不记录或结算新伤害，也不会触发短时增益。	<0>Quá tải</0>: nếu khi kết toán nợ chịu đòn vượt giới hạn máu hiện tại, sẽ vào quá tải 15 giây, và trong 5 giây đầu chịu sát thương bỏ qua giảm sát thương bằng lượng nợ. Trong lúc quá tải không ghi hay kết toán sát thương mới, cũng không kích hoạt tăng lợi ngắn hạn.
+食用任意食物后，若饥饿值达到最大值的 80% 或更高，会获得持续 480 秒的正面增益。	Sau khi ăn thức ăn bất kỳ, nếu độ no đạt 80% giá trị tối đa trở lên, nhận hiệu ứng tốt kéo dài 480 giây.
+造成的伤害提高 10%。	Sát thương gây ra tăng 10%.
+获得 10% 伤害吸收。	Nhận 10% hấp thụ sát thương.
+再次食用食物并满足 80% 饥饿阈值时，持续时间会重新计为 480 秒；不要求食用特定料理。	Khi ăn thức ăn lần nữa và thỏa ngưỡng độ no 80%, thời gian kéo dài được tính lại thành 480 giây; không yêu cầu ăn món cụ thể.
+首次触发该增益时，还会为当前玩家启用<0>野性咬噬</0>的食物回血限制检查。该检查此后持续存在，即使“吃得饱”已经结束。	Lần đầu kích hoạt hiệu ứng tốt này còn bật cho người chơi hiện tại phép kiểm tra giới hạn hồi máu từ thức ăn của <0>Cắn Xé Hoang Dã</0>. Phép kiểm tra này sau đó tồn tại liên tục, dù “No Căng” đã kết thúc.
+被指定生物命中时，玩家可能获得持续 15 秒的负面增益。持续期间，食物仍可恢复饥饿值与理智值，但其中的生命恢复会被取消；其他治疗方式不受影响。	Khi bị sinh vật chỉ định đánh trúng, người chơi có thể nhận hiệu ứng xấu kéo dài 15 giây. Trong thời gian đó, thức ăn vẫn hồi được độ no và tinh thần, nhưng phần hồi máu trong đó bị hủy; các cách trị liệu khác không bị ảnh hưởng.
+来源与概率	Nguồn và xác suất
+<0/>座狼、<1/>猎犬、<2/>火焰猎犬、<3/>冰霜猎犬、<4/>兔人、<5/>洞穴蝙蝠和<6/>洞穴蠕虫命中玩家时，分别进行一次触发判定。	Khi <0/>Chó Sói, <1/>Chó Săn, <2/>Chó săn lửa, <3/>Chó săn băng, <4/>Thỏ Người, <5/>Dơi Tử Xà và <6/>Sâu Đất đánh trúng người chơi, mỗi lần xét kích hoạt một lần.
+触发概率	Xác suất kích hoạt
+旅行模式	Chế độ du ngoạn
+普通模式	Chế độ thường
+专家模式	Chế độ chuyên gia
+再次触发会把持续时间刷新为 15 秒。	Kích hoạt lại sẽ làm mới thời gian kéo dài thành 15 giây.
+当前限制	Giới hạn hiện tại
+食物回血限制只会在玩家至少触发过一次<0>吃得饱</0>后生效。尚未触发过“吃得饱”的玩家即使获得野性咬噬，食物生命恢复也不会被取消。	Giới hạn hồi máu từ thức ăn chỉ có hiệu lực sau khi người chơi đã kích hoạt <0>No Căng</0> ít nhất một lần. Người chơi chưa từng kích hoạt “No Căng” dù nhận Cắn Xé Hoang Dã, việc hồi máu từ thức ăn cũng không bị hủy.
+在大师模式或天顶模式中，被指定带毒生物命中时可能中毒。中毒持续 10 秒，角色会变为绿色并周期性失去按最大生命值计算的生命。	Ở chế độ bậc thầy hoặc chế độ Thiên Đỉnh, khi bị sinh vật có độc chỉ định đánh trúng có thể trúng độc. Trúng độc kéo dài 10 giây, nhân vật chuyển màu xanh lục và định kỳ mất máu tính theo giá trị máu tối đa.
+能够触发中毒的生物包括：	Sinh vật có thể gây trúng độc gồm:
+<0/>蔷薇狼。	<0/>Sói Bụi Gai.
+<0/>蜘蛛。	<0/>Nhện.
+<0/>杀人蜂。	<0/>Ong sát thủ.
+<0><1/></0>黑蝎子。	<0><1/></0>Bọ Cạp Đen.
+<0><1/></0>食人怪。	<0><1/></0>Quái Ăn Thịt Người.
+<0><1/></0>愤怒捕手。	<0><1/></0>Thợ Săn Cuồng Nộ.
+旅行、普通和专家模式不会触发中毒。	Chế độ du ngoạn, thường và chuyên gia không kích hoạt trúng độc.
+难度差异	Khác biệt theo độ khó
+命中时触发概率	Xác suất kích hoạt khi trúng
+每次伤害	Sát thương mỗi lần
+伤害间隔	Khoảng cách sát thương
+10 秒内总伤害	Tổng sát thương trong 10 giây
+最大生命值的 0.6%	0,6% giá trị máu tối đa
+约 0.33 秒	Khoảng 0,33 giây
+最大生命值的 18%	18% giá trị máu tối đa
+最大生命值的 1%	1% giá trị máu tối đa
+最大生命值的 50%	50% giá trị máu tối đa
+同一难度下再次触发会刷新状态图标的持续时间，但不会重新开始已经运行的 10 秒伤害周期。具有中毒免疫的玩家不会中毒。	Kích hoạt lại ở cùng độ khó sẽ làm mới thời gian của biểu tượng trạng thái, nhưng không bắt đầu lại chu kỳ sát thương 10 giây đang chạy. Người chơi miễn độc không bị trúng độc.
+蚁巢是一种可制作且会自然生成的生物建筑，持续放出蚁狮马。	Tổ Kiến là công trình sinh vật chế tạo được và cũng sinh tự nhiên, liên tục thả Người Kiến.
+在二级科学科技下，使用以下材料建造 1 座：	Ở công nghệ khoa học cấp hai, dùng các vật liệu sau để xây 1 tổ:
+<0/>沙之石 ×5。	<0/>Đá Sa Mạc ×5.
+<0/>石头 ×5。	<0/>Đá ×5.
+<0><1/></0>蚁狮壳 ×3。	<0><1/></0>Vỏ Người Kiến ×3.
+新建世界时，蚁巢会成组生成在龙蝇沙漠的仙人掌树区域，也会分布在地下沙漠；旧存档补建的沙漠区域中也可能出现。	Khi tạo thế giới mới, Tổ Kiến sinh thành cụm ở vùng cây xương rồng của sa mạc Chuồn Chuồn, cũng phân bố ở sa mạc ngầm; cũng có thể xuất hiện trong vùng sa mạc dựng bổ sung cho bản lưu cũ.
+功能	Chức năng
+每座蚁巢会维持 3～4 只<0><1/></0>蚁狮马：每 30 秒尝试放出一只，缺少的成员每 60 秒补充一只，直至达到该巢穴生成时确定的上限。	Mỗi Tổ Kiến duy trì 3～4 con <0><1/></0>Người Kiến: cứ 30 giây thử thả một con, thành viên thiếu được bù một con mỗi 60 giây, đến khi đạt giới hạn xác định lúc tổ được sinh ra.
+使用普通镐开采 5 次可摧毁蚁巢，并固定掉落 <0/>石头 ×2和<1><2/></1>蚁狮壳 ×1。	Dùng cuốc thường khai thác 5 lần phá được Tổ Kiến, và rơi cố định <0/>Đá ×2 cùng <1><2/></1>Vỏ Người Kiến ×1.
+击败<0/>独眼巨鹿后，如果世界中还没有章鱼国王，系统会随机选择一根海蚀柱，并在其 4～8 距离内生成章鱼国王。出现前有 10～15 秒延迟；世界中找不到海蚀柱时，本次不会生成。	Sau khi đánh bại <0/>Deerclops, nếu trong thế giới chưa có Vua Bạch Tuộc, hệ thống chọn ngẫu nhiên một cột đá biển, và sinh Vua Bạch Tuộc trong khoảng cách 4～8 quanh nó. Trước khi xuất hiện có độ trễ 10～15 giây; thế giới không tìm được cột đá biển thì lần này không sinh.
+章鱼国王是海上交易商人，白天与黄昏可以交易，夜晚睡眠。完成一次有效交易约 5 秒后也会睡眠并停止收取物品：白天交易后会在进入黄昏时醒来，黄昏交易后则要等到次日白天。	Vua Bạch Tuộc là thương nhân trên biển, giao dịch được vào ban ngày và hoàng hôn, ban đêm ngủ. Hoàn thành một lần giao dịch hợp lệ khoảng 5 giây sau cũng đi ngủ và ngừng nhận đồ: giao dịch ban ngày thì tỉnh khi sang hoàng hôn, giao dịch lúc hoàng hôn thì phải đợi đến ban ngày hôm sau.
+接收规则	Quy tắc nhận
+交易器会实际收下所有物品，但只有锅料理等带有“熟食”属性的食物，以及下表六种特殊物品，才会生成<0>章鱼宝箱</0>和奖励。交付其他物品时，物品仍会被消耗，只会听到“我只收熟食和特殊物品”的提示，不会返还物品或生成宝箱。	Bộ giao dịch thực sự nhận mọi vật phẩm, nhưng chỉ thức ăn có thuộc tính “đồ chín” như món nấu nồi, và sáu vật phẩm đặc biệt trong bảng dưới, mới sinh <0>Rương Bạch Tuộc</0> cùng phần thưởng. Giao vật khác thì vật phẩm vẫn bị tiêu, chỉ nghe lời nhắc “ta chỉ nhận đồ chín và vật đặc biệt”, không trả lại vật phẩm hay sinh rương.

@@ -1,0 +1,179 @@
+设奖励倍率为 <0/>：	Đặt hệ số thưởng là <0/>:
+可堆叠物品会整组收走，<0/>；超过 5 个的部分不增加奖励。	Vật phẩm xếp chồng được sẽ bị thu cả chồng, <0/>; phần vượt quá 5 món không tăng thêm phần thưởng.
+不可堆叠物品固定按 <0/> 计算。	Vật phẩm không xếp chồng được luôn tính theo <0/>.
+每次有效交易	Mỗi lần giao dịch hợp lệ
+每只宝箱固定获得 <0/>海带叶 <1/>，并从“随机资源池”中不放回抽取 3～5 种资源；每种抽中的资源获得 <2/>。	Mỗi rương luôn nhận <0/>Tảo Bẹ <1/>, và rút không hoàn lại 3～5 loại tài nguyên từ “bể tài nguyên ngẫu nhiên”; mỗi loại rút trúng nhận <2/>.
+交付熟食时还会获得：	Khi giao đồ ăn chín còn nhận thêm:
+50% 概率获得 <0/>曼德拉草 <1/>。	Xác suất 50% nhận <0/>Nhân Sâm <1/>.
+特殊物品	Vật phẩm đặc biệt
+交付物	Vật giao nộp
+固定追加奖励	Thưởng cộng thêm cố định
+<0><1/></0>雪怪绒毛 ×<2/>	<0><1/></0>Lông Người Tuyết ×<2/>
+<0><1/></0>猩红锭 ×<2/>	<0><1/></0>Thỏi Huyết Hồng ×<2/>
+<0><1/></0>蜂蜜瓶 ×<2/>	<0><1/></0>Bình Mật Ong ×<2/>
+<0/>启迪碎片 ×<1/>	<0/>Mảnh Khai Sáng ×<1/>
+<0/>纯粹辉煌 ×<1/>	<0/>Quang Thạch Tinh Khiết ×<1/>
+<0/>绝望石 ×<1/>	<0/>Đá Kinh Hoàng ×<1/>
+随机资源池	Bể tài nguyên ngẫu nhiên
+候选资源	Tài nguyên ứng viên
+抽中后的数量	Số lượng khi rút trúng
+首次与里程碑奖励	Thưởng lần đầu và thưởng mốc
+第一次有效交易会在宝箱中额外放入 1 个<0><1/></0>仿-海洋晶塔。	Lần giao dịch hợp lệ đầu tiên sẽ bỏ thêm vào rương 1 <0><1/></0>Tinh Tháp Đại Dương Giả.
+有效交易次数	Số lần giao dịch hợp lệ
+额外奖励	Thưởng thêm
+当前不会生成奖励	Hiện không sinh phần thưởng
+当前不会生成奖励；下一次有效交易重新计为第 1 次	Hiện không sinh phần thưởng; lần giao dịch hợp lệ kế tiếp được tính lại là lần thứ 1
+第 40、50 次对应的两个奖励标识在当前版本中没有可生成实体，因此不会得到物品。交易次数会随存档保存。	Hai mã phần thưởng ứng với lần thứ 40 và 50 không có thực thể nào sinh ra được ở phiên bản hiện tại, nên sẽ không nhận được vật phẩm. Số lần giao dịch được lưu theo file save.
+每次向<0>章鱼国王</0>完成有效交易后，奖励会装入一只被抛到其附近的章鱼宝箱中。	Mỗi lần hoàn thành giao dịch hợp lệ với <0>Vua Bạch Tuộc</0>, phần thưởng được cho vào một Rương Bạch Tuộc ném ra gần ông ta.
+容量与消失	Sức chứa và biến mất
+章鱼宝箱有 9 格容量。关闭仍装有物品的宝箱时，它会保持存在；取空全部物品后再关闭，宝箱会播放约 3.7 秒的下沉动画并永久消失。	Rương Bạch Tuộc có sức chứa 9 ô. Đóng rương khi còn đồ thì rương vẫn tồn tại; lấy sạch đồ rồi đóng lại, rương sẽ phát hoạt ảnh chìm khoảng 3,7 giây và biến mất vĩnh viễn.
+使用普通锤子敲击 2 次可摧毁章鱼宝箱。第一次敲击就会立即掉出其中全部物品并关闭宝箱，第二次敲击将其摧毁；因此不要把它当作能长期安全存放物品的普通箱子。	Dùng Búa thường gõ 2 lần sẽ phá được Rương Bạch Tuộc. Ngay lần gõ đầu toàn bộ đồ bên trong đã rơi ra và rương đóng lại, lần gõ thứ hai phá hủy rương; vì vậy đừng coi nó là rương thường để cất đồ an toàn lâu dài.
+章鱼宝箱可以燃烧并传播火焰。	Rương Bạch Tuộc có thể cháy và lan lửa.
+丛林树自然生长在地下丛林，旧存档补建的洞穴丛林区域也会生成。每棵树持续维持 1 只<0>食人怪</0>：缺少后每 360 秒补充并放出一只。	Cây Rừng Rậm mọc tự nhiên ở rừng rậm dưới lòng đất, khu rừng rậm hang động được bổ sung cho save cũ cũng sinh ra. Mỗi cây luôn duy trì 1 <0>Quái Ăn Thịt Người</0>: khi thiếu, cứ 360 giây bổ sung và thả ra một con.
+生长与采伐	Sinh trưởng và đốn hạ
+丛林树会在矮、普通和高三种阶段之间循环生长。使用普通斧头砍伐时：	Cây Rừng Rậm sinh trưởng tuần hoàn qua ba giai đoạn thấp, thường và cao. Khi dùng Rìu thường để chặt:
+砍伐次数	Số lần chặt
+固定木头	Gỗ cố định
+矮	Thấp
+高	Cao
+砍倒后留下树桩，使用普通铲子挖掘 1 次可再获得 <0/>木头 ×1。	Chặt đổ xong để lại gốc cây, dùng Xẻng thường đào 1 lần nhận thêm <0/>Gỗ ×1.
+普通或高阶段有一半概率把鸟蛋加入本阶段的砍伐掉落；另一半分支可能加入两栖蛇或蝎子，且高阶段最多进行两次生物掉落判定。生物掉落的基础成功率会受最后砍伐者的正幸运值提高。	Giai đoạn thường hoặc cao có một nửa xác suất thêm Trứng vào đồ rơi khi chặt của giai đoạn đó; nhánh còn lại có thể thêm rắn lưỡng cư hoặc bọ cạp, và giai đoạn cao xét rơi sinh vật tối đa hai lần. Tỷ lệ thành công cơ bản của rơi sinh vật được tăng theo may mắn dương của người chặt cuối cùng.
+春季和夏季会使用开花外观。普通与高阶段的掉落表虽然分别尝试加入 1 个和 2 个丛林树种子，但对应物品在当前版本中没有注册，因此实际不会掉出种子，也不能通过正常流程种植新的丛林树。	Mùa xuân và mùa hè cây dùng ngoại hình nở hoa. Bảng rơi đồ của giai đoạn thường và cao tuy lần lượt thử thêm 1 và 2 hạt Cây Rừng Rậm, nhưng vật phẩm tương ứng chưa được đăng ký ở phiên bản hiện tại, nên thực tế không rơi hạt, cũng không thể trồng Cây Rừng Rậm mới theo cách thông thường.
+点燃	Châm lửa
+每次点燃尚未成功触发过生物效果的丛林树时，有 40% 概率生成 1 只食人怪；该次成功后另有 15% 条件概率再生成 1 只。成功触发会随存档记录，此后再次点燃不再生成。	Mỗi lần châm lửa một Cây Rừng Rậm chưa từng kích hoạt thành công hiệu ứng sinh vật, có xác suất 40% sinh ra 1 Quái Ăn Thịt Người; sau khi thành công còn có xác suất điều kiện 15% sinh thêm 1 con. Việc kích hoạt thành công được lưu theo save, sau đó châm lửa lại không sinh nữa.
+烧毁后的树用斧头砍伐 1 次可获得 <0/>木炭 ×1。	Cây đã cháy rụi dùng Rìu chặt 1 lần nhận <0/>Than ×1.
+生命树藤是地下丛林中的永久大型结构，也会出现在旧存档补建的洞穴丛林和遗迹静态区域。它会形成大片树冠阴影，并持续维持 3 只<0><1/></0>愤怒捕手。	Dây Leo Cây Sự Sống là công trình lớn vĩnh viễn trong rừng rậm dưới lòng đất, cũng xuất hiện ở khu rừng rậm hang động và khu di tích tĩnh được bổ sung cho save cũ. Nó tạo bóng tán lá rộng và luôn duy trì 3 <0><1/></0>Thợ Săn Cuồng Nộ.
+缺少的愤怒捕手每 360 秒补充一只，并以相同周期放出，直至恢复到 3 只。	Thợ Săn Cuồng Nộ bị thiếu được bổ sung mỗi 360 giây một con và thả ra theo cùng chu kỳ, cho đến khi đủ lại 3 con.
+冬季虫茧	Kén mùa đông
+冬季每次进入白天、黄昏或夜晚时，生命树藤进行一次 20% 判定。若 20 范围内存在玩家，并能在树藤周围找到有效陆地点，会在该处附近生成 6～10 个<0>萤光飞虫</0>虫茧。	Vào mùa đông, mỗi lần chuyển sang ban ngày, hoàng hôn hoặc ban đêm, Dây Leo Cây Sự Sống xét xác suất 20% một lần. Nếu trong phạm vi 20 có người chơi và tìm được điểm đất liền hợp lệ quanh dây leo, sẽ sinh 6～10 kén <0>Côn Trùng Phát Sáng</0> gần đó.
+虫茧有 300 点生命，50～200 秒后消失；当前版本没有注册原本要孵化的目标生物，因此不会实际产生新生物。	Kén có 300 máu, biến mất sau 50～200 giây; phiên bản hiện tại chưa đăng ký sinh vật mục tiêu vốn sẽ nở ra, nên thực tế không sinh ra sinh vật mới.
+生命树藤没有生命、耐久、采伐或拆除入口，正常玩家无法移动或摧毁它。	Dây Leo Cây Sự Sống không có cách nào gây sát thương, bào độ bền, đốn hay phá dỡ, người chơi bình thường không thể di chuyển hay phá hủy nó.
+萤光飞虫是一种只有 1 点生命的小型生物，由地下丛林里的<0><1/></0>水塘在白天放出，也可以用捕虫网捕捉。	Côn Trùng Phát Sáng là sinh vật nhỏ chỉ có 1 máu, được <0><1/></0>Ao Nước ở rừng rậm dưới lòng đất thả ra vào ban ngày, cũng có thể bắt bằng Lưới Côn Trùng.
+黄昏、夜晚或位于树冠阴影下时，野外的萤光飞虫会发出半径 2 的光。它会在出生点附近游荡，地表夜晚会睡眠。	Vào hoàng hôn, ban đêm hoặc khi ở dưới bóng tán cây, Côn Trùng Phát Sáng ngoài tự nhiên phát ra ánh sáng bán kính 2. Chúng lang thang quanh điểm sinh ra, ban đêm trên mặt đất thì ngủ.
+越冬	Qua đông
+冬季中，每次昼、夜或黄昏状态变化时，仍在陆地上的萤光飞虫有 30% 概率变成虫茧。<0>生命树藤</0>在冬季的时段变化时也有 20% 概率在附近存在玩家的条件下生成 6～10 个虫茧。	Trong mùa đông, mỗi lần đổi trạng thái ngày, đêm hoặc hoàng hôn, Côn Trùng Phát Sáng còn ở trên đất liền có xác suất 30% biến thành kén. <0>Dây Leo Cây Sự Sống</0> khi đổi buổi trong mùa đông cũng có xác suất 20% sinh 6～10 kén nếu có người chơi ở gần.
+虫茧有 300 点生命，并会在 50～200 秒后尝试孵化。当前版本没有注册其目标生物，因此到期后虫茧只会消失，不会实际孵化出生物。	Kén có 300 máu và sẽ thử nở sau 50～200 giây. Phiên bản hiện tại chưa đăng ký sinh vật mục tiêu, nên khi hết hạn kén chỉ biến mất, thực tế không nở ra sinh vật.
+击杀野外萤光飞虫时，以下掉落分别独立判定：	Khi tiêu diệt Côn Trùng Phát Sáng ngoài tự nhiên, các vật rơi sau được xét độc lập:
+掉落物	Vật rơi
+这些是无幸运加成时的基础概率；由玩家击杀时会受其正幸运值提高。用捕虫网收起后，萤光飞虫本身进入物品栏；重新放到地面会恢复野外形态与上述基础掉落表。	Đây là xác suất cơ bản khi không có may mắn cộng thêm; khi người chơi là người tiêu diệt thì được tăng theo may mắn dương của họ. Sau khi bắt bằng Lưới Côn Trùng, bản thân Côn Trùng Phát Sáng vào túi đồ; thả lại xuống đất sẽ trở về dạng tự nhiên cùng bảng rơi đồ cơ bản nói trên.
+食人怪是由<0>丛林树</0>生成的敌对植物生物。每棵丛林树最多维持 1 只，缺少后每 360 秒补充并放出；丛林树点燃时也会反复进行 40% 生成判定，首次成功后至少出现 1 只，其中 15% 会再出现第 2 只。	Quái Ăn Thịt Người là sinh vật thực vật thù địch do <0>Cây Rừng Rậm</0> sinh ra. Mỗi Cây Rừng Rậm duy trì tối đa 1 con, khi thiếu thì cứ 360 giây bổ sung và thả ra; châm lửa Cây Rừng Rậm cũng liên tục xét xác suất sinh 40%, sau lần thành công đầu tiên xuất hiện ít nhất 1 con, trong đó 15% xuất hiện thêm con thứ 2.
+当前版本的进食成长能力没有启用，因此食人怪始终保持初始小型形态，不会成长为中型或成熟体。	Khả năng ăn để lớn chưa được bật ở phiên bản hiện tại, nên Quái Ăn Thịt Người luôn giữ dạng nhỏ ban đầu, không lớn lên thành cỡ vừa hay trưởng thành.
+属性与行为	Thuộc tính và hành vi
+食人怪有 250 点生命，攻击间隔 3 秒，会主动锁定 8 范围内的目标，并可追击至 15 范围。白天通常睡眠，夜晚醒来；靠近时产生小型负面理智光环。	Quái Ăn Thịt Người có 250 máu, giãn cách đòn đánh 3 giây, chủ động khóa mục tiêu trong phạm vi 8 và có thể truy đuổi đến phạm vi 15. Ban ngày thường ngủ, ban đêm thức dậy; đến gần sẽ chịu hào quang giảm tinh thần nhỏ.
+基础攻击伤害为 15，随后受世界模式的全局生物伤害倍率影响：	Sát thương tấn công cơ bản là 15, sau đó chịu ảnh hưởng của hệ số sát thương sinh vật toàn cục theo chế độ thế giới:
+每次攻击伤害	Sát thương mỗi đòn
+90，并追加 9 点位面伤害	90, và cộng thêm 9 sát thương vị diện
+在大师模式和天顶模式中，命中玩家还可能施加<0>中毒</0>。	Ở chế độ bậc thầy và chế độ Thiên Đỉnh, đánh trúng người chơi còn có thể gây <0>Trúng Độc</0>.
+击杀后固定掉落 <0/>叶肉 ×1，并分别独立判定：	Khi bị tiêu diệt luôn rơi <0/>Thịt Lá ×1, và xét độc lập từng mục:
+三项概率掉落会受有效击杀者的正幸运值提高；固定的叶肉不受影响。	Ba vật rơi theo xác suất được tăng theo may mắn dương của người tiêu diệt hợp lệ; Thịt Lá cố định không bị ảnh hưởng.
+空瓶子是原版漂流瓶留下的空容器；模组将其加入制作与交易体系，并作为大量药剂和特殊物品的材料。	Chai Rỗng là vật đựng còn lại từ chai thư trôi dạt của game gốc; mod đưa nó vào hệ thống chế tạo và giao dịch, và dùng làm nguyên liệu cho rất nhiều thuốc và vật phẩm đặc biệt.
+在<0><1/></0>熔炉旁，使用<2><3/></2>玻璃 ×4 制作 1 个空瓶子。它也保留原版漂流瓶被打开后的获取方式，并可以交给接受普通交易物的商人。	Cạnh <0><1/></0>Lò Nung, dùng <2><3/></2>Thủy Tinh ×4 để chế tạo 1 Chai Rỗng. Nó cũng giữ nguyên cách nhận khi mở chai thư trôi dạt của game gốc, và có thể giao cho thương nhân nhận vật phẩm giao dịch thông thường.
+寄居蟹奶奶商店	Cửa hàng của Bà Cua Ẩn Sĩ
+兑换物	Vật đổi được
+消耗空瓶子	Chai Rỗng tiêu hao
+其他制作	Chế tạo khác
+一次产量	Sản lượng mỗi lần
+虚空回廊的料理配方还会用空瓶子 ×1 制作<0><1/></0>清酒。	Công thức món ăn của Hành Lang Hư Không cũng dùng Chai Rỗng ×1 để chế tạo <0><1/></0>Rượu Sake.
+一种用于召唤<0>守护幽灵</0>的花朵，游戏内沿用“阿比盖尔之花”名称，但与温蒂的原版花朵机制不同。	Một loại hoa dùng để triệu hồi <0>U Linh Hộ Vệ</0>, trong game vẫn dùng tên “Hoa Abigail”, nhưng cơ chế khác với hoa gốc của Wendy.
+挖开<0>死亡迷雾坟墓</0>，再交付 1 件可给予的物品，固定获得 1 朵；每座坟墓只能领取一次。	Đào mở <0>Mộ Phần Sương Mù Tử Vong</0> rồi giao nộp 1 vật phẩm có thể đưa được, chắc chắn nhận 1 bông; mỗi mộ chỉ nhận được một lần.
+持有花朵且角色存活时，右键选择“召唤”。需要至少 1 个空闲召唤栏：召唤会把当前全部空闲召唤栏用于 1 只守护幽灵，栏位越多，幽灵体型、伤害与攻击范围越大。	Khi cầm hoa và nhân vật còn sống, nhấp chuột phải chọn “Triệu hồi”. Cần ít nhất 1 ô triệu hồi trống: lần triệu hồi sẽ dùng toàn bộ ô triệu hồi đang trống cho 1 U Linh Hộ Vệ, càng nhiều ô thì kích thước, sát thương và tầm đánh của u linh càng lớn.
+花朵不因召唤消耗。同一朵花已有存活幽灵时不能重复召唤；幽灵被移除后可再次使用。没有空闲召唤栏或生成失败时，召唤不成功。	Hoa không bị tiêu hao khi triệu hồi. Khi cùng một bông hoa đã có u linh còn sống thì không thể triệu hồi lặp; sau khi u linh bị gỡ đi có thể dùng lại. Không có ô triệu hồi trống hoặc sinh thất bại thì triệu hồi không thành công.
+它不要求角色是温蒂，但仍依赖本模组的召唤栏系统；不能把持有花朵当作绕过召唤容量限制。	Nó không yêu cầu nhân vật là Wendy, nhưng vẫn phụ thuộc hệ thống ô triệu hồi của mod này; không thể coi việc cầm hoa là cách lách giới hạn sức chứa triệu hồi.
+一种在沉没之海洞穴岛中生成的可开采晶体矿脉，共有 6 种外观，获取材料和开采规则相同。新布局共放置 70 条：前四种各 12 条，后两种各 11 条。	Một mạch pha lê khai thác được, sinh ra trên đảo hang động của Biển Chìm, có tổng cộng 6 kiểu ngoại hình, nguyên liệu nhận được và quy tắc khai thác giống nhau. Bố cục mới đặt tổng cộng 70 mạch: bốn kiểu đầu mỗi kiểu 12 mạch, hai kiểu sau mỗi kiểu 11 mạch.
+使用普通<0/>鹤嘴锄开采 6 次会移除矿脉，固定掉落以下材料：	Dùng <0/>Cuốc Chim thường khai thác 6 lần sẽ làm mạch quặng biến mất, luôn rơi các nguyên liệu sau:
+掉落固定，不受幸运值影响；矿脉没有自行再生或可由玩家制作的入口。海水杖与幻海月华已在 2.4.2 移除，当前不再消耗海棱晶制作。	Vật rơi cố định, không chịu ảnh hưởng của may mắn; mạch quặng không tự tái sinh, người chơi cũng không có cách chế tạo ra. Trượng Nước Biển và Huyễn Hải Nguyệt Hoa đã bị gỡ ở bản 2.4.2, hiện không còn tiêu hao Hải Lăng Tinh để chế tạo.
+玩家遗骸聚集形成的危险区域。它根据仍存在的玩家骷髅检测，不会因单次死亡立即产生，也不随时间扩大半径。	Khu vực nguy hiểm hình thành khi hài cốt người chơi tụ lại. Nó dò theo các bộ xương người chơi còn tồn tại, không sinh ngay sau một lần chết, cũng không mở rộng bán kính theo thời gian.
+形成与消散	Hình thành và tiêu tan
+半径 20 范围内至少有 6 具玩家骷髅时，会尝试形成死亡迷雾。保持至少 5 具可维持区域；移走或敲碎遗骸，使数量少于 5 具后，区域停止活跃并逐渐消散，约 32 秒后移除。	Khi trong bán kính 20 có ít nhất 6 bộ xương người chơi, sẽ thử hình thành Sương Mù Tử Vong. Giữ ít nhất 5 bộ thì khu vực được duy trì; dời đi hoặc đập vỡ hài cốt khiến số lượng ít hơn 5 bộ, khu vực ngừng hoạt động và tan dần, bị gỡ sau khoảng 32 giây.
+系统每秒更新一次。相邻骷髅群可形成多个区域，已经被覆盖的骷髅不会无条件重复建立迷雾。区域来自当前遗骸，因此清理遗骸是消除迷雾的主要方法。	Hệ thống cập nhật mỗi giây một lần. Các cụm xương liền kề có thể tạo nhiều khu vực, những bộ xương đã được phủ sẽ không tạo sương mù chồng lặp vô điều kiện. Khu vực sinh ra từ hài cốt hiện có, nên dọn hài cốt là cách chính để xóa sương mù.
+幽灵与墓地	U linh và mộ địa
+活跃区域每秒进行一次 5% 的幽灵生成判定；自然生成幽灵最多 5 只，单只最多存在 240 秒。它们只在所属区域内活动，区域失活时会消散；自然幽灵不是玩家的守护幽灵。	Khu vực đang hoạt động mỗi giây xét xác suất sinh u linh 5% một lần; u linh sinh tự nhiên tối đa 5 con, mỗi con tồn tại tối đa 240 giây. Chúng chỉ hoạt động trong khu vực của mình và tiêu tan khi khu vực ngừng hoạt động; u linh tự nhiên không phải U Linh Hộ Vệ của người chơi.
+每秒还进行一次 2% 的墓地生成判定。特殊墓地总上限为 3 座，生成<0>死亡迷雾墓碑</0>及关联<1>死亡迷雾坟墓</1>。墓地可用于取得<2>死亡迷雾之花</2>，继续召唤<3>守护幽灵</3>。	Mỗi giây còn xét xác suất sinh mộ địa 2% một lần. Mộ địa đặc biệt có giới hạn tổng là 3 ngôi, sinh ra <0>Bia Mộ Sương Mù Tử Vong</0> và <1>Mộ Phần Sương Mù Tử Vong</1> liên kết. Mộ địa dùng để lấy <2>Hoa Sương Mù Tử Vong</2>, rồi triệu hồi <3>U Linh Hộ Vệ</3>.
+这些生成概率直接判定，不受玩家幸运值影响；达到上限、没有适合落点或区域不再活跃时不会生成。	Các xác suất sinh này được xét trực tiếp, không chịu ảnh hưởng của may mắn người chơi; khi đã đạt giới hạn, không có điểm đặt phù hợp hoặc khu vực không còn hoạt động thì không sinh.
+死亡迷雾生成的特殊墓碑，游戏内显示为“墓碑”。它使用原版墓碑的四种造型与悼词，并关联一个<0>死亡迷雾坟墓</0>。	Bia mộ đặc biệt do Sương Mù Tử Vong sinh ra, trong game hiển thị là “Bia mộ”. Nó dùng bốn kiểu dáng và lời điếu của bia mộ game gốc, và liên kết với một <0>Mộ Phần Sương Mù Tử Vong</0>.
+<0>死亡迷雾</0>活跃时可以随机补入这种墓碑及配套坟墓，特殊墓地总上限为 3 座。没有玩家制作配方。	Khi <0>Sương Mù Tử Vong</0> đang hoạt động có thể ngẫu nhiên bổ sung loại bia mộ này cùng mộ phần đi kèm, mộ địa đặc biệt giới hạn tổng 3 ngôi. Không có công thức cho người chơi chế tạo.
+使用普通<0/>锤击 3 次可拆除墓碑，关联坟墓也会一并移除。要获取<1>死亡迷雾之花</1>，应先挖开坟墓并交付物品，再处理墓碑。	Dùng <0/>Búa thường gõ 3 lần để phá dỡ bia mộ, mộ phần liên kết cũng bị gỡ theo. Muốn lấy <1>Hoa Sương Mù Tử Vong</1>, nên đào mộ và giao nộp vật phẩm trước, rồi mới xử lý bia mộ.
+外观、悼词和墓碑与坟墓的关联随存档保存。普通世界生成的原版墓碑不会仅因此系统运行而全部替换为特殊墓碑。	Ngoại hình, lời điếu và liên kết giữa bia mộ với mộ phần được lưu theo save. Bia mộ game gốc sinh theo thế giới thông thường sẽ không bị thay toàn bộ thành bia mộ đặc biệt chỉ vì hệ thống này chạy.
+由<0>死亡迷雾之花</0>召唤的战斗幽灵。外观会使用召唤者对应的角色鬼魂造型，追随并保护主人。	U linh chiến đấu được <0>Hoa Sương Mù Tử Vong</0> triệu hồi. Ngoại hình dùng tạo hình hồn ma của nhân vật tương ứng với người triệu hồi, đi theo và bảo vệ chủ.
+召唤栏与属性	Ô triệu hồi và thuộc tính
+召唤时占用当时全部空闲召唤栏，记栏位数为 <0/>。生命为 600，每秒恢复 1 点生命；基础光环半径为 4，每秒结算一次。	Khi triệu hồi sẽ chiếm toàn bộ ô triệu hồi đang trống lúc đó, gọi số ô là <0/>. Máu 600, mỗi giây hồi 1 máu; bán kính hào quang cơ bản là 4, kết toán mỗi giây một lần.
+计算方式	Cách tính
+体型倍率	Hệ số kích thước
+攻击光环半径	Bán kính hào quang tấn công
+栏位伤害倍率	Hệ số sát thương theo ô
+白天基础伤害	Sát thương cơ bản ban ngày
+黄昏基础伤害	Sát thương cơ bản hoàng hôn
+夜晚基础伤害	Sát thương cơ bản ban đêm
+实际伤害会继续应用召唤系统的增益。栏位加成在召唤时确定；不能把死亡迷雾自然生成的敌对幽灵当作这种宠物。	Sát thương thực tế tiếp tục được áp dụng các tăng cường của hệ thống triệu hồi. Phần cộng theo số ô được xác định lúc triệu hồi; không được coi u linh thù địch do Sương Mù Tử Vong sinh tự nhiên là loại thú cưng này.
+使用边界	Giới hạn sử dụng
+同一朵花在已有幽灵时不能重复召唤。幽灵移除后花朵可继续使用，花朵本身不会消耗。幽灵实体不随存档保存，重新加载后需使用花朵再次召唤。	Cùng một bông hoa khi đã có u linh thì không thể triệu hồi lặp. Sau khi u linh bị gỡ, hoa dùng tiếp được, bản thân hoa không bị tiêu hao. Thực thể u linh không lưu theo save, sau khi tải lại cần dùng hoa để triệu hồi lại.
+主人处于鬼魂或死亡状态时，不继续按存活主人的战斗目标规则工作。它不是温蒂专属阿比盖尔，不自动继承温蒂的全部角色技能。	Khi chủ ở trạng thái hồn ma hoặc đã chết, u linh không tiếp tục hoạt động theo quy tắc mục tiêu chiến đấu của chủ còn sống. Nó không phải Abigail riêng của Wendy, không tự động kế thừa toàn bộ kỹ năng nhân vật của Wendy.
+一座兼具炼药科技和 18 格操作界面的建筑。可以将药材与瓶子放入桌内，选择配方炼制药水，桌内物品停止腐败。	Một công trình vừa có công nghệ luyện dược vừa có giao diện thao tác 18 ô. Có thể bỏ dược liệu và chai vào bàn, chọn công thức để luyện thuốc, đồ trong bàn ngừng ôi thiu.
+靠近 <0/>科学机器，使用以下材料建造：	Đứng gần <0/>Máy Khoa Học, dùng các nguyên liệu sau để xây:
+炼药与存储	Luyện dược và lưu trữ
+界面有 12 格原料区、4 格空瓶区和 2 格成品区。原料区接受当前炼药配方所需的药材，空瓶区只接受空瓶子；成品区由炼药过程放入产物，不能手动塞入普通原料。	Giao diện có 12 ô nguyên liệu, 4 ô chai rỗng và 2 ô thành phẩm. Ô nguyên liệu nhận dược liệu mà công thức luyện dược hiện có cần, ô chai rỗng chỉ nhận Chai Rỗng; ô thành phẩm do quá trình luyện đưa sản phẩm vào, không thể nhét tay nguyên liệu thường vào.
+桌内必须先备齐对应配方的全部材料，即使某次炼制可能省料也不能少带。选择配方后按“开始”，每次炼制需 5 秒；每个材料单位独立有 33% 概率保留，空瓶子也参与省料判定。药材放入桌内不会在未选择并开始配方时自动产出药水。	Trong bàn phải có đủ toàn bộ nguyên liệu của công thức tương ứng, kể cả khi lần luyện đó có thể tiết kiệm được cũng không được mang thiếu. Chọn công thức rồi nhấn “Bắt đầu”, mỗi lần luyện cần 5 giây; mỗi đơn vị nguyên liệu có xác suất độc lập 33% được giữ lại, Chai Rỗng cũng tham gia xét tiết kiệm. Dược liệu bỏ vào bàn sẽ không tự ra thuốc khi chưa chọn và bắt đầu công thức.
+连续炼制与成品	Luyện liên tục và thành phẩm
+开启连续炼制后，完成一份就继续同一配方，直到材料不足或没有成品空间。关闭连续模式不会取消已经开始的这一份。关闭窗口后，当前炼制仍继续，开启连续时也会继续后续炼制。	Bật luyện liên tục thì xong một mẻ sẽ tiếp tục cùng công thức, cho đến khi thiếu nguyên liệu hoặc hết chỗ chứa thành phẩm. Tắt chế độ liên tục không hủy mẻ đã bắt đầu. Sau khi đóng cửa sổ, mẻ hiện tại vẫn tiếp tục, nếu đang bật liên tục thì các mẻ sau cũng tiếp tục.
+成品区的已有同类堆叠需有足够空间容纳整份产量，或至少有一格为空。开始前没有空间时不能开工；开工后成品区被占满时，会等待取走物品再交付成品，不会重复扣料。炼制进度与连续设置随存档保存。	Chồng cùng loại sẵn có trong ô thành phẩm phải còn đủ chỗ chứa trọn sản lượng một mẻ, hoặc ít nhất một ô trống. Trước khi bắt đầu mà không có chỗ thì không khởi công được; sau khi khởi công mà ô thành phẩm bị đầy, bàn sẽ chờ lấy đồ ra rồi mới giao thành phẩm, không trừ nguyên liệu lần nữa. Tiến độ luyện và thiết lập liên tục được lưu theo save.
+窗口位置	Vị trí cửa sổ
+按住右键拖动容器背景可移动炼药窗口。位置在本机保存，同类容器共享位置；重新打开窗口会应用保存的偏移。在玩家信息面板使用“重置拖拽位置”，可清除全部容器的本地偏移并恢复默认位置。	Giữ chuột phải kéo nền vật chứa để di chuyển cửa sổ luyện dược. Vị trí được lưu trên máy, các vật chứa cùng loại dùng chung vị trí; mở lại cửa sổ sẽ áp dụng độ lệch đã lưu. Dùng “Đặt lại vị trí kéo thả” trong bảng thông tin người chơi để xóa độ lệch cục bộ của mọi vật chứa và khôi phục vị trí mặc định.
+保鲜与拆除	Giữ tươi và phá dỡ
+桌内物品停止腐败。使用普通 <0/>锤子锤击 4 次可拆除，容器内容会掉到地面；若正在炼制，当前这一份会结算并将产物掉在地面，不继续下一份。	Đồ trong bàn ngừng ôi thiu. Dùng <0/>Búa thường gõ 4 lần để phá dỡ, đồ bên trong rơi xuống đất; nếu đang luyện, mẻ hiện tại sẽ được kết toán và sản phẩm rơi xuống đất, không tiếp tục mẻ kế.
+开采沉没之海的<0>海棱晶矿脉</0>得到的晶体材料，每条矿脉固定获得 1 个，矿脉不自行再生。	Nguyên liệu pha lê nhận được khi khai thác <0>Mạch Quặng Hải Lăng Tinh</0> ở Biển Chìm, mỗi mạch luôn cho 1 viên, mạch quặng không tự tái sinh.
+版本状态	Trạng thái phiên bản
+海水杖与幻海月华及其配方已在 2.4.2 移除，当前没有对应的制作消耗。旧版配方为：	Trượng Nước Biển, Huyễn Hải Nguyệt Hoa và công thức của chúng đã bị gỡ ở bản 2.4.2, hiện không có khoản tiêu hao chế tạo tương ứng. Công thức bản cũ là:
+它是材料，不可直接施法或部署成矿脉。	Nó là nguyên liệu, không thể thi pháp trực tiếp hay đặt xuống thành mạch quặng.
+死亡迷雾墓碑旁的特殊坟墓，游戏内显示为“坟墓”。由<0>死亡迷雾</0>随机生成，与对应墓碑相互关联。	Mộ phần đặc biệt cạnh Bia Mộ Sương Mù Tử Vong, trong game hiển thị là “Mộ phần”. Do <0>Sương Mù Tử Vong</0> sinh ngẫu nhiên, liên kết với bia mộ tương ứng.
+挖掘与交付	Đào và giao nộp
+使用普通<0/>铲子挖掘 1 次，坟墓会变成已挖开状态并留在原地，不会立即掉落花朵，也不使用原版坟墓的随机宝石、玩具或幽灵掉落池。	Dùng <0/>Xẻng thường đào 1 lần, mộ phần chuyển sang trạng thái đã đào và ở nguyên tại chỗ, không rơi hoa ngay, cũng không dùng bể rơi đồ ngẫu nhiên đá quý, đồ chơi hay u linh của mộ game gốc.
+对已经挖开、尚未给过花朵的坟墓交付 1 件可给予的物品，会固定产出 1 个<0>死亡迷雾之花</0>。接受测试不限定物品种类，花朵只可领取 1 次，产物不受幸运值影响。	Giao 1 vật phẩm có thể đưa được cho mộ đã đào và chưa từng cho hoa, chắc chắn sinh 1 <0>Hoa Sương Mù Tử Vong</0>. Việc nhận đồ không giới hạn loại vật phẩm, hoa chỉ lĩnh được 1 lần, sản phẩm không chịu ảnh hưởng của may mắn.
+坟墓的已挖开与已领取状态随存档保存。拆除关联墓碑会同时移除坟墓，尚未领取时应先完成交付。	Trạng thái đã đào và đã lĩnh của mộ phần được lưu theo save. Phá dỡ bia mộ liên kết sẽ gỡ luôn mộ phần, nếu chưa lĩnh thì nên hoàn tất giao nộp trước.
+一只可在岩石巢穴收养的宠物，兼具随行储物、保鲜和辅助施法能力。收养消耗 <0/>蝴蝶翅膀×8；它最喜欢的食物也是蝴蝶翅膀。	Một thú cưng nhận nuôi được tại Hang Đá, kiêm khả năng mang đồ theo, giữ tươi và hỗ trợ thi pháp. Nhận nuôi tốn <0/>Cánh Bướm×8; món nó thích ăn nhất cũng là Cánh Bướm.
+随行容器	Vật chứa đi theo
+月纹飞蛾有 36 格容器，同时只允许 1 名玩家打开。内部物品的腐烂速度为正常速度的 0.5 倍，效果类似<0/>冰箱。打开容器时飞蛾暂时停下，关闭后继续跟随。	Ngài Nguyệt Vân có vật chứa 36 ô, cùng lúc chỉ cho 1 người chơi mở. Đồ bên trong ôi thiu với tốc độ bằng 0,5 lần bình thường, hiệu quả tương tự <0/>Tủ Lạnh. Khi mở vật chứa, ngài tạm dừng, đóng lại thì tiếp tục đi theo.
+月光与战斗辅助	Ánh trăng và hỗ trợ chiến đấu
+夜晚会向主人施放月光，提供半径 2.6 的随身照明，持续 15 秒；没有该照明时可再次施放，最短间隔为 5 秒。	Ban đêm nó thi triển ánh trăng lên chủ, cung cấp ánh sáng đi theo người bán kính 2,6, kéo dài 15 giây; khi không còn ánh sáng này có thể thi triển lại, giãn cách ngắn nhất 5 giây.
+主人处于战斗中时，飞蛾会给予持续 12 秒的辅助效果：移动速度提高 10%，每 5 秒恢复 1 点生命。战斗施法间隔为 10 秒；同一效果再次施加时刷新持续时间。	Khi chủ đang chiến đấu, ngài trao hiệu ứng hỗ trợ kéo dài 12 giây: tốc độ chạy tăng 10%, cứ 5 giây hồi 1 máu. Giãn cách thi pháp chiến đấu là 10 giây; thi triển lại cùng hiệu ứng sẽ làm mới thời gian.
+能力作用于主人，不会把宠物本身变成普通召唤武器的攻击单位。主人远离时，飞蛾会继续追随并在必要时回到主人附近。	Khả năng tác dụng lên chủ, không biến bản thân thú cưng thành đơn vị tấn công như vũ khí triệu hồi thông thường. Khi chủ ở xa, ngài tiếp tục đuổi theo và quay về bên chủ khi cần.
+一把可以持续引导月华法球的魔法武器。普通攻击消耗 5 点魔力，基础伤害为 110，攻击距离与命中判定距离均为 10；没有攻击耐久。	Một vũ khí ma pháp có thể liên tục dẫn dắt pháp cầu Nguyệt Hoa. Đòn đánh thường tốn 5 ma lực, sát thương cơ bản 110, tầm đánh và tầm xét trúng đều là 10; không có độ bền tấn công.
+靠近 <0/>暗影操控器，使用以下材料制作：	Đứng gần <0/>Tay Máy Bóng Tối, dùng các nguyên liệu sau để chế tạo:
+引导	Dẫn pháp
+装备后按住鼠标右键，引导围绕持有者的月华法球向鼠标位置齐射天体激光。持续齐射会逐渐加快，松开右键、卸下武器或魔力不足时停止。	Sau khi trang bị, giữ chuột phải để dẫn dắt các pháp cầu Nguyệt Hoa vây quanh người cầm bắn loạt laser thiên thể về vị trí con trỏ. Bắn liên tục sẽ nhanh dần, dừng khi thả chuột phải, tháo vũ khí hoặc không đủ ma lực.
+引导每秒消耗 5 点魔力，逐个生成 6 颗法球，间隔为 0.2 秒。法球齐备后先齐射一次，此后齐射间隔从 3.6 秒依次缩短为 3、2.4、1.8、1.2、0.6 秒，最终保持每 0.6 秒齐射。	Dẫn pháp tốn 5 ma lực mỗi giây, lần lượt sinh 6 pháp cầu, giãn cách 0,2 giây. Khi đủ pháp cầu sẽ bắn loạt một lần, sau đó giãn cách giữa các loạt rút ngắn từ 3,6 giây lần lượt còn 3, 2.4, 1,8, 1,2, 0,6 giây, cuối cùng giữ ở mức mỗi 0,6 giây bắn một loạt.
+激光的齐射频率与普通攻击不同，110 点普通攻击伤害不能直接作为整轮齐射总伤害。魔力消耗减免和魔法伤害强化会影响实际消耗与输出。	Tần suất bắn loạt laser khác với đòn đánh thường, không thể lấy thẳng 110 sát thương đánh thường làm tổng sát thương của cả đợt bắn. Giảm tiêu hao ma lực và cường hóa sát thương phép sẽ ảnh hưởng đến tiêu hao và sát thương thực tế.
+一把发射双枚海耀弹的远程魔法武器。每次攻击消耗 10 点魔力，两枚弹沿弧线向目标汇合，每枚基础伤害为 17；装备时额外获得 10% 暴击率。	Một vũ khí ma pháp tầm xa bắn đôi đạn Hải Diệu. Mỗi đòn tốn 10 ma lực, hai viên đạn bay vòng cung hội tụ về mục tiêu, mỗi viên sát thương cơ bản 17; khi trang bị nhận thêm 10% tỷ lệ chí mạng.
+配方接受宝石法杖，不要求预先镶嵌特定颜色的宝石。	Công thức nhận Trượng Đá Quý, không yêu cầu khảm trước đá quý màu cụ thể.
+攻击距离为 10，命中判定距离为 12。两枚弹分别结算命中与暴击；17 点是单枚弹的基础伤害，不能把它当作一次攻击的总伤害。魔力不足时攻击取消。魔力消耗减免与魔法伤害强化可以继续改变实际消耗和伤害。	Tầm đánh 10, tầm xét trúng 12. Hai viên đạn kết toán trúng và chí mạng riêng; 17 là sát thương cơ bản của một viên, không thể coi là tổng sát thương một đòn. Không đủ ma lực thì đòn đánh bị hủy. Giảm tiêu hao ma lực và cường hóa sát thương phép tiếp tục làm thay đổi tiêu hao và sát thương thực tế.
+没有攻击耐久，可用于制作<0>幻海月华</0>。	Không có độ bền tấn công, có thể dùng để chế tạo <0>Huyễn Hải Nguyệt Hoa</0>.
+一把发射蓝色魔法弹的远程武器，攻击需要消耗魔力，装备期间还会提高魔力回复速度。	Một vũ khí tầm xa bắn đạn ma pháp màu xanh, tấn công cần tốn ma lực, khi trang bị còn tăng tốc độ hồi ma lực.
+可在<0>虚空回廊</0>的武器商店随机刷出。武器行的法杖位置从9件法杖中等概率抽取；该位置另有5%概率改为饰品，因此每次刷新出现魔法玫瑰的概率为<1/>，约10.56%。	Có thể xuất hiện ngẫu nhiên ở tiệm vũ khí của <0>Hành Lang Hư Không</0>. Vị trí trượng ở hàng vũ khí được rút đều xác suất từ 9 cây trượng; vị trí đó còn có xác suất 5% đổi thành phụ kiện, nên mỗi lần làm mới, xác suất xuất hiện Hoa Hồng Phép Thuật là <1/>, khoảng 10,56%.
+基础售价为200枚回廊金块，再按本局随机事件与团队契约的价格倍率调整，向上取整。每次刷新后同一件武器只可购买一次。回廊购买的武器没有耐久，且受到该模式的额外装备规则影响；离开回廊时不会作为普通装备带走。	Giá bán cơ bản là 200 Tiền Vàng Hành Lang, sau đó điều chỉnh theo hệ số giá của sự kiện ngẫu nhiên trong lượt và khế ước đội, làm tròn lên. Sau mỗi lần làm mới, cùng một món vũ khí chỉ mua được một lần. Vũ khí mua trong hành lang không có độ bền và chịu quy tắc trang bị bổ sung của chế độ này; khi rời hành lang sẽ không được mang đi như trang bị thường.
+当前普通世界没有对应制作配方或已确认的正常掉落入口。	Thế giới thường hiện không có công thức chế tạo tương ứng hay nguồn rơi đồ thông thường đã xác nhận.
+数值或效果	Giá trị hoặc hiệu ứng
+每次成功发射魔法弹消耗8点	Mỗi lần bắn đạn ma pháp thành công tốn 8
+普通物品耐久	Độ bền vật phẩm thường
+750次攻击；回廊购买的版本不消耗耐久	750 lần tấn công; bản mua trong hành lang không tốn độ bền
+装备增益	Tăng cường khi trang bị
+魔力回复倍率增加0.3；无其他倍率时，回复速度变为原来的1.3倍	Hệ số hồi ma lực tăng 0,3; khi không có hệ số khác, tốc độ hồi bằng 1,3 lần ban đầu
+魔力不足8点时，攻击会取消，不会发出有效魔法弹。弹体飞行速度为15，命中后造成一次普通伤害并消失；飞行及命中的蓝色光效不会额外产生范围伤害。	Khi ma lực không đủ 8, đòn đánh bị hủy, không bắn ra đạn ma pháp hợp lệ. Tốc độ bay của đạn là 15, trúng đích gây một lần sát thương thường rồi biến mất; hiệu ứng ánh xanh khi bay và khi trúng không gây thêm sát thương diện rộng.
+用魔矿锭打造的弓，基础普通伤害为 28，攻击距离为 8，无耐久。射出的伤害还会加上所装箭矢的基础伤害，使用木箭时为 48。	Cung rèn từ Thỏi Quặng Quỷ, sát thương thường cơ bản 28, tầm đánh 8, không có độ bền. Sát thương bắn ra còn cộng thêm sát thương cơ bản của mũi tên đang lắp, dùng Tên Gỗ là 48.
+在 <0/>炼金引擎附近，消耗<1>魔矿锭</1>×4制作。	Gần <0/>Máy giả kim, tốn <1>Thỏi Quặng Quỷ</1>×4 để chế tạo.
+弓具有 1 格箭仓，装填后才能远程射击，每次成功发射通常消耗 1 支箭；节省弹药效果及无尽箭袋可免除消耗。装填骨箭并装备弓时，还能增加 20 个百分点的破甲能力，卸下或移出骨箭时撤销。	Cung có 1 ô chứa tên, phải nạp tên mới bắn xa được, mỗi lần bắn thành công thường tốn 1 mũi tên; hiệu ứng tiết kiệm đạn và Ống Tên Vô Tận có thể miễn tiêu hao. Khi nạp Tên Xương và trang bị cung, còn tăng thêm 20 điểm phần trăm khả năng phá giáp, tháo cung hoặc lấy Tên Xương ra thì mất.
+箭矢命中后释放追踪蜂的弓，基础普通伤害为 32，攻击距离为 10，无耐久。箭矢伤害会加上弹药基础伤害，使用木箭时为 52。	Cây cung phóng ra ong truy đuổi sau khi tên trúng đích, sát thương thường cơ bản 32, tầm đánh 10, không có độ bền. Sát thương tên cộng thêm sát thương cơ bản của đạn, dùng Tên Gỗ là 52.
+打开蜂王宝藏袋有 <0/> 的概率得到 1 把，开袋抽取不受幸运值影响。	Mở Túi Báu Ong Chúa có xác suất <0/> nhận 1 cây, rút đồ khi mở túi không chịu ảnh hưởng của may mắn.
+追踪蜂与弹药	Ong truy đuổi và đạn
+箭矢命中有效敌人后，在目标附近释放 2 只追踪蜂，每只基础普通伤害为 8。追踪蜂与原箭分别命中，不能把两只蜂的伤害直接算成每次射击保证造成的伤害。	Sau khi tên trúng kẻ địch hợp lệ, phóng ra 2 con ong truy đuổi gần mục tiêu, mỗi con sát thương thường cơ bản 8. Ong truy đuổi và mũi tên gốc xét trúng riêng, không thể tính thẳng sát thương hai con ong vào phần sát thương đảm bảo của mỗi phát bắn.
+装备后可向 1 格箭仓装填箭矢，每次成功发射通常消耗 1 支；节省弹药和无尽箭袋可免除消耗。装填骨箭时，装备弓还提供 20 个百分点的破甲能力。	Sau khi trang bị có thể nạp tên vào 1 ô chứa tên, mỗi lần bắn thành công thường tốn 1 mũi; hiệu ứng tiết kiệm đạn và Ống Tên Vô Tận có thể miễn tiêu hao. Khi nạp Tên Xương, trang bị cung còn cho 20 điểm phần trăm khả năng phá giáp.
+同时发射五支箭的弓，基础普通伤害为 53，攻击距离为 12，无耐久。每支箭造成“弓基础伤害加箭矢伤害”的 55%；使用木箭时，每支基础普通伤害为 40.15。	Cây cung bắn cùng lúc năm mũi tên, sát thương thường cơ bản 53, tầm đánh 12, không có độ bền. Mỗi mũi gây 55% của “sát thương cơ bản của cung cộng sát thương tên”; dùng Tên Gỗ thì sát thương thường cơ bản mỗi mũi là 40,15.
+开启猪龙鱼公爵宝藏袋有 <0/> 的概率获得 1 把，抽取在开袋时进行，不受幸运值影响。	Mở Túi Báu Công Tước Cá Rồng Heo có xác suất <0/> nhận 1 cây, rút đồ diễn ra khi mở túi, không chịu ảnh hưởng của may mắn.
+五箭齐射	Bắn loạt năm tên
+每次射击消耗 1 支箭，同时射出 5 支具有横向间距的箭矢，每支分别判定命中。节省弹药效果仍可免除这 1 支箭的消耗。	Mỗi phát bắn tốn 1 mũi tên, đồng thời bắn ra 5 mũi tên giãn cách theo chiều ngang, mỗi mũi xét trúng riêng. Hiệu ứng tiết kiệm đạn vẫn có thể miễn tiêu hao 1 mũi tên này.
+海啸使用 1 格箭仓，支持箭矢本身的命中效果。装填骨箭并装备时提供 20 个百分点破甲；卸下弓或移出骨箭后撤销。	Sóng Thần dùng 1 ô chứa tên, hỗ trợ hiệu ứng trúng đích của chính mũi tên. Khi nạp Tên Xương và trang bị thì được 20 điểm phần trăm phá giáp; tháo cung hoặc lấy Tên Xương ra thì mất.
+由<0>荒漠灾虫</0>掉落的弓，基础普通伤害为 22，攻击距离为 8，无耐久。箭矢伤害还会加上弹药的基础伤害，使用木箭时为 42。	Cung rơi từ <0>Sâu Tai Họa Sa Mạc</0>, sát thương thường cơ bản 22, tầm đánh 8, không có độ bền. Sát thương tên còn cộng thêm sát thương cơ bản của đạn, dùng Tên Gỗ là 42.
+击败荒漠灾虫有 25% 的基础概率掉落 1 把。该概率读取击杀者幸运值：总幸运值为 <0/> 时，实际概率为 <1/>；没有正幸运值时保持 25%。	Đánh bại Sâu Tai Họa Sa Mạc có xác suất cơ bản 25% rơi 1 cây. Xác suất này đọc may mắn của người tiêu diệt: khi tổng may mắn là <0/>, xác suất thực tế là <1/>; không có may mắn dương thì giữ 25%.
+使用 1 格箭仓，通常每次成功射击消耗 1 支箭，支持节省弹药及无尽箭袋。装填骨箭并装备时还增加 20 个百分点的破甲能力，移出骨箭或卸装后撤销。	Dùng 1 ô chứa tên, thường mỗi lần bắn thành công tốn 1 mũi, hỗ trợ tiết kiệm đạn và Ống Tên Vô Tận. Khi nạp Tên Xương và trang bị còn tăng 20 điểm phần trăm khả năng phá giáp, lấy Tên Xương ra hoặc tháo trang bị thì mất.
+基础普通伤害 15、攻击距离 3.5 的鞭子，无耐久。开启史莱姆王宝藏袋固定获得 1 把。	Roi có sát thương thường cơ bản 15, tầm đánh 3,5, không có độ bền. Mở Túi Báu Vua Slime chắc chắn nhận 1 cây.
+挥鞭与标记	Quất roi và đánh dấu
+攻击主要目标后，会扫击前方扇形内的其他敌人；额外目标按距离从近到远受到伤害，依次为主要攻击计算值的 <0/>，其中 <1/> 从 1 开始。	Sau khi tấn công mục tiêu chính, roi quét các kẻ địch khác trong hình quạt phía trước; mục tiêu phụ chịu sát thương theo thứ tự khoảng cách từ gần đến xa, lần lượt bằng <0/> giá trị tính của đòn chính, trong đó <1/> bắt đầu từ 1.
+命中会施加持续 4 秒的标记，让自己的召唤物攻击该目标时额外扣除 3 点生命；主要目标还会成为召唤物的优先攻击目标。	Đòn trúng gắn dấu kéo dài 4 giây, khiến vật triệu hồi của mình khi tấn công mục tiêu đó trừ thêm 3 máu; mục tiêu chính còn trở thành mục tiêu ưu tiên của vật triệu hồi.

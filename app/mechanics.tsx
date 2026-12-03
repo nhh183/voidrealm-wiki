@@ -1,6 +1,7 @@
 'use client';
 import { useEffect, useState } from 'react';
 import wiki from './wiki-data.json';
+import { followLink } from './links';
 
 export type MechanicItem = (typeof wiki.items)[number];
 
@@ -16,5 +17,5 @@ export function MechanicCard({ item, onOpen }: { item: MechanicItem; onOpen: (it
 
 export function MechanicDetailPanel({ item, onClose, onKeyword }: { item: MechanicItem; onClose: () => void; onKeyword: (title: string) => void }) {
   useEffect(() => { const close = (event: KeyboardEvent) => event.key === 'Escape' && onClose(); window.addEventListener('keydown', close); return () => window.removeEventListener('keydown', close); }, [onClose]);
-  return <div className="peek-backdrop" onMouseDown={onClose}><article className="peek" role="dialog" aria-modal="true" aria-labelledby="mechanic-detail-title" onMouseDown={(event) => event.stopPropagation()}><header className="peek-toolbar"><button onClick={onClose}>‹ <span>Quay lại cơ chế</span></button></header><div className="peek-content"><div className="page-icon"><MechanicImage item={item} large /></div><p className="detail-kicker">Cơ chế</p><h1 id="mechanic-detail-title">{item.title}</h1><div className="divider" /><section className="source-document"><h2>Thông tin</h2><div className="rich-text" dangerouslySetInnerHTML={{ __html: item.html }} /></section>{item.keywords.length > 0 && <section className="relations"><h2>Vật phẩm liên quan</h2><div>{item.keywords.map((keyword) => <button key={`${keyword.originalTitle}-${keyword.title}`} onClick={() => onKeyword(keyword.originalTitle)}>{keyword.image ? <img src={keyword.image} alt="" loading="lazy" /> : <span>◈</span>}<strong>{keyword.title}</strong></button>)}</div></section>}</div></article></div>;
+  return <div className="peek-backdrop" onMouseDown={onClose}><article className="peek" role="dialog" aria-modal="true" aria-labelledby="mechanic-detail-title" onMouseDown={(event) => event.stopPropagation()}><header className="peek-toolbar"><button onClick={onClose}>‹ <span>Quay lại cơ chế</span></button></header><div className="peek-content"><div className="page-icon"><MechanicImage item={item} large /></div><p className="detail-kicker">Cơ chế</p><h1 id="mechanic-detail-title">{item.title}</h1><div className="divider" /><section className="source-document"><h2>Thông tin</h2><div className="rich-text" onClick={(event) => followLink(event, onKeyword)} dangerouslySetInnerHTML={{ __html: item.html }} /></section>{item.keywords.length > 0 && <section className="relations"><h2>Vật phẩm liên quan</h2><div>{item.keywords.map((keyword) => <button key={`${keyword.originalTitle}-${keyword.title}`} onClick={() => onKeyword(keyword.originalTitle)}>{keyword.image ? <img src={keyword.image} alt="" loading="lazy" /> : <span>◈</span>}<strong>{keyword.title}</strong></button>)}</div></section>}</div></article></div>;
 }

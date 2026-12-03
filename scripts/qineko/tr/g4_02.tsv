@@ -1,0 +1,183 @@
+<0>充能探测器（0%）</0>	<0>Máy Dò Nạp Năng Lượng (0%)</0>
+第三阶段。开放90格容器和全部制作科技，但照明与自动攻击需要能量。	Giai đoạn ba. Mở hộp chứa 90 ô và toàn bộ khoa học chế tạo, nhưng chiếu sáng và tự động tấn công cần năng lượng.
+探测器底座	Đế Máy Dò
+加固的探测器底座	Đế Máy Dò Gia Cố
+完整无能量形态	Dạng hoàn chỉnh không năng lượng
+失效探测器不能在第一阶段提前安装，已经完成的阶段也不能重复安装同一部件。	Máy Dò Hỏng không thể lắp trước ở giai đoạn một, giai đoạn đã hoàn thành cũng không thể lắp lặp cùng một linh kiện.
+容器与充能	Hộp chứa và nạp năng lượng
+完整形态提供15列×6行、共90格容器，可放入宝石、其他带宝石属性的物品和<0>过载能量块</0>；不接受普通物品，也不提供保鲜。明确支持以下原版宝石：	Dạng hoàn chỉnh cung cấp hộp chứa 15 cột × 6 hàng, tổng 90 ô, bỏ được đá quý, vật phẩm khác có thuộc tính đá quý và <0>Khối Năng Lượng Quá Tải</0>; không nhận vật phẩm thường, cũng không bảo quản tươi. Hỗ trợ rõ ràng các đá quý game gốc sau:
+建筑每10秒处理一次能量：先扣除1点现有能量；处理后能量不高于90时，再从编号最小的容器格中消耗1颗宝石并补充10点，最高100。	Công trình xử lý năng lượng mỗi 10 giây một lần: trước tiên trừ 1 điểm năng lượng hiện có; nếu sau đó năng lượng không cao hơn 90 thì tiêu 1 viên đá quý từ ô chứa có số nhỏ nhất và bù 10 điểm, tối đa 100.
+从0%开始且宝石充足时，第一次处理后能量变为10%，之后依次变为19%、28%等；约110秒、累计消耗11颗宝石后达到100%。满能量附近每100秒消耗1颗宝石；不再补充时，100%能量可维持约1000秒，即约2.08个游戏日。	Bắt đầu từ 0% và đủ đá quý, sau lần xử lý đầu năng lượng thành 10%, tiếp đó lần lượt thành 19%, 28%, v.v.; khoảng 110 giây, tiêu tổng cộng 11 viên đá quý thì đạt 100%. Quanh mức đầy cứ 100 giây tốn 1 viên đá quý; khi không bổ sung nữa, 100% năng lượng duy trì được khoảng 1000 giây, tức khoảng 2,08 ngày trong game.
+每累计消耗10颗宝石，会在容器中生成1个过载能量块。容器没有可用位置时，待产数量会被保存，并每10秒重试；腾出空间后才会放入。能量、累计宝石数和待产数量都会随世界保存。	Cứ tiêu thụ tích lũy 10 viên đá quý sẽ sinh 1 Khối Năng Lượng Quá Tải trong hộp chứa. Khi hộp không còn chỗ trống, số chờ sản xuất được lưu lại và thử lại mỗi 10 giây; chỉ bỏ vào khi đã dọn ra chỗ. Năng lượng, số đá quý tích lũy và số chờ sản xuất đều được lưu cùng thế giới.
+科技与照明	Khoa học và chiếu sáng
+完整形态始终提供相当于炼金引擎的科学科技，并开放科研台一级配方。即使能量降至0%，容器和制作科技仍可正常使用。	Dạng hoàn chỉnh luôn cung cấp khoa học tương đương Máy giả kim và mở công thức đài khoa học cấp 1. Dù năng lượng xuống 0%, hộp chứa và khoa học chế tạo vẫn dùng bình thường.
+能量大于0时，建筑发出半径6的红光；0%时关闭照明。建筑名称会显示取整后的当前能量百分比。	Khi năng lượng lớn hơn 0, công trình phát ánh sáng đỏ bán kính 6; ở 0% thì tắt chiếu sáng. Tên công trình hiển thị phần trăm năng lượng hiện tại đã làm tròn.
+自动防御	Tự động phòng thủ
+能量大于0时，建筑每3秒在16范围内寻找目标。它只攻击正在攻击玩家，或正被任一玩家攻击的生物；玩家、玩家随从、暗影仆从、墙体和其他非敌对对象不会成为目标。	Khi năng lượng lớn hơn 0, công trình cứ 3 giây tìm mục tiêu trong phạm vi 16. Nó chỉ tấn công sinh vật đang tấn công người chơi, hoặc đang bị bất kỳ người chơi nào tấn công; người chơi, tùy tùng của người chơi, nô bộc bóng tối, tường và đối tượng không thù địch khác không trở thành mục tiêu.
+激光沿建筑到目标之间以0.75距离铺开。每轮对路径上的每个有效敌对目标最多结算1次68点常规伤害，可同时击中同一直线上的多个敌人；伤害受目标护甲与常规减伤影响，没有位面伤害。命中会解除冻结，或减少2点寒冷值，并将低于10度的目标加热至10度。	Laser trải dọc từ công trình đến mục tiêu theo khoảng cách 0,75. Mỗi lượt, với mỗi mục tiêu thù địch hợp lệ trên đường đi chỉ tính tối đa 1 lần 68 sát thương thường, có thể trúng nhiều kẻ địch trên cùng một đường thẳng; sát thương chịu giáp và giảm sát thương thường của mục tiêu, không có sát thương vị diện. Đòn trúng sẽ giải đóng băng, hoặc giảm 2 điểm giá trị lạnh, và làm ấm mục tiêu dưới 10 độ lên 10 độ.
+激光会保护沿线非敌对生物、建筑、可采集物与可工作对象，不会替玩家采集或拆除它们；地面物品仍可能被冲击弹开。能量不会因攻击额外消耗。	Laser bảo vệ sinh vật không thù địch, công trình, vật hái được và đối tượng làm việc được dọc đường, không thay người chơi thu hái hay phá dỡ chúng; vật phẩm trên đất vẫn có thể bị chấn động đẩy văng. Năng lượng không bị tốn thêm do tấn công.
+拆除	Phá dỡ
+使用普通锤子锤击4次可拆除任意阶段。拆除时先掉出容器中的全部物品，再按当前阶段固定返还：	Dùng Búa thường đập 4 lần là phá dỡ được ở bất kỳ giai đoạn nào. Khi phá dỡ, trước tiên rơi ra toàn bộ vật phẩm trong hộp chứa, rồi hoàn trả cố định theo giai đoạn hiện tại:
+返还	Hoàn trả
+探测器底座×1	Đế Máy Dò×1
+探测器底座×1、机械角铁×1	Đế Máy Dò×1, Thép Góc Cơ Khí×1
+探测器底座×1、机械角铁×1、失效探测器×1	Đế Máy Dò×1, Thép Góc Cơ Khí×1, Máy Dò Hỏng×1
+拆除不会返还剩余能量、累计宝石进度或尚未生成的过载能量块。建筑没有生命值，不会燃烧，也没有皮肤。	Phá dỡ không hoàn trả năng lượng còn lại, tiến độ đá quý tích lũy hay Khối Năng Lượng Quá Tải chưa sinh ra. Công trình không có máu, không cháy, cũng không có skin.
+位于地表遗迹岛神庙内部的固定设施，能烤制单个可烹饪物、补充丛林蜥蜴电池并召唤石巨人。	Công trình cố định nằm bên trong đền thờ ở đảo di tích trên mặt đất, nướng được từng vật nấu được một, tiếp tế Pin Thằn Lằn Rừng Rậm và triệu hồi Golem Đá.
+位置	Vị trí
+新建地表世界会固定生成1座遗迹岛；已经存在且尚无该岛的地表世界，模组也会尝试在远海补建。岛上的神庙入口初始封闭，给予并消耗1把<0><1/></0><2>神庙钥匙</2>后才会永久开启。	Thế giới mặt đất mới tạo sẽ sinh cố định 1 đảo di tích; thế giới mặt đất đã tồn tại và chưa có đảo này thì mod cũng thử dựng bù ngoài biển xa. Lối vào đền thờ trên đảo ban đầu bị đóng, phải đưa và tiêu 1 chiếc <0><1/></0><2>Chìa Khóa Đền Thờ</2> mới mở vĩnh viễn.
+神庙由15间互相连通的房间组成，祭坛固定放在远离入口的一角房间中央。首次开启入口时，距离入口最近的可见玩家还会获得1个绿色晶塔；奖励不一定交给实际提交钥匙的玩家。	Đền thờ gồm 15 phòng thông nhau, tế đàn đặt cố định giữa một phòng ở góc xa lối vào. Khi mở lối vào lần đầu, người chơi hiển thị gần lối vào nhất còn nhận 1 tinh tháp màu lục; phần thưởng không nhất thiết trao cho người thực sự nộp chìa khóa.
+手持具有熟食形态的物品对祭坛执行烹饪，一次交互会消耗1个原料，并把对应熟食直接放回操作者物品栏。祭坛不需要燃料，没有烹饪队列，也不能批量处理。	Cầm vật phẩm có dạng chín và thực hiện nấu lên tế đàn, mỗi lần tương tác tốn 1 nguyên liệu và đưa thẳng đồ chín tương ứng về kho đồ người thao tác. Tế đàn không cần nhiên liệu, không có hàng đợi nấu, cũng không xử lý hàng loạt.
+它只进行单件烤制，不是烹饪锅，不能组合食材或制作锅具料理。	Nó chỉ nướng từng món, không phải Nồi Hầm, không thể ghép nguyên liệu hay làm món nồi.
+电池补给与召唤	Tiếp tế pin và triệu hồi
+每隔随机 3–5 个游戏日，祭坛检查自身 16 距离内的地面；没有未被收纳的<0><1/></0><2>丛林蜥蜴电池</2>时，在祭坛前方放出 1 个。放进物品栏或容器的电池不阻止补给；计时随存档保留，每次检查后重新抽取下一次间隔。	Cứ ngẫu nhiên 3–5 ngày trong game, tế đàn kiểm tra mặt đất trong khoảng cách 16 quanh mình; khi không có <0><1/></0><2>Pin Thằn Lằn Rừng Rậm</2> nào chưa được thu cất thì thả 1 viên phía trước tế đàn. Pin đã bỏ vào kho đồ hoặc hộp chứa không ngăn việc tiếp tế; bộ đếm giờ được giữ theo bản lưu, sau mỗi lần kiểm tra lại rút khoảng cách thời gian tiếp theo.
+祭坛周围 40 距离内没有存活<0>石巨人</0>时，交付 1 个电池会消耗电池，并在祭坛西侧 3 距离处唤醒石巨人。首领会以当前祭坛房间为战斗区域，并在交付者可以被攻击时优先锁定交付者。	Khi trong khoảng cách 40 quanh tế đàn không có <0>Golem Đá</0> còn sống, giao 1 viên pin sẽ tiêu pin và đánh thức Golem Đá ở khoảng cách 3 phía tây tế đàn. Boss lấy phòng tế đàn hiện tại làm khu vực chiến đấu, và ưu tiên khóa người giao pin khi người đó tấn công được.
+已有存活石巨人时祭坛不接受电池；生成失败时会返还电池。召唤不要求昼夜条件。	Khi đã có Golem Đá còn sống, tế đàn không nhận pin; sinh thất bại thì hoàn pin. Triệu hồi không yêu cầu điều kiện ngày đêm.
+其他特性	Đặc tính khác
+始终发出半径0.5的黄色微光，但不提供热量。	Luôn phát ánh sáng vàng nhạt bán kính 0,5, nhưng không cung cấp nhiệt.
+不提供任何制作科技。	Không cung cấp khoa học chế tạo nào.
+没有配方，不能由玩家建造、搬运或部署。	Không có công thức, người chơi không thể xây, chuyển đi hay triển khai.
+祭坛本身不能用锤子拆除，也不会掉落物品。	Bản thân tế đàn không thể dùng Búa phá dỡ, cũng không rơi vật phẩm.
+开启后的神庙入口可用普通锤子锤击4次拆除；拆除入口会失去正常进入内部房间的路径，因此也会使祭坛无法继续正常使用。	Lối vào đền thờ sau khi mở có thể dùng Búa thường đập 4 lần để phá; phá lối vào sẽ mất đường vào phòng bên trong theo cách bình thường, nên cũng khiến tế đàn không tiếp tục dùng bình thường được.
+<0>世纪之花</0>第一阶段发射的绿色孢子陷阱。它落地后会短暂漂浮，玩家靠近时爆炸；不能被正常拾取或作为武器使用。	Bẫy bào tử màu lục do <0>Hoa Thế Kỷ</0> giai đoạn một bắn ra. Sau khi rơi xuống nó lơ lửng một lát, người chơi đến gần thì nổ; không thể nhặt bình thường hay dùng làm vũ khí.
+出现方式	Cách xuất hiện
+世纪之花第一阶段进入种子机枪攻击时，会每0.5秒发射1枚爆弹，共发射8枚。每一枚独立等概率成为毒种爆弹或粉色的种子爆弹，不受幸运值影响。	Khi Hoa Thế Kỷ giai đoạn một vào đòn súng máy hạt giống, cứ 0,5 giây bắn 1 quả bom, tổng 8 quả. Mỗi quả độc lập có xác suất ngang nhau thành Bom Hạt Độc hoặc Bom Hạt Giống màu hồng, không chịu ảnh hưởng của may mắn.
+战斗开始约12秒后会首次使用种子机枪；每轮发射结束后，下一轮等待15至25秒。爆弹会落在世纪之花周围约5至12距离的随机方向，并附带少量落点偏移。	Khoảng 12 giây sau khi trận đấu bắt đầu sẽ dùng súng máy hạt giống lần đầu; mỗi lượt bắn xong, lượt sau chờ 15 đến 25 giây. Bom rơi theo hướng ngẫu nhiên cách Hoa Thế Kỷ khoảng 5 đến 12, kèm độ lệch điểm rơi nhỏ.
+爆炸	Vụ nổ
+落地后的毒种爆弹每0.3秒检查一次附近玩家。任一存活玩家进入4范围时，它会立即触发，并对爆炸点4范围内所有存活、非幽灵且未处于无敌状态的玩家造成150点常规伤害，同时施加剧毒。初始爆炸伤害会受护甲与常规减伤影响。	Bom Hạt Độc sau khi rơi xuống kiểm tra người chơi gần đó mỗi 0,3 giây. Khi bất kỳ người chơi còn sống nào vào phạm vi 4, nó kích nổ ngay, gây 150 sát thương thường lên mọi người chơi còn sống, không phải ma và không ở trạng thái vô địch trong phạm vi 4 quanh điểm nổ, đồng thời gây Kịch Độc. Sát thương nổ ban đầu chịu ảnh hưởng của giáp và giảm sát thương thường.
+无敌玩家也能触发爆弹，但不会被该次爆炸选为受伤目标。爆弹不会伤害普通生物或世纪之花。	Người chơi vô địch cũng kích được bom, nhưng không bị vụ nổ đó chọn làm mục tiêu chịu sát thương. Bom không làm bị thương sinh vật thường hay Hoa Thế Kỷ.
+剧毒	Kịch Độc
+剧毒持续10秒，每0.3秒直接损失1点生命，完整持续时间通常结算33次，共约33点。中毒期间角色的治疗倍率降低1.0；默认治疗倍率为1.0时，相当于无法获得正向治疗。	Kịch Độc kéo dài 10 giây, mỗi 0,3 giây trừ trực tiếp 1 máu, trọn thời gian thường tính 33 lần, tổng khoảng 33 điểm. Trong lúc trúng độc, hệ số hồi phục của nhân vật giảm 1,0; khi hệ số hồi phục mặc định là 1,0 thì tương đương không thể được hồi phục dương.
+再次中毒会把剩余时间刷新为10秒，不会叠加第二组持续失血任务或额外降低治疗倍率。死亡会提前结束效果。	Trúng độc lại sẽ làm mới thời gian còn lại thành 10 giây, không cộng dồn tác vụ mất máu liên tục thứ hai hay giảm thêm hệ số hồi phục. Chết sẽ kết thúc sớm hiệu ứng.
+未触发的爆弹生成30秒后自动消失。	Bom chưa kích nổ sau khi sinh ra 30 giây sẽ tự biến mất.
+漂浮时移动速度为2，并发出半径2的绿色光。	Khi lơ lửng, tốc độ chạy là 2 và phát ánh sáng lục bán kính 2.
+可以被点燃，燃烧时间为1秒。	Có thể bị đốt, thời gian cháy 1 giây.
+虽然虫网可以对它执行捕捉动作，但它没有物品栏形态，捕捉后无法收入物品栏；不要把它视为可收集物。	Tuy Lưới Côn Trùng thực hiện được động tác bắt lên nó, nhưng nó không có dạng vật phẩm trong kho, bắt xong không cất vào kho đồ được; đừng coi nó là vật thu thập được.
+洞穴腐化区域内自然生成的专属科技建筑，用于制作武器、首领召唤物与后期魔法物品。祭坛会显示在小地图上，没有玩家制作配方。	Công trình khoa học chuyên biệt sinh tự nhiên trong khu vực thối rữa của hang động, dùng để chế tạo vũ khí, vật triệu hồi boss và vật phẩm ma thuật giai đoạn cuối. Tế đàn hiển thị trên bản đồ nhỏ, người chơi không có công thức chế tạo.
+位置与搬运	Vị trí và di dời
+新建洞穴会在通风口区域加入3个腐化区块。每个区块固定生成7至12座恶魔祭坛，并可能通过随机分布追加更多。已经生成但缺少这些区域的旧洞穴，会尝试在虚空中补建一块独立腐化区域，并用虫洞连接到可达洞穴。	Hang động mới tạo sẽ thêm 3 khu thối rữa tại khu miệng thông gió. Mỗi khu sinh cố định 7 đến 12 Tế Đàn Ác Quỷ, và có thể thêm nhiều hơn qua phân bố ngẫu nhiên. Hang cũ đã tạo nhưng thiếu các khu này sẽ thử dựng bù một khu thối rữa độc lập trong hư không, và nối đến hang đi tới được bằng hố sâu.
+祭坛本身不能直接拾取或部署。使用压缩模块扫描时，10范围内的祭坛会被移除并转化为<0>压缩-恶魔祭坛</0>；压缩形态可带走并在当前位置重新展开为完整祭坛。	Bản thân tế đàn không thể nhặt hay triển khai trực tiếp. Khi dùng Mô-đun Nén quét, tế đàn trong phạm vi 10 sẽ bị gỡ và chuyển thành <0>Nén - Tế Đàn Ác Quỷ</0>; dạng nén mang đi được và bung lại thành tế đàn hoàn chỉnh ở vị trí hiện tại.
+专属科技	Khoa học chuyên biệt
+站在祭坛附近可使用恶魔祭坛一级科技。当前版本共有17条有效配方，产出16种对象；永夜刃有两套独立材料路线。	Đứng gần tế đàn dùng được khoa học Tế Đàn Ác Quỷ cấp 1. Phiên bản hiện tại có tổng 17 công thức hiệu lực, cho ra 16 loại đối tượng; Kiếm Vĩnh Dạ có hai tuyến nguyên liệu độc lập.
+<0>永夜刃</0>（血腥路线）	<0>Kiếm Vĩnh Dạ</0> (tuyến huyết tanh)
+<0>永夜刃</0>（魔光路线）	<0>Kiếm Vĩnh Dạ</0> (tuyến ma quang)
+<0>瓶装噩梦</0>×1、<1/>噩梦燃料×40、<2/>梦魇护符×1	<0>Ác Mộng Trong Chai</0>×1, <1/>Nhiên Liệu Ác Mộng×40, <2/>Bùa Ác Mộng×1
+<0>恶魔之心</0>×1、<1>光明之魂</1>×40、<2>暗影之魂</2>×40、<3/>纯粹恐惧×99、<4/>纯粹辉煌×99	<0>Trái Tim Ác Quỷ</0>×1, <1>Linh Hồn Ánh Sáng</1>×40, <2>Linh Hồn Bóng Đêm</2>×40, <3/>Kinh Dị Thuần Túy×99, <4/>Quang Thạch Tinh Khiết×99
+锤击风险	Rủi ro khi đập búa
+每次成功锤击祭坛，操作者都会直接损失30点生命。普通锤子基准需要99,999次才能耗尽锤击进度，而且进度不会随世界保存，重新加载后会恢复。	Mỗi lần đập tế đàn thành công, người thao tác mất trực tiếp 30 máu. Búa thường chuẩn cần 99,999 lần mới cạn tiến độ đập, và tiến độ không được lưu cùng thế giới, tải lại sẽ khôi phục.
+即使在同一次加载期间耗尽全部进度，祭坛也不会被移除或掉落物品，只会变为无法继续锤击。需要搬走祭坛时应使用压缩模块，不应尝试用锤子拆除。	Dù cạn toàn bộ tiến độ trong cùng một lần tải, tế đàn cũng không bị gỡ hay rơi vật phẩm, chỉ trở nên không đập tiếp được. Muốn chuyển tế đàn đi thì dùng Mô-đun Nén, không nên thử phá bằng Búa.
+荒漠灾虫掉落的可部署传送建筑，是<0>沙漠晶塔</0>的玩家可移动仿制品。放置后会接入当前分片的晶塔传送网络，并使用沙漠晶塔的小地图图标。	Công trình dịch chuyển triển khai được do Sâu Tai Họa Sa Mạc rơi ra, là bản nhái người chơi di dời được của <0>Đế Tinh Tháp Sa Mạc</0>. Sau khi đặt sẽ nối vào mạng dịch chuyển tinh tháp của phân vùng hiện tại, và dùng biểu tượng bản đồ nhỏ của tinh tháp sa mạc.
+获取与放置	Cách nhận và đặt
+荒漠灾虫死亡时固定掉落1个仿-沙漠晶塔，不受幸运值影响。物品没有制作配方，也不能堆叠，每个占用1格物品栏。	Sâu Tai Họa Sa Mạc khi chết rơi cố định 1 Tinh Tháp Sa Mạc Giả, không chịu ảnh hưởng của may mắn. Vật phẩm không có công thức chế tạo, cũng không xếp chồng, mỗi cái chiếm 1 ô kho đồ.
+它使用普通地面部署规则。放置后形成实体晶塔；使用普通<0/>锤击1次即可拆除，并完整返还1个仿-沙漠晶塔，不损失材料。	Nó dùng quy tắc triển khai mặt đất thông thường. Sau khi đặt sẽ thành tinh tháp thực thể; dùng <0/>Búa thường đập 1 lần là phá dỡ, hoàn trả đủ 1 Tinh Tháp Sa Mạc Giả, không mất nguyên liệu.
+在晶塔旁右键选择“激活晶塔网络”，会列出当前分片内、距世界原点5000范围内的所有传送晶塔和<0/>木牌。选择目标后，角色立即传送到目标东侧1距离处。	Chuột phải cạnh tinh tháp và chọn “kích hoạt mạng tinh tháp” sẽ liệt kê mọi tinh tháp dịch chuyển và <0/>Bảng Hiệu trong phân vùng hiện tại, trong phạm vi 5000 từ gốc thế giới. Chọn mục tiêu xong, nhân vật lập tức dịch chuyển đến khoảng cách 1 phía đông mục tiêu.
+传送不消耗物品、生命、饥饿或理智，没有冷却时间，也不要求目标晶塔属于同一种类型。地表与洞穴属于不同分片，不能通过该列表跨分片传送。	Dịch chuyển không tốn vật phẩm, máu, độ no hay tinh thần, không có hồi chiêu, cũng không yêu cầu tinh tháp đích cùng loại. Mặt đất và hang động thuộc hai phân vùng khác nhau, không thể dịch chuyển xuyên phân vùng qua danh sách này.
+左键选择“书写”可为已放置的晶塔填写或修改备注。书写界面支持确认、取消和随机生成文字；已有玩家正在书写时，其他玩家不能同时编辑。备注会随存档保存，清空文字后恢复默认显示。	Chuột trái chọn “viết” để điền hoặc sửa ghi chú cho tinh tháp đã đặt. Giao diện viết hỗ trợ xác nhận, hủy và sinh chữ ngẫu nhiên; khi đã có người đang viết, người khác không thể sửa cùng lúc. Ghi chú được lưu theo bản lưu, xóa chữ thì khôi phục hiển thị mặc định.
+传送列表中的名称仍为“仿-沙漠晶塔”，备注栏单独显示写入的文字；未填写时显示“无备注”。指向晶塔时，其提示名称会显示书写者和备注。木牌若写有文字，则会以文字内容作为目标名称。	Tên trong danh sách dịch chuyển vẫn là “Tinh Tháp Sa Mạc Giả”, cột ghi chú hiển thị riêng chữ đã viết; chưa điền thì hiện “không ghi chú”. Khi trỏ vào tinh tháp, tên gợi ý hiển thị người viết và ghi chú. Bảng Hiệu nếu có chữ thì lấy nội dung chữ làm tên mục tiêu.
+用于合成饰品、配饰与后期材料的一级专属科技建筑。由6个<0/>木板、2张<1/>莎草纸和2颗<2/>紫宝石制作，需要科学机器科技。	Công trình khoa học chuyên biệt cấp 1 dùng để ghép phụ kiện, đồ trang sức và nguyên liệu giai đoạn cuối. Chế tạo bằng 6 <0/>Ván Ép, 2 tờ <1/>Giấy Cói và 2 viên <2/>Ngọc Tím, cần khoa học Máy Khoa Học.
+使用与拆除	Sử dụng và phá dỡ
+站在建筑附近可使用工匠作坊一级科技。当前版本共有45条有效配方，产出42种对象；其中复仇者徽章有4条职业勋章路线。配方原型制作后遵循原版科技解锁规则。	Đứng gần công trình dùng được khoa học Xưởng Thủ Công cấp 1. Phiên bản hiện tại có tổng 45 công thức hiệu lực, cho ra 42 loại đối tượng; trong đó Huy Hiệu Báo Thù có 4 tuyến huân chương nghề. Công thức sau khi chế mẫu tuân theo quy tắc mở khóa khoa học của game gốc.
+使用普通锤子锤击1次会直接摧毁工匠作坊，但不会返还任何材料。建筑没有容器或自动生产功能。	Dùng Búa thường đập 1 lần sẽ phá hủy trực tiếp Xưởng Thủ Công, nhưng không hoàn trả nguyên liệu nào. Công trình không có hộp chứa hay chức năng tự sản xuất.
+基础饰品与合成	Phụ kiện cơ bản và hợp thành
+金锭×2、铜锭×3	Thỏi Vàng×2, Thỏi Đồng×3
+生命水晶×1、金锭×5	Pha Lê Sinh Mệnh×1, Thỏi Vàng×5
+<0/>曼德拉草×1、<1/>蜂蜡×3、暗影鳞片×5	<0/>Nhân Sâm×1, <1/>Sáp Ong×3, Vảy Bóng Tối×5
+彩虹水母尸体×10、<0/>外壳碎片×12	Xác Sứa Cầu Vồng×10, <0/>Vỏ Bể×12
+<0/>紫宝石×5、<1/>大理石×12、<2/>犬牙×6	<0/>Ngọc Tím×5, <1/>Cẩm Thạch×12, <2/>Nanh Chó Săn×6
+<0/>蓝宝石×6、<1/>燧石×8	<0/>Ngọc Lam×6, <1/>Đá Lửa×8
+钴护盾×1、黑曜石骷髅×1	Khiên Coban×1, Đầu Lâu Hắc Diệu Thạch×1
+<0/>水球×1、<1/>触手皮×5、<2/>腐烂物×20、<3/>粪肥×10	<0/>Bóng Nước×1, <1/>Đốm Xúc Tu×5, <2/>Thối×20, <3/>Phân×10
+海神贝壳×1、月光护身符×1	Vỏ Sò Hải Thần×1, Bùa Hộ Mệnh Ánh Trăng×1
+优质钓鱼线×1、钓具箱×1、渔夫耳环×1	Dây Câu Chất Lượng Cao×1, Hộp Đồ Câu×1, Bông Tai Ngư Phủ×1
+魔法与状态配饰	Phụ kiện ma thuật và trạng thái
+魔力花×1、腐香囊×1	Hoa Ma Lực×1, Túi Hương Thối×1
+生命水晶×1、<0/>噩梦燃料×10	Pha Lê Sinh Mệnh×1, <0/>Nhiên Liệu Ác Mộng×10
+丛林孢子×15、<0/>绳子×5	Bào Tử Rừng Rậm×15, <0/>Dây thừng×5
+生命胶质×1、纯净胶质×1、活力胶质×1、光明之魂×2、暗影之魂×2	Keo Sinh Mệnh×1, Keo Tinh Khiết×1, Keo Sinh Lực×1, Linh Hồn Ánh Sáng×2, Linh Hồn Bóng Đêm×2
+<0/>暖石×1、<1/>牛毛×8、<2/>蜘蛛丝×12	<0/>Đá Nhiệt×1, <1/>Lông Bò Lai×8, <2/>Tơ×12
+<0/>寒冰护符×1、<1/>蓝宝石×2、雪怪绒毛×6	<0/>Bùa Lạnh×1, <1/>Ngọc Lam×2, Lông Người Tuyết×6
+<0/>高礼帽×1、大自然的恩赐×1、魔力花×1	<0/>Nón Chóp Cao×1, Ân Huệ Thiên Nhiên×1, Hoa Ma Lực×1
+寒霜符坠×1、暖手宝×1	Bùa Hàn Sương×1, Túi Sưởi Tay×1
+<0/>紫宝石×5、<1/>噩梦燃料×5	<0/>Ngọc Tím×5, <1/>Nhiên Liệu Ác Mộng×5
+<0/>噩梦燃料×5、<1/>纯粹恐惧×3、<2/>莎草纸×2	<0/>Nhiên Liệu Ác Mộng×5, <1/>Kinh Dị Thuần Túy×3, <2/>Giấy Cói×2
+<0/>蓝色孢子×5、<1/>蓝宝石×6、<2/>月亮碎片×12	<0/>Bào Tử Nấm Xanh×5, <1/>Ngọc Lam×6, <2/>Đá Vụn Trăng×12
+破障×1、<0/>纯粹辉煌×24、光明之魂×12	Phá Chướng×1, <0/>Quang Thạch Tinh Khiết×24, Linh Hồn Ánh Sáng×12
+勋章与高级材料	Huân chương và nguyên liệu cao cấp
+战士勋章、法师勋章、射手勋章或召唤师勋章任选其一×1；另需视域之魂×5、力量之魂×5、恐惧之魂×5	Chọn một trong Huân Chương Chiến Binh, Huân Chương Pháp Sư, Huân Chương Xạ Thủ hoặc Huân Chương Triệu Hồi Sư ×1; ngoài ra cần Linh Hồn Thị Giới×5, Linh Hồn Sức Mạnh×5, Linh Hồn Sợ Hãi×5
+死灵卷轴×1、大理石甲虫×1	Quyển Trục Tử Linh×1, Bọ Cẩm Thạch×1
+<0/>牛角×3、<1/>树枝×5、<2/>金块×8	<0/>Sừng Bò Lai×3, <1/>Cành cây×5, <2/>Vàng Thỏi×8
+扩音器×1、邪眼×1	Loa Phóng Thanh×1, Tà Nhãn×1
+<0/>蜂刺×40、<1/>骨头碎片×4	<0/>Nọc×40, <1/>Mảnh Xương×4
+铜矿×15、金矿×12	Quặng Đồng×15, Quặng Vàng×12
+大自然的恩赐×1、弱效魔力药水×1	Ân Huệ Thiên Nhiên×1, Thuốc Ma Lực Yếu×1
+<0/>红宝石×2、<1/>蓝宝石×2、弱效魔力药水×5	<0/>Ngọc Đỏ×2, <1/>Ngọc Lam×2, Thuốc Ma Lực Yếu×5
+<0/>蓝宝石×40、<1/>彩虹宝石×20、奥术水晶×1、法师勋章×1	<0/>Ngọc Lam×40, <1/>Đá Quý Ánh Kim×20, Pha Lê Bí Thuật×1, Huân Chương Pháp Sư×1
+穿戴与药瓶	Trang bị mặc và bình thuốc
+<0/>噩梦燃料×40、光明之魂×40	<0/>Nhiên Liệu Ác Mộng×40, Linh Hồn Ánh Sáng×40
+<0/>重生护符×1、<1/>噩梦燃料×40、光明之魂×20	<0/>Bùa Phục Sinh×1, <1/>Nhiên Liệu Ác Mộng×40, Linh Hồn Ánh Sáng×20
+<0/>猪皮×12、<1/>采下的芦苇×24、<2/>蛙腿×20	<0/>Da Lợn×12, <1/>Sậy cắt×24, <2/>Đùi Ếch×20
+赫尔墨斯靴×1、疾风脚镯×1、金属带扣×1	Giày Hermes×1, Vòng Chân Cuồng Phong×1, Khóa Đai Kim Loại×1
+火焰花×12、斑驳鱿鱼×6、<0/>火荨麻叶×8、空瓶子×1	Hoa Lửa×12, Mực Loang Lổ×6, <0/>Lá Tầm Ma Lửa×8, Chai Rỗng×1
+死亡草×12、黑潭锦鲤×6、空瓶子×1	Cỏ Tử Vong×12, Cá Koi Đầm Đen×6, Chai Rỗng×1
+活力胶质×1、<0/>蜂蜜×8、<1/>必忘我×8、空瓶子×1	Keo Sinh Lực×1, <0/>Mật Ong×8, <1/>Hoa Lưu Ly×8, Chai Rỗng×1
+牛黄×1、空瓶子×8、<0/>暗影碎布×24、<1/>纯粹恐惧×40	Ngưu Hoàng×1, Chai Rỗng×8, <0/>Vụn Vải Bóng Đêm×24, <1/>Kinh Dị Thuần Túy×40
+奥秘花×1、<0/>花朵金枪鱼×3、<1/>仙人掌花×15、<2/>采下的芦苇×20	Hoa Huyền Bí×1, <0/>Cá Ngừ Nở Vây×3, <1/>Hoa Xương Rồng×15, <2/>Sậy cắt×20
+<0/>红宝石×5、<1/>月亮碎片×15、<2/>告密的心×3、猩红矿×120	<0/>Ngọc Đỏ×5, <1/>Đá Vụn Trăng×15, <2/>Tim Mách Lẻo×3, Quặng Huyết Hồng×120
+极地靴、霜花靴与泰拉闪耀靴的旧制作段落当前未启用，不会出现在工匠作坊科技中。	Đoạn chế tạo cũ của Giày Địa Cực, Giày Hoa Sương và Giày Lấp Lánh Terraria hiện không được bật, không xuất hiện trong khoa học Xưởng Thủ Công.
+由<0>失效探测器</0>与<1>机械角铁</1>组装的旧式科技建筑。它不使用宝石或能量，会持续免费生产<2>过载能量块</2>，并提供炼金引擎与科研台一级科技。	Công trình khoa học kiểu cũ lắp từ <0>Máy Dò Hỏng</0> và <1>Thép Góc Cơ Khí</1>. Nó không dùng đá quý hay năng lượng, liên tục sản xuất miễn phí <2>Khối Năng Lượng Quá Tải</2>, và cung cấp khoa học cấp 1 của Máy giả kim và đài khoa học.
+获取与拆除	Cách nhận và phá dỡ
+把1个机械角铁给予地面上的失效探测器，会消耗两件部件并在原地生成激活探测器。开启<0><1/></0><2>毁灭者宝藏袋</2>固定获得1个失效探测器；机械角铁可由双子魔眼获得。	Đưa 1 Thép Góc Cơ Khí cho Máy Dò Hỏng trên mặt đất sẽ tiêu hai linh kiện và sinh Máy Dò Đã Kích Hoạt tại chỗ. Mở <0><1/></0><2>Túi Báu Kẻ Hủy Diệt</2> chắc chắn nhận 1 Máy Dò Hỏng; Thép Góc Cơ Khí lấy được từ Song Sinh Ma Nhãn.
+激活探测器与<0>充能探测器</0>是两座独立建筑：前者从失效探测器直接激活，后者从探测器底座开始进行三阶段组装。	Máy Dò Đã Kích Hoạt và <0>Máy Dò Nạp Năng Lượng</0> là hai công trình độc lập: cái trước kích hoạt trực tiếp từ Máy Dò Hỏng, cái sau lắp qua ba giai đoạn bắt đầu từ Đế Máy Dò.
+使用普通锤子锤击5次可拆除，固定返还失效探测器×1和机械角铁×1，不受幸运值影响。拆除不会额外返还已经等待的生产进度。	Dùng Búa thường đập 5 lần là phá dỡ được, hoàn trả cố định Máy Dò Hỏng×1 và Thép Góc Cơ Khí×1, không chịu ảnh hưởng của may mắn. Phá dỡ không hoàn thêm tiến độ sản xuất đã chờ.
+自动生产	Tự động sản xuất
+建筑生成后开始240秒倒计时；倒计时结束时，会在建筑上方生成1个过载能量块，并立即开始下一轮240秒倒计时。即每半个游戏日生产1个，不消耗燃料、宝石或其他材料。	Sau khi công trình sinh ra, bắt đầu đếm ngược 240 giây; hết giờ sẽ sinh 1 Khối Năng Lượng Quá Tải phía trên công trình, và lập tức bắt đầu lượt đếm ngược 240 giây tiếp theo. Tức mỗi nửa ngày trong game sản xuất 1 cái, không tốn nhiên liệu, đá quý hay nguyên liệu khác.
+剩余生产时间会随世界保存，重新加载不会重置为完整240秒。产物直接掉在地面上，建筑没有容器，也不会自动收纳。使用“草莓布丁”外观时，生成的能量块会同步使用对应外观；功能与默认产物相同。	Thời gian sản xuất còn lại được lưu cùng thế giới, tải lại không đặt lại thành đủ 240 giây. Sản phẩm rơi thẳng xuống đất, công trình không có hộp chứa, cũng không tự thu cất. Khi dùng ngoại hình “Pudding Dâu Tây”, khối năng lượng sinh ra cũng đồng bộ dùng ngoại hình tương ứng; chức năng giống sản phẩm mặc định.
+科技	Khoa học
+靠近时始终提供二级科学科技和科研台一级科技，不要求能量或其他启动条件。科研台科技共有11条有效配方：	Đứng gần luôn cung cấp khoa học cấp 2 và khoa học đài khoa học cấp 1, không yêu cầu năng lượng hay điều kiện khởi động khác. Khoa học đài khoa học có tổng 11 công thức hiệu lực:
+<0/>蜘蛛丝×99、<1>魔力晶石</1>×5、<2/>蝴蝶翅膀×99、<3/>月蛾翅膀×99	<0/>Tơ×99, <1>Tinh Thạch Ma Lực</1>×5, <2/>Cánh Bướm×99, <3/>Cánh Bướm Đêm×99
+<0>机械角铁</0>×2、<1/>熔化的弹珠×24、<2/>烂电线×24、神圣锭×66	<0>Thép Góc Cơ Khí</0>×2, <1/>Cẩm thạch nóng chảy×24, <2/>Dây Điện Mòn×24, Thỏi Thần Thánh×66
+<0>碎裂核心</0>×1、<1/>硬化橡胶塞×2、<2/>机器人玩偶×2、神圣锭×128	<0>Lõi Vỡ Nát</0>×1, <1/>Nút Cao Su Cứng×2, <2/>Rô bốt dối lừa×2, Thỏi Thần Thánh×128
+神圣锭×10、<0/>晶洞果×3、<1/>夜莓×3、<2/>启迪碎片×1、<3>过载能量块</3>×3	Thỏi Thần Thánh×10, <0/>Quả Đá×3, <1/>Quả Dâu Đêm×3, <2/>Mảnh Khai Sáng×1, <3>Khối Năng Lượng Quá Tải</3>×3
+神圣锭×200、魔力晶石×12、<0/>绿宝石×100、<1/>火花柜×1	Thỏi Thần Thánh×200, Tinh Thạch Ma Lực×12, <0/>Ngọc Lục×100, <1/>Hòm Thu Tia Sáng×1
+棱晶石×1、神圣锭×500、<0>镐斧</0>×1	Đá Lăng Tinh×1, Thỏi Thần Thánh×500, <0>Cuốc Rìu</0>×1
+<0>神圣板甲</0>×1、魔力晶石×24	<0>Giáp Tấm Thần Thánh</0>×1, Tinh Thạch Ma Lực×24
+<0>神圣面具</0>×1、魔力晶石×24	<0>Mặt Nạ Thần Thánh</0>×1, Tinh Thạch Ma Lực×24
+<0>冰雪刃</0>×1、魔力晶石×3、神圣锭×16	<0>Kiếm Băng Tuyết</0>×1, Tinh Thạch Ma Lực×3, Thỏi Thần Thánh×16
+<0/>天体珠宝×4、<1/>麋鹿鹅羽毛×6、<2/>沙之石×6、<3/>毛丛×6、<4/>独眼巨鹿眼球×1	<0/>Ngọc Thiên Thể×4, <1/>Lông Măng×6, <2/>Đá Sa Mạc×6, <3/>Nhúm Lông×6, <4/>Cầu Mắt Deerclops×1
+它没有90格容器、宝石充能、能量百分比、照明或自动攻击；这些功能只属于另一座充能探测器。	Nó không có hộp chứa 90 ô, nạp đá quý, phần trăm năng lượng, chiếu sáng hay tự động tấn công; các chức năng này chỉ thuộc về công trình kia là Máy Dò Nạp Năng Lượng.
+生长在龙蝇沙漠特殊区块中的大型可再生采集点。使用斧头砍击可直接采下<0/>仙人掌肉，不会像原版仙人掌采集那样反伤玩家。	Điểm thu hái cỡ lớn tái sinh được, mọc ở khu đặc biệt trong sa mạc Chuồn Chuồn. Dùng Rìu chém là hái được ngay <0/>Xác Xương Rồng, không bị phản sát thương như khi hái xương rồng game gốc.
+分布	Phân bố
+新建地表世界会在龙蝇沙漠加入3个相关区块，其中两个普通区块和一个带蚁狮洞口的区块。每个区块固定生成4至5株巨型仙人掌，并可能通过随机分布追加少量，因此固定总量为12至15株。	Thế giới mặt đất mới tạo sẽ thêm 3 khu liên quan vào sa mạc Chuồn Chuồn, gồm hai khu thường và một khu có miệng hang Kiến Sư Tử. Mỗi khu sinh cố định 4 đến 5 cây Xương Rồng Khổng Lồ, và có thể thêm một ít qua phân bố ngẫu nhiên, nên tổng cố định là 12 đến 15 cây.
+已经生成但缺少这些区域的旧地表世界，会尝试补建独立区域，其中固定放置4株巨型仙人掌。	Thế giới mặt đất cũ đã tạo nhưng thiếu các khu này sẽ thử dựng bù khu độc lập, trong đó đặt cố định 4 cây Xương Rồng Khổng Lồ.
+采集与恢复	Thu hái và hồi phục
+每株最多储存6份产物。每次成功斧击会立即掉落1个仙人掌肉并消耗1份储量；连续砍击6次即可取完当前储量。掉落为固定产物，不受幸运值影响。	Mỗi cây trữ tối đa 6 phần sản phẩm. Mỗi nhát rìu thành công lập tức rơi 1 Xác Xương Rồng và tốn 1 phần trữ; chém liên tục 6 lần là lấy hết lượng trữ hiện tại. Vật rơi là sản phẩm cố định, không chịu ảnh hưởng của may mắn.
+储量不足6份时，每960秒恢复1份，即每2个游戏日恢复1个仙人掌肉。恢复计时会随世界保存。	Khi lượng trữ chưa đủ 6 phần, cứ 960 giây hồi 1 phần, tức mỗi 2 ngày trong game hồi 1 Xác Xương Rồng. Bộ đếm hồi phục được lưu cùng thế giới.
+当前储量本身不会保存：重新加载世界后，每株巨型仙人掌都会直接恢复为6份满储量，即使保存前尚未自然恢复。	Bản thân lượng trữ hiện tại không được lưu: sau khi tải lại thế giới, mỗi cây Xương Rồng Khổng Lồ đều khôi phục ngay đầy 6 phần, dù trước khi lưu chưa hồi tự nhiên.
+巨型仙人掌没有正常砍倒流程。它具有极高的砍伐进度且没有倒下处理；持续砍击只能采集储量，不能获得木材或移除植株。	Xương Rồng Khổng Lồ không có quy trình chặt đổ bình thường. Nó có tiến độ chặt cực cao và không có xử lý đổ ngã; chém liên tục chỉ lấy được lượng trữ, không lấy được gỗ hay gỡ bỏ cây.
+兼具9格容器、批量加工按钮和一级专属科技的制作建筑。使用<0/>木板×10、<1/>电子元件×2和<2/>石砖×4制作，需要科学机器科技。	Công trình chế tạo vừa có hộp chứa 9 ô, nút gia công hàng loạt và khoa học chuyên biệt cấp 1. Chế tạo bằng <0/>Ván Ép×10, <1/>Doodad Điện×2 và <2/>Đá Mài×4, cần khoa học Máy Khoa Học.
+容器加工	Gia công trong hộp chứa
+容器可以存放任意物品。点击“加工”会立即扫描全部9格，并对其中可加工的堆叠执行以下转换：	Hộp chứa cất được vật phẩm bất kỳ. Nhấn “Gia công” sẽ lập tức quét cả 9 ô, và thực hiện các chuyển đổi sau cho các chồng gia công được trong đó:
+原料	Nguyên liệu
+比例	Tỉ lệ
+每格按整堆计算：每2个原料生成1个产物，奇数数量会保留1个原料。例如5个木头加工后得到2个木板并留下1个木头。只有1个原料时不发生变化，其他物品也保持原样。	Mỗi ô tính theo cả chồng: cứ 2 nguyên liệu sinh 1 sản phẩm, số lẻ thì giữ lại 1 nguyên liệu. Ví dụ 5 Gỗ gia công được 2 Ván Ép và để lại 1 Gỗ. Khi chỉ có 1 nguyên liệu thì không đổi, vật phẩm khác cũng giữ nguyên.
+一次点击会处理所有符合条件的格子；按钮点击后1秒内不能再次加工。产物优先放回容器，空间不足时会弹落在建筑旁。加工没有等待时间，也不消耗燃料。	Một lần nhấn xử lý mọi ô thỏa điều kiện; sau khi nhấn nút, trong 1 giây không thể gia công lại. Sản phẩm ưu tiên trả vào hộp chứa, thiếu chỗ thì văng ra cạnh công trình. Gia công không có thời gian chờ, cũng không tốn nhiên liệu.
+靠近时可使用锯木机一级科技。以下配方不会被永久解锁，每次制作都必须站在锯木机附近：	Đứng gần dùng được khoa học Máy Cưa Gỗ cấp 1. Các công thức sau không được mở khóa vĩnh viễn, mỗi lần chế đều phải đứng gần Máy Cưa Gỗ:
+<0/>木头×1、<1/>噩梦燃料×2	<0/>Gỗ×1, <1/>Nhiên Liệu Ác Mộng×2
+容器加工与附近科技互不相同：按钮转换木板和绳子时固定使用2:1比例；附近科技中的绳子配方则只消耗1个采下的草。	Gia công trong hộp và khoa học khi đứng gần là hai thứ khác nhau: nút chuyển đổi Ván Ép và Dây thừng dùng cố định tỉ lệ 2:1; còn công thức Dây thừng trong khoa học đứng gần chỉ tốn 1 Cỏ Cắt.
+使用普通锤子锤击1次会直接摧毁锯木机，不返还任何建造材料。拆除时容器内物品不会掉出，会随建筑一同消失，因此必须先清空9格容器。	Dùng Búa thường đập 1 lần sẽ phá hủy trực tiếp Máy Cưa Gỗ, không hoàn trả nguyên liệu xây nào. Khi phá, vật phẩm trong hộp chứa không rơi ra mà biến mất cùng công trình, nên phải dọn trống 9 ô trước.
+荒漠灾虫区域内自然生成的可重复触发建筑。使用锤子完成一轮破坏后，沙堡不会消失，而会召出荒漠灾虫并生成3个沙尘暴。	Công trình kích hoạt lặp lại được, sinh tự nhiên trong khu của Sâu Tai Họa Sa Mạc. Dùng Búa hoàn thành một lượt phá, lâu đài cát không biến mất mà gọi ra Sâu Tai Họa Sa Mạc và sinh 3 Bão cát.
+新建地表世界会在绿洲沙漠加入1个荒漠灾虫区块，其中固定生成1座可疑的沙堡。已经生成但缺少模组区域的旧地表世界，会在补建区域固定放置1座。	Thế giới mặt đất mới tạo sẽ thêm 1 khu Sâu Tai Họa Sa Mạc vào sa mạc ốc đảo, trong đó sinh cố định 1 Lâu Đài Cát Khả Nghi. Thế giới mặt đất cũ đã tạo nhưng thiếu khu của mod sẽ đặt cố định 1 cái ở khu dựng bù.
+可疑的沙堡没有制作、掉落或搬运入口。	Lâu Đài Cát Khả Nghi không có đường nhận bằng chế tạo, rơi đồ hay di dời.
+触发	Kích hoạt
+使用普通锤子锤击20次会完成一轮触发，同时在沙堡附近生成：	Dùng Búa thường đập 20 lần sẽ hoàn thành một lượt kích hoạt, đồng thời sinh gần lâu đài cát:
+荒漠灾虫×1。	Sâu Tai Họa Sa Mạc×1.
+沙尘暴×3。	Bão cát×3.
+这些结果均为固定生成，不受幸运值影响。沙尘暴会以移动的龙卷风形态存在，持续时间沿用龙卷风的原版时长；沙堡本身仍留在原地，但暂时无法继续锤击。	Các kết quả này đều sinh cố định, không chịu ảnh hưởng của may mắn. Bão cát tồn tại dưới dạng lốc xoáy di chuyển, thời gian tồn tại dùng theo thời lượng gốc của lốc xoáy; bản thân lâu đài cát vẫn ở chỗ cũ, nhưng tạm thời không đập tiếp được.
+恢复与存档	Hồi phục và bản lưu
+冷却中的沙堡在世界下一次进入夏季时，会随机等待10至30秒，然后恢复为可再次锤击20次的状态。若在夏季已经开始后才完成触发，本季不会再次收到进入夏季事件，因此通常要等到下一年夏季。	Lâu đài cát đang hồi, khi thế giới lần tới bước vào mùa hè, sẽ chờ ngẫu nhiên 10 đến 30 giây rồi khôi phục trạng thái đập lại được 20 lần. Nếu hoàn thành kích hoạt sau khi mùa hè đã bắt đầu thì trong mùa này không nhận lại sự kiện vào hè, nên thường phải chờ đến mùa hè năm sau.
+锤击进度和冷却状态都不会随世界保存。重新加载世界后，沙堡会直接恢复为可锤击20次的初始状态：未完成的部分锤击会被清零，已经触发并处于冷却的沙堡也会立即恢复，不必等待夏季。	Tiến độ đập và trạng thái hồi đều không được lưu cùng thế giới. Sau khi tải lại, lâu đài cát khôi phục ngay trạng thái ban đầu đập được 20 lần: phần đập dang dở bị xóa về 0, lâu đài đã kích hoạt và đang hồi cũng khôi phục lập tức, không cần chờ mùa hè.
+这是一座用于切换世界季节与月相的建筑。它有 9 个储物格：前 6 格用于开启不同的状态节点，后 3 格用于投入宝石充能。	Đây là công trình dùng để chuyển mùa và pha trăng của thế giới. Nó có 9 ô chứa: 6 ô đầu dùng để mở các nút trạng thái khác nhau, 3 ô sau dùng để bỏ đá quý nạp năng lượng.
+靠近<0>激活探测器</0>或<1>充能探测器</1>时，可用以下材料制作：	Khi đứng gần <0>Máy Dò Đã Kích Hoạt</0> hoặc <1>Máy Dò Nạp Năng Lượng</1>, có thể chế tạo bằng các nguyên liệu sau:
+槽位与充能	Ô và nạp năng lượng
+第 1 至 6 格依次对应春季、夏季、秋季、冬季、月黑和月圆。每个格子只要放入任意物品，就会在建筑周围生成对应的彩色天体珠宝节点；物品不会被消耗，格子也没有种类限制。取出物品后，对应节点会消失。	Ô thứ 1 đến 6 lần lượt tương ứng mùa xuân, mùa hè, mùa thu, mùa đông, trăng đen và trăng tròn. Mỗi ô chỉ cần bỏ vật phẩm bất kỳ là sinh nút ngọc thiên thể màu tương ứng quanh công trình; vật phẩm không bị tiêu, ô cũng không giới hạn loại. Lấy vật phẩm ra thì nút tương ứng biến mất.
+第 7 至 9 格用于充能。建筑每 3 秒检查一次这些格子，并可消耗以下六种宝石：	Ô thứ 7 đến 9 dùng để nạp năng lượng. Công trình kiểm tra các ô này mỗi 3 giây và có thể tiêu sáu loại đá quý sau:

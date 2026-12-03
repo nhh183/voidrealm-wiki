@@ -3,6 +3,7 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import wiki from './wiki-data.json';
 import { MechanicCard, MechanicDetailPanel, type MechanicItem } from './mechanics';
+import { followLink } from './links';
 
 type Item = (typeof wiki.items)[number];
 type Section = 'database' | 'mechanics';
@@ -55,7 +56,7 @@ function DetailPanel({ item, onClose, onKeyword }: { item: Item; onClose: () => 
           <div className="divider" />
           <section className="source-document">
             <h2>Thông tin</h2>
-            <div className="rich-text" dangerouslySetInnerHTML={{ __html: item.html }} />
+            <div className="rich-text" onClick={(event) => followLink(event, onKeyword)} dangerouslySetInnerHTML={{ __html: item.html }} />
           </section>
           {item.keywords.length > 0 && (
             <section className="relations">
@@ -95,20 +96,19 @@ export default function Home() {
     const needle = query.trim().toLocaleLowerCase('vi');
     return wiki.items.filter((item) => {
       if (item.category === 'Thay đổi bản gốc') return false;
-      if (category !== 'Tất cả' && item.category !== category) return false;
+      if (category !== 'Tất cả' && !item.tags.includes(category)) return false;
       if (!needle) return true;
-      return `${item.title} ${item.originalTitle} ${item.code} ${item.category} ${item.summary}`.toLocaleLowerCase('vi').includes(needle);
+      return `${item.title} ${item.originalTitle} ${item.code} ${item.tags.join(' ')} ${item.summary}`.toLocaleLowerCase('vi').includes(needle);
     });
   }, [category, query]);
   const originalChanges = useMemo(() => wiki.mechanics
     .filter((mechanic) => mechanic.itemId !== undefined)
-    .map((mechanic) => mechanic.item ?? wiki.items.find((item) => item.id === mechanic.itemId))
+    .map((mechanic) => wiki.items.find((item) => item.id === mechanic.itemId))
     .filter((item): item is Item => item !== undefined), []);
 
   function chooseSection(next: Section) { setSection(next); window.scrollTo({ top: 0, behavior: 'smooth' }); }
   function openKeyword(title: string) {
-    const target = wiki.items.find((item) => item.originalTitle === title)
-      ?? wiki.mechanics.find((mechanic) => mechanic.item?.originalTitle === title)?.item;
+    const target = wiki.items.find((item) => item.originalTitle === title);
     if (target) setSelected(target); else { setSelected(null); setQuery(title); }
   }
 
@@ -147,7 +147,7 @@ export default function Home() {
         </div>
       </main>
       {selected && <DetailPanel item={selected} onClose={() => setSelected(null)} onKeyword={openKeyword} />}
-      {selectedMechanic && <MechanicDetailPanel item={selectedMechanic} onClose={() => setSelectedMechanic(null)} onKeyword={(title) => { const target = wiki.mechanics.find((mechanic) => mechanic.item?.originalTitle === title)?.item; if (target) setSelectedMechanic(target); else openKeyword(title); }} />}
+      {selectedMechanic && <MechanicDetailPanel item={selectedMechanic} onClose={() => setSelectedMechanic(null)} onKeyword={(title) => { setSelectedMechanic(null); openKeyword(title); }} />}
     </div>
   );
 }

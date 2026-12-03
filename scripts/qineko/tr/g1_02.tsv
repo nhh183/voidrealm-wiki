@@ -1,0 +1,153 @@
+一种使用原版海象营地外观、但全年保持活跃的建筑。新建世界会在月岛碎片区域加入 4 个雪地区块，每个区块固定生成 1 座；动态地形系统也能在既有地表世界中补入包含该营地的雪地区块。	Công trình dùng ngoại hình Trại Hải Mã của game gốc nhưng hoạt động quanh năm. Thế giới mới tạo sẽ thêm 4 khối vùng tuyết ở khu mảnh đảo mặt trăng, mỗi khối luôn sinh 1 trại; hệ thống địa hình động cũng có thể bổ sung vào thế giới mặt đất đã có khối vùng tuyết chứa trại này.
+营地不受季节和昼夜限制，会维持下列狩猎队：	Trại không bị giới hạn bởi mùa và ngày đêm, duy trì đội săn sau:
+狩猎队成员死亡后，各自经过 2.5 个游戏日重新生成；海象、小海象和寒冰猎犬分别计时。小海象会跟随海象，两只寒冰猎犬会跟随小海象。营地附近的成员进入战斗时，营地会尝试补齐尚未再生计时的缺失成员。	Thành viên đội săn chết thì mỗi con tự tái sinh sau 2,5 ngày trong game; Hải Mã, Hải Mã Con và Chó săn băng được tính giờ riêng. Hải Mã Con đi theo Hải Mã, hai Chó săn băng đi theo Hải Mã Con. Khi thành viên gần trại giao chiến, trại sẽ cố bổ sung đủ các thành viên còn thiếu chưa vào đồng hồ tái sinh.
+营地会响应<0/>敌对信号弹事件：狩猎队尚未交战、目标区域有玩家且附近没有其他海象时，有 60% 概率将现有队伍调动到信号弹附近并攻击玩家。	Trại phản ứng với sự kiện <0/>Pháo Gây Hấn: khi đội săn chưa giao chiến, khu vực mục tiêu có người chơi và gần đó không có Hải Mã khác, có 60% xác suất điều đội hiện có đến gần pháo tín hiệu và tấn công người chơi.
+建筑本身没有普通锤击、燃烧或采集入口。	Bản thân công trình không có cách phá bằng búa, đốt cháy hay thu hoạch thông thường.
+一种大量分布在洞穴沉没之海区域的发光环境实体，生成时会随机选择两种外观之一。它持续发出半径 1.5 的粉紫色光，不会被采集或通过普通工具破坏。	Thực thể môi trường phát sáng phân bố nhiều ở vùng Biển Chìm trong hang động, khi sinh ra chọn ngẫu nhiên một trong hai ngoại hình. Nó liên tục phát ánh sáng hồng tím bán kính 1,5, không thể bị thu hoạch hay phá bằng công cụ thường.
+生成 360 秒后，礁簇开始周期性产生<0/>红色孢子。每座礁簇会在生成时随机确定 10—15 秒的固定间隔，此后每次产生 1—2 个孢子；生成的孢子在 360 秒后自行消失。	Sau khi sinh ra 360 giây, cụm rạn bắt đầu định kỳ tạo <0/>Bào Tử Nấm Đỏ. Mỗi cụm khi sinh ra xác định ngẫu nhiên một khoảng cố định 10—15 giây, sau đó mỗi lần tạo 1—2 bào tử; bào tử tạo ra tự biến mất sau 360 giây.
+两种外观的光照、孢子数量、间隔与延迟完全相同。	Ánh sáng, số bào tử, khoảng cách và độ trễ của hai ngoại hình hoàn toàn giống nhau.
+辉光礁簇另一外观	Ngoại hình khác của Cụm Rạn Phát Sáng
+一种生成在月岛碎片雪地区块中的环境实体。新建世界会加入 4 个这类区块，每个区块固定生成 2 堆；动态地形系统也能在既有地表世界中补入 2 堆。	Thực thể môi trường sinh ra ở khối vùng tuyết trong khu mảnh đảo mặt trăng. Thế giới mới tạo sẽ thêm 4 khối loại này, mỗi khối luôn sinh 2 đống; hệ thống địa hình động cũng có thể bổ sung 2 đống vào thế giới mặt đất đã có.
+雪堆是热度为 -300 的强制冷源。玩家进入 30 距离内时，雪堆周围开始显示局部降雪；离开至 50 距离外后停止，以避免在边界反复开关。	Đống tuyết là nguồn lạnh cưỡng chế có nhiệt độ -300. Khi người chơi vào trong khoảng cách 30, quanh đống tuyết bắt đầu hiện tuyết rơi cục bộ; ra xa quá 50 thì dừng, để tránh bật tắt liên tục ở ranh giới.
+每堆最多维持 1 只<0>小雪怪</0>。	Mỗi đống duy trì tối đa 1 <0>Người Tuyết Con</0>.
+每次释放间隔约为 54～66 秒；现有小雪怪死亡或被移除后，约 108～132 秒恢复名额，再于数秒内放出。雪堆保存子代状态与剩余计时；小雪怪自身不保存。	Khoảng cách mỗi lần thả khoảng 54～66 giây; sau khi Người Tuyết Con hiện có chết hoặc bị xóa, khoảng 108～132 giây sau khôi phục suất, rồi thả ra trong vài giây. Đống tuyết lưu trạng thái con non và thời gian đếm còn lại; bản thân Người Tuyết Con không được lưu.
+一种固定生长在洞穴沉没之海区域的可采集植物。动态沉没之海岛屿会布置 28 株。	Thực vật thu hoạch được, mọc cố định ở vùng Biển Chìm trong hang động. Đảo Biển Chìm động sẽ bố trí 28 cây.
+每次快速采集获得 3 个<0/>海带叶，采空后经过 8 个游戏日重新长成。它没有挖掘、移植或普通工具破坏入口。	Mỗi lần thu hoạch nhanh được 3 <0/>Tảo Bẹ, hái hết thì 8 ngày trong game sau mọc lại. Nó không có cách đào, di thực hay phá bằng công cụ thường.
+一种生成在洞穴月亮蘑菇林区域的传送建筑。专属区块固定出现 1 座未完成基座，周围分布月亮蘑菇树、洞穴水池、鼹鼠丘和洞穴花；动态地形系统也能在既有洞穴中补入包含该基座的晶塔区块。	Công trình dịch chuyển sinh ra ở vùng rừng Nấm Lam Nguyệt trong hang động. Khối riêng luôn có 1 bệ chưa hoàn thiện, xung quanh phân bố cây nấm lam nguyệt, ao hang động, gò chuột chũi và hoa hang động; hệ thống địa hình động cũng có thể bổ sung khối tinh tháp chứa bệ này vào hang động đã có.
+一种生成在地表月台森林区域的传送建筑。专属草地区块固定出现 1 座未完成基座；动态地形系统也能在既有地表世界中补入该基座。	Công trình dịch chuyển sinh ra ở vùng rừng Bệ Đá Mặt Trăng trên mặt đất. Khối đồng cỏ riêng luôn có 1 bệ chưa hoàn thiện; hệ thống địa hình động cũng có thể bổ sung bệ này vào thế giới mặt đất đã có.
+向基座投入 1 个<0/>绿色月眼后，会永久转化为完成态。完成后的传送、目标范围和备注规则与<1>丛林晶塔</1>相同：右键可从当前分片 5000 距离内的全部已完成晶塔与木牌中选择目标，无消耗、无冷却，不能跨越地表与洞穴。	Bỏ 1 <0/>Thấu Kính Mặt Trăng Lục vào bệ thì chuyển vĩnh viễn sang trạng thái hoàn chỉnh. Quy tắc dịch chuyển, phạm vi mục tiêu và ghi chú sau khi hoàn chỉnh giống <1>Đế Tinh Tháp Rừng Rậm</1>: chuột phải để chọn mục tiêu trong mọi tinh tháp đã hoàn chỉnh và Bảng Hiệu trong phạm vi 5000 của phân mảnh hiện tại, không tốn gì, không hồi chiêu, không đi được giữa mặt đất và hang động.
+基座与完成态都没有普通锤击拆除入口。它与可部署的仿-丛林晶塔不是同一对象。	Bệ và trạng thái hoàn chỉnh đều không có cách dùng búa phá dỡ thông thường. Nó không phải cùng một đối tượng với Tinh Tháp Rừng triển khai được.
+一种生成在地表蚁狮沙漠区域的传送建筑。专属区块固定出现 1 座未完成基座；动态地形系统也能在既有地表世界中补入该基座。它不生成在龙蝇沙漠。	Công trình dịch chuyển sinh ra ở vùng sa mạc Kiến Sư Tử trên mặt đất. Khối riêng luôn có 1 bệ chưa hoàn thiện; hệ thống địa hình động cũng có thể bổ sung bệ này vào thế giới mặt đất đã có. Nó không sinh ra ở sa mạc Chuồn Chuồn.
+一种固定生成在洞穴水晶洞窟绿洲子区块中的发光水池。新建洞穴的该子区块固定有 1 座；动态地形系统也能在既有洞穴中补入 1 座。	Hồ nước phát sáng sinh cố định ở khối con ốc đảo trong hang pha lê dưới hang động. Khối con này của hang động mới tạo luôn có 1 hồ; hệ thống địa hình động cũng có thể bổ sung 1 hồ vào hang động đã có.
+嬗变	Chuyển hóa
+可以接收具有有效制作配方、且未被明确禁止拆解的物品。投入后物品会被消耗，并在湖边返还其配方材料。	Nhận được các vật phẩm có công thức chế tạo hợp lệ và không bị cấm tháo rã rõ ràng. Bỏ vào thì vật phẩm bị tiêu hao và nguyên liệu trong công thức được trả lại bên hồ.
+满耐久物品按原配方返还；配方一次产出多个成品时，会先除以成品数量。	Vật phẩm đầy độ bền được trả theo công thức gốc; công thức một lần cho nhiều thành phẩm thì chia cho số thành phẩm trước.
+有耐久、燃料或护甲值的物品按当前百分比计算每种材料，结果向上取整；只要该材料原本会消耗，每件物品至少返还 1 个。	Vật phẩm có độ bền, nhiên liệu hoặc giá trị giáp tính từng loại nguyên liệu theo phần trăm hiện tại, kết quả làm tròn lên; chỉ cần nguyên liệu đó vốn bị tiêu hao thì mỗi món được trả ít nhất 1.
+堆叠物品按整组数量逐件计算。	Vật phẩm xếp chồng được tính từng cái theo số lượng cả chồng.
+配方中数量为 0 的非消耗型持有条件不会返还。	Điều kiện giữ đồ không tiêu hao có số lượng 0 trong công thức sẽ không được trả.
+没有有效配方、不可反建或明确禁止拆解的物品会被拒收。	Vật phẩm không có công thức hợp lệ, không thể tháo ngược hoặc bị cấm tháo rã rõ ràng sẽ bị từ chối.
+钓鱼	Câu cá
+湖中最多保存 10 条可钓结果，缺少时每 0.3 秒补充 1 条。每次上钩结果为：	Trong hồ lưu tối đa 10 kết quả câu được, khi thiếu thì cứ 0,3 giây bổ sung 1. Kết quả mỗi lần cá cắn câu là:
+结果	Kết quả
+湖水还可以作为常规水源使用。湖本身没有普通工具拆除、采集或移动入口。	Nước hồ còn dùng được như nguồn nước thông thường. Bản thân hồ không có cách tháo, thu hoạch hay di chuyển bằng công cụ thường.
+一种生成在月岛碎片雪地区块中的结冰树木。新建世界会加入 4 个这类区块，每个区块固定生成 8 棵；动态地形系统也能在既有地表世界中补入 2 棵。	Cây đóng băng sinh ra ở khối vùng tuyết trong khu mảnh đảo mặt trăng. Thế giới mới tạo sẽ thêm 4 khối loại này, mỗi khối luôn sinh 8 cây; hệ thống địa hình động cũng có thể bổ sung 2 cây vào thế giới mặt đất đã có.
+雾松是热度为 -300 的强制冷源。玩家进入 30 距离内时，周围开始显示局部降雪；离开至 50 距离外后停止。	Sương Tùng là nguồn lạnh cưỡng chế có nhiệt độ -300. Khi người chơi vào trong khoảng cách 30, xung quanh bắt đầu hiện tuyết rơi cục bộ; ra xa quá 50 thì dừng.
+每棵雾松生成后会立即检查自身 8 距离内的雪堆，之后每 960 秒重复：少于 5 个时，在自身 8 距离内尝试新增 1 个；达到 5 个后，随机让其中一个未满级雪堆生长 1 次。雪堆最多生长 10 次，每次放大 1.1 倍并增加 1 次剩余挖掘次数。多棵雾松可以共同影响范围内的雪堆。	Mỗi cây Sương Tùng sinh ra sẽ kiểm tra ngay các đống tuyết trong khoảng cách 8 quanh mình, sau đó lặp lại mỗi 960 giây: ít hơn 5 đống thì thử thêm 1 đống trong khoảng cách 8; đủ 5 đống thì chọn ngẫu nhiên một đống chưa đạt cấp tối đa cho lớn thêm 1 lần. Đống tuyết lớn tối đa 10 lần, mỗi lần phóng to 1,1 lần và thêm 1 lượt đào còn lại. Nhiều cây Sương Tùng có thể cùng tác động lên đống tuyết trong phạm vi.
+当前版本没有砍伐、挖掘、采集或掉落入口。	Phiên bản hiện tại không có cách chặt, đào, thu hoạch hay rơi đồ.
+一种生成在洞穴远古遗迹祭坛区域的传送建筑。专属区块固定出现 1 座未完成基座，周围分布远古墙、营火、帐篷、枯萎洞穴花、蛛网高蘑菇树和烹饪锅；动态地形系统也能在既有洞穴中补入该基座。	Công trình dịch chuyển sinh ra ở khu tế đàn di tích cổ đại trong hang động. Khối riêng luôn có 1 bệ chưa hoàn thiện, xung quanh phân bố tường cổ đại, Lửa Trại, lều, hoa hang động héo, cây nấm cao giăng tơ và Nồi Hầm; hệ thống địa hình động cũng có thể bổ sung bệ này vào hang động đã có.
+向基座投入 1 个<0/>橙色月眼后，会永久转化为完成态。完成后的传送、目标范围和备注规则与<1>丛林晶塔</1>相同：右键可从当前分片 5000 距离内的全部已完成晶塔与木牌中选择目标，无消耗、无冷却，不能跨越地表与洞穴。	Bỏ 1 <0/>Thấu Kính Mặt Trăng Cam vào bệ thì chuyển vĩnh viễn sang trạng thái hoàn chỉnh. Quy tắc dịch chuyển, phạm vi mục tiêu và ghi chú sau khi hoàn chỉnh giống <1>Đế Tinh Tháp Rừng Rậm</1>: chuột phải để chọn mục tiêu trong mọi tinh tháp đã hoàn chỉnh và Bảng Hiệu trong phạm vi 5000 của phân mảnh hiện tại, không tốn gì, không hồi chiêu, không đi được giữa mặt đất và hang động.
+一种生成在月岛矿区的传送建筑。陨石地皮专属区块固定出现 1 座未完成基座；动态地形系统也能在既有地表世界中补入该基座。	Công trình dịch chuyển sinh ra ở khu mỏ đảo mặt trăng. Khối riêng nền đất thiên thạch luôn có 1 bệ chưa hoàn thiện; hệ thống địa hình động cũng có thể bổ sung bệ này vào thế giới mặt đất đã có.
+向基座投入 1 个<0/>蓝色月眼后，会永久转化为完成态。完成后的传送、目标范围和备注规则与<1>丛林晶塔</1>相同：右键可从当前分片 5000 距离内的全部已完成晶塔与木牌中选择目标，无消耗、无冷却，不能跨越地表与洞穴。	Bỏ 1 <0/>Thấu kính mặt trăng xanh vào bệ thì chuyển vĩnh viễn sang trạng thái hoàn chỉnh. Quy tắc dịch chuyển, phạm vi mục tiêu và ghi chú sau khi hoàn chỉnh giống <1>Đế Tinh Tháp Rừng Rậm</1>: chuột phải để chọn mục tiêu trong mọi tinh tháp đã hoàn chỉnh và Bảng Hiệu trong phạm vi 5000 của phân mảnh hiện tại, không tốn gì, không hồi chiêu, không đi được giữa mặt đất và hang động.
+一种在远古档案馆供能时出现的施工基座，但当前版本没有可用的建造材料表，无法通过正常玩家交互完成或转化为首领。	Bệ thi công xuất hiện khi Văn Khố Cổ Đại được cấp năng lượng, nhưng phiên bản hiện tại không có bảng nguyên liệu xây dựng khả dụng, không thể hoàn thành hay biến thành trùm bằng tương tác bình thường của người chơi.
+出现	Xuất hiện
+档案馆从断电切换为供能时，每个档案馆基座若不在 9600 秒冷却中，会在自身位置尝试生成 1 座秩序残躯，并立即开始新的 9600 秒冷却，相当于 20 个完整游戏日。	Khi văn khố chuyển từ mất điện sang có năng lượng, mỗi bệ văn khố nếu không trong thời gian hồi 9600 giây sẽ thử sinh 1 Tàn Thể Trật Tự tại vị trí của nó, và bắt đầu ngay thời gian hồi 9600 giây mới, tương đương 20 ngày trọn trong game.
+若该基座 3 距离内已经存在秩序残躯或秩序，本次不会重复生成，但冷却仍会开始。冷却由计时器保存，重载不会重置。	Nếu trong khoảng cách 3 quanh bệ đã có Tàn Thể Trật Tự hoặc Trật Tự thì lần này không sinh trùng, nhưng hồi chiêu vẫn bắt đầu. Hồi chiêu được lưu bằng đồng hồ đếm, tải lại không bị đặt lại.
+维持条件	Điều kiện duy trì
+秩序残躯每 0.5 秒检查自身 120 距离内同时属于宝石插座和档案馆开关、且已经嵌入宝石的对象。少于 3 个时会直接消失，不返还物品，也不会产生战利品。	Tàn Thể Trật Tự cứ 0,5 giây kiểm tra các đối tượng trong khoảng cách 120 quanh mình vừa là hốc đá quý vừa là công tắc văn khố và đã khảm đá quý. Ít hơn 3 thì nó biến mất ngay, không trả vật phẩm, cũng không sinh chiến lợi phẩm.
+只要范围内持续保有至少 3 个符合条件的插座，残躯就会留在世界中；检查不要求档案馆当前仍处于供能状态。	Chỉ cần trong phạm vi luôn giữ được ít nhất 3 hốc đạt điều kiện, tàn thể sẽ ở lại thế giới; việc kiểm tra không yêu cầu văn khố hiện vẫn đang có năng lượng.
+无法完成建造	Không thể hoàn thành xây dựng
+秩序残躯带有施工交互，但没有注册任何合法材料。建造界面不存在可投入的材料槽，放入任意物品都会被拒绝；空容器也不能提交。因此当前版本不能通过秩序残躯生成秩序，旧材料组合不生效。	Tàn Thể Trật Tự có tương tác thi công nhưng không đăng ký bất kỳ nguyên liệu hợp lệ nào. Giao diện xây dựng không có ô nguyên liệu để bỏ vào, bỏ vật phẩm nào cũng bị từ chối; hộp rỗng cũng không nộp được. Vì vậy phiên bản hiện tại không thể tạo Trật Tự qua Tàn Thể Trật Tự, tổ hợp nguyên liệu cũ không có hiệu lực.
+它没有生命、可锤击或常规拆除能力；除控制台等非正常方式外，只能通过让 120 距离内符合条件的宝石插座少于 3 个，使其在下一次 0.5 秒检查时消失。	Nó không có máu, không đập búa được và không tháo dỡ thông thường được; ngoài các cách bất thường như bảng lệnh, chỉ có thể làm cho số hốc đá quý đạt điều kiện trong khoảng cách 120 ít hơn 3, để nó biến mất ở lần kiểm tra 0,5 giây kế tiếp.
+一种由多种暗影生物掉落的可堆叠材料。基础掉落如下：	Vật liệu xếp chồng được, rơi từ nhiều sinh vật bóng tối. Mức rơi cơ bản như sau:
+来源	Nguồn
+固定数量	Số lượng cố định
+额外独立判定	Xét độc lập thêm
+<0/> 刮擦形墨荒	<0/> Quái Mực Tai Ương dạng cào xước
+<0/> 尖叫形墨荒	<0/> Quái Mực Tai Ương dạng gào thét
+<0/> 躁动形墨荒	<0/> Quái Mực Tai Ương dạng bồn chồn
+<0/> 蛇形墨荒	<0/> Quái Mực Tai Ương dạng rắn
+表中的每个 50% 都单独判定，并会受到击杀者幸运值修正；固定数量不受幸运值影响。没有正幸运值时，熔合暗影平均掉落 3 个，四种墨荒平均掉落 4 个，恶液平均掉落 1.5 个。总幸运值为 <0/> 时，单次 50% 的实际概率为 <1/>。	Mỗi mức 50% trong bảng được xét riêng và được điều chỉnh theo giá trị may mắn của người hạ gục; số lượng cố định không chịu ảnh hưởng may mắn. Khi không có may mắn dương, Vong Linh Hợp Nhất rơi trung bình 3, bốn loại Quái Mực Tai Ương rơi trung bình 4, Dịch Nhầy rơi trung bình 1,5. Khi tổng giá trị may mắn là <0/>, xác suất thực của một lần 50% là <1/>.
+主要用于建造未完成的地狱传送门，以及制作恶魔之翼、炫彩鸣角、斑驳之魂、血红法杖、老化信号发射器、机械信标和失衡等物品。交给章鱼国王也属于特殊交易，可触发绝望石奖励。	Chủ yếu dùng để xây Cổng Địa Ngục Chưa Hoàn Thành, và chế tạo Cánh Ác Quỷ, Tù Và Rực Rỡ, Linh Hồn Loang Lổ, Trượng Huyết Hồng, Máy Phát Tín Hiệu Cũ Kỹ, Đèn Hiệu Cơ Khí, Mất Cân Bằng, v.v. Giao cho Vua Bạch Tuộc cũng là giao dịch đặc biệt, có thể kích hoạt phần thưởng Đá Kinh Hoàng.
+整堆丢到地面时会自动拆出单个魂球，直到自身 4 距离内检测到 10 个魂类实体，或该堆已经拆完；这只改变地面显示方式，不会增减总数量。	Khi vứt cả chồng xuống đất sẽ tự tách ra từng quả cầu hồn, đến khi phát hiện 10 thực thể loại hồn trong khoảng cách 4 quanh mình, hoặc chồng đó đã tách hết; việc này chỉ đổi cách hiển thị trên đất, không làm tăng giảm tổng số.
+一种可堆叠的材料。亲自采集 <0/>花、<1/>邪恶花或 <2/>荧光花时，有 2% 的概率额外获得 1 个；荧光花的单株、双株和三株形态均可触发。这项采集奖励不受幸运值影响。花瓣制作配方已停用。	Vật liệu xếp chồng được. Tự tay hái <0/>Hoa, <1/>Hoa Ác hoặc <2/>Hoa Đèn có 2% xác suất được thêm 1; dạng đơn, đôi và ba cây của Hoa Đèn đều kích hoạt được. Phần thưởng hái này không chịu ảnh hưởng may mắn. Công thức chế tạo cánh hoa đã ngừng dùng.
+花	Hoa
+邪恶花	Hoa Ác
+也可以由下列生物概率掉落：	Cũng có thể rơi theo xác suất từ các sinh vật sau:
+基础概率	Xác suất cơ bản
+两项掉落都会读取击杀者幸运值。没有正幸运值时为 1%；总幸运值为 <0/> 时，实际概率为 <1/>。	Cả hai mục rơi đều đọc giá trị may mắn của người hạ gục. Khi không có may mắn dương là 1%; khi tổng giá trị may mắn là <0/>, xác suất thực là <1/>.
+主要用于制作魔法礼帽和魔力花。魔法玫瑰的旧配方已停用，不属于当前用途。	Chủ yếu dùng để chế tạo Mũ Ảo Thuật và Hoa Ma Lực. Công thức cũ của Hoa Hồng Phép Thuật đã ngừng dùng, không thuộc công dụng hiện tại.
+一种可部署的传送建筑物品。每只章鱼国王在当前存档中的第一次有效交易会将 1 个成品放入奖励宝箱；白天或黄昏向章鱼国王提交任意熟食，或其指定的特殊物品，都可以完成这次交易。交易次数会随存档保存，因此之后的普通交易不会再次赠送。	Vật phẩm công trình dịch chuyển triển khai được. Lần giao dịch hợp lệ đầu tiên của mỗi Vua Bạch Tuộc trong bản lưu hiện tại sẽ bỏ 1 thành phẩm vào rương thưởng; ban ngày hoặc hoàng hôn nộp bất kỳ món chín nào, hoặc vật phẩm đặc biệt nó chỉ định, cho Vua Bạch Tuộc đều hoàn thành được giao dịch này. Số lần giao dịch được lưu theo bản lưu, nên các giao dịch thường sau đó không tặng lại.
+部署后会变成带珊瑚底座的完成态，并立即加入晶塔网络。传送、目标范围和备注规则与<0>丛林晶塔</0>相同：右键可从当前分片 5000 距离内的全部已完成晶塔与木牌中选择目标，无消耗、无冷却，不能跨越地表与洞穴。	Sau khi triển khai sẽ thành trạng thái hoàn chỉnh có đế san hô và gia nhập mạng lưới tinh tháp ngay. Quy tắc dịch chuyển, phạm vi mục tiêu và ghi chú giống <0>Đế Tinh Tháp Rừng Rậm</0>: chuột phải để chọn mục tiêu trong mọi tinh tháp đã hoàn chỉnh và Bảng Hiệu trong phạm vi 5000 của phân mảnh hiện tại, không tốn gì, không hồi chiêu, không đi được giữa mặt đất và hang động.
+使用普通锤子锤击 1 次可拆除，并掉落原物品；重新部署后仍可继续使用。	Dùng Búa thường đập 1 lần là tháo được và rơi ra vật phẩm gốc; triển khai lại vẫn dùng tiếp được.
+一种由月亮阵营生物产生的可堆叠材料。	Vật liệu xếp chồng được, do sinh vật phe mặt trăng sinh ra.
+获取方式	Cách nhận
+死亡时固定 3 个，另有 1 次 50% 判定	Khi chết cố định 3, thêm 1 lần xét 50%
+受击后生命不高于 2200 时立即掉落 1 个	Khi bị đánh mà máu không quá 2200 thì rơi ngay 1
+两个 50% 死亡掉落会读取击杀者幸运值；固定数量不受影响。没有正幸运值时，敌意虚影和致命亮茄平均各掉落 3.5 个。总幸运值为 <0/> 时，单次 50% 的实际概率为 <1/>。	Hai mức rơi 50% khi chết đọc giá trị may mắn của người hạ gục; số lượng cố định không chịu ảnh hưởng. Khi không có may mắn dương, Vô Định Thù Địch và Hoa Sáng Chết Chóc rơi trung bình mỗi loại 3,5. Khi tổng giá trị may mắn là <0/>, xác suất thực của một lần 50% là <1/>.
+牧者的受击掉落没有一次性限制：生命保持在 2200 或以下时，后续每次受击都可再次触发 1 个。	Việc rơi khi bị đánh của Sinh Vật Vụn Vỡ không giới hạn một lần: khi máu vẫn ở mức 2200 trở xuống, mỗi lần bị đánh sau đó đều có thể kích hoạt thêm 1.
+主要用于建造未完成的地狱传送门，以及制作流星法杖、天使之翼、炫彩鸣角、归墟、斑驳之魂、机械信标、机械魔眼、星辰披风、十字项链和失衡等物品。交给章鱼国王也属于特殊交易，可触发纯粹辉煌奖励。	Chủ yếu dùng để xây Cổng Địa Ngục Chưa Hoàn Thành, và chế tạo Trượng Sao Băng, Cánh Thiên Thần, Tù Và Rực Rỡ, Quy Khư, Linh Hồn Loang Lổ, Đèn Hiệu Cơ Khí, Ma Nhãn Cơ Khí, Áo Choàng Tinh Thần, Dây Chuyền Thánh Giá và Mất Cân Bằng, v.v. Giao cho Vua Bạch Tuộc cũng là giao dịch đặc biệt, có thể kích hoạt phần thưởng Quang Thạch Tinh Khiết.
+整堆丢到地面时与暗影之魂相同，会自动拆出单个魂球，直到自身 4 距离内检测到 10 个魂类实体，或该堆已经拆完；总数量不变。	Khi vứt cả chồng xuống đất giống Linh Hồn Bóng Đêm, tự tách ra từng quả cầu hồn, đến khi phát hiện 10 thực thể loại hồn trong khoảng cách 4 quanh mình, hoặc chồng đó đã tách hết; tổng số không đổi.
+一种从寒颤棘植株采集的可堆叠食材。直接食用的三维变化为：	Nguyên liệu nấu ăn xếp chồng được, thu hoạch từ Cây Gai Rùng Mình. Thay đổi ba chỉ số khi ăn trực tiếp:
+变化	Thay đổi
+<0/> 生命	<0/> Máu
+<0/> 饥饿	<0/> Độ no
+保鲜时间为 350 秒，腐烂后变成 1 个<0/>冰，而不是腐烂食物。它具有 1 点菜度，可以作为烹饪锅食材。	Thời gian giữ tươi 350 giây, thối rữa thì thành 1 <0/>Băng, không phải đồ ăn thối. Nó có 1 điểm độ rau, dùng làm nguyên liệu Nồi Hầm được.
+现行制作配方中，1 个寒颤棘用于制作泰坦药水；3 个寒颤棘与伏特羊奶×1、冰×5、莎草纸×4可制作奶茶杯。	Trong công thức chế tạo hiện hành, 1 Gai Rùng Mình dùng chế tạo Thuốc Titan; 3 Gai Rùng Mình cùng Sữa Vôn Dương×1, Băng×5, Giấy Cói×4 chế tạo được Cốc Trà Sữa.
+一种从火焰花植株采集的可堆叠食材。直接食用的三维变化为：	Nguyên liệu nấu ăn xếp chồng được, thu hoạch từ Cây Hoa Lửa. Thay đổi ba chỉ số khi ăn trực tiếp:
+保鲜时间为 800 秒，腐烂后变成腐烂食物。它具有 1 点菜度，可以作为烹饪锅食材。	Thời gian giữ tươi 800 giây, thối rữa thì thành đồ ăn thối. Nó có 1 điểm độ rau, dùng làm nguyên liệu Nồi Hầm được.
+现行用途包括：炽心熏香瓶消耗 12 个；黑曜石药水和狱火药水各消耗 1 个；3 个火焰花与伏特羊奶×1、冰×5、莎草纸×4可制作奶茶杯。	Công dụng hiện hành gồm: Bình Hương Xích Tâm tốn 12; Thuốc Hắc Diệu Thạch và Thuốc Hỏa Ngục mỗi loại tốn 1; 3 Hoa Lửa cùng Sữa Vôn Dương×1, Băng×5, Giấy Cói×4 chế tạo được Cốc Trà Sữa.
+一种由<0>食火恐鸟</0>掉落的可堆叠材料，基础概率为 3%。该判定会读取击杀者幸运值；总幸运值为 <1/> 时，实际概率为 <2/>。	Vật liệu xếp chồng được, do <0>Hỏa Thực Điểu</0> rơi ra, xác suất cơ bản 3%. Lượt xét này đọc giá trị may mắn của người hạ gục; khi tổng giá trị may mắn là <1/>, xác suất thực là <2/>.
+丢在地面时会成为热度 100 的热源。放入物品栏、背包或手持时不会提供热量：当前实现只设置了地面热度，没有设置原版温度系统读取的携带热度。	Khi vứt trên đất thành nguồn nhiệt có nhiệt độ 100. Để trong kho đồ, ba lô hoặc cầm tay thì không cho nhiệt: bản hiện thực hiện tại chỉ đặt nhiệt khi ở trên đất, không đặt nhiệt mang theo mà hệ thống nhiệt độ game gốc đọc.
+可以交易，交易价值为 100。当前版本没有制作、烹饪或其他消耗用途。	Giao dịch được, giá trị giao dịch 100. Phiên bản hiện tại không có công dụng chế tạo, nấu ăn hay tiêu hao nào khác.
+一种可堆叠的机械材料。	Vật liệu cơ khí xếp chồng được.
+数量或概率	Số lượng hoặc xác suất
+拆除激活探测器	Tháo Máy Dò Đã Kích Hoạt
+固定 1 个	Cố định 1
+50% 基础概率掉落 1 个	Xác suất cơ bản 50% rơi 1
+双宿双飞	Song Túc Song Phi
+两种原版双子魔眼的 50% 判定会读取击杀者幸运值；总幸运值为 <0/> 时，实际概率为 <1/>。	Mức xét 50% của hai loại Song Sinh Ma Nhãn game gốc đọc giá trị may mắn của người hạ gục; khi tổng giá trị may mắn là <0/>, xác suất thực là <1/>.
+将 1 个交给探测器底座可完成第二阶段装配；之后还需交付失效探测器才能完全激活。拆除已装入角铁的探测器会固定返还该角铁。制作碎裂核心需要 2 个。	Giao 1 cái cho đế máy dò để hoàn thành lắp ráp giai đoạn hai; sau đó còn phải giao Máy Dò Hỏng mới kích hoạt hoàn toàn. Tháo máy dò đã lắp thép góc sẽ trả cố định thanh thép góc đó. Chế tạo Lõi Vỡ Nát cần 2 cái.
+一种由<0/>可疑窥视者掉落的可堆叠材料，基础概率为 50%。该判定会读取击杀者幸运值；总幸运值为 <1/> 时，实际概率为 <2/>。	Vật liệu xếp chồng được, do <0/>Cầu Mắt Khả Nghi rơi ra, xác suất cơ bản 50%. Lượt xét này đọc giá trị may mắn của người hạ gục; khi tổng giá trị may mắn là <1/>, xác suất thực là <2/>.
+现行用途包括：魔眼法杖需要 2 个，可疑的眼球需要 6 个，箭矢药水需要 1 个。	Công dụng hiện hành gồm: Trượng Ma Nhãn cần 2, Nhãn Cầu Khả Nghi cần 6, Thuốc Mũi Tên cần 1.
+一种从闪耀根植株采集的可堆叠食材。物品会发出半径 0.5 的黄色微光。	Nguyên liệu nấu ăn xếp chồng được, thu hoạch từ Cây Rễ Lấp Lánh. Vật phẩm phát ánh sáng vàng yếu bán kính 0,5.
+直接食用的三维变化为：	Thay đổi ba chỉ số khi ăn trực tiếp:
+保鲜时间为 2400 秒，腐烂后变成腐烂食物。它具有 1 点菜度，可以作为烹饪锅食材。	Thời gian giữ tươi 2400 giây, thối rữa thì thành đồ ăn thối. Nó có 1 điểm độ rau, dùng làm nguyên liệu Nồi Hầm được.
+现行用途包括：虫洞药水、敏捷药水、耐力药水和挖矿药水各消耗 1 个；3 个闪耀根与伏特羊奶×1、冰×5、莎草纸×4可制作奶茶杯。	Công dụng hiện hành gồm: Thuốc Hố Sâu, Thuốc Nhanh Nhẹn, Thuốc Bền Bỉ và Thuốc Đào Quặng mỗi loại tốn 1; 3 Rễ Lấp Lánh cùng Sữa Vôn Dương×1, Băng×5, Giấy Cói×4 chế tạo được Cốc Trà Sữa.
+一种固定生成在地表海上遗迹岛屿中的建筑。每个新世界生成 1 座封闭入口；2.4.2 起入口只接受 1 把<0><1/></0><2>神庙钥匙</2>。钥匙来自世纪之花宝藏袋，远古钥匙不能再用于开门。	Công trình sinh cố định trên đảo di tích ngoài biển mặt đất. Mỗi thế giới mới sinh 1 lối vào đóng kín; từ 2.4.2 lối vào chỉ nhận 1 <0><1/></0><2>Chìa Khóa Đền Thờ</2>. Chìa khóa đến từ Túi Báu Hoa Thế Kỷ, Chìa Khóa Cổ không còn dùng để mở cửa được.
+交付钥匙后，入口会播放开启动画，并将 1 个仿-丛林晶塔直接交给距离入口最近的玩家；约 1.2 秒后永久替换为开放入口。开启状态会随存档保存，奖励不会重复发放。	Giao chìa khóa xong, lối vào phát hoạt ảnh mở, và giao thẳng 1 Tinh Tháp Rừng cho người chơi gần lối vào nhất; khoảng 1,2 giây sau được thay vĩnh viễn bằng lối vào mở. Trạng thái mở được lưu theo bản lưu, phần thưởng không phát lặp lại.
+内部结构	Cấu trúc bên trong
+首次进入时生成 15 个独立房间和 17 条双向连接门。入口房为 1 号房，丛林蜥蜴祭坛位于 15 号房。两条等长最短路线为：	Lần vào đầu tiên sẽ tạo 15 phòng độc lập và 17 cửa nối hai chiều. Phòng vào là phòng số 1, Tế Đàn Thằn Lằn Rừng Rậm nằm ở phòng số 15. Hai đường ngắn nhất dài bằng nhau là:
+每扇门按相邻房间方向显示为“神庙门·左/右/上/下”，1 号房另有离开神庙的出口。方向门只用于房间连通，不是独立可获取对象。	Mỗi cửa hiển thị theo hướng phòng liền kề là “Cửa Đền Thờ·Trái/Phải/Trên/Dưới”, phòng số 1 còn có lối ra rời đền thờ. Cửa theo hướng chỉ dùng để nối phòng, không phải đối tượng lấy riêng được.
+1 号房的“神庙门.离开”由内部房间系统自动生成，并与外部开放入口双向绑定。使用时不消耗物品、没有冷却或镜头等待；幽灵作祟也会立即触发返程。该门没有独立锤击、采集或搬运入口，只随神庙内部存在。	“Cửa Đền Thờ.Rời đi” ở phòng số 1 do hệ thống phòng bên trong tự tạo và liên kết hai chiều với lối vào mở bên ngoài. Dùng nó không tốn vật phẩm, không hồi chiêu hay chờ chuyển cảnh; bị ma quấy phá cũng kích hoạt trở ra ngay. Cửa này không có cách đập búa, thu hoạch hay khiêng riêng, chỉ tồn tại cùng nội thất đền thờ.
+<0>丛林蜥蜴祭坛</0>位于末端房间，既能烤制单个可烹饪物，也能接受<1>丛林蜥蜴电池</1>召唤<2>石巨人</2>。祭坛还会每隔 3–5 个游戏日补充电池，详见祭坛词条。	<0>Tế Đàn Thằn Lằn Rừng Rậm</0> nằm ở phòng cuối, vừa nướng được từng vật nấu được, vừa nhận <1>Pin Thằn Lằn Rừng Rậm</1> để triệu hồi <2>Golem Đá</2>. Tế đàn còn bổ sung pin sau mỗi 3–5 ngày trong game, xem mục tế đàn.
+房间物件与机关	Vật thể và bẫy trong phòng
+2.4.2 的房间会布置可阻挡移动的石柱、长明灯、陶罐、铸币堆和飞镖机关；末端房间还有<0>远古箱子</0>。破坏陶罐、采集铸币堆和开启箱子可取得补给，但外观相近的蝎子伏击罐藏有敌人。	Phòng của 2.4.2 được bố trí cột đá chặn di chuyển, đèn trường minh, chum sành, đống đồng xu và bẫy phi tiêu; phòng cuối còn có <0>Rương Cổ Xưa</0>. Đập chum sành, nhặt đống đồng xu và mở rương lấy được tiếp tế, nhưng Chum Phục Kích Bọ Cạp trông tương tự lại giấu kẻ địch.
+<0>遗迹石柱</0>与<1>残破石柱</1>形成障碍，不能采矿取材。	<0>Cột Đá Di Tích</0> và <1>Cột Đá Đổ Nát</1> tạo thành chướng ngại, không đào lấy vật liệu được.
+<0>遗迹长明灯</0>提供照明；<1>遗迹陶罐</1>可锤碎，<2>蝎子伏击罐</2>会放出蝎子。	<0>Đèn Trường Minh Di Tích</0> cung cấp ánh sáng; <1>Chum Sành Di Tích</1> đập vỡ được, <2>Chum Phục Kích Bọ Cạp</2> sẽ thả bọ cạp.
+<0>遗迹铸币</0>来自<1>小堆铸币</1>和<2>大堆铸币</2>。	<0>Đồng Xu Di Tích</0> đến từ <1>Đống Xu Nhỏ</1> và <2>Đống Xu Lớn</2>.
+<0>墙面飞镖机关</0>由<1>飞镖压力板</1>触发；房间中还有<2>直射飞镖机关</2>、<3>散射飞镖机关</3>、<4>旋转飞镖机关</4>、<5>踏板飞镖机关</5>与<6>遗迹地刺机关</6>。	<0>Bẫy Phi Tiêu Trên Tường</0> được kích hoạt bởi <1>Tấm Áp Lực Phi Tiêu</1>; trong phòng còn có <2>Bẫy Phi Tiêu Bắn Thẳng</2>, <3>Bẫy Phi Tiêu Bắn Tỏa</3>, <4>Bẫy Phi Tiêu Xoay</4>, <5>Bẫy Phi Tiêu Bàn Đạp</5> và <6>Bẫy Chông Di Tích</6>.
+经过神庙门后有 3 秒到达保护，期间不会成为神庙机关的命中或压力板触发目标。保护结束后仍需避开箭矢与尖刺；这些机关不会因为玩家骑着女巫扫帚而自动失效。	Sau khi qua Cửa Đền Thờ có 3 giây bảo hộ khi đến nơi, trong thời gian đó không trở thành mục tiêu trúng đòn của bẫy đền thờ hay kích hoạt tấm áp lực. Hết bảo hộ vẫn phải né tên và gai; các bẫy này không tự mất hiệu lực vì người chơi cưỡi Chổi Phù Thủy.
+神庙内部不会生成蛙雨青蛙；猎犬袭击也会排除处于内部的玩家。这不阻止已经存在的敌人或神庙机关攻击。	Bên trong đền thờ không sinh ếch mưa; Chó Săn tập kích cũng loại trừ người chơi đang ở bên trong. Điều này không ngăn kẻ địch đã có sẵn hoặc bẫy đền thờ tấn công.
+<0>开放入口</0>	<0>Lối vào mở</0>
+交付神庙钥匙后永久替换封闭入口，并通往 15 房间内部区域。	Sau khi giao Chìa Khóa Đền Thờ, nó thay vĩnh viễn lối vào đóng kín và dẫn đến khu bên trong 15 phòng.
+神庙开放入口	Lối vào mở của đền thờ
+开放入口可被锤击 4 次摧毁。玩家位于内部时，入口若被点燃会立即熄灭。	Lối vào mở bị đập búa 4 lần sẽ vỡ. Khi người chơi đang ở bên trong, nếu lối vào bị đốt cháy sẽ tắt ngay.
+一种机械部件。开启<0><1/></0><2>毁灭者宝藏袋</2>，固定获得 1 个；拆除激活探测器，或拆除已经完成全部组装的充能探测器，也会固定返还 1 个。	Một bộ phận cơ khí. Mở <0><1/></0><2>Túi Báu Kẻ Hủy Diệt</2> luôn nhận 1; tháo Máy Dò Đã Kích Hoạt, hoặc tháo Máy Dò Nạp Năng Lượng đã lắp ráp xong toàn bộ, cũng trả cố định 1.
+它有两种装配用途：	Nó có hai công dụng lắp ráp:
+组装充能探测器时，必须先向探测器底座安装 1 个<0>机械角铁</0>，再交付 1 个失效探测器完成组装；顺序不能颠倒。	Khi lắp Máy Dò Nạp Năng Lượng, phải lắp 1 <0>Thép Góc Cơ Khí</0> vào đế máy dò trước, rồi giao 1 Máy Dò Hỏng để hoàn thành lắp ráp; không được đảo thứ tự.
+将失效探测器放在地面后直接交付 1 个<0>机械角铁</0>，会消耗这两件部件并生成激活探测器。	Đặt Máy Dò Hỏng xuống đất rồi giao thẳng 1 <0>Thép Góc Cơ Khí</0> sẽ tiêu hao hai bộ phận này và tạo ra Máy Dò Đã Kích Hoạt.
+使用普通锤子锤击激活探测器 5 次可将其拆除，并固定返还失效探测器和机械角铁。	Dùng Búa thường đập Máy Dò Đã Kích Hoạt 5 lần sẽ tháo được, trả cố định Máy Dò Hỏng và Thép Góc Cơ Khí.
+一种可堆叠至 40 个的蔬菜类食材，从成熟的死亡草植株上每次采得 2 个。洞穴中远古哨兵蜈蚣巢穴附近的腐化区会自然生成其植株，也可以移植<0>死亡草根</0>持续栽培。	Nguyên liệu loại rau xếp chồng tối đa 40, mỗi lần hái từ Cây Cỏ Tử Vong chín được 2. Vùng hủ hóa gần tổ rết lính canh cổ đại trong hang động mọc tự nhiên loại cây này, cũng có thể di thực <0>Rễ Cỏ Tử Vong</0> để trồng lâu dài.
+直接食用会损失 24 点 <0/>生命、25 点 <1/>饥饿和 10 点 <2/>理智。常温下 9999 秒后腐烂，约合 20.83 个游戏日，腐烂后变为 <3/>腐烂物。不能烹烤或晾晒。	Ăn trực tiếp mất 24 điểm <0/>máu, 25 điểm <1/>độ no và 10 điểm <2/>tinh thần. Ở nhiệt độ thường thối rữa sau 9999 giây, khoảng 20,83 ngày trong game, thối rữa thì thành <3/>Thối. Không thể nướng hay phơi.
+烹饪	Nấu ăn
+放入烹饪锅时提供 1 点蔬菜度，并参与两道专属料理：	Bỏ vào Nồi Hầm cho 1 điểm độ rau và tham gia hai món riêng:
+乌梅千层派：至少加入 1 个死亡草和 1 个夜莓。	Bánh Ngàn Lớp Mơ Muối: bỏ ít nhất 1 Cỏ Tử Vong và 1 Quả Dâu Đêm.
+夜幕沙拉：至少加入 1 个死亡草，且锅内蔬菜度合计不低于 2。	Salad Màn Đêm: bỏ ít nhất 1 Cỏ Tử Vong, và tổng độ rau trong nồi không thấp hơn 2.
+制作用途	Công dụng chế tạo
+产物	Thành phẩm
+消耗	Tiêu hao
+制作条件	Điều kiện chế tạo
+炼药桌；默认开启对应配置	Bàn Luyện Dược; mặc định bật cấu hình tương ứng
+死亡草也可直接加入尚有容量的奶茶杯：每个恢复 4 点杯内用量，并使茶味提高 4 个百分点、甜度和水量各降低 2 个百分点。以死亡草制作奶茶杯的配方与其他同类配方产出相同的默认奶茶杯，不会把所选材料预先写入杯内配比。	Cỏ Tử Vong cũng bỏ thẳng được vào Cốc Trà Sữa còn sức chứa: mỗi cái hồi 4 điểm lượng dùng trong cốc, đồng thời tăng tỷ lệ vị trà 4 điểm phần trăm, giảm độ ngọt và lượng nước mỗi thứ 2 điểm phần trăm. Công thức dùng Cỏ Tử Vong chế tạo Cốc Trà Sữa cho ra cùng Cốc Trà Sữa mặc định như các công thức cùng loại khác, không ghi sẵn nguyên liệu đã chọn vào tỷ lệ pha trong cốc.
+一种可堆叠至 40 个的制作材料。	Vật liệu chế tạo xếp chồng tối đa 40.
+击杀由<0>巨大雪堆</0>生成的<1>小雪怪</1>时，固定掉落 1 个，并另有一次 50% 基础概率额外掉落 1 个。额外掉落会读取击杀者幸运值；总幸运值为 <2/> 时，实际概率为 <3/>，固定掉落不受影响。	Khi giết <1>Người Tuyết Con</1> do <0>Đống Tuyết Khổng Lồ</0> sinh ra, rơi cố định 1, thêm một lần xác suất cơ bản 50% rơi thêm 1. Phần rơi thêm đọc giá trị may mắn của người hạ gục; khi tổng giá trị may mắn là <2/>, xác suất thực là <3/>, phần rơi cố định không bị ảnh hưởng.
+白天或黄昏可将 1 把冰雪刃交给章鱼国王，奖励宝箱中会获得 5 个雪怪绒毛，并同时结算该次交易的其他奖励。章鱼国王在夜晚不接受交易。	Ban ngày hoặc hoàng hôn có thể giao 1 Kiếm Băng Tuyết cho Vua Bạch Tuộc, rương thưởng sẽ có 5 Lông Người Tuyết, đồng thời kết toán các phần thưởng khác của giao dịch đó. Vua Bạch Tuộc không nhận giao dịch vào ban đêm.
+在工匠作坊制作寒霜符坠时消耗 6 个。	Chế tạo Bùa Hàn Sương ở Xưởng Thủ Công tốn 6 cái.
+在 <0/>寄居蟹隐士的一级商店中，雪怪绒毛×10与丛林孢子×10可制作 3 个寒颤棘根。	Trong cửa hàng cấp một của <0/>Cua Ẩn Sĩ, Lông Người Tuyết×10 và Bào Tử Rừng Rậm×10 chế tạo được 3 rễ Gai Rùng Mình.
+一种不可堆叠的科技站模块，记录了 <0/>暗影操控器的科技能力。	Mô-đun trạm khoa học không xếp chồng, ghi lại năng lực công nghệ của <0/>Tay Máy Bóng Tối.
+建造天基工作台时会额外生成 1 个压缩模块。将压缩模块部署在地面后，它会在 5 秒后扫描 10 单位范围，将范围内每个暗影操控器移除，并在原位置各生成 1 个压缩-暗影操控器；同一次扫描可以转换多个目标。扫描结束后，压缩模块会重新掉落，可继续使用。	Khi xây Bàn Làm Việc Thiên Cơ sẽ sinh thêm 1 Mô-đun Nén. Triển khai Mô-đun Nén xuống đất, sau 5 giây nó quét phạm vi 10 đơn vị, xóa từng Tay Máy Bóng Tối trong phạm vi và sinh 1 Nén - Máy Thao Túng Bóng Tối tại chỗ cũ; một lần quét có thể chuyển đổi nhiều mục tiêu. Quét xong, Mô-đun Nén rơi ra lại, dùng tiếp được.
+压缩-暗影操控器有两种互斥用途：	Nén - Máy Thao Túng Bóng Tối có hai công dụng loại trừ lẫn nhau:
+在物品栏选择“解压”，或在地面上右键“解压”，会在当前位置生成 1 个新的暗影操控器，并消耗该模块。	Chọn “Giải nén” trong kho đồ, hoặc chuột phải “Giải nén” khi ở trên đất, sẽ tạo 1 Tay Máy Bóng Tối mới tại vị trí hiện tại và tiêu hao mô-đun này.
+交给天基工作台，会消耗该模块并为工作台加入 3 级魔法科技。工作台不能重复安装同类模块；玩家在工作台 60 单位范围内可使用已接入的科技。	Giao cho Bàn Làm Việc Thiên Cơ sẽ tiêu hao mô-đun này và thêm công nghệ phép thuật cấp 3 cho bàn. Bàn không lắp trùng mô-đun cùng loại; người chơi trong phạm vi 60 đơn vị quanh bàn dùng được công nghệ đã nối.
+使用普通<0/>锤子锤击天基工作台 5 次将其拆除时，已安装的压缩-暗影操控器会固定返还。	Khi dùng <0/>Búa thường đập Bàn Làm Việc Thiên Cơ 5 lần để tháo dỡ, Nén - Máy Thao Túng Bóng Tối đã lắp được trả lại cố định.
+一种不可堆叠的科技站模块，用于携带或整合恶魔祭坛的专属科技。	Mô-đun trạm khoa học không xếp chồng, dùng để mang theo hoặc tích hợp công nghệ riêng của Tế Đàn Ác Quỷ.
