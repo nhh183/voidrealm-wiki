@@ -130,7 +130,7 @@
 攻击模式不会保存；重新载入世界后恢复为戳刺模式。	Chế độ tấn công không được lưu; tải lại thế giới thì trở về chế độ đâm.
 修理	Sửa chữa
 耐久未满时，可给予采摘的红蘑菇、蓝蘑菇或绿蘑菇中的任意一种进行修理。每次消耗 1 个并恢复 85 次耐久，最多恢复至 850；满耐久时不会接受蘑菇。	Khi độ bền chưa đầy, có thể đưa một trong Nấm Đỏ, Mũ Nấm Lam hoặc Mũ Nấm Lục để sửa. Mỗi lần tốn 1 cái, hồi 85 độ bền, tối đa 850; khi đầy độ bền sẽ không nhận nấm.
-苍霆之握、注铭晶刃和蘑菇长猫皮肤只改变外观及命中特效或声音，不改变伤害、距离、耐久、修理或攻击模式。蘑菇长矛支持武器重铸。	Các skin Thương Đình Chi Ác, Chú Minh Tinh Nhận và mèo dài nấm chỉ đổi ngoại hình, hiệu ứng trúng hoặc âm thanh, không đổi sát thương, tầm đánh, độ bền, sửa chữa hay chế độ tấn công. Trường Thương Nấm hỗ trợ rèn đúc vũ khí.
+苍霆之握、注铭晶刃和蘑菇长猫皮肤只改变外观及命中特效或声音，不改变伤害、距离、耐久、修理或攻击模式。蘑菇长矛支持武器重铸。	Các skin Thương Đình Chi Ác, Tinh Nhận Khắc Minh và Trường Mèo Nấm chỉ đổi ngoại hình, hiệu ứng trúng hoặc âm thanh, không đổi sát thương, tầm đánh, độ bền, sửa chữa hay chế độ tấn công. Trường Thương Nấm hỗ trợ rèn đúc vũ khí.
 由<0>星衍</0>转化而来的远程武器。它只能由犹格·索托斯之使持有和装备，擅长随射击距离与知识点提高单次攻击的箭矢数量和斩杀能力。	Vũ khí tầm xa chuyển hóa từ <0>Tinh Diễn</0>. Chỉ Sứ Giả Yog-Sothoth mới cầm và trang bị được, giỏi tăng số mũi tên và khả năng kết liễu mỗi đòn theo khoảng cách bắn và điểm tri thức.
 初次生成时面板伤害为75，攻击距离为12，装备时移动速度变为1.35倍。武器没有耐久，也不消耗箭矢。	Khi mới tạo, chỉ số sát thương là 75, tầm đánh 12, tốc độ chạy thành 1,35 lần khi trang bị. Vũ khí không có độ bền, cũng không tốn tên.
 每次攻击发射 <0>1+floor(知识点/30)</0> 支箭。第一支立即发射，其余箭矢在之后1秒内随机延迟出现；每支箭都独立造成当前面板伤害，并在命中时追加 <1>5×floor(施法者与目标距离)</1> 点无视吸收的伤害。	Mỗi đòn bắn <0>1+floor(điểm tri thức/30)</0> mũi tên. Mũi đầu bắn ngay, các mũi còn lại xuất hiện trễ ngẫu nhiên trong 1 giây sau; mỗi mũi gây độc lập sát thương bằng chỉ số hiện tại, và khi trúng cộng thêm <1>5×floor(khoảng cách người thi triển đến mục tiêu)</1> sát thương bỏ qua hấp thụ.

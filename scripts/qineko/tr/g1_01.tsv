@@ -130,10 +130,10 @@
 队伍在虚空回廊中失败后，全部可接取与已接取悬赏、累计完成数、领取记录和刷新计时都会重置，随后重新生成 10 个悬赏。	Sau khi đội thất bại trong Hành Lang Hư Không, toàn bộ truy nã có thể nhận và đã nhận, số hoàn thành tích lũy, ghi nhận nhận thưởng và đồng hồ làm mới đều được đặt lại, rồi tạo lại 10 truy nã.
 一种生成在洞穴腐化区域与水晶洞窟区域的可触摸石笋，具有两种外观，行为与生成结果完全相同。新建洞穴会在对应区域随机分布；动态地形系统也能在既有洞穴中补入包含它们的腐化或水晶洞窟区块。	Măng đá chạm vào được, sinh ra ở vùng hủ hóa và vùng hang pha lê trong hang động, có hai ngoại hình, hành vi và kết quả tạo ra hoàn toàn giống nhau. Hang động mới tạo sẽ phân bố ngẫu nhiên ở vùng tương ứng; hệ thống địa hình động cũng có thể bổ sung vào hang động đã có các khối vùng hủ hóa hoặc hang pha lê chứa chúng.
 触摸后会立刻损失 15 点理智，并在持续接触期间额外每秒损失 5 点理智。每持续 3 秒，会从下列 6 种结果中等概率随机生成 1 个；停止触摸后，持续掉落与额外理智下降立即结束。该过程没有冷却时间或次数上限。	Chạm vào sẽ mất ngay 15 điểm tinh thần, và trong lúc tiếp xúc liên tục còn mất thêm 5 điểm mỗi giây. Cứ kéo dài 3 giây, sinh ngẫu nhiên 1 trong 6 kết quả sau với xác suất bằng nhau; ngừng chạm thì việc rơi liên tục và tụt tinh thần thêm kết thúc ngay. Quá trình này không có hồi chiêu hay giới hạn số lần.
-<0/> 爬行梦魇	<0/> Ác Mộng Bò Trườn
-<0/> 梦魇尖喙	<0/> Ác Mộng Mỏ Nhọn
-爬行恐惧	Kinh Hoàng Bò Trườn
-恐怖尖喙	Mỏ Nhọn Kinh Hoàng
+<0/> 爬行梦魇	<0/> Ghê Sợ
+<0/> 梦魇尖喙	<0/> Ác Mộng
+爬行恐惧	Bò Rùng Rợn
+恐怖尖喙	Mỏ Khiếp Sợ
 三种暗影生物会作为实体直接出现在石笋附近，并不是可拾取物品。持续触摸至少 3 秒才能得到第一份结果；在没有其他理智变化时，第一份结果出现前总计会损失 30 点理智。	Ba loại sinh vật bóng tối xuất hiện thẳng dưới dạng thực thể gần măng đá, không phải vật phẩm nhặt được. Phải chạm liên tục ít nhất 3 giây mới nhận được kết quả đầu tiên; khi không có thay đổi tinh thần nào khác, trước khi kết quả đầu tiên xuất hiện sẽ mất tổng cộng 30 điểm tinh thần.
 <0>另一种外观</0>	<0>Ngoại hình khác</0>
 第二种外观使用相同的触摸消耗、生成池和时间间隔。	Ngoại hình thứ hai dùng cùng mức tiêu hao khi chạm, cùng nhóm sinh và cùng khoảng thời gian.

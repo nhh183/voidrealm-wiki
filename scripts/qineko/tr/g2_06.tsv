@@ -19,7 +19,7 @@
 带防水能力的物品	Vật phẩm có khả năng chống thấm
 继承该物品的防水比例，并获得电击绝缘；不会继承保暖或隔热数值。	Thừa hưởng tỉ lệ chống thấm của vật đó, và được cách điện chống giật; không thừa hưởng giá trị giữ ấm hay cách nhiệt.
 护甲	Giáp
-继承护甲减伤和位面防御。蜗壳护甲固定按 60% 减伤处理。	Thừa hưởng giảm sát thương và phòng thủ vị diện của giáp. Giáp Vỏ Ốc được xử lý cố định theo 60% giảm sát thương.
+继承护甲减伤和位面防御。蜗壳护甲固定按 60% 减伤处理。	Thừa hưởng giảm sát thương và phòng thủ vị diện của giáp. Giáp Vỏ Sên được xử lý cố định theo 60% giảm sát thương.
 三槽中的所有易腐物都会以正常腐烂速度的 5 倍反向恢复新鲜度，最高恢复至全鲜；已经腐烂并转化为其他物品的内容不会复原。该回鲜效果在猫趴未装备时也生效。	Mọi đồ dễ hỏng trong ba ô sẽ phục hồi ngược độ tươi với tốc độ gấp 5 lần tốc độ thối bình thường, tối đa đến tươi hoàn toàn; thứ đã thối và biến thành vật phẩm khác sẽ không phục nguyên. Hiệu ứng phục hồi độ tươi này vẫn hoạt động khi Mèo Nằm Ườn không được trang bị.
 护甲与耐久	Giáp và độ bền
 猫趴拥有 2000 点自身耐久，但只有第三槽放入护甲并实际吸收伤害时才会下降。若猫趴是唯一护甲，原始伤害为 <0/>、继承减伤为 <1/>、当前耐久比例为 <2/>，则：	Mèo Nằm Ườn có 2000 độ bền riêng, nhưng chỉ giảm khi ô thứ ba có giáp và thực sự hấp thụ sát thương. Nếu Mèo Nằm Ườn là giáp duy nhất, sát thương gốc là <0/>, giảm sát thương thừa hưởng là <1/>, tỉ lệ độ bền hiện tại là <2/>, thì:

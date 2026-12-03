@@ -59,9 +59,9 @@
 表中的每个 50% 都单独判定，并会受到击杀者幸运值修正；固定数量不受幸运值影响。没有正幸运值时，熔合暗影平均掉落 3 个，四种墨荒平均掉落 4 个，恶液平均掉落 1.5 个。总幸运值为 <0/> 时，单次 50% 的实际概率为 <1/>。	Mỗi mức 50% trong bảng được xét riêng và được điều chỉnh theo giá trị may mắn của người hạ gục; số lượng cố định không chịu ảnh hưởng may mắn. Khi không có may mắn dương, Vong Linh Hợp Nhất rơi trung bình 3, bốn loại Quái Mực Tai Ương rơi trung bình 4, Dịch Nhầy rơi trung bình 1,5. Khi tổng giá trị may mắn là <0/>, xác suất thực của một lần 50% là <1/>.
 主要用于建造未完成的地狱传送门，以及制作恶魔之翼、炫彩鸣角、斑驳之魂、血红法杖、老化信号发射器、机械信标和失衡等物品。交给章鱼国王也属于特殊交易，可触发绝望石奖励。	Chủ yếu dùng để xây Cổng Địa Ngục Chưa Hoàn Thành, và chế tạo Cánh Ác Quỷ, Tù Và Rực Rỡ, Linh Hồn Loang Lổ, Trượng Huyết Hồng, Máy Phát Tín Hiệu Cũ Kỹ, Đèn Hiệu Cơ Khí, Mất Cân Bằng, v.v. Giao cho Vua Bạch Tuộc cũng là giao dịch đặc biệt, có thể kích hoạt phần thưởng Đá Kinh Hoàng.
 整堆丢到地面时会自动拆出单个魂球，直到自身 4 距离内检测到 10 个魂类实体，或该堆已经拆完；这只改变地面显示方式，不会增减总数量。	Khi vứt cả chồng xuống đất sẽ tự tách ra từng quả cầu hồn, đến khi phát hiện 10 thực thể loại hồn trong khoảng cách 4 quanh mình, hoặc chồng đó đã tách hết; việc này chỉ đổi cách hiển thị trên đất, không làm tăng giảm tổng số.
-一种可堆叠的材料。亲自采集 <0/>花、<1/>邪恶花或 <2/>荧光花时，有 2% 的概率额外获得 1 个；荧光花的单株、双株和三株形态均可触发。这项采集奖励不受幸运值影响。花瓣制作配方已停用。	Vật liệu xếp chồng được. Tự tay hái <0/>Hoa, <1/>Hoa Ác hoặc <2/>Hoa Đèn có 2% xác suất được thêm 1; dạng đơn, đôi và ba cây của Hoa Đèn đều kích hoạt được. Phần thưởng hái này không chịu ảnh hưởng may mắn. Công thức chế tạo cánh hoa đã ngừng dùng.
+一种可堆叠的材料。亲自采集 <0/>花、<1/>邪恶花或 <2/>荧光花时，有 2% 的概率额外获得 1 个；荧光花的单株、双株和三株形态均可触发。这项采集奖励不受幸运值影响。花瓣制作配方已停用。	Vật liệu xếp chồng được. Tự tay hái <0/>Hoa, <1/>Hoa quỷ hoặc <2/>Hoa Đèn có 2% xác suất được thêm 1; dạng đơn, đôi và ba cây của Hoa Đèn đều kích hoạt được. Phần thưởng hái này không chịu ảnh hưởng may mắn. Công thức chế tạo cánh hoa đã ngừng dùng.
 花	Hoa
-邪恶花	Hoa Ác
+邪恶花	Hoa quỷ
 也可以由下列生物概率掉落：	Cũng có thể rơi theo xác suất từ các sinh vật sau:
 基础概率	Xác suất cơ bản
 两项掉落都会读取击杀者幸运值。没有正幸运值时为 1%；总幸运值为 <0/> 时，实际概率为 <1/>。	Cả hai mục rơi đều đọc giá trị may mắn của người hạ gục. Khi không có may mắn dương là 1%; khi tổng giá trị may mắn là <0/>, xác suất thực là <1/>.

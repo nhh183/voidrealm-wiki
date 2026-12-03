@@ -53,7 +53,7 @@
 这些是随机池权重抽取，不受幸运值影响。	Đây là rút theo trọng số trong bể ngẫu nhiên, không chịu ảnh hưởng may mắn.
 放入烹饪锅时提供 1 点鱼度和 1 点肉度。它没有熟制产物，尝试在火堆上烹饪会失败并返还原鱼。	Bỏ vào Nồi Hầm cho 1 điểm độ cá và 1 điểm độ thịt. Nó không có sản phẩm nướng chín, thử nướng trên lửa sẽ thất bại và trả lại cá nguyên.
 交给 <0/>猪王可换得 5 个 <1/>金块；沃特不能进行该交易。	Giao cho <0/>Vua Lợn đổi được 5 <1/>Vàng Thỏi; Wurt không thực hiện được giao dịch này.
-制作炽心熏香瓶时消耗 6 条，另需火焰花×12、刺针旋花×8和空瓶子×1。	Chế tạo Bình Hương Xích Tâm tốn 6 con, thêm Hoa Lửa×12, Hoa Gai Xoáy×8 và Chai Rỗng×1.
+制作炽心熏香瓶时消耗 6 条，另需火焰花×12、刺针旋花×8和空瓶子×1。	Chế tạo Bình Hương Xích Tâm tốn 6 con, thêm Hoa Lửa×12, Bìm Bịp Đất×8 và Chai Rỗng×1.
 它是 <0/>寄居蟹隐士每日钓鱼任务的候选目标之一。普通日期的候选池有 18 项，马年活动期间有 20 项；提交任务会消耗 1 条。	Nó là một trong các mục tiêu ứng viên của nhiệm vụ câu cá hằng ngày của <0/>Cua Ẩn Sĩ. Ngày thường bể ứng viên có 18 mục, trong sự kiện Năm Ngựa có 20 mục; nộp nhiệm vụ tốn 1 con.
 一种可堆叠至 40 个的可开采材料，由黄、红、蓝、紫、橙、绿六种宝石树产出。	Vật liệu khai thác được, xếp chồng tối đa 40, do sáu loại cây đá quý vàng, đỏ, lam, tím, cam, lục sản ra.
 砍倒宝石树时，矮树掉落 1 个、中树掉落 3 个、大树掉落 5 个；铲除树桩时，矮树或中树桩再掉 1 个，大树桩再掉 2 个。宝石树模式还会改变被动产出：	Đốn cây đá quý, cây thấp rơi 1, cây vừa rơi 3, cây lớn rơi 5; đào gốc thì gốc cây thấp hoặc vừa rơi thêm 1, gốc cây lớn rơi thêm 2. Chế độ cây đá quý còn thay đổi sản lượng bị động:
@@ -78,7 +78,7 @@
 也可把材料放入炼药桌，选择对应配方炼制；桌内每个材料单位的 33% 省料规则照常生效。	Cũng có thể bỏ nguyên liệu vào Bàn Luyện Dược và chọn công thức tương ứng để luyện; quy tắc 33% tiết kiệm cho mỗi đơn vị nguyên liệu trong bàn vẫn có hiệu lực như thường.
 复制	Nhân bản
 饮用后，以药水被食用时的位置为中心检查 16 距离。每个具备生命、战斗与移动能力且不在排除范围内的生物，都会在自身位置生成 1 只同种生物。	Sau khi uống, kiểm tra khoảng cách 16 quanh vị trí lúc dùng thuốc. Mỗi sinh vật có máu, khả năng chiến đấu và di chuyển, không nằm trong phạm vi loại trừ, sẽ sinh 1 sinh vật cùng loại tại vị trí của nó.
-玩家、玩家幽灵、处于收纳状态的实体、带有首领标记的生物、墙、食人花、阿比盖尔和模组通用随从不会被复制。符合条件的中立或敌对普通生物均可复制，不要求它正在攻击，也不按友好关系筛选。	Người chơi, hồn ma người chơi, thực thể đang ở trạng thái cất giữ, sinh vật mang dấu trùm, tường, Hoa Ăn Thịt Người, Abigail và tùy tùng chung của mod không bị nhân bản. Sinh vật thường trung lập hoặc thù địch đủ điều kiện đều nhân bản được, không yêu cầu đang tấn công, cũng không lọc theo quan hệ thân thiện.
+玩家、玩家幽灵、处于收纳状态的实体、带有首领标记的生物、墙、食人花、阿比盖尔和模组通用随从不会被复制。符合条件的中立或敌对普通生物均可复制，不要求它正在攻击，也不按友好关系筛选。	Người chơi, hồn ma người chơi, thực thể đang ở trạng thái cất giữ, sinh vật mang dấu trùm, tường, Củ Thịt, Abigail và tùy tùng chung của mod không bị nhân bản. Sinh vật thường trung lập hoặc thù địch đủ điều kiện đều nhân bản được, không yêu cầu đang tấn công, cũng không lọc theo quan hệ thân thiện.
 新生物使用同种生物的新生成状态，不继承原个体的当前生命、背包、驯养进度或主人关系。药水不限制复制数量，也没有持续时间或使用冷却；后续再次饮用可再次检查周围目标。	Sinh vật mới dùng trạng thái vừa sinh của loài đó, không kế thừa máu hiện tại, ba lô, tiến độ thuần hóa hay quan hệ chủ của cá thể gốc. Thuốc không giới hạn số lượng nhân bản, cũng không có thời gian kéo dài hay hồi chiêu; uống tiếp sau đó lại kiểm tra các mục tiêu xung quanh.
 一种可堆叠至 40 个的材料。	Vật liệu xếp chồng tối đa 40.
 击败 <0/>蚁狮时固定掉落 9 个；九份都是必定掉落，不受幸运值影响。	Đánh bại <0/>Kiến Sư Tử rơi cố định 9; cả chín phần đều chắc chắn rơi, không chịu ảnh hưởng may mắn.
@@ -97,7 +97,7 @@
 交给 <0/>猪王可换得 3 个 <1/>金块；沃特不能进行该交易。	Giao cho <0/>Vua Lợn đổi được 3 <1/>Vàng Thỏi; Wurt không thực hiện được giao dịch này.
 制作<0>臭味药水</0>时消耗 1 条。	Chế tạo <0>Thuốc Hôi Thối</0> tốn 1 con.
 它是寄居蟹隐士每日钓鱼任务的候选目标之一，提交任务会消耗 1 条。	Nó là một trong các mục tiêu ứng viên của nhiệm vụ câu cá hằng ngày của Cua Ẩn Sĩ, nộp nhiệm vụ tốn 1 con.
-一种可堆叠至 40 个的丛林材料。球状光虫、食人花和愤怒捕手死亡时各有 50% 基础概率掉落 1 个；这些独立概率会读取击杀者幸运值。总幸运值为 <0/> 时，实际概率为 <1/>。	Vật liệu rừng rậm xếp chồng tối đa 40. Sâu Bay Phát Quang, Hoa Ăn Thịt Người và Thợ Săn Cuồng Nộ khi chết mỗi loài có xác suất cơ bản 50% rơi 1; các xác suất độc lập này đọc giá trị may mắn của người hạ gục. Khi tổng giá trị may mắn là <0/>, xác suất thực là <1/>.
+一种可堆叠至 40 个的丛林材料。球状光虫、食人花和愤怒捕手死亡时各有 50% 基础概率掉落 1 个；这些独立概率会读取击杀者幸运值。总幸运值为 <0/> 时，实际概率为 <1/>。	Vật liệu rừng rậm xếp chồng tối đa 40. Bọ Trái Đèn, Củ Thịt và Thợ Săn Cuồng Nộ khi chết mỗi loài có xác suất cơ bản 50% rơi 1; các xác suất độc lập này đọc giá trị may mắn của người hạ gục. Khi tổng giá trị may mắn là <0/>, xác suất thực là <1/>.
 翻动岩石时也可能获得 1 个：平原及其他地皮为 25%，雨林地皮为 20%，深层雨林地皮为 50%；这是权重池抽取，不受幸运值影响。开启<0><1/></0><2>世纪之花宝藏袋</2>，固定获得随机 3–5 个丛林孢子，开袋时才抽取数量。<3>绿洲匣</3>权重 1 奖池也可能开出 1 个：未学会沙漠护目镜时约 3.7850%，已学会时约 3.6873%。	Lật đá cũng có thể được 1: đất đồng bằng và các nền đất khác là 25%, đất rừng mưa là 20%, đất rừng mưa sâu là 50%; đây là rút từ bể trọng số, không chịu ảnh hưởng may mắn. Mở <0><1/></0><2>Túi Báu Hoa Thế Kỷ</2> cố định nhận ngẫu nhiên 3–5 Bào Tử Rừng Rậm, số lượng được rút khi mở túi. Bể thưởng trọng số 1 của <3>Rương Ốc Đảo</3> cũng có thể mở ra 1: khi chưa học Kính Chắn Bụi khoảng 3,7850%, đã học thì khoảng 3,6873%.
 直接食用恢复 1 点 <0/>生命和 4.6875 点 <1/>饥饿，<2/>理智不变。它不会腐烂。可作为 15 秒燃料，也可按草类修复材料使用，每个修复 13 点耐久。	Ăn trực tiếp hồi 1 điểm <0/>máu và 4,6875 điểm <1/>độ no, <2/>tinh thần không đổi. Nó không thối rữa. Dùng làm nhiên liệu 15 giây được, cũng dùng được như vật liệu sửa loại cỏ, mỗi cái sửa 13 điểm độ bền.
 草薙剑：12 个；另需蜂刺×16、采下的草×6。	Kiếm Kusanagi: 12 cái; thêm Nọc×16, Cỏ Cắt×6.

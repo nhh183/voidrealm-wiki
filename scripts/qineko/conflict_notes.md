@@ -9,7 +9,7 @@ Vật phẩm DST gốc lấy tên từ mod “DST Tiếng Việt” (workshop 15
 (Máy giả kim, Tay Máy Bóng Tối…). Ngoại lệ: 长矛 giữ “Trường Thương” và 激光眼/魔焰眼 giữ “Mắt Laser”/“Mắt Ma Diễm” theo mod Void Realm
 (mod DST Tiếng Việt gọi là Giáo, Retinazor, Spazmatism).
 
-Tên skin đặt tay, cả hai mod không có, cần duyệt: Thương Đình Chi Ác (苍霆之握), Chú Minh Tinh Nhận (注铭晶刃), “mèo dài nấm” (蘑菇长猫).
+Tên skin 注铭晶刃 và 蘑菇长猫 lấy theo mod Void Realm (Tinh Nhận Khắc Minh, Trường Mèo Nấm).
 
 ## 7. Chỗ wiki tự mâu thuẫn hoặc đáng kiểm lại (ghi nhận khi dịch, CHƯA đối chiếu với code mod)
 
