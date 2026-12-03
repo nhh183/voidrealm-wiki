@@ -1,0 +1,159 @@
+投射物落点分布在首领周围约 20×20 的偏置区域内。每枚落地时对 4 格内玩家进行一次常规攻击，并使用难度表中的“二阶段落地投射物”伤害；多个落点可以重叠。	Điểm rơi của đạn phân bố trong vùng lệch khoảng 20×20 quanh thủ lĩnh. Mỗi viên khi chạm đất thực hiện một đòn thường lên người chơi trong 4 ô, dùng sát thương “Đạn rơi giai đoạn hai” trong bảng độ khó; nhiều điểm rơi có thể chồng nhau.
+弧形毒雾	Sương độc hình cung
+首次在 18 秒后发动。后续间隔按当前生命计算：满生命时 23 秒，第二阶段初始 50% 生命时 15.5 秒，接近 0 生命时约 8 秒；生命再生会重新拉长间隔。	Phát động lần đầu sau 18 giây. Khoảng cách các lần sau tính theo máu hiện tại: đầy máu là 23 giây, ở mốc 50% máu đầu giai đoạn hai là 15,5 giây, gần 0 máu khoảng 8 giây; hồi máu tái sinh sẽ kéo dài khoảng cách trở lại.
+每次攻击共进行 4 轮，轮间隔 0.5 秒。每轮生成 4 条旋转弧线，每条弧线由 15 个伤害点组成，覆盖距首领约 3～17 格。每个伤害点会对 2 格内玩家直接扣除 150 生命，绕过装备护甲；相邻伤害点与不同轮次可以对同一玩家重复结算。无敌状态仍能阻止这类直接伤害。	Mỗi lần tấn công gồm 4 lượt, cách nhau 0,5 giây. Mỗi lượt sinh 4 đường cung xoay, mỗi đường gồm 15 điểm sát thương, phủ khoảng 3～17 ô tính từ thủ lĩnh. Mỗi điểm sát thương trừ trực tiếp 150 máu của người chơi trong 2 ô, bỏ qua giáp trang bị; các điểm kề nhau và các lượt khác nhau có thể tính lặp lên cùng một người chơi. Trạng thái bất tử vẫn chặn được loại sát thương trực tiếp này.
+死亡与奖励	Cái chết và phần thưởng
+第二阶段死亡后会记录世纪之花已击败，用于解锁蛾怪相关自然生成与敌对信号弹入口。死亡实体本身不会自动移除，但玩家检测与毒雾会停止，钻地计时即使再次到期也会因死亡状态而不执行攻击。	Giai đoạn hai chết sẽ ghi nhận Hoa Thế Kỷ đã bị đánh bại, dùng để mở khóa việc sinh tự nhiên liên quan Yêu Ngài và lối vào bằng Pháo Gây Hấn. Bản thân thực thể chết không tự bị xóa, nhưng việc dò người chơi và sương độc dừng lại, đồng hồ độn thổ dù đến hạn lần nữa cũng không tấn công do đang ở trạng thái chết.
+距离死亡位置 30 格内每名有效且可见的玩家都会获得 1 个<0><1/></0><2>世纪之花宝藏袋</2>，不要求最后一击，也不检查生命或幽灵状态。	Mỗi người chơi hợp lệ và nhìn thấy được trong 30 ô quanh vị trí chết đều nhận 1 <0><1/></0><2>Túi Báu Hoa Thế Kỷ</2>, không yêu cầu đòn kết liễu, cũng không kiểm tra máu hay trạng thái hồn ma.
+2.4.2 起奖励先装入袋中，打开时才抽取，不受幸运值影响。袋中固定含神庙钥匙 1 把、丛林孢子 3–5 个；另分别判定花鞭 12.5%、维纳斯万能枪 12.5%、矮人法杖 50%、种子弯刀 50%、月萼 2% 与坎普斯背包 3%。各项判定与不同玩家的袋子彼此独立，详细物品关系见宝藏袋。	Từ bản 2.4.2, phần thưởng được cho vào túi trước, mở mới quay, không bị may mắn ảnh hưởng. Trong túi cố định có 1 Chìa Khóa Đền Thờ, 3–5 Bào Tử Rừng Rậm; ngoài ra xét riêng Roi Hoa 12,5%, Súng Venus Vạn Năng 12,5%, Trượng Người Lùn 50%, Đao Hạt Giống 50%, Nguyệt Ngạc 2% và Balô Krampus 3%. Các lần xét và túi của những người chơi khác nhau đều độc lập; quan hệ vật phẩm chi tiết xem ở Túi Báu.
+一种会跳跃追击并吞食地面物品的敌对生物。现行入口包括<0>史莱姆王</0>召唤、<1>黏液地块</1>生成，以及可选的自然生成配置。	Sinh vật thù địch biết nhảy truy đuổi và nuốt đồ trên đất. Lối vào hiện hành gồm việc <0>Vua Slime</0> triệu hồi, <1>Nền Đất Nhầy</1> sinh ra, và cấu hình sinh tự nhiên tùy chọn.
+史莱姆王每 20 秒召唤小史莱姆，第一阶段通常生成 4～5 只，第二阶段通常生成 1～2 只。第二阶段还可能向附近玩家周围投放个体。	Vua Slime cứ 20 giây triệu hồi Slime Nhỏ, giai đoạn một thường sinh 4～5 con, giai đoạn hai thường sinh 1～2 con. Giai đoạn hai còn có thể thả cá thể xuống quanh người chơi gần đó.
+黏液地块在白天、未冻结时维持 1～2 只小史莱姆，生成与补充周期受对应池塘生物设置影响。进入夜晚后会停止生成并召回子代。	Nền Đất Nhầy vào ban ngày, khi không đóng băng, duy trì 1～2 Slime Nhỏ; chu kỳ sinh và bổ sung chịu ảnh hưởng của thiết lập sinh vật ao tương ứng. Vào đêm sẽ ngừng sinh và gọi con về.
+“自然生成史莱姆”配置默认关闭；开启后，玩家存活超过 5 秒时，每 10 秒进行一次 2.5% 判定。玩家附近史莱姆达到密度上限时不再生成。	Cấu hình “sinh Slime tự nhiên” mặc định tắt; khi bật, người chơi sống quá 5 giây thì cứ 10 giây xét 2,5% một lần. Khi số slime quanh người chơi đạt giới hạn mật độ thì không sinh thêm.
+攻击与命中距离	Khoảng cách tấn công và đánh trúng
+寻找地面物品的范围	Phạm vi tìm đồ trên đất
+小史莱姆会主动寻找可攻击目标；受到攻击后还会呼唤附近同类共同攻击。可以燃烧、冻结和被强制催眠，但不会自然入睡。可以跳上船，也可能溺水。	Slime Nhỏ chủ động tìm mục tiêu tấn công được; khi bị đánh còn gọi đồng loại gần đó cùng tấn công. Có thể cháy, đóng băng và bị thôi miên cưỡng chế, nhưng không tự ngủ. Nhảy lên thuyền được, cũng có thể chết đuối.
+模式选择会改变普通攻击伤害与受到伤害减免：	Việc chọn chế độ đổi sát thương đòn thường và mức giảm sát thương phải chịu:
+90 + 9 位面伤害	90 + 9 sát thương vị diện
+出生时随机选择连续变化的乘色，颜色随存档保存；不再使用旧版包含近透明颜色的固定七色表。	Khi sinh ra chọn ngẫu nhiên một màu nhân biến đổi liên tục, màu được lưu theo bản lưu; không còn dùng bảng bảy màu cố định có màu gần trong suốt của phiên bản cũ.
+吞食	Nuốt đồ
+没有正在进行的攻击行动时，会寻找附近可拾取的地面物品，靠近到 2 距离内后吞下。整组物品会一并保存于腹中，经过 3 个游戏日后消化并永久消失。	Khi không có hành động tấn công nào đang diễn ra, nó tìm vật nhặt được trên đất ở gần, đến trong khoảng cách 2 thì nuốt. Cả chồng vật phẩm được giữ chung trong bụng, sau 3 ngày trong game thì tiêu hóa và biến mất vĩnh viễn.
+死亡时会吐出尚未消化的物品，数量和保存状态按吞食时的记录恢复。因此应在 3 天内击杀吞下重要物品的史莱姆。	Khi chết nó nhả ra các vật phẩm chưa tiêu hóa, số lượng và trạng thái bảo quản khôi phục theo ghi nhận lúc nuốt. Vì vậy nên hạ con slime đã nuốt đồ quan trọng trong vòng 3 ngày.
+不会吞食仍在角色或容器中的物品、容器本体、包裹、重物、重要或不可偷取物品、活体生物、正在飞行的投射物或燃烧中的物品；位于另一艘船上的物品也不在吞食范围。	Không nuốt vật phẩm còn trong nhân vật hoặc vật chứa, bản thân vật chứa, gói đồ, vật nặng, vật quan trọng hoặc không thể trộm, sinh vật sống, đạn đang bay hoặc vật đang cháy; vật nằm trên thuyền khác cũng không thuộc phạm vi nuốt.
+掉落与尸体	Rơi đồ và xác
+每只死亡时对<0>史莱姆黏液</0>进行 2 次互相独立的 75% 判定，可能掉落 0、1 或 2 个；吞下且尚未消化的物品另行吐出。	Mỗi con khi chết thực hiện 2 lần xét 75% độc lập đối với <0>Chất Nhầy Slime</0>, có thể rơi 0, 1 hoặc 2 cái; vật đã nuốt mà chưa tiêu hóa được nhả ra riêng.
+两次黏液判定受击杀者幸运值影响。设基础概率为 <0/>、正幸运值为 <1/>，实际概率为 <2/>；幸运值不大于 0 时保持基础概率，结果达到 100% 时必定成功。	Hai lần xét chất nhầy chịu ảnh hưởng may mắn của người hạ gục. Gọi xác suất cơ bản là <0/>, may mắn dương là <1/>, xác suất thực tế là <2/>; may mắn không lớn hơn 0 thì giữ xác suất cơ bản, kết quả đạt 100% thì chắc chắn thành công.
+旧版出生时随机加入的额外材料掉落池已移除。尸体约 10 秒后消失，不再永久占用附近的生成名额。	Nhóm rơi vật liệu bổ sung thêm ngẫu nhiên lúc sinh ra của phiên bản cũ đã bị bỏ. Xác biến mất sau khoảng 10 giây, không còn chiếm vĩnh viễn suất sinh ở gần.
+小型沙虫是与<0>沙虫</0>共用伏击行为、但体型仅为其 40% 的快速敌对生物。它不会自然生成在世界区块中，现行来源只有大型沙虫死亡与<1>荒漠灾虫</1>的命中召唤。	Sâu Cát Nhỏ là sinh vật thù địch nhanh nhẹn, dùng chung hành vi phục kích với <0>Sâu Cát</0> nhưng thể hình chỉ bằng 40%. Nó không sinh tự nhiên trong khối thế giới, nguồn hiện hành chỉ gồm cái chết của Sâu Cát lớn và việc <1>Sâu Tai Họa Sa Mạc</1> triệu hồi khi đánh trúng.
+大型沙虫死亡时固定在死亡位置生成 1 只小型沙虫，不受幸运值影响。	Sâu Cát lớn khi chết sinh cố định 1 Sâu Cát Nhỏ tại vị trí chết, không bị may mắn ảnh hưởng.
+荒漠灾虫的召唤冷却初始为 2，每 6 秒减少 1。冷却降至 0 后，下一次成功命中目标会在目标附近生成 1 只小型沙虫和 1 根短沙刺，再把冷却重置为 2；因此两次召唤之间至少约 12 秒，并且还需要随后一次攻击命中。	Hồi chiêu triệu hồi của Sâu Tai Họa Sa Mạc ban đầu là 2, cứ 6 giây giảm 1. Khi giảm về 0, đòn đánh trúng mục tiêu kế tiếp sinh 1 Sâu Cát Nhỏ và 1 gai cát ngắn gần mục tiêu, rồi đặt lại hồi chiêu thành 2; vì thế giữa hai lần triệu hồi cách nhau ít nhất khoảng 12 giây, và còn cần thêm một đòn đánh trúng sau đó.
+小型沙虫虽然声明了远古重置用的再生器，但世界生成、补建布局和事件均未放置该再生器，因此击杀后不会仅因远古重置而自行再生。	Sâu Cát Nhỏ tuy có khai báo bộ tái sinh dùng cho việc đặt lại cổ đại, nhưng việc tạo thế giới, bố cục dựng bổ sung và sự kiện đều không đặt bộ tái sinh này, nên sau khi bị hạ sẽ không tự tái sinh chỉ nhờ đặt lại cổ đại.
+小型沙虫会主动搜索 20 格内的角色、怪物和动物，并可在 50 格内追击。它会每 3 秒寻找伏击区：候选位置 7 格内至少需要 3 个可采集对象；找到后会返回该区域活动，并在脱战后伸出发光诱饵持续 20～40 秒。诱饵收回后至少间隔 30 秒才会再次出现。	Sâu Cát Nhỏ chủ động tìm nhân vật, quái vật và động vật trong 20 ô, và truy đuổi được trong 50 ô. Cứ 3 giây nó tìm khu phục kích một lần: trong 7 ô quanh vị trí ứng viên cần ít nhất 3 đối tượng thu hoạch được; tìm được rồi nó quay về khu đó hoạt động, và khi thoát chiến thì thò mồi nhử phát sáng trong 20～40 giây. Sau khi thu mồi, phải cách ít nhất 30 giây mới xuất hiện lại.
+玩家进入诱饵周围 2 格内并停留时，小型沙虫会在 2～3 秒后发动袭击；离开至 5 格外可在攻击开始前取消。直接与诱饵交互也会触发攻击。它还能拾取和食用 15 格内的食物、采集物与成熟作物。	Khi người chơi vào trong 2 ô quanh mồi nhử và nán lại, Sâu Cát Nhỏ tập kích sau 2～3 giây; rời ra ngoài 5 ô trước khi đòn tấn công bắt đầu thì hủy được. Tương tác trực tiếp với mồi nhử cũng kích hoạt tấn công. Nó còn nhặt và ăn được thức ăn, vật thu hái và cây trồng chín trong 15 ô.
+与大型沙虫不同，小型沙虫没有负理智光环。它也没有用于同类识别的蠕虫标记，因此受击时不会实际召集大型沙虫、小型沙虫或荒漠灾虫共享目标；伏击区检查也不会把这些自定义沙虫计入 30 格领地限制。	Khác với Sâu Cát lớn, Sâu Cát Nhỏ không có hào quang tinh thần âm. Nó cũng không có dấu nhận đồng loại loài sâu, nên khi bị đánh thực tế không gọi Sâu Cát lớn, Sâu Cát Nhỏ hay Sâu Tai Họa Sa Mạc chia sẻ mục tiêu; việc kiểm tra khu phục kích cũng không tính các sâu cát tự định nghĩa này vào giới hạn lãnh địa 30 ô.
+实体声明了灯光，但没有建立或启用实际灯光状态；诱饵仅有发光外观，不提供功能性照明。	Thực thể có khai báo ánh đèn nhưng không tạo hay bật trạng thái đèn thực tế; mồi nhử chỉ có ngoại hình phát sáng, không chiếu sáng có tác dụng.
+追击距离	Khoảng cách truy đuổi
+模式选择会改变普通攻击伤害与小型沙虫受到的伤害减免：	Việc chọn chế độ đổi sát thương đòn thường và mức giảm sát thương mà Sâu Cát Nhỏ phải chịu:
+270 + 27 位面伤害	270 + 27 sát thương vị diện
+攻击动作开始约 0.83 秒后结算伤害。	Gây sát thương sau khi động tác tấn công bắt đầu khoảng 0,83 giây.
+掉落与死亡残留	Rơi đồ và xác còn sót lại
+死亡时固定掉落 1 个 <0/>石头，不受幸运值影响。死亡状态会移除碰撞并播放死亡动作，但不会删除实体，因此尸体会留在原地。	Khi chết rơi cố định 1 <0/>Đá, không bị may mắn ảnh hưởng. Trạng thái chết sẽ bỏ va chạm và phát động tác chết nhưng không xóa thực thể, nên xác ở lại tại chỗ.
+小雪怪是由雪地区域的<0>巨大雪堆</0>维持的发光敌对生物。它会滚动追击角色和怪物，命中后造成伤害、叠加冰冻值并降低体温。	Người Tuyết Con là sinh vật thù địch phát sáng do <0>Đống Tuyết Khổng Lồ</0> ở vùng tuyết duy trì. Nó lăn truy đuổi nhân vật và quái vật, khi đánh trúng thì gây sát thương, cộng dồn giá trị đóng băng và hạ thân nhiệt.
+生成与再生	Sinh ra và tái sinh
+新建地表世界会在月岛碎片任务中加入 4 个雪地区块，每个区块固定生成 2 座巨大雪堆；旧世界动态补建的雪地区域也固定加入 2 座。每座雪堆最多维持 1 只小雪怪。	Thế giới mặt đất mới tạo sẽ thêm 4 khối vùng tuyết vào nhiệm vụ mảnh đảo mặt trăng, mỗi khối sinh cố định 2 Đống Tuyết Khổng Lồ; vùng tuyết dựng bổ sung động cho thế giới cũ cũng thêm cố định 2 đống. Mỗi đống tuyết duy trì tối đa 1 Người Tuyết Con.
+雪堆开始生成后约每 54～66 秒尝试放出当前已有的小雪怪。小雪怪死亡或被移除后，约 108～132 秒恢复 1 个生成名额，再于数秒内重新放出。雪堆保存子代状态与剩余计时；小雪怪自身不随存档保存，重载后由雪堆按保存的生成状态补回。	Sau khi đống tuyết bắt đầu sinh, cứ khoảng 54～66 giây nó thử thả Người Tuyết Con đang có. Khi Người Tuyết Con chết hoặc bị xóa, khoảng 108～132 giây sau hồi 1 suất sinh, rồi thả lại trong vài giây. Đống tuyết lưu trạng thái con và thời gian đếm còn lại; bản thân Người Tuyết Con không được lưu theo bản lưu, sau khi tải lại được đống tuyết bù theo trạng thái sinh đã lưu.
+小雪怪离开出生雪堆 30 格后不会主动寻找新目标；追击中的目标只在自身距离出生点不足 30 格时继续保留。	Khi rời đống tuyết sinh ra quá 30 ô, Người Tuyết Con không chủ động tìm mục tiêu mới; mục tiêu đang đuổi chỉ được giữ tiếp khi bản thân nó cách điểm sinh chưa đến 30 ô.
+战斗与环境效果	Chiến đấu và hiệu ứng môi trường
+小雪怪每 3 秒搜索一次 15 格内的角色或怪物，最多持续追击约 60 秒。它的攻击会在动作开始约 1 秒后检查目标：虽然战斗触发距离为 8，但只有目标仍在 2 格内时才真正命中。	Người Tuyết Con cứ 3 giây tìm nhân vật hoặc quái vật trong 15 ô một lần, truy đuổi liên tục tối đa khoảng 60 giây. Đòn tấn công kiểm tra mục tiêu sau khi động tác bắt đầu khoảng 1 giây: tuy khoảng cách kích hoạt chiến đấu là 8, nhưng chỉ khi mục tiêu còn trong 2 ô mới thực sự trúng.
+每次命中除普通伤害外，还会：	Mỗi đòn trúng, ngoài sát thương thường còn:
+向可冻结目标增加 3 点冰冻值，并播放碎冰效果。	Cộng 3 điểm giá trị đóng băng cho mục tiêu đóng băng được, và phát hiệu ứng vỡ băng.
+令有体温的目标最多降低 5 度，但不会降到该目标允许的最低温度以下；玩家通常不会被这次效果直接降到 0 度以下。	Khiến mục tiêu có thân nhiệt giảm tối đa 5 độ, nhưng không xuống dưới mức nhiệt thấp nhất mà mục tiêu cho phép; người chơi thường không bị hiệu ứng này hạ thẳng xuống dưới 0 độ.
+小雪怪持续提供半径约 1 的低亮度照明，并产生每分钟 25 点的负理智光环。它可以燃烧、冻结、电击和被强制催眠；没有目标且位于出生点约 5 格内时可以自然睡眠。	Người Tuyết Con liên tục chiếu sáng yếu bán kính khoảng 1 và tạo hào quang tinh thần âm 25 điểm mỗi phút. Nó có thể cháy, đóng băng, bị giật điện và bị thôi miên cưỡng chế; khi không có mục tiêu và ở trong khoảng 5 ô quanh điểm sinh thì có thể ngủ tự nhiên.
+不可附着	Không thể bám đầu
+它虽然复用啜食者的动作和部分旧函数，但当前没有头部装备组件，附着目标测试也没有返回有效结果。因此小雪怪不会跳到角色头上，不会挤掉帽子，也不会持续消耗饱食度或在饱食耗尽后扣除生命。	Tuy dùng lại động tác và một phần hàm cũ của loài slurper, hiện nó không có thành phần trang bị đầu, phép thử mục tiêu bám cũng không trả về kết quả hợp lệ. Vì vậy Người Tuyết Con không nhảy lên đầu nhân vật, không đẩy mũ ra, cũng không liên tục tiêu hao độ no hay trừ máu khi hết độ no.
+实体具有不可拾取的物品属性，玩家不能把活体捡起、放入容器或当作帽子装备。	Thực thể có thuộc tính vật phẩm không nhặt được, người chơi không thể nhặt cá thể sống, bỏ vào vật chứa hay trang bị làm mũ.
+战斗触发距离	Khoảng cách kích hoạt chiến đấu
+实际命中距离	Khoảng cách đánh trúng thực tế
+常态光照半径	Bán kính chiếu sáng thường trực
+模式选择会改变普通攻击伤害与小雪怪受到的伤害减免：	Việc chọn chế độ đổi sát thương đòn thường và mức giảm sát thương mà Người Tuyết Con phải chịu:
+死亡约 2 秒后掉落以下物品：	Khoảng 2 giây sau khi chết rơi các vật phẩm sau:
+数量与概率	Số lượng và xác suất
+固定 3 个	Cố định 3 cái
+不受影响	Không bị ảnh hưởng
+50% 额外 1 个	50% thêm 1 cái
+受击杀者幸运值修正	Được điều chỉnh theo may mắn của người hạ gục
+设击杀者正幸运值为 <0/>，额外绒毛的实际概率为 <1/>；当 <2/> 时保持 50%，达到或超过 100% 时必定成功。	Gọi may mắn dương của người hạ gục là <0/>, xác suất thực tế của lông tơ thêm là <1/>; khi <2/> thì giữ 50%, đạt hoặc vượt 100% thì chắc chắn thành công.
+死亡状态不会删除实体，尸体会留在当前运行中的世界；但小雪怪本身不保存，重载后尸体不会恢复。	Trạng thái chết không xóa thực thể, xác ở lại trong thế giới đang chạy; nhưng bản thân Người Tuyết Con không được lưu, nên tải lại thì xác không khôi phục.
+虚空的拟态猫猫是<0>星衍-咒书</0>通过“虚空猫咪”法术召唤的临时采集随从。它会跟随施法者，在主人附近寻找成熟可采集物并以主人的身份采摘，但不能砍树、采矿或挖掘。	Mèo Mô Phỏng Hư Không là vật hộ vệ thu hái tạm thời do <0>Tinh Diễn - Chú Thư</0> triệu hồi bằng phép “Mèo Hư Không”. Nó đi theo người thi triển, tìm vật chín thu hái được gần chủ và hái với danh nghĩa chủ, nhưng không chặt cây, đào mỏ hay đào đất được.
+装备星衍-咒书并选择“虚空猫咪”会消耗 50 魔力，在施法者当前位置生成 1 只。法术基础冷却为 2 秒，并受咒书的知识冷却缩减影响；900 点知识时最低为 0.2 秒。	Trang bị Tinh Diễn - Chú Thư và chọn “Mèo Hư Không” sẽ tốn 50 ma lực, sinh 1 con tại vị trí hiện tại của người thi triển. Hồi chiêu cơ bản của phép là 2 giây, chịu giảm hồi chiêu theo tri thức của chú thư; ở 900 điểm tri thức thấp nhất là 0,2 giây.
+每名玩家的运行时追踪上限为 10 只。达到上限时不会消耗魔力或生成新随从，但法术请求仍会进入冷却。召唤时从 9 种原版小浣猫外观中等概率选择 1 种：森林、热带草原、桦树林、沼泽、草地、岩石、沙漠、月岛和周年庆外观；外观不改变能力。	Giới hạn theo dõi khi chạy của mỗi người chơi là 10 con. Đạt giới hạn thì không tốn ma lực hay sinh vật hộ vệ mới, nhưng yêu cầu thi phép vẫn vào hồi chiêu. Khi triệu hồi chọn xác suất ngang nhau 1 trong 9 ngoại hình Mèo Trúc Con của game gốc: rừng, thảo nguyên, rừng bạch dương, đầm lầy, đồng cỏ, đá, sa mạc, đảo mặt trăng và ngoại hình kỷ niệm; ngoại hình không đổi năng lực.
+普通状态持续 240 秒；玩家处于灌注状态时持续 480 秒。“虚空猫咪”只读取灌注来延长持续时间，不会消耗灌注。实体自身另有一个 480 秒保存计时器，因此正常召唤若在 240 秒移除任务触发前保存并重载，未保存的 240 秒任务会丢失，随从会继续存在直到原 480 秒计时器剩余时间结束。	Trạng thái thường kéo dài 240 giây; khi người chơi đang ở trạng thái Rót Đầy thì kéo dài 480 giây. “Mèo Hư Không” chỉ đọc Rót Đầy để kéo dài thời gian, không tiêu hao Rót Đầy. Bản thân thực thể còn có một đồng hồ lưu 480 giây, nên nếu lần triệu hồi bình thường được lưu và tải lại trước khi tác vụ xóa ở 240 giây kích hoạt, tác vụ 240 giây chưa lưu sẽ mất, vật hộ vệ tồn tại tiếp đến khi hết thời gian còn lại của đồng hồ 480 giây gốc.
+玩家抚摸它时会直接移除该随从。施法者死亡、离场或卸下咒书不会由这段召唤逻辑立即清除它。	Khi người chơi vuốt ve, vật hộ vệ bị xóa ngay. Người thi triển chết, rời trận hay tháo chú thư không khiến logic triệu hồi này xóa nó ngay.
+采集	Thu hái
+主人位于 16 格内时，它会搜索自身 8 格内可交互、已成熟且位于可通行地面的可采集对象；接近至 1 格后执行采摘。采集动作以主人作为操作者，因此产物通常直接进入主人物品栏；主人背包无法接收时，按目标原本的采摘规则处理。	Khi chủ ở trong 16 ô, nó tìm đối tượng thu hái được, tương tác được, đã chín và nằm trên mặt đất đi được trong 8 ô quanh mình; đến gần còn 1 ô thì hái. Động tác thu hái lấy chủ làm người thao tác, nên sản phẩm thường vào thẳng kho đồ của chủ; khi balô của chủ không nhận được thì xử lý theo quy tắc hái gốc của mục tiêu.
+它只搜索带可采集组件的对象。虽然实体声明了砍伐、采矿和挖掘能力，行为树没有调用这些工作动作，因此不会砍树、敲矿或挖掘；也不会主动寻找普通地面物品、锅具、晒肉架、农作物或已触发陷阱。代码中为这些对象保留的处理分支因目标搜索条件而不可达。	Nó chỉ tìm đối tượng có thành phần thu hái được. Thực thể tuy khai báo khả năng chặt, đào mỏ và đào đất, nhưng cây hành vi không gọi các động tác làm việc này, nên nó không chặt cây, đập mỏ hay đào; cũng không chủ động tìm đồ thường trên đất, nồi, giá phơi thịt, cây trồng hay bẫy đã sập. Nhánh xử lý dành cho các đối tượng này trong mã không thể chạm tới do điều kiện tìm mục tiêu.
+以下对象被明确排除，不会采摘：曼德拉草植株、沃姆伍德专属花、泰拉瑞亚、天体宝球、格罗姆花、刺眼光球，以及神话书说的部分书卷、幼苗与果实。已布置陷阱和可装备对象也不会被处理。	Các đối tượng sau bị loại trừ rõ ràng, không được hái: cây Nhân Sâm, hoa riêng của Wormwood, Terrarium, Cầu Thiên Thể, Hoa Glommer, Cầu Sáng Chói Mắt, và một số cuộn sách, cây non, quả của Thần Thoại Thư Thuyết. Đối tượng đã đặt bẫy và đối tượng trang bị được cũng không được xử lý.
+随从自身只有 1 格库存，但正常采摘不会把产物存入该格。返回主人并卸货的阈值却要求库存达到 10 件，因此该分支在当前容量下不可触发。	Bản thân vật hộ vệ chỉ có 1 ô chứa đồ, nhưng việc hái bình thường không cho sản phẩm vào ô đó. Ngưỡng quay về chủ để dỡ hàng lại đòi kho đạt 10 món, nên với sức chứa hiện tại nhánh này không kích hoạt được.
+跟随与存档	Đi theo và lưu game
+移动速度为 15。主人超过 16 格时，它优先追上主人；主人在附近时才采集。没有有效主人时会原地停留。	Tốc độ chạy là 15. Khi chủ ở quá 16 ô, nó ưu tiên đuổi theo chủ; chủ ở gần mới thu hái. Không có chủ hợp lệ thì đứng yên tại chỗ.
+随从与剩余 480 秒计时会随存档保存，并尝试按玩家身份重新跟随附近的原主人；但玩家用于限制 10 只的追踪表不保存。重载后既有随从通常不再计入该上限，可继续召唤额外 10 只。随机外观也不保存，重载后会恢复为默认热带草原外观。	Vật hộ vệ và đồng hồ 480 giây còn lại được lưu theo bản lưu, và thử nhận diện người chơi để đi theo lại chủ cũ ở gần; nhưng bảng theo dõi dùng để giới hạn 10 con của người chơi không được lưu. Sau khi tải lại, vật hộ vệ cũ thường không còn tính vào giới hạn đó, có thể triệu hồi thêm 10 con. Ngoại hình ngẫu nhiên cũng không được lưu, tải lại sẽ về ngoại hình thảo nguyên mặc định.
+战斗与生存	Chiến đấu và sinh tồn
+物品栏容量	Sức chứa kho đồ
+1 格	1 ô
+采集搜索距离	Khoảng cách tìm vật thu hái
+主人活动距离	Khoảng cách hoạt động theo chủ
+普通持续时间	Thời gian tồn tại thường
+灌注持续时间	Thời gian khi Rót Đầy
+它没有普通攻击，因此不会获得难度攻击加成。	Nó không có đòn đánh thường, nên không nhận cộng thêm tấn công theo độ khó.
+它没有无敌状态，也没有攻击伤害或战斗行为。受到攻击时虽然会记录攻击者，但行为树不会追击或反击。生命降至 0 后没有死亡动画、掉落或立即移除逻辑，死亡实体仍会保持有效并占用运行时 10 只追踪上限，直到寿命计时或其他移除操作结束它。	Nó không có trạng thái bất tử, cũng không có sát thương hay hành vi chiến đấu. Khi bị đánh tuy có ghi nhận kẻ tấn công, cây hành vi không truy đuổi hay phản kích. Máu về 0 thì không có hoạt ảnh chết, rơi đồ hay logic xóa ngay; thực thể chết vẫn còn hiệu lực và chiếm suất theo dõi 10 con khi chạy, đến khi đồng hồ tuổi thọ hoặc thao tác xóa khác kết thúc nó.
+由<0>血红法杖</0>召唤的无敌飞行随从，每只占用 1 个召唤栏，基础召唤伤害为 35。	Vật hộ vệ bay bất tử do <0>Trượng Huyết Hồng</0> triệu hồi, mỗi con chiếm 1 ô triệu hồi, sát thương triệu hồi cơ bản 35.
+攻击与跟随	Tấn công và đi theo
+血蝙蝠优先攻击主人当前攻击或最近 10 秒内指定的目标，也会寻找主人 22 距离内的有效敌人。开始攻击前蓄力约 0.2 秒，沿弯曲路径飞向目标，命中主要目标后返回主人附近；完整攻击周期至少约 1.1 秒。	Dơi Đỏ Máu ưu tiên đánh mục tiêu chủ đang đánh hoặc đã chỉ định trong 10 giây gần nhất, cũng tìm kẻ địch hợp lệ trong 22 ô quanh chủ. Trước khi tấn công tụ lực khoảng 0,2 giây, bay theo đường cong đến mục tiêu, đánh trúng mục tiêu chính rồi quay về gần chủ; chu kỳ tấn công trọn vẹn ít nhất khoảng 1,1 giây.
+往返过程中可击中沿途多个有效敌人，但同一次往返对同一目标最多命中一次。伤害会受到主人的召唤增益、召唤栏成长、召唤暴击、鞭类标记和目标防护影响。	Trên đường đi và về có thể đánh trúng nhiều kẻ địch hợp lệ dọc đường, nhưng trong cùng một chuyến mỗi mục tiêu chỉ trúng tối đa một lần. Sát thương chịu ảnh hưởng của cường hóa triệu hồi, tăng trưởng ô triệu hồi, chí mạng triệu hồi, dấu roi của chủ và phòng hộ của mục tiêu.
+空闲时在主人附近呈弧形排列，每层最多 8 只。离主人超过 40 距离时会直接返回主人附近，不再按旧版每圈 6 只的方式环绕。	Khi rảnh xếp thành hình cung gần chủ, mỗi tầng tối đa 8 con. Cách chủ quá 40 thì quay thẳng về gần chủ, không còn bay vòng 6 con mỗi vòng như phiên bản cũ.
+生命周期	Vòng đời
+每次法杖成功召唤有 0.6 秒冷却，不消耗法杖耐久或魔力。卸下法杖不清除蝙蝠。	Mỗi lần trượng triệu hồi thành công có hồi chiêu 0,6 giây, không tốn độ bền trượng hay ma lực. Tháo trượng không xóa dơi.
+血蝙蝠没有自然寿命，也不写入世界存档。主人死亡或移除、使用“清除随从”、重载世界或其他效果直接移除实体时，会消失。它没有死亡掉落。	Dơi Đỏ Máu không có tuổi thọ tự nhiên, cũng không được ghi vào bản lưu thế giới. Chủ chết hoặc bị xóa, dùng “Giải Tán Tùy Tùng”, tải lại thế giới hoặc hiệu ứng khác xóa thẳng thực thể thì nó biến mất. Nó không rơi đồ khi chết.
+蚁狮马是由蚁丘维持的群居敌对生物。它会主动攻击靠得过近且未完整伪装的玩家和附近怪物，也能用随机指定类型的食物招募；招募后可协助战斗、砍树并提供正理智光环。	Người Kiến là sinh vật thù địch sống bầy đàn do tổ kiến duy trì. Nó chủ động tấn công người chơi lại quá gần mà không ngụy trang đầy đủ cùng quái vật gần đó, cũng có thể được chiêu mộ bằng thức ăn thuộc loại chỉ định ngẫu nhiên; chiêu mộ rồi sẽ giúp chiến đấu, chặt cây và cho hào quang tinh thần dương.
+地表仙人掌树区域、地下沙漠与黄沙楼梯区域都会生成蚁丘；旧世界动态补建的地表沙漠固定放置 3 座，洞穴沙漠固定放置 2 座并继续加权散布。	Vùng cây xương rồng mặt đất, sa mạc ngầm và khu Cầu Thang Cát Vàng đều sinh tổ kiến; sa mạc mặt đất dựng bổ sung động cho thế giới cũ đặt cố định 3 tổ, sa mạc hang đặt cố định 2 tổ và tiếp tục rải theo trọng số.
+每座蚁丘生成时等概率设定 3 或 4 个蚁狮马名额。约每 27～33 秒释放一只当前已有的蚁狮马；子代死亡或离开后，约 108～132 秒恢复一个名额，再于后续释放周期放出。蚁丘保存子代与剩余计时。	Mỗi tổ kiến khi sinh ra đặt xác suất ngang nhau 3 hoặc 4 suất Người Kiến. Khoảng mỗi 27～33 giây thả một Người Kiến đang có; khi con chết hoặc rời đi, khoảng 108～132 giây sau hồi một suất, rồi thả ra ở chu kỳ thả tiếp theo. Tổ kiến lưu con và thời gian đếm còn lại.
+没有主人时，蚁狮马会在出生蚁丘周围活动，离家超过 30 格会返回；无战斗目标时可进入蚁丘。被招募后以主人为中心行动，不再主动回家。	Khi không có chủ, Người Kiến hoạt động quanh tổ sinh ra, rời nhà quá 30 ô thì quay về; khi không có mục tiêu chiến đấu có thể vào tổ. Sau khi được chiêu mộ thì hành động quanh chủ, không còn chủ động về nhà.
+敌对与伪装	Thù địch và ngụy trang
+蚁狮马每 3 秒搜索一次目标：	Người Kiến cứ 3 giây tìm mục tiêu một lần:
+会主动攻击 20 格内的怪物。	Chủ động tấn công quái vật trong 20 ô.
+玩家进入 4 格内且没有完整伪装时会被攻击。	Người chơi vào trong 4 ô mà không ngụy trang đầy đủ sẽ bị tấn công.
+同时装备<0>蚁狮头盔</0>和蚁狮护甲，或拥有蚁语标记，可阻止它重新主动锁定玩家。	Trang bị đồng thời <0>Mặt Nạ Kiến</0> và Giáp Vỏ Kiến, hoặc có dấu Kiến Ngữ, sẽ ngăn nó chủ động khóa lại người chơi.
+伪装只参与新目标搜索。若蚁狮马已经锁定目标，之后换上伪装不会让它立即放弃；需要脱离战斗或让目标失效。受击后，它会让 30 格内至多 5 只蚁人系生物共同攻击袭击者。	Ngụy trang chỉ tham gia việc tìm mục tiêu mới. Nếu Người Kiến đã khóa mục tiêu, thay đồ ngụy trang sau đó không khiến nó bỏ ngay; cần thoát chiến hoặc làm mục tiêu mất hiệu lực. Sau khi bị đánh, nó khiến tối đa 5 sinh vật loài người kiến trong 30 ô cùng tấn công kẻ đánh.
+春季不会提高攻击伤害。春季相关倍率在当前实现中只让“被怪物落叶松根攻击”的特殊求援搜索范围从 15 格扩大到约 19.95 格；普通受击共享仍为 30 格。	Mùa xuân không tăng sát thương tấn công. Hệ số liên quan mùa xuân trong bản cài đặt hiện tại chỉ mở rộng phạm vi tìm cầu viện đặc biệt khi “bị rễ thông rụng lá quái vật tấn công” từ 15 ô lên khoảng 19,95 ô; chia sẻ khi bị đánh thường vẫn là 30 ô.
+招募与饮食	Chiêu mộ và ăn uống
+每只出生时等概率绑定以下一种饮食类型，并会随存档保存：	Mỗi con khi sinh ra được gắn xác suất ngang nhau một trong các loại ăn uống sau, và được lưu theo bản lưu:
+类型	Loại
+可招募食物	Thức ăn chiêu mộ được
+蔬菜	Rau củ
+蔬菜类食物	Thức ăn loại rau củ
+种子类食物	Thức ăn loại hạt giống
+木材	Gỗ
+木材类食物	Thức ăn loại gỗ
+肉类	Thịt
+肉类食物	Thức ăn loại thịt
+只有它能吃的对应类型食物才会成功招募。每点食物饱食值增加 19.2 秒忠诚时间，上限为 1200 秒。若食物饱食值为负，忠诚时间也会相应减少。	Chỉ thức ăn đúng loại nó ăn được mới chiêu mộ thành công. Mỗi điểm giá trị no của thức ăn tăng 19,2 giây thời gian trung thành, giới hạn 1200 giây. Nếu giá trị no của thức ăn âm thì thời gian trung thành cũng giảm tương ứng.
+肉类或怪物食物在忠诚度超过 90% 时会被拒绝。蔬菜或原料类食物在最近约 15 秒内吃过，或库存中已有同种食物时也会被拒绝。它还会自行寻找 10 格内放置超过 8 秒的可食用地面食物；吃过非肉食后约 60 秒内会避免继续捡非肉食。	Thức ăn thịt hoặc quái vật bị từ chối khi độ trung thành quá 90%. Thức ăn loại rau củ hoặc nguyên liệu cũng bị từ chối nếu đã ăn trong khoảng 15 giây gần nhất hoặc trong kho đã có cùng loại. Nó còn tự tìm thức ăn ăn được trên đất đã nằm quá 8 giây trong 10 ô; sau khi ăn đồ không phải thịt, trong khoảng 60 giây sẽ tránh nhặt tiếp đồ không phải thịt.
+招募后，它会给主人提供每分钟 25 点正理智光环。玩家也可交给它任意头部装备；新帽子会替换并丢出旧帽子。蚁语标记只让玩家读懂它的对话，不改变招募食物类型。	Sau khi chiêu mộ, nó cho chủ hào quang tinh thần dương 25 điểm mỗi phút. Người chơi cũng có thể đưa nó trang bị đầu bất kỳ; mũ mới sẽ thay và vứt mũ cũ. Dấu Kiến Ngữ chỉ giúp người chơi đọc hiểu lời nó, không đổi loại thức ăn chiêu mộ.
+工作与战斗	Làm việc và chiến đấu
+招募状态下，当主人正在砍树时，蚁狮马会寻找自身 15 格内可砍对象协助；附近 5 格内的怪物落叶松会获得优先级。每次砍伐在动作开始约 0.43 秒后执行 1 次工作。	Ở trạng thái được chiêu mộ, khi chủ đang chặt cây, Người Kiến tìm đối tượng chặt được trong 15 ô quanh mình để giúp; thông rụng lá quái vật trong 5 ô gần đó được ưu tiên. Mỗi nhát chặt thực hiện 1 công việc sau khi động tác bắt đầu khoảng 0,43 giây.
+主动索敌	Chủ động tìm địch
+怪物 20 格；玩家 4 格	Quái vật 20 ô; người chơi 4 ô
+最大忠诚时间	Thời gian trung thành tối đa
+1200 秒	1200 giây
+忠诚理智光环	Hào quang tinh thần trung thành
+每分钟 +25	+25 mỗi phút
+模式选择会改变普通攻击伤害与蚁狮马受到的伤害减免：	Việc chọn chế độ đổi sát thương đòn thường và mức giảm sát thương mà Người Kiến phải chịu:
+136 + 13.6 位面伤害	136 + 13,6 sát thương vị diện
+攻击在动作开始约 0.43 秒后命中。它会在攻击冷却期间主动退到目标 5 格外，再重新接近攻击。可燃烧、冻结和睡眠；当前没有中毒组件，不能通过本模组的毒素系统中毒。	Đòn đánh trúng sau khi động tác bắt đầu khoảng 0,43 giây. Trong lúc hồi chiêu đánh nó chủ động lùi ra ngoài 5 ô khỏi mục tiêu rồi áp sát đánh tiếp. Có thể cháy, đóng băng và ngủ; hiện không có thành phần trúng độc, không thể bị trúng độc qua hệ thống độc tố của mod này.
+死亡时从以下权重池固定抽取 1 项，不受幸运值影响：	Khi chết rút cố định 1 mục từ nhóm trọng số sau, không bị may mắn ảnh hưởng:
+装备在它头上的物品会由库存组件按原版生物死亡规则一并掉出。	Vật phẩm trang bị trên đầu nó sẽ được thành phần kho đồ làm rơi ra theo quy tắc chết của sinh vật game gốc.
+远古铁巨人是拥有极高生命值的机械首领。当前版本只会追击目标并发动近战咬击；地雷、激光球、传送、旋转激光和玄武岩墙均不会在正常战斗中触发。	Người Sắt Khổng Lồ Cổ Đại là thủ lĩnh cơ khí có máu cực cao. Phiên bản hiện tại chỉ truy đuổi mục tiêu và cắn cận chiến; mìn, cầu laser, dịch chuyển, laser xoay và tường bazan đều không kích hoạt trong chiến đấu bình thường.
+在物品栏中右键使用 <0><1/></0><2>机械信标</2>，会消耗 1 个并在使用者西南约 7.1 距离处生成 1 只远古铁巨人。召唤没有昼夜、区域、冷却或数量限制，地表与洞穴使用结果相同。	Trong kho đồ nhấp chuột phải dùng <0><1/></0><2>Đèn Hiệu Cơ Khí</2>, tốn 1 cái và sinh 1 Người Sắt Khổng Lồ Cổ Đại cách người dùng khoảng 7,1 về phía tây nam. Triệu hồi không giới hạn ngày đêm, khu vực, hồi chiêu hay số lượng, kết quả dùng ở mặt đất và hang như nhau.
+<0/>称手遥控器虽然提供“远古铁巨人”和“机械混战”选项，但前者会在生成首领前失败；后者会先创建机械首领，再因无法确定生成位置而中断，不能作为可靠召唤方式。散落零件的组装流程也没有可获得的初始零件，无法从正常流程启动。	<0/>Điều Khiển Cầm Tay tuy có lựa chọn “Người Sắt Khổng Lồ Cổ Đại” và “Hỗn Chiến Cơ Khí”, nhưng lựa chọn đầu thất bại trước khi sinh thủ lĩnh; lựa chọn sau tạo thủ lĩnh cơ khí trước rồi bị gián đoạn vì không xác định được vị trí sinh, không thể coi là cách triệu hồi đáng tin. Quy trình lắp ráp từ linh kiện rải rác cũng không có linh kiện ban đầu lấy được, không khởi động được theo quy trình bình thường.
+对玩家伤害倍率	Hệ số sát thương lên người chơi
+追击速度	Tốc độ truy đuổi
+正常理智光环	Hào quang tinh thần thường
+-100/分钟	-100/phút
+锁定目标后的理智光环	Hào quang tinh thần sau khi khóa mục tiêu
+-400/分钟	-400/phút
+模式选择会提高攻击伤害并为远古铁巨人提供减伤。下表伤害按独立玩家只承受一次直接命中计算：	Việc chọn chế độ tăng sát thương tấn công và cho Người Sắt Khổng Lồ Cổ Đại mức giảm sát thương. Sát thương trong bảng dưới tính theo trường hợp một người chơi riêng lẻ chỉ chịu một đòn trúng trực tiếp:
+对玩家伤害	Sát thương lên người chơi
+600 + 120 位面伤害	600 + 120 sát thương vị diện
+远古铁巨人没有可燃、冻结或睡眠组件，普通点燃、冰冻与催眠手段无法控制它。它还免疫自身这套机械激光的范围破坏判定。	Người Sắt Khổng Lồ Cổ Đại không có thành phần cháy, đóng băng hay ngủ, đốt, làm băng và thôi miên thông thường không khống chế được nó. Nó còn miễn nhiễm phép xét phá hủy diện rộng của chính bộ laser cơ khí này.
+近战与环境破坏	Cận chiến và phá hủy môi trường
+目标进入 5.5 距离后，远古铁巨人会停止移动并咬向前方；动作开始约 0.47 秒后，在身体前方 0.5 距离为中心、半径 6 的半圆内选择所有可攻击目标。相邻两帧会重复扫描，但同一目标只直接命中一次。	Khi mục tiêu vào khoảng cách 5,5, Người Sắt Khổng Lồ Cổ Đại dừng di chuyển và cắn về phía trước; khoảng 0,47 giây sau khi động tác bắt đầu, nó chọn mọi mục tiêu tấn công được trong nửa hình tròn bán kính 6 có tâm cách phía trước thân 0,5. Hai khung hình liền nhau quét lặp lại, nhưng mỗi mục tiêu chỉ trúng trực tiếp một lần.
+每个被直接命中的目标还会在自身周围 5.5 距离触发一次 80% 物理伤害的溅射。因此多人或其他可攻击生物聚集时，同一目标可能同时承受自己的直接命中和其他目标产生的溅射，实际伤害会高于数据表。天顶模式的 120 位面伤害不会随 80% 溅射倍率降低。	Mỗi mục tiêu trúng trực tiếp còn gây lan 80% sát thương vật lý trong khoảng cách 5,5 quanh nó. Vì vậy khi nhiều người chơi hoặc sinh vật tấn công được tụ lại, một mục tiêu có thể vừa chịu đòn trực tiếp của mình vừa chịu sát thương lan từ mục tiêu khác, sát thương thực tế cao hơn bảng số liệu. 120 sát thương vị diện ở chế độ Thiên Đỉnh không giảm theo hệ số lan 80%.
+远古铁巨人移动时若撞到可砍伐、锤击、开采或挖掘的对象，会在约 0.6 秒后直接摧毁；撞到可采摘植物时会完成采摘并把产物留在原地。	Khi Người Sắt Khổng Lồ Cổ Đại di chuyển mà đụng đối tượng chặt, đập, khai thác hoặc đào được, nó phá hủy ngay sau khoảng 0,6 giây; đụng cây hái được thì thu hái và để sản phẩm tại chỗ.
+未生效的战斗能力	Năng lực chiến đấu không có hiệu lực
+当前战斗控制不会进入远程激光球、地雷、短距离传送、旋转激光或玄武岩墙状态。远程分支要求目标位于 6 距离外，但首领只有在目标进入 5.5 攻击距离后才会开始攻击；其余阶段控制条件也从未启用。因此生命降至 50% 或 30% 以下不会解锁新阶段，场上也不会自然出现远古地雷。	Bộ điều khiển chiến đấu hiện tại không vào trạng thái cầu laser tầm xa, mìn, dịch chuyển ngắn, laser xoay hay tường bazan. Nhánh tầm xa yêu cầu mục tiêu ở ngoài khoảng cách 6, nhưng thủ lĩnh chỉ bắt đầu tấn công khi mục tiêu vào khoảng cách tấn công 5,5; các điều kiện điều khiển giai đoạn còn lại cũng chưa từng được bật. Vì vậy máu xuống dưới 50% hoặc 30% không mở giai đoạn mới, trên sân cũng không tự xuất hiện Mìn Cổ Đại.
+死亡爆炸	Vụ nổ khi chết
+死亡约 2.7 秒后，远古铁巨人会发动一次半径 7 的爆炸并掉出本体战利品。对独立玩家造成的伤害与模式表中的近战伤害相同；范围内存在多个可攻击目标时，同样会叠加 80% 溅射。	Khoảng 2,7 giây sau khi chết, Người Sắt Khổng Lồ Cổ Đại phát một vụ nổ bán kính 7 và rơi chiến lợi phẩm bản thể. Sát thương lên người chơi riêng lẻ bằng sát thương cận chiến trong bảng chế độ; khi trong phạm vi có nhiều mục tiêu tấn công được, 80% sát thương lan cũng cộng dồn.
+爆炸会点燃可燃对象，直接摧毁可砍伐、锤击、开采或挖掘的对象，并采摘范围内植物。死亡不会生成铁巨人躯干、机械爪、机械腿或头颅；相关零件生成代码没有接入死亡流程。	Vụ nổ đốt cháy đối tượng cháy được, phá hủy ngay đối tượng chặt, đập, khai thác hoặc đào được, và thu hái cây trong phạm vi. Cái chết không sinh Thân Người Sắt Khổng Lồ, móng vuốt cơ khí, chân cơ khí hay đầu; mã sinh các linh kiện này không được nối vào quy trình chết.
+本体战利品	Chiến lợi phẩm bản thể
+固定掉落以下物品，不受幸运值影响：	Rơi cố định các vật phẩm sau, không bị may mắn ảnh hưởng:
+另进行以下彼此独立的概率判定，均会读取击杀者的幸运值：	Ngoài ra thực hiện các lần xét xác suất độc lập sau, đều đọc may mắn của người hạ gục:

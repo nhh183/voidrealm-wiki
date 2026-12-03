@@ -1,0 +1,149 @@
+可随身携带的 25 格药水容器，不占装备栏。可存放药水，也接受活力药水瓶和玫瑰灵药，普通杂物不能放入。	Túi đựng thuốc 25 ô mang theo người, không chiếm ô trang bị. Chứa được thuốc, cũng nhận Bình Thuốc Sinh Lực và Linh Dược Hoa Hồng; đồ lặt vặt thông thường không bỏ vào được.
+靠近 <0/>科学机器，使用 <1/>绳子×3、<2/>莎草纸×5和 <3/>猪皮×3制作。	Đứng gần <0/>Máy Khoa Học, dùng <1/>Dây thừng×3, <2/>Giấy Cói×5 và <3/>Da Lợn×3 để chế tạo.
+将药水袋放入物品栏后打开即可存取药水。药水袋被丢到地面或重新放入物品栏时会关闭，幽灵作祟可能使其弹飞并掉出一个物品。药水袋不提供停止腐败的保鲜效果。	Đặt Túi Thuốc vào kho đồ rồi mở ra là cất, lấy thuốc được. Khi Túi Thuốc bị vứt xuống đất hoặc được đặt lại vào kho đồ, nó sẽ đóng; bị ma quấy phá có thể khiến nó bật đi và rơi ra một vật phẩm. Túi Thuốc không có hiệu ứng giữ tươi chống hỏng.
+按住右键拖动窗口背景可调整位置；偏移在本机保存，其他同类药水袋也使用这一位置。玩家信息面板的“重置拖拽位置”会清除全部容器的本地偏移并恢复默认位置。	Giữ chuột phải và kéo nền cửa sổ để chỉnh vị trí; độ lệch được lưu trên máy của bạn, các Túi Thuốc khác cùng loại cũng dùng vị trí này. Nút “Đặt lại vị trí kéo thả” trong bảng thông tin người chơi sẽ xóa độ lệch cục bộ của mọi hộp chứa và khôi phục vị trí mặc định.
+神圣系列的远程头部护甲，提供 95% 普通减伤和 50 点位面防御，无耐久。装备后远程伤害提高 15%，远程暴击率增加 8 个百分点。	Giáp đầu đánh xa thuộc dòng Thần Thánh, cho 95% giảm sát thương thường và 50 điểm phòng thủ vị diện, không có độ bền. Khi trang bị, sát thương đánh xa tăng 15%, tỷ lệ chí mạng đánh xa tăng 8 điểm phần trăm.
+靠近 <0/>炼金引擎，使用 <1><2/></1><3>神圣锭</3>×12制作。	Đứng gần <0/>Máy giả kim, dùng <1><2/></1><3>Thỏi Thần Thánh</3>×12 để chế tạo.
+搭配板甲	Phối cùng giáp tấm
+与<0>神圣板甲</0>同穿可激活神圣保护：攻击造成有效伤害后获得 30 秒保护，遇到有效攻击时闪避该次伤害及随后约 1.33 秒的攻击，之后冷却 30 秒。卸下任一部件会清除保护，冷却不会重置。	Mặc cùng <0>Giáp Tấm Thần Thánh</0> sẽ kích hoạt Bảo Hộ Thần Thánh: sau khi đòn đánh gây sát thương hiệu quả, nhận bảo hộ 30 giây; khi gặp đòn tấn công hiệu quả thì né sát thương lần đó và các đòn trong khoảng 1,33 giây tiếp theo, sau đó hồi chiêu 30 giây. Cởi bất kỳ món nào sẽ xóa bảo hộ, hồi chiêu không được đặt lại.
+板甲另提供 7 个百分点的常规攻击暴击率；没有其他来源时，整套对远程攻击合计增加 15 个百分点暴击率。头盔的远程增益不用于近战、魔法或召唤伤害。	Giáp tấm còn cho thêm 7 điểm phần trăm tỷ lệ chí mạng của đòn đánh thông thường; khi không có nguồn khác, cả bộ cộng tổng 15 điểm phần trăm tỷ lệ chí mạng cho đòn đánh xa. Phần cường hóa đánh xa của mũ không áp dụng cho sát thương cận chiến, phép hay triệu hồi.
+强化魔法攻击的神圣头部装备，拥有 95% 普通减伤和 50 点位面防御，无耐久。装备后魔力上限增加 100，魔法伤害提高 12%，魔法暴击率增加 12 个百分点。卸下后撤销魔力上限增益。	Trang bị đầu Thần Thánh cường hóa đòn phép, có 95% giảm sát thương thường và 50 điểm phòng thủ vị diện, không có độ bền. Khi trang bị, giới hạn ma lực tăng 100, sát thương phép tăng 12%, tỷ lệ chí mạng phép tăng 12 điểm phần trăm. Cởi ra thì mất phần tăng giới hạn ma lực.
+使用 <0><1/></0><2>神圣锭</2>×12，靠近 <3/>炼金引擎制作。	Dùng <0><1/></0><2>Thỏi Thần Thánh</2>×12, đứng gần <3/>Máy giả kim để chế tạo.
+神圣保护	Bảo Hộ Thần Thánh
+搭配<0>神圣板甲</0>时，攻击造成有效伤害后可获得 30 秒神圣保护。受到有效攻击时，闪避该次伤害并继续闪避约 1.33 秒，随后冷却 30 秒。卸下任一部件清除保护，仍保留冷却。	Khi phối cùng <0>Giáp Tấm Thần Thánh</0>, sau khi đòn đánh gây sát thương hiệu quả sẽ nhận Bảo Hộ Thần Thánh 30 giây. Khi bị đòn tấn công hiệu quả, né sát thương lần đó và tiếp tục né trong khoảng 1,33 giây, sau đó hồi chiêu 30 giây. Cởi bất kỳ món nào sẽ xóa bảo hộ nhưng vẫn giữ hồi chiêu.
+头饰不会提高魔力恢复或减少魔力消耗；魔法伤害和暴击增益不会套用于普通近战、远程或召唤伤害。	Mũ đội đầu không tăng hồi ma lực hay giảm tiêu hao ma lực; phần tăng sát thương phép và chí mạng không áp dụng cho sát thương cận chiến thường, đánh xa hay triệu hồi.
+用于召唤战斗的神圣头部护甲，提供 95% 普通减伤和 50 点位面防御，无耐久。装备后增加 1 个召唤栏，召唤伤害倍率增加 0.1；卸下时撤销自身增益。	Giáp đầu Thần Thánh dùng cho chiến đấu triệu hồi, cho 95% giảm sát thương thường và 50 điểm phòng thủ vị diện, không có độ bền. Khi trang bị tăng 1 ô triệu hồi, hệ số sát thương triệu hồi tăng 0,1; cởi ra thì mất phần tăng của chính nó.
+在 <0/>炼金引擎附近，消耗 <1><2/></1><3>神圣锭</3>×12制作。	Ở gần <0/>Máy giả kim, tốn <1><2/></1><3>Thỏi Thần Thánh</3>×12 để chế tạo.
+套装效果	Hiệu ứng bộ
+同时装备<0>神圣板甲</0>，额外增加 2 个召唤栏，整套共增加 3 个。拆开套装会撤销额外的 2 个，兜帽仍装备时保留自身的 1 个。	Mặc đồng thời <0>Giáp Tấm Thần Thánh</0> thì thêm 2 ô triệu hồi, cả bộ cộng tổng 3 ô. Tách bộ sẽ mất 2 ô thêm; khi vẫn đội mũ trùm thì giữ 1 ô của chính nó.
+套装攻击敌人并造成有效伤害后，获得持续 30 秒的神圣保护。保护可闪避下一次有效攻击，并继续闪避约 1.33 秒；触发后冷却 30 秒。卸下任一部件会清除保护和闪避，但不能刷新冷却。	Sau khi bộ trang bị tấn công kẻ địch và gây sát thương hiệu quả, nhận Bảo Hộ Thần Thánh kéo dài 30 giây. Bảo hộ né được đòn tấn công hiệu quả kế tiếp và tiếp tục né trong khoảng 1,33 giây; kích hoạt xong hồi chiêu 30 giây. Cởi bất kỳ món nào sẽ xóa bảo hộ và né tránh, nhưng không làm mới được hồi chiêu.
+水晶刺客套装的头部护甲，提供 93% 普通减伤和 30 点位面防御，无耐久。单独装备时增加 5 个百分点的常规攻击暴击率，魔力消耗减免增加 10 个百分点。	Giáp đầu của bộ Sát Thủ Pha Lê, cho 93% giảm sát thương thường và 30 điểm phòng thủ vị diện, không có độ bền. Khi đội riêng, tỷ lệ chí mạng của đòn đánh thông thường tăng 5 điểm phần trăm, mức giảm tiêu hao ma lực tăng 10 điểm phần trăm.
+开启史莱姆皇后宝藏袋有 <0/> 的概率获得 1 件。宝藏袋至少给出兜帽或上衣中的一件，也可能同时给出两件；两件装备的抽取相互关联，不是独立判定。	Mở Túi Báu Nữ Hoàng Slime có xác suất <0/> nhận được 1 món. Túi Báu cho ít nhất một trong hai món mũ trùm hoặc áo, cũng có thể cho cả hai; việc rút hai trang bị có liên quan với nhau, không phải xét độc lập.
+水晶刺客套装	Bộ Sát Thủ Pha Lê
+与<0>水晶刺客上衣</0>同穿，额外增加 10% 伤害和 10 个百分点暴击率。包括上衣自身加成在内，完整套装的伤害倍率为 1.15，常规攻击暴击率共增加 15 个百分点。	Mặc cùng <0>Áo Sát Thủ Pha Lê</0> thì thêm 10% sát thương và 10 điểm phần trăm tỷ lệ chí mạng. Tính cả phần cộng của chính chiếc áo, trọn bộ có hệ số sát thương 1,15, tỷ lệ chí mạng của đòn đánh thông thường tăng tổng 15 điểm phần trăm.
+套装允许双击方向键冲刺，持续 0.25 秒，冷却 0.75 秒。冲刺不造成撞击伤害，也不赋予无敌；骑乘、忙碌、睡眠、冻结或死亡时不能发动，前方地面不可通行时会停止。冲刺期间脱下任一部件会结束冲刺。	Bộ trang bị cho phép bấm đúp phím hướng để lướt, kéo dài 0,25 giây, hồi chiêu 0,75 giây. Lướt không gây sát thương va chạm, cũng không cho vô địch; không dùng được khi đang cưỡi, bận, ngủ, đóng băng hoặc đã chết, và sẽ dừng khi mặt đất phía trước không đi qua được. Cởi bất kỳ món nào trong lúc lướt sẽ kết thúc cú lướt.
+卸下兜帽撤销其暴击率与魔力消耗减免；拆开套装也会撤销额外套装暴击与伤害。	Cởi mũ trùm sẽ mất tỷ lệ chí mạng và mức giảm tiêu hao ma lực của nó; tách bộ cũng mất chí mạng và sát thương thêm của bộ.
+水晶刺客套装的身体护甲，拥有 93% 普通减伤和 30 点位面防御，无耐久。装备后伤害提高 5%，节省弹药的概率增加 10 个百分点。	Giáp thân của bộ Sát Thủ Pha Lê, có 93% giảm sát thương thường và 30 điểm phòng thủ vị diện, không có độ bền. Khi trang bị, sát thương tăng 5%, xác suất tiết kiệm đạn tăng 10 điểm phần trăm.
+打开史莱姆皇后宝藏袋有 <0/> 的概率得到 1 件。每袋至少包含上衣或兜帽中的一件，有 <1/> 的概率同时获得两件；这项抽取不受幸运值影响。	Mở Túi Báu Nữ Hoàng Slime có xác suất <0/> nhận được 1 món. Mỗi túi chứa ít nhất một trong hai món áo hoặc mũ trùm, có xác suất <1/> nhận đồng thời cả hai; lượt rút này không chịu ảnh hưởng của may mắn.
+套装与冲刺	Bộ trang bị và lướt
+搭配<0>水晶刺客兜帽</0>，可额外增加 10% 伤害和 10 个百分点常规攻击暴击率，完整套装伤害倍率为 1.15。	Phối cùng <0>Mũ Trùm Sát Thủ Pha Lê</0> thì thêm 10% sát thương và 10 điểm phần trăm tỷ lệ chí mạng của đòn đánh thông thường, hệ số sát thương của trọn bộ là 1,15.
+同时穿戴两件时，双击方向键可发动持续 0.25 秒、冷却 0.75 秒的冲刺。冲刺只有移动效果，没有撞击伤害或无敌；骑乘及忙碌、睡眠、冻结等状态不能使用，遇到不可通行地面或卸下套装部件会停止。	Khi mặc cả hai món, bấm đúp phím hướng để phát động cú lướt kéo dài 0,25 giây, hồi chiêu 0,75 giây. Lướt chỉ có hiệu quả di chuyển, không có sát thương va chạm hay vô địch; không dùng được khi đang cưỡi và các trạng thái bận, ngủ, đóng băng, gặp mặt đất không đi qua được hoặc cởi một món trong bộ thì sẽ dừng.
+卸下上衣后，其伤害加成与节省弹药概率撤销。护甲的普通减伤不会叠加。	Cởi áo thì mất phần tăng sát thương và xác suất tiết kiệm đạn của nó. Giảm sát thương thường của giáp không cộng dồn.
+流星系列的头部护甲，具有 1200 点耐久和 80% 普通减伤。装备后魔法伤害倍率增加 0.07。	Giáp đầu thuộc dòng Sao Băng, có 1200 điểm độ bền và 80% giảm sát thương thường. Khi trang bị, hệ số sát thương phép tăng 0,07.
+靠近 <0/>炼金引擎，消耗<1>陨石锭</1>×10制作。	Đứng gần <0/>Máy giả kim, tốn <1>Thỏi Thiên Thạch</1>×10 để chế tạo.
+搭配护甲	Phối cùng giáp
+与<0>流星护甲</0>同时穿戴时，两件装备合计使魔法伤害倍率增加 0.14，并让太空枪射击不消耗魔力。没有其他增益时，魔法伤害为基础值的 114%。	Khi mặc cùng <0>Giáp Sao Băng</0>, hai món cộng lại tăng hệ số sát thương phép 0,14, đồng thời bắn Súng Không Gian không tốn ma lực. Khi không có phần tăng nào khác, sát thương phép bằng 114% giá trị cơ bản.
+脱下或损坏任意一件后，太空枪恢复原本的魔力消耗，仍穿戴的另一件保留自身魔法伤害加成。两件护甲共同使用时普通减伤仍为 80%。	Sau khi cởi ra hoặc hỏng bất kỳ món nào, Súng Không Gian trở lại mức tiêu hao ma lực ban đầu, món còn đang mặc giữ phần tăng sát thương phép của riêng nó. Khi dùng chung hai món giáp, giảm sát thương thường vẫn là 80%.
+用陨石锭打造的身体护甲，提供 80% 普通减伤，拥有 1200 点耐久。装备时魔法伤害倍率增加 0.07。	Giáp thân rèn từ Thỏi Thiên Thạch, cho 80% giảm sát thương thường, có 1200 điểm độ bền. Khi trang bị, hệ số sát thương phép tăng 0,07.
+使用<0>陨石锭</0>×20，靠近 <1/>炼金引擎制作。	Dùng <0>Thỏi Thiên Thạch</0>×20, đứng gần <1/>Máy giả kim để chế tạo.
+流星套装	Bộ Sao Băng
+与<0>流星头盔</0>同时装备后，魔法伤害倍率合计增加 0.14，并取消太空枪射击的魔力消耗。该效果只免除太空枪的消耗，其他魔法武器仍按自身规则消耗魔力。	Sau khi trang bị cùng <0>Mũ Sao Băng</0>, hệ số sát thương phép tăng tổng 0,14 và bỏ tiêu hao ma lực khi bắn Súng Không Gian. Hiệu ứng này chỉ miễn tiêu hao cho Súng Không Gian, các vũ khí phép khác vẫn tốn ma lực theo quy tắc riêng.
+卸下护甲后撤销自身伤害加成，并解除太空枪的套装免耗。普通护甲耐久按实际吸收的普通伤害消耗，耗尽后装备消失。	Cởi giáp thì mất phần tăng sát thương của nó và hủy miễn tiêu hao của bộ cho Súng Không Gian. Độ bền giáp thường hao theo sát thương thường thực sự hấp thụ, hết độ bền thì trang bị biến mất.
+将陨铁冶炼得到的制作材料，可堆叠至 40 个。	Vật liệu chế tạo luyện từ Thiên Thạch, xếp chồng tối đa 40.
+冶炼	Luyện
+靠近<0>熔炉</0>，消耗<1>陨铁</1>×3得到陨石锭×1。	Đứng gần <0>Lò Nung</0>, tốn <1>Thiên Thạch</1>×3 để được Thỏi Thiên Thạch×1.
+陨石锭用于制作太空枪、<0>流星头盔</0>、<1>流星护甲</1>和<2>流星法杖</2>。头盔需要 10 个，护甲与太空枪各需要 20 个；流星法杖需要 40 个，另需<3>妖精尘</3>×10及<4>光明之魂</4>×10。	Thỏi Thiên Thạch dùng để chế tạo Súng Không Gian, <0>Mũ Sao Băng</0>, <1>Giáp Sao Băng</1> và <2>Trượng Sao Băng</2>. Mũ cần 10 thỏi, giáp và Súng Không Gian mỗi món cần 20; Trượng Sao Băng cần 40, thêm <3>Bụi Tiên</3>×10 và <4>Linh Hồn Ánh Sáng</4>×10.
+用蜜脾制作的头部护甲，提供 80% 普通减伤，耐久为 750。装备后增加 1 个召唤栏，并使召唤伤害倍率增加 0.04。	Giáp đầu làm từ Bánh Mật, cho 80% giảm sát thương thường, độ bền 750. Khi trang bị tăng 1 ô triệu hồi và tăng hệ số sát thương triệu hồi 0,04.
+靠近 <0/>炼金引擎，消耗 <1/>蜜脾×8制作。	Đứng gần <0/>Máy giả kim, tốn <1/>Bánh Mật×8 để chế tạo.
+蜜蜂套装	Bộ Ong
+与<0>蜜蜂护甲</0>同时穿戴时，额外增加 0.1 召唤伤害倍率。两件装备合计增加 2 个召唤栏和 0.18 直接召唤伤害倍率。	Khi mặc cùng <0>Giáp Ong</0>, tăng thêm 0,1 hệ số sát thương triệu hồi. Hai món cộng lại tăng 2 ô triệu hồi và 0,18 hệ số sát thương triệu hồi trực tiếp.
+召唤栏上限还会提高伤害：额外召唤栏为 <0/> 时，通常另乘以 <1/>。默认初始上限为 1、没有其他增益时，完整蜜蜂套装将上限提高至 3，最终召唤伤害倍率为 <2/>；海克斯或初始召唤栏配置会改变结果。	Giới hạn ô triệu hồi cũng làm tăng sát thương: khi số ô triệu hồi thêm là <0/>, thường nhân thêm <1/>. Mặc định giới hạn ban đầu là 1 và không có phần tăng khác, trọn bộ Ong nâng giới hạn lên 3, hệ số sát thương triệu hồi cuối cùng là <2/>; Hextech hoặc cấu hình ô triệu hồi ban đầu sẽ làm thay đổi kết quả.
+卸下任意一件会失去额外套装伤害，卸下头饰也会撤销其自身提供的召唤栏和伤害加成。普通攻击、魔法攻击和远程攻击不因此获得召唤伤害加成。	Cởi bất kỳ món nào sẽ mất sát thương thêm của bộ; cởi mũ còn mất ô triệu hồi và phần tăng sát thương do chính nó cho. Đòn đánh thường, đòn phép và đánh xa không được tăng sát thương triệu hồi từ đây.
+身体护甲，提供 80% 普通减伤，耐久为 750。装备时增加 1 个召唤栏，召唤伤害倍率增加 0.04；卸下时撤销这两项增益。	Giáp thân, cho 80% giảm sát thương thường, độ bền 750. Khi trang bị tăng 1 ô triệu hồi, hệ số sát thương triệu hồi tăng 0,04; cởi ra thì mất hai phần tăng này.
+使用 <0/>蜜脾×12，靠近 <1/>炼金引擎制作。	Dùng <0/>Bánh Mật×12, đứng gần <1/>Máy giả kim để chế tạo.
+搭配头饰	Phối cùng mũ
+同时装备<0>蜜蜂头饰</0>可激活蜜蜂套装，额外增加 0.1 召唤伤害倍率。整套共增加 2 个召唤栏，召唤伤害倍率合计增加 0.18。	Trang bị cùng <0>Mũ Ong</0> để kích hoạt bộ Ong, tăng thêm 0,1 hệ số sát thương triệu hồi. Cả bộ tăng tổng 2 ô triệu hồi, hệ số sát thương triệu hồi tăng tổng 0,18.
+召唤栏上限本身另提供伤害成长。默认初始上限为 1、没有其他增益时，完整套装的最终召唤伤害倍率为 <0/>；18% 只是装备的直接加成。	Bản thân giới hạn ô triệu hồi còn cho thêm tăng trưởng sát thương. Mặc định giới hạn ban đầu là 1 và không có phần tăng khác, hệ số sát thương triệu hồi cuối cùng của trọn bộ là <0/>; 18% chỉ là phần cộng trực tiếp của trang bị.
+两件护甲的普通减伤不会相加：完整套装仍提供 80% 普通减伤。任意一件卸下或损坏后，额外套装伤害停止生效，另一件仍保留自身的召唤增益。	Giảm sát thương thường của hai món giáp không cộng vào nhau: trọn bộ vẫn cho 80% giảm sát thương thường. Sau khi cởi hoặc hỏng bất kỳ món nào, sát thương thêm của bộ ngừng hiệu lực, món còn lại vẫn giữ phần tăng triệu hồi của nó.
+一种使用原版选人大厅启动的 50 波专属生存模式。所有玩家进入后选择角色和战斗职业，在固定竞技场中依次经历商店、战斗、随机事件、团队契约与属性成长；第 50 波击败最终首领后通关。	Chế độ sinh tồn riêng gồm 50 đợt, khởi động từ sảnh chọn nhân vật của game gốc. Sau khi mọi người chơi vào, chọn nhân vật và nghề chiến đấu, lần lượt trải qua cửa hàng, chiến đấu, sự kiện ngẫu nhiên, khế ước đội và tăng thuộc tính trong đấu trường cố định; đánh bại trùm cuối ở đợt 50 thì qua màn.
+开始流程	Quy trình bắt đầu
+新建世界前，在模组配置的“虚空回廊模式”中选择“虚空回廊专属世界”，新存档会自动采用回廊模式和地图预设。默认选项是“默认世界（仅海克斯）”，不会创建回廊专属世界；这项设置不改造已经生成的世界。切回默认世界后可重新选择普通游戏模式。	Trước khi tạo thế giới mới, chọn “Thế giới riêng Hành Lang Hư Không” ở mục “Chế độ Hành Lang Hư Không” trong cấu hình mod, bản lưu mới sẽ tự dùng chế độ hành lang và thiết lập bản đồ sẵn. Tùy chọn mặc định là “Thế giới mặc định (chỉ Hextech)”, không tạo thế giới riêng cho hành lang; thiết lập này không cải tạo thế giới đã sinh ra. Sau khi chuyển về thế giới mặc định có thể chọn lại chế độ game thường.
+专属世界只允许选择 18 名原版角色。进入竞技场时会保存玩家原来的角色与数据，清理普通物品栏并暂停常驻海克斯；离开回廊后再恢复。角色自带的专属初始物品会保留。	Thế giới riêng chỉ cho chọn 18 nhân vật game gốc. Khi vào đấu trường, game lưu nhân vật và dữ liệu ban đầu của người chơi, dọn kho đồ thường và tạm dừng Hextech thường trực; rời hành lang rồi mới khôi phục. Vật phẩm khởi đầu riêng có sẵn của nhân vật được giữ lại.
+每名玩家开局获得 20 枚回廊金块、无耐久的<0/>战斗长矛、<1/>橄榄球头盔、<2/>木甲和失衡。角色选择结束后先进行一次团队契约投票，再用 45 秒选择战斗职业；超时未选时默认成为战士。	Mỗi người chơi khi bắt đầu nhận 20 Tiền Vàng Hành Lang, <0/>Giáo Chiến không có độ bền, <1/>Nón Bầu Dục, <2/>Giáp Gỗ và Mất Cân Bằng. Chọn nhân vật xong, trước tiên bỏ phiếu khế ước đội một lần, rồi chọn nghề chiến đấu trong 45 giây; quá giờ chưa chọn thì mặc định thành Chiến Binh.
+职业	Nghề
+额外初始装备	Trang bị khởi đầu thêm
+战士	Chiến Binh
+射手	Xạ Thủ
+法师	Pháp Sư
+召唤师	Triệu Hồi Sư
+职业装备没有耐久。所有成员完成职业选择后，敌怪随机获得 1 个初始词缀，每名玩家获得配置指定的开局海克斯选择次数，随后开放第一轮商店。	Trang bị nghề không có độ bền. Sau khi mọi thành viên chọn xong nghề, quái nhận ngẫu nhiên 1 từ tố khởi đầu, mỗi người chơi nhận số lượt chọn Hextech đầu trận theo cấu hình, sau đó mở vòng cửa hàng đầu tiên.
+波次	Đợt quái
+回廊共有 50 波。普通战斗波的基础敌人数为玩家数乘以 10；第 5、15、25、35、45 波会额外加入 1 只精英，第 10、20、30、40 波改为首领波，第 50 波固定出现最终首领双宿双飞。第 30 波起，首领波会改用更高阶段的首领池。	Hành lang có tổng cộng 50 đợt. Số quái cơ bản của đợt chiến đấu thường bằng số người chơi nhân 10; các đợt 5, 15, 25, 35, 45 thêm 1 tinh anh, các đợt 10, 20, 30, 40 đổi thành đợt trùm, đợt 50 luôn xuất hiện trùm cuối Song Túc Song Phi. Từ đợt 30 trở đi, đợt trùm dùng nhóm trùm bậc cao hơn.
+敌怪会分批刷新。每批基础数量在第 1—19 波为玩家数乘以 2，第 20—39 波为玩家数乘以 3，第 40 波起为玩家数乘以 5；批次间隔随波次从 30 秒逐步缩短，但最低为 10 秒。团队契约可以继续改变数量、间隔、精英数和首领强度。	Quái xuất hiện theo từng tốp. Số lượng cơ bản mỗi tốp ở đợt 1—19 bằng số người chơi nhân 2, đợt 20—39 bằng số người chơi nhân 3, từ đợt 40 bằng số người chơi nhân 5; khoảng cách giữa các tốp rút ngắn dần từ 30 giây theo đợt, nhưng thấp nhất là 10 giây. Khế ước đội có thể tiếp tục thay đổi số lượng, khoảng cách, số tinh anh và độ mạnh của trùm.
+难度配置会调整敌怪最终生命值：简单为 50%，普通为 100%，困难为 150%。具有数值字段的敌方词缀还会按难度放大，简单、普通和困难分别使用 1、2、4 倍效果；复活、尸爆等非数值型特殊规则不按此倍率改写。	Cấu hình độ khó điều chỉnh máu cuối cùng của quái: dễ là 50%, thường là 100%, khó là 150%. Từ tố phe địch có trường giá trị số cũng được phóng theo độ khó, dễ, thường và khó lần lượt dùng hiệu quả 1, 2, 4 lần; các quy tắc đặc biệt không mang giá trị số như hồi sinh, nổ xác không bị sửa theo hệ số này.
+每完成 5 波，玩家获得配置指定的海克斯选择次数并重新进入商店。每完成 10 波，还会先进行一次新的契约投票。团队全灭时本局失败，回廊进度和<0/>猪王悬赏状态重置。	Cứ hoàn thành 5 đợt, người chơi nhận số lượt chọn Hextech theo cấu hình và vào lại cửa hàng. Cứ hoàn thành 10 đợt, còn bỏ phiếu khế ước mới trước. Cả đội bị diệt thì ván này thất bại, tiến độ hành lang và trạng thái <0/>Truy Nã Của Vua Lợn được đặt lại.
+波次奖励	Thưởng đợt
+每波的总<0/>金块奖励基础值为波数乘以 5，再按团队契约倍率调整。奖励根据本波伤害占比分配给成员；没有伤害记录时平均分配，取整余数按伤害排名依次补足。	Giá trị cơ bản của tổng thưởng <0/>Vàng Thỏi mỗi đợt là số đợt nhân 5, sau đó điều chỉnh theo hệ số khế ước đội. Phần thưởng chia cho thành viên theo tỷ trọng sát thương trong đợt; nếu không có ghi nhận sát thương thì chia đều, phần dư do làm tròn được bù lần lượt theo thứ hạng sát thương.
+结算时每名玩家有 10 秒从 4 个选项中选择：领取本波金块，或放弃全部本波金块并永久提高 1 项随机属性。属性候选包括伤害、移速、冷却缩减、技能强度、暴击、召唤、三维上限、魔力、无视减伤和伤害减免。提高量按 <0/> 计算，其中 <1/> 是该玩家本波分到的金块，<2/> 是属性各自的系数；整数属性四舍五入，冷却缩减、暴击率、魔力消耗减免、无视减伤和伤害减免均有 80% 或 100% 的对应上限。超时未选择时自动领取金块。	Khi kết toán, mỗi người chơi có 10 giây để chọn trong 4 tùy chọn: nhận Vàng Thỏi của đợt này, hoặc bỏ toàn bộ Vàng Thỏi của đợt để tăng vĩnh viễn 1 thuộc tính ngẫu nhiên. Thuộc tính ứng viên gồm sát thương, tốc độ chạy, giảm hồi chiêu, sức mạnh kỹ năng, chí mạng, triệu hồi, giới hạn ba chỉ số, ma lực, bỏ qua giảm sát thương và giảm sát thương nhận vào. Mức tăng tính theo <0/>, trong đó <1/> là số Vàng Thỏi người chơi được chia ở đợt này, <2/> là hệ số riêng của từng thuộc tính; thuộc tính số nguyên được làm tròn, còn giảm hồi chiêu, tỷ lệ chí mạng, giảm tiêu hao ma lực, bỏ qua giảm sát thương và giảm sát thương nhận vào đều có giới hạn tương ứng 80% hoặc 100%. Quá giờ chưa chọn thì tự động nhận Vàng Thỏi.
+商店	Cửa hàng
+开局和每 5 波后开放商店，基础持续 180 秒。良羽鸦提供材料、武器、防具、头部装备与食物；场地同时生成熔炉、<0/>炼金引擎、<1/>灵子分解器和<2/>远古伪科学站。武器与饰品购买后会标记为本局物品，武器移除耐久并应用回廊专属能力。	Cửa hàng mở lúc bắt đầu và sau mỗi 5 đợt, thời gian cơ bản 180 giây. Quạ Lông Đẹp cung cấp vật liệu, vũ khí, giáp, trang bị đầu và thức ăn; trên sân đồng thời tạo Lò Nung, <0/>Máy giả kim, <1/>Máy mũ ảo thuật và <2/>Đài Giả Khoa Cổ Đại. Vũ khí và phụ kiện mua xong được đánh dấu là vật phẩm của ván, vũ khí bị bỏ độ bền và được áp dụng năng lực riêng của hành lang.
+商店各行可以单独刷新，第 1 次刷新消耗 1 金块，此后每次递增 1。武器行每个商品有 5% 概率替换为饰品。武器和饰品售出后不能重复购买，堆叠材料与食物可按数量购买。契约和随机事件可以永久改变价格与商店持续时间。	Từng hàng của cửa hàng có thể làm mới riêng, lần làm mới thứ 1 tốn 1 Vàng Thỏi, sau đó mỗi lần tăng thêm 1. Mỗi món ở hàng vũ khí có 5% xác suất bị thay bằng phụ kiện. Vũ khí và phụ kiện bán ra rồi không mua lại được, vật liệu xếp chồng và thức ăn mua được theo số lượng. Khế ước và sự kiện ngẫu nhiên có thể thay đổi vĩnh viễn giá cả và thời gian mở cửa hàng.
+团队契约与敌方词缀	Khế ước đội và từ tố phe địch
+每次契约投票从尚未选择过的契约中随机给出 3 项，投票持续 30 秒。所有在线成员完成投票后会提前结算；票数并列或无人投票时，在并列的最高票选项中随机选 1 项。契约会永久叠加到本局，可同时改变玩家伤害与承伤、敌怪生命与伤害、刷新数量、商店、波次金块、海克斯次数和波后恢复等规则。	Mỗi lần bỏ phiếu khế ước đưa ngẫu nhiên 3 mục trong số khế ước chưa từng được chọn, bỏ phiếu trong 30 giây. Khi mọi thành viên trực tuyến bỏ phiếu xong sẽ kết toán sớm; nếu bằng phiếu hoặc không ai bỏ phiếu, chọn ngẫu nhiên 1 mục trong các mục cùng cao phiếu nhất. Khế ước cộng dồn vĩnh viễn vào ván này, có thể đồng thời thay đổi quy tắc về sát thương gây ra và nhận vào của người chơi, máu và sát thương của quái, số lượng xuất hiện, cửa hàng, Vàng Thỏi theo đợt, số lượt Hextech và hồi phục sau đợt.
+敌方词缀从 50 项不重复效果中随机抽取。除开局词缀外，每次商店结束后还会再增加 1 项；部分契约会额外增加词缀。词缀同时作用于后续敌怪，包含生命、伤害、移速、减伤、回复、复活、尸爆、吸血、护甲破坏、巢穴生成等效果。	Từ tố phe địch được rút ngẫu nhiên từ 50 hiệu ứng không trùng lặp. Ngoài từ tố khởi đầu, sau mỗi lần cửa hàng kết thúc lại thêm 1 mục; một số khế ước thêm từ tố bổ sung. Từ tố tác dụng lên quái về sau, gồm các hiệu ứng về máu, sát thương, tốc độ chạy, giảm sát thương, hồi phục, hồi sinh, nổ xác, hút máu, phá giáp, sinh ổ, v.v.
+随机事件	Sự kiện ngẫu nhiên
+普通战斗波开始前可能改为事件波，连续两波不会都是事件。事件基础概率从 30% 开始，每完成一个普通战斗波增加 5%，并在判定时扣除当前波数乘以 1%；最终结果限制在 0—90%。第 50 波不会触发随机事件。	Trước khi đợt chiến đấu thường bắt đầu có thể đổi thành đợt sự kiện, hai đợt liên tiếp không cùng là sự kiện. Xác suất sự kiện cơ bản bắt đầu từ 30%, cứ hoàn thành một đợt chiến đấu thường tăng 5%, và khi xét thì trừ đi số đợt hiện tại nhân 1%; kết quả cuối được giới hạn trong 0—90%. Đợt 50 không kích hoạt sự kiện ngẫu nhiên.
+事件	Sự kiện
+目标与规则	Mục tiêu và quy tắc
+丰收季	Mùa Bội Thu
+成熟的<0/>草丛和<1/>树苗持续出现，采集越多，结算奖励越高。	<0/>Bụi Cỏ và <1/>Cành Con chín liên tục xuất hiện, hái càng nhiều thì thưởng kết toán càng cao.
+锦鲤	Cá Chép May Mắn
+海鱼从水面跃出并散落在场地中，靠近即可收获。	Cá biển nhảy khỏi mặt nước và rơi rải rác trên sân, lại gần là thu được.
+矿脉喷涌	Mạch Quặng Phun Trào
+矿石与宝石持续喷涌，场地边缘出现可开采矿堆。	Quặng và đá quý phun ra liên tục, rìa sân xuất hiện các đống quặng khai thác được.
+迷途商队	Đoàn Buôn Lạc Đường
+开启礼物包裹获得金块，但后续商店价格永久提高 30%。	Mở gói quà để nhận Vàng Thỏi, nhưng giá cửa hàng về sau tăng vĩnh viễn 30%.
+异界盗宝鼠	Chuột Trộm Báu Dị Giới
+胡萝卜鼠会抢走玩家金块并逃向土坑，击杀越多，结算奖励越高。	Chuột cà rốt cướp Vàng Thỏi của người chơi rồi chạy về hố đất, giết càng nhiều thì thưởng kết toán càng cao.
+猎犬袭击	Chó Săn Tập Kích
+消灭全部来袭猎犬；完成后每人获得 35 金块和 1 次海克斯选择。	Tiêu diệt toàn bộ Chó Săn tấn công; hoàn thành thì mỗi người nhận 35 Vàng Thỏi và 1 lượt chọn Hextech.
+盛宴	Yến Tiệc
+使用<0/>冰箱提供的食材，通过<1/>烹饪锅制作指定菜肴，再将成品交给盛宴上供台。	Dùng nguyên liệu từ <0/>Tủ Lạnh, nấu món được chỉ định bằng <1/>Nồi Hầm, rồi giao thành phẩm lên bàn dâng yến tiệc.
+命运翻牌	Lật Bài Vận Mệnh
+轮流翻两张牌；配对成功得分并继续，失败则盖回并换人。	Lần lượt lật hai lá bài; ghép đôi thành công thì được điểm và đi tiếp, thất bại thì úp lại và đổi người.
+符文共舞	Vũ Điệu Phù Văn
+按顺序完成 20 轮方向符文；前 5 次错拍重置当前轮，第 6 次结束个人挑战。	Hoàn thành 20 vòng phù văn chỉ hướng theo thứ tự; 5 lần sai nhịp đầu đặt lại vòng hiện tại, lần thứ 6 kết thúc thử thách cá nhân.
+虚空高尔夫	Golf Hư Không
+使用高尔夫球杆将<0/>高尔夫球击入球洞，杆数越少奖励越高。	Dùng gậy golf đánh <0/>Quả bóng gôn vào lỗ, càng ít gậy thì thưởng càng cao.
+月台守卫	Thủ Vệ Bệ Trăng
+守护<0/>月台至充能结束，小怪会持续出现并优先攻击月台。	Bảo vệ <0/>Bệ Đá Mặt Trăng đến khi nạp năng lượng xong, quái nhỏ liên tục xuất hiện và ưu tiên tấn công bệ.
+空间占领	Chiếm Đóng Không Gian
+触摸<0/>传送焦点并留在附近推进进度，全部占领后完成。	Chạm vào <0/>Tâm Dịch Chuyển và ở gần đó để đẩy tiến độ, chiếm hết thì hoàn thành.
+逃亡悬赏	Truy Nã Kẻ Đào Tẩu
+追上并击杀持续远离玩家的强化<0/>坎普斯。	Đuổi kịp và giết <0/>Krampus được cường hóa luôn tìm cách tránh xa người chơi.
+四方封印	Phong Ấn Tứ Phương
+破坏四方影手封印，再击败<0/>远古织影者。	Phá phong ấn tay bóng tối ở bốn phía, rồi đánh bại <0/>Thượng Cổ Hắc Ám.
+命运翻牌、符文共舞和虚空高尔夫属于小游戏；月台守卫、空间占领、逃亡悬赏和四方封印属于战斗目标事件。	Lật Bài Vận Mệnh, Vũ Điệu Phù Văn và Golf Hư Không là trò chơi nhỏ; Thủ Vệ Bệ Trăng, Chiếm Đóng Không Gian, Truy Nã Kẻ Đào Tẩu và Phong Ấn Tứ Phương là sự kiện mục tiêu chiến đấu.
+仅在虚空回廊专属世界中生效。系统会在竞技场角落或出生点附近生成一只带悬赏入口的<0/>猪王；右键选择“查看悬赏”即可打开面板。若这只猪王消失，世界会每 30 秒检查并重新生成。	Chỉ có hiệu lực trong thế giới riêng Hành Lang Hư Không. Hệ thống tạo một <0/>Vua Lợn có lối vào truy nã ở góc đấu trường hoặc gần điểm sinh; chuột phải chọn “Xem nhiệm vụ truy nã” để mở bảng. Nếu Vua Lợn này biến mất, thế giới kiểm tra mỗi 30 giây và tạo lại.
+悬赏规则	Quy tắc truy nã
+面板中的可接取悬赏和已接取悬赏合计最多 10 个。世界建立时会补满至 10 个，之后每 120 秒尝试新增 1 个；总数已经达到上限时不会继续增加。每个悬赏从生成起保留 1200 秒，接取时会将剩余时间重置为 1200 秒。	Trong bảng, số truy nã có thể nhận và đã nhận cộng lại tối đa 10. Khi thế giới được tạo sẽ bổ sung đủ 10, sau đó cứ 120 giây thử thêm 1; khi tổng đã đạt giới hạn thì không tăng nữa. Mỗi truy nã được giữ 1200 giây kể từ khi sinh ra, khi nhận sẽ đặt lại thời gian còn lại thành 1200 giây.
+每名玩家最多同时接取 3 个悬赏。同一“任务类型 + 目标”不会同时重复出现。生成新悬赏时有 65% 概率优先选择讨伐任务、35% 概率优先选择物资任务；如果对应类型已无可用目标，则改从另一类型选择。	Mỗi người chơi nhận đồng thời tối đa 3 truy nã. Cùng một cặp “loại nhiệm vụ + mục tiêu” không xuất hiện trùng cùng lúc. Khi tạo truy nã mới, có 65% xác suất ưu tiên chọn nhiệm vụ thảo phạt, 35% xác suất ưu tiên chọn nhiệm vụ vật tư; nếu loại đó đã hết mục tiêu khả dụng thì chọn từ loại kia.
+<0>讨伐悬赏</0>：由任意玩家及其随从、弹道等可追溯来源完成击杀时推进。普通目标所需数量为 <1/>，其中 <2/> 是目标的基准生命值；奖励为 <3/>。	<0>Truy nã thảo phạt</0>: tiến độ tăng khi mục tiêu bị giết bởi nguồn truy được về bất kỳ người chơi nào, kể cả tùy tùng, đường đạn, v.v. Số lượng cần với mục tiêu thường là <1/>, trong đó <2/> là máu chuẩn của mục tiêu; phần thưởng là <3/>.
+<0>首领悬赏</0>：固定击败 1 只；奖励为 <1/>。	<0>Truy nã trùm</0>: cố định đánh bại 1 con; phần thưởng là <1/>.
+<0>物资悬赏</0>：由接取者从物品栏提交指定材料，提交时会实际消耗材料；所需数量和奖励由该材料的固定悬赏数据决定。	<0>Truy nã vật tư</0>: người nhận nộp vật liệu chỉ định từ kho đồ, khi nộp sẽ tiêu hao thật vật liệu; số lượng cần và phần thưởng do dữ liệu truy nã cố định của vật liệu đó quyết định.
+放弃悬赏后，该任务会直接从面板移除，不会退回可接取列表。悬赏超时也会直接消失。	Sau khi bỏ truy nã, nhiệm vụ bị xóa thẳng khỏi bảng, không trở về danh sách có thể nhận. Truy nã quá giờ cũng biến mất thẳng.
+奖励	Phần thưởng
+任意悬赏完成后，所有当时在线的玩家都会获得面板标明数量的<0/>金块，不限于接取者或最后完成任务的玩家。	Sau khi bất kỳ truy nã nào hoàn thành, mọi người chơi đang trực tuyến lúc đó đều nhận số <0/>Vàng Thỏi ghi trên bảng, không giới hạn ở người nhận hay người hoàn thành cuối cùng.
+全队累计完成悬赏还会解锁共享里程碑。每名玩家可以各自领取一次对应礼包；礼包内装有下表数量的金块。	Tổng số truy nã cả đội hoàn thành còn mở khóa mốc thưởng chung. Mỗi người chơi tự nhận một lần gói quà tương ứng; trong gói có số Vàng Thỏi như bảng dưới.
+全队累计完成数	Tổng số cả đội đã hoàn thành
+礼包金块	Vàng Thỏi trong gói
+队伍在虚空回廊中失败后，全部可接取与已接取悬赏、累计完成数、领取记录和刷新计时都会重置，随后重新生成 10 个悬赏。	Sau khi đội thất bại trong Hành Lang Hư Không, toàn bộ truy nã có thể nhận và đã nhận, số hoàn thành tích lũy, ghi nhận nhận thưởng và đồng hồ làm mới đều được đặt lại, rồi tạo lại 10 truy nã.
+一种生成在洞穴腐化区域与水晶洞窟区域的可触摸石笋，具有两种外观，行为与生成结果完全相同。新建洞穴会在对应区域随机分布；动态地形系统也能在既有洞穴中补入包含它们的腐化或水晶洞窟区块。	Măng đá chạm vào được, sinh ra ở vùng hủ hóa và vùng hang pha lê trong hang động, có hai ngoại hình, hành vi và kết quả tạo ra hoàn toàn giống nhau. Hang động mới tạo sẽ phân bố ngẫu nhiên ở vùng tương ứng; hệ thống địa hình động cũng có thể bổ sung vào hang động đã có các khối vùng hủ hóa hoặc hang pha lê chứa chúng.
+触摸后会立刻损失 15 点理智，并在持续接触期间额外每秒损失 5 点理智。每持续 3 秒，会从下列 6 种结果中等概率随机生成 1 个；停止触摸后，持续掉落与额外理智下降立即结束。该过程没有冷却时间或次数上限。	Chạm vào sẽ mất ngay 15 điểm tinh thần, và trong lúc tiếp xúc liên tục còn mất thêm 5 điểm mỗi giây. Cứ kéo dài 3 giây, sinh ngẫu nhiên 1 trong 6 kết quả sau với xác suất bằng nhau; ngừng chạm thì việc rơi liên tục và tụt tinh thần thêm kết thúc ngay. Quá trình này không có hồi chiêu hay giới hạn số lần.
+<0/> 爬行梦魇	<0/> Ghê Sợ
+<0/> 梦魇尖喙	<0/> Ác Mộng
+爬行恐惧	Bò Rùng Rợn
+恐怖尖喙	Mỏ Khiếp Sợ
+三种暗影生物会作为实体直接出现在石笋附近，并不是可拾取物品。持续触摸至少 3 秒才能得到第一份结果；在没有其他理智变化时，第一份结果出现前总计会损失 30 点理智。	Ba loại sinh vật bóng tối xuất hiện thẳng dưới dạng thực thể gần măng đá, không phải vật phẩm nhặt được. Phải chạm liên tục ít nhất 3 giây mới nhận được kết quả đầu tiên; khi không có thay đổi tinh thần nào khác, trước khi kết quả đầu tiên xuất hiện sẽ mất tổng cộng 30 điểm tinh thần.
+<0>另一种外观</0>	<0>Ngoại hình khác</0>
+第二种外观使用相同的触摸消耗、生成池和时间间隔。	Ngoại hình thứ hai dùng cùng mức tiêu hao khi chạm, cùng nhóm sinh và cùng khoảng thời gian.
+被侵染的石笋另一外观	Ngoại hình khác của Măng Đá Bị Nhiễm
+一种位于地表海上固定模组岛屿的传送建筑。世界生成时出现的是未完成基座，投入 1 个<0/>绿色月眼后会永久转化为完成态。	Công trình dịch chuyển nằm trên đảo cố định của mod ngoài biển mặt đất. Khi sinh thế giới, thứ xuất hiện là bệ chưa hoàn thiện; bỏ vào 1 <0/>Thấu Kính Mặt Trăng Lục thì chuyển vĩnh viễn sang trạng thái hoàn chỉnh.
+完成后，右键晶塔可以“激活晶塔网络”。界面会列出当前分片 5000 距离内的全部已完成晶塔和带木牌标签的建筑；选择目标后，玩家会直接传送到目标旁边。传送不消耗物品，没有冷却时间，也不要求目的地与当前晶塔属于同一种类型。	Sau khi hoàn chỉnh, chuột phải vào tinh tháp để “Kích hoạt mạng lưới Tinh Tháp”. Giao diện liệt kê mọi tinh tháp đã hoàn chỉnh và công trình gắn nhãn Bảng Hiệu trong phạm vi 5000 của phân mảnh hiện tại; chọn mục tiêu thì người chơi được dịch chuyển thẳng đến cạnh nó. Dịch chuyển không tốn vật phẩm, không có hồi chiêu, cũng không yêu cầu đích đến cùng loại với tinh tháp hiện tại.
+晶塔只能发现当前分片中仍然有效的实体，因此不能直接跨越地表与洞穴。目标在打开界面后被移除时，本次传送会失败。	Tinh tháp chỉ phát hiện được thực thể còn hiệu lực trong phân mảnh hiện tại, nên không thể đi thẳng giữa mặt đất và hang động. Nếu mục tiêu bị xóa sau khi mở giao diện, lần dịch chuyển này thất bại.
+完成态还可以书写备注。备注会记录书写者名称，并在传送列表中与晶塔类型一起显示，便于区分同类目标。基座和完成态都没有普通锤击拆除入口。	Trạng thái hoàn chỉnh còn viết được ghi chú. Ghi chú lưu tên người viết và hiển thị cùng loại tinh tháp trong danh sách dịch chuyển, tiện phân biệt các mục tiêu cùng loại. Bệ và trạng thái hoàn chỉnh đều không có cách dùng búa phá dỡ thông thường.
+一种生成在洞穴出口路线营地区块中的传送建筑。该区块固定出现 1 座未完成基座，并伴有营火、帐篷、烹饪锅、草丛、树苗和闪耀根植株；动态地形系统也能在既有洞穴中补入包含该基座的晶塔区块。	Công trình dịch chuyển sinh ra trong khối trại trên tuyến lối ra hang động. Khối này luôn có 1 bệ chưa hoàn thiện, kèm Lửa Trại, lều, Nồi Hầm, Bụi Cỏ, Cành Con và Cây Rễ Lấp Lánh; hệ thống địa hình động cũng có thể bổ sung khối tinh tháp chứa bệ này vào hang động đã có.
+向基座投入 1 个<0/>紫色月眼后，会永久转化为完成态。完成后的传送、目标范围和备注规则与<1>丛林晶塔</1>相同：右键可从当前分片 5000 距离内的全部已完成晶塔与木牌中选择目标，无消耗、无冷却，不能跨越地表与洞穴。	Bỏ 1 <0/>Thấu Kính Mặt Trăng Tím vào bệ thì chuyển vĩnh viễn sang trạng thái hoàn chỉnh. Quy tắc dịch chuyển, phạm vi mục tiêu và ghi chú sau khi hoàn chỉnh giống <1>Đế Tinh Tháp Rừng Rậm</1>: chuột phải để chọn mục tiêu trong mọi tinh tháp đã hoàn chỉnh và Bảng Hiệu trong phạm vi 5000 của phân mảnh hiện tại, không tốn gì, không hồi chiêu, không đi được giữa mặt đất và hang động.
+基座与完成态都没有普通锤击拆除入口。	Bệ và trạng thái hoàn chỉnh đều không có cách dùng búa phá dỡ thông thường.
+一种生成在地表蜂后区域额外森林区块中的传送建筑。该区块固定出现 1 座未完成基座；动态地形系统也能在既有地表世界中补入这座基座。	Công trình dịch chuyển sinh ra trong khối rừng bổ sung ở vùng Ong Chúa trên mặt đất. Khối này luôn có 1 bệ chưa hoàn thiện; hệ thống địa hình động cũng có thể bổ sung bệ này vào thế giới mặt đất đã có.
+向基座投入 1 个<0/>黄色月眼后，会永久转化为完成态。完成后的传送、目标范围和备注规则与<1>丛林晶塔</1>相同：右键可从当前分片 5000 距离内的全部已完成晶塔与木牌中选择目标，无消耗、无冷却，不能跨越地表与洞穴。	Bỏ 1 <0/>Thấu Kính Mặt Trăng Vàng vào bệ thì chuyển vĩnh viễn sang trạng thái hoàn chỉnh. Quy tắc dịch chuyển, phạm vi mục tiêu và ghi chú sau khi hoàn chỉnh giống <1>Đế Tinh Tháp Rừng Rậm</1>: chuột phải để chọn mục tiêu trong mọi tinh tháp đã hoàn chỉnh và Bảng Hiệu trong phạm vi 5000 của phân mảnh hiện tại, không tốn gì, không hồi chiêu, không đi được giữa mặt đất và hang động.

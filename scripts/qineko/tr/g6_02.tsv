@@ -1,0 +1,148 @@
+黏液与点燃	Chất nhầy và châm lửa
+命中的敌人在 3 秒内承受的火焰生命损耗翻倍。距离至少为 2.45 的目标会被点燃 3–5 秒，每秒造成基础 3 点火焰生命损耗，期间仍受目标火焰抗性影响；黏液有效时这项火焰损耗也会翻倍。	Kẻ địch bị trúng chịu mất máu do lửa gấp đôi trong 3 giây. Mục tiêu ở khoảng cách ít nhất 2,45 sẽ bị châm cháy 3–5 giây, mỗi giây mất cơ bản 3 máu do lửa, trong thời gian đó vẫn chịu ảnh hưởng của kháng lửa mục tiêu; khi chất nhầy còn hiệu lực, lượng mất máu do lửa này cũng gấp đôi.
+火焰免疫目标及位于海水中的目标不会被这次鞭击点燃。重复命中会刷新黏液和点燃时间。	Mục tiêu miễn nhiễm lửa và mục tiêu đang ở trong nước biển không bị đòn roi này châm cháy. Trúng lặp lại sẽ làm mới thời gian chất nhầy và cháy.
+基础普通伤害为 50、攻击距离为 4 的花鞭，无耐久。开启世纪之花宝藏袋有 12.5% 概率获得 1 把，开袋抽取不受幸运值影响。	Roi hoa có sát thương thường cơ bản 50, tầm đánh 4, không có độ bền. Mở Túi Báu Hoa Thế Kỷ có xác suất 12,5% nhận 1 cây, rút đồ khi mở túi không chịu ảnh hưởng của may mắn.
+扇形挥击	Quất hình quạt
+鞭击主要目标后，会扫击前方扇形内的其他有效敌人。额外目标按距离由近到远受到递减伤害，依次为主要攻击计算值的 <0/>，其中 <1/> 从 1 开始。	Sau khi quất trúng mục tiêu chính, roi quét các kẻ địch hợp lệ khác trong hình quạt phía trước. Mục tiêu phụ chịu sát thương giảm dần theo khoảng cách từ gần đến xa, lần lượt bằng <0/> giá trị tính của đòn chính, trong đó <1/> bắt đầu từ 1.
+所有命中目标获得持续 4 秒的花鞭标记，自己的召唤物攻击标记目标时额外扣除 9 点生命。主要目标还会成为召唤物的优先攻击目标。	Mọi mục tiêu bị trúng nhận dấu roi hoa kéo dài 4 giây, vật triệu hồi của mình khi tấn công mục tiêu có dấu trừ thêm 9 máu. Mục tiêu chính còn trở thành mục tiêu ưu tiên của vật triệu hồi.
+狂暴花瓣	Cánh hoa cuồng bạo
+主要目标的标记带有一次花瓣触发机会。下一次有效召唤攻击命中后，会释放 3–6 片花瓣。花瓣基础总伤害为该次召唤攻击的普通与位面伤害、加上当前有效鞭类标记附伤之后的 2.25 倍，召唤暴击会计入这次计算；总值平均分配给各片花瓣。各片分别判定命中，因此不保证全部伤害都打中同一目标。	Dấu trên mục tiêu chính kèm một cơ hội kích hoạt cánh hoa. Sau khi đòn triệu hồi hợp lệ kế tiếp trúng đích, sẽ phóng ra 3–6 cánh hoa. Tổng sát thương cơ bản của cánh hoa bằng 2,25 lần tổng sát thương thường và vị diện của đòn triệu hồi đó sau khi cộng phần sát thương phụ từ các dấu roi đang hiệu lực, chí mạng triệu hồi được tính vào phép tính này; tổng giá trị chia đều cho các cánh hoa. Mỗi cánh xét trúng riêng, nên không đảm bảo toàn bộ sát thương đều vào cùng một mục tiêu.
+花瓣对普通护甲减伤具有额外穿透效果，每片可将护甲吸收伤害减少最多 50 点；普通减伤最低降至 0。再次挥击主要目标可刷新标记并重新获得一次触发机会。	Cánh hoa có thêm hiệu ứng xuyên giáp đối với phần giảm sát thương thường của giáp, mỗi cánh có thể giảm lượng sát thương giáp hấp thụ tối đa 50 điểm; giảm sát thương thường thấp nhất còn 0. Quất lại mục tiêu chính sẽ làm mới dấu và nhận lại một cơ hội kích hoạt.
+能借召唤物攻击唤来小行星的鞭子，基础普通伤害为 18，攻击距离为 4，无耐久。	Cây roi có thể mượn đòn đánh của vật triệu hồi để gọi tiểu hành tinh, sát thương thường cơ bản 18, tầm đánh 4, không có độ bền.
+在 <0/>炼金引擎附近，用<1>陨石锭</1>×20和 <2/>月岩×10制作。	Gần <0/>Máy giả kim, dùng <1>Thỏi Thiên Thạch</1>×20 và <2/>Đá Mặt Trăng×10 để chế tạo.
+标记与小行星	Dấu và tiểu hành tinh
+鞭击可扫过前方扇形内的其他目标，额外目标伤害按距离顺序乘以 <0/>。命中后的标记持续 4 秒，自己的召唤物攻击标记目标时额外扣除 2 点生命，主要目标还会成为召唤物优先攻击目标。	Đòn roi quét được các mục tiêu khác trong hình quạt phía trước, sát thương lên mục tiêu phụ nhân với <0/> theo thứ tự khoảng cách. Dấu sau khi trúng kéo dài 4 giây, vật triệu hồi của mình khi tấn công mục tiêu có dấu trừ thêm 2 máu, mục tiêu chính còn trở thành mục tiêu ưu tiên của vật triệu hồi.
+主要目标的标记可由下一次有效召唤攻击触发小行星。小行星在目标原位置落下，对 2 距离内有效敌人造成该次召唤攻击暴击前伤害的 1.33 倍普通伤害。一次标记只触发一颗，重新挥击可刷新。	Dấu trên mục tiêu chính có thể được đòn triệu hồi hợp lệ kế tiếp kích hoạt tiểu hành tinh. Tiểu hành tinh rơi xuống vị trí ban đầu của mục tiêu, gây cho kẻ địch hợp lệ trong khoảng cách 2 sát thương thường bằng 1,33 lần sát thương trước chí mạng của đòn triệu hồi đó. Mỗi dấu chỉ kích hoạt một viên, quất lại thì làm mới.
+基础普通伤害 150、攻击距离 4.5 的电击鞭，无耐久。开启猪龙鱼公爵宝藏袋有 <0/> 的概率获得，抽取不受幸运值影响。	Roi điện có sát thương thường cơ bản 150, tầm đánh 4,5, không có độ bền. Mở Túi Báu Công Tước Cá Rồng Heo có xác suất <0/> nhận được, rút đồ không chịu ảnh hưởng của may mắn.
+鞭击与持续电击	Quất roi và giật điện liên tục
+挥击扫过前方扇形内的敌人，额外目标按距离顺序受到主要计算伤害的 <0/>。命中标记持续 4 秒，使自己的召唤物攻击该目标时额外扣除 12 点生命，并增加 5 个百分点召唤暴击率；主要目标会被召唤物优先攻击。	Đòn quất quét kẻ địch trong hình quạt phía trước, mục tiêu phụ theo thứ tự khoảng cách chịu <0/> sát thương tính của đòn chính. Dấu trúng đòn kéo dài 4 giây, khiến vật triệu hồi của mình khi tấn công mục tiêu đó trừ thêm 12 máu, và tăng 5 điểm phần trăm tỷ lệ chí mạng triệu hồi; mục tiêu chính được vật triệu hồi ưu tiên tấn công.
+非玩家目标还会受到持续 4 秒的电击，每秒额外扣除 50 点生命，重复命中刷新时间。这项扣血忽略普通生命减伤，仍受无敌限制。	Mục tiêu không phải người chơi còn bị giật điện kéo dài 4 giây, mỗi giây trừ thêm 50 máu, trúng lặp thì làm mới thời gian. Lượng trừ máu này bỏ qua giảm sát thương máu thông thường, vẫn bị giới hạn bởi vô địch.
+召唤放电	Phóng điện triệu hồi
+标记期间，下一次有效召唤攻击可消耗一次充能。它会查找目标周围 8 距离内最近的最多 5 个其他有效敌人；主要目标额外承受 <0/> 点伤害，<1/> 为查到的其他目标数量。每个其他目标另受到一次基础 20 点普通伤害的放电攻击。	Trong thời gian có dấu, đòn triệu hồi hợp lệ kế tiếp có thể tiêu một lần nạp. Nó tìm tối đa 5 kẻ địch hợp lệ khác gần nhất trong khoảng cách 8 quanh mục tiêu; mục tiêu chính chịu thêm <0/> sát thương, <1/> là số mục tiêu khác tìm được. Mỗi mục tiêu khác chịu thêm một đòn phóng điện sát thương thường cơ bản 20.
+毁灭者体节和蠕虫体节不计入连锁目标。一次充能只触发一次，重新挥击可再次充能。	Các đốt thân Kẻ Hủy Diệt và đốt thân sâu không được tính là mục tiêu lan truyền. Mỗi lần nạp chỉ kích hoạt một lần, quất lại có thể nạp lại.
+以神圣锭制作的剑鞭，基础普通伤害为 55，攻击距离为 4.5，无耐久。	Roi kiếm chế từ Thỏi Thần Thánh, sát thương thường cơ bản 55, tầm đánh 4,5, không có độ bền.
+靠近 <0/>炼金引擎，使用<1>神圣锭</1>×12制作。	Đứng gần <0/>Máy giả kim, dùng <1>Thỏi Thần Thánh</1>×12 để chế tạo.
+附魔标记	Dấu phù phép
+鞭击会扫过前方扇形内的额外目标，其伤害按距离顺序乘以 <0/>。命中标记持续 4 秒，让自己的召唤攻击额外扣除 9 点生命；标记还有一次充能，使下一次有效召唤攻击额外造成 30 点伤害。重新挥击可再次充能。	Đòn roi quét các mục tiêu phụ trong hình quạt phía trước, sát thương của chúng nhân với <0/> theo thứ tự khoảng cách. Dấu trúng đòn kéo dài 4 giây, khiến đòn triệu hồi của mình trừ thêm 9 máu; dấu còn có một lần nạp, làm đòn triệu hồi hợp lệ kế tiếp gây thêm 30 sát thương. Quất lại có thể nạp lại.
+主要目标会成为召唤物优先攻击目标。不同鞭子的有效标记可共同存在，同一种标记重复施加时刷新时间。	Mục tiêu chính trở thành mục tiêu ưu tiên của vật triệu hồi. Dấu hiệu lực của các roi khác nhau cùng tồn tại được, cùng một loại dấu gắn lặp thì làm mới thời gian.
+鞭类攻击加速	Tăng tốc đánh cho roi
+命中目标后获得持续 3 秒的祝福，在主手持有鞭类武器时使攻击速度变为 1.25 倍，相当于攻击间隔乘以 0.8；重复命中刷新持续时间。换成其他类型的主手武器后，这项加速不生效。	Sau khi trúng mục tiêu nhận lời chúc phúc kéo dài 3 giây, khi tay chính cầm vũ khí loại roi thì tốc độ tấn công thành 1,25 lần, tương đương giãn cách đòn đánh nhân 0,8; trúng lặp thì làm mới thời gian. Đổi sang vũ khí tay chính loại khác thì phần tăng tốc này không có hiệu lực.
+召唤<0>附魔飞刃</0>作战的法杖，无耐久，施法不消耗魔力。开启史莱姆皇后宝藏袋固定获得 1 把。	Pháp trượng triệu hồi <0>Phi Đao Phù Phép</0> chiến đấu, không có độ bền, thi pháp không tốn ma lực. Mở Túi Báu Nữ Hoàng Slime chắc chắn nhận 1 cây.
+装备后向地面或水面施法，在自己附近生成 1 个附魔飞刃，占用 1 个召唤栏。召唤栏已满、角色死亡或变成幽灵时不能召唤。	Sau khi trang bị, thi pháp xuống đất hoặc mặt nước để sinh 1 Phi Đao Phù Phép gần mình, chiếm 1 ô triệu hồi. Không thể triệu hồi khi ô triệu hồi đã đầy, nhân vật đã chết hoặc thành hồn ma.
+附魔飞刃的基础召唤伤害为 6，并穿透 25 个百分点的常规减伤，最低将减伤降至 0；还能无视位面防御和位面生物的物理抗性。最终伤害仍会受到召唤增益、召唤栏上限和目标其他有效防护的影响。	Sát thương triệu hồi cơ bản của Phi Đao Phù Phép là 6, xuyên 25 điểm phần trăm giảm sát thương thông thường, thấp nhất đưa giảm sát thương về 0; còn bỏ qua phòng thủ vị diện và kháng vật lý của sinh vật vị diện. Sát thương cuối vẫn chịu ảnh hưởng của tăng cường triệu hồi, giới hạn ô triệu hồi và các biện pháp phòng hộ hiệu lực khác của mục tiêu.
+法杖直接敲击的基础普通伤害为 17，主要用途是召唤飞刃。	Pháp trượng gõ trực tiếp có sát thương thường cơ bản 17, công dụng chính là triệu hồi phi đao.
+由<0>刃杖</0>召唤的飞行随从，每个占用 1 个召唤栏。飞刃无敌，不能被普通攻击选中，主人失效或死亡后会消失。	Vật đi theo biết bay do <0>Trượng Lưỡi Đao</0> triệu hồi, mỗi cái chiếm 1 ô triệu hồi. Phi đao vô địch, không thể bị đòn đánh thường chọn làm mục tiêu, sẽ biến mất khi chủ mất hiệu lực hoặc chết.
+基础召唤伤害为 6，攻击间隔为 0.25 秒。飞刃优先攻击主人当前攻击的目标，或最近 10 秒内指定的目标，也会寻找主人 22 距离内的有效敌人。离主人超过 35 距离时会返回主人身边。	Sát thương triệu hồi cơ bản 6, giãn cách đòn đánh 0,25 giây. Phi đao ưu tiên tấn công mục tiêu chủ đang đánh hoặc được chỉ định trong 10 giây gần nhất, cũng tìm kẻ địch hợp lệ trong khoảng cách 22 quanh chủ. Cách chủ quá 35 khoảng cách thì quay về bên chủ.
+攻击会穿透 25 个百分点的常规减伤，最低降至 0%，并无视位面防御和位面生物的物理抗性；无敌与其他有效防护仍可阻止伤害。召唤伤害增益、召唤暴击和鞭类标记仍按各自规则生效。	Đòn đánh xuyên 25 điểm phần trăm giảm sát thương thông thường, thấp nhất còn 0%, và bỏ qua phòng thủ vị diện cùng kháng vật lý của sinh vật vị diện; vô địch và các biện pháp phòng hộ hiệu lực khác vẫn chặn được sát thương. Tăng sát thương triệu hồi, chí mạng triệu hồi và dấu roi vẫn có hiệu lực theo quy tắc riêng.
+召唤<0>鲨鱼龙卷</0>的法杖，无耐久，施法不消耗魔力。开启猪龙鱼公爵宝藏袋有 <1/> 的概率获得 1 把，开袋抽取不受幸运值影响。	Pháp trượng triệu hồi <0>Lốc Cá Mập</0>, không có độ bền, thi pháp không tốn ma lực. Mở Túi Báu Công Tước Cá Rồng Heo có xác suất <1/> nhận 1 cây, rút đồ khi mở túi không chịu ảnh hưởng của may mắn.
+装备后对地面或水面施法，每次召唤 1 个鲨鱼龙卷，占用 1 个召唤栏，连续召唤的间隔至少为 0.6 秒。召唤栏已满或主人死亡时不能召唤。	Sau khi trang bị, thi pháp xuống đất hoặc mặt nước, mỗi lần triệu hồi 1 Lốc Cá Mập, chiếm 1 ô triệu hồi, giãn cách giữa các lần triệu hồi liên tiếp ít nhất 0,6 giây. Không thể triệu hồi khi ô triệu hồi đã đầy hoặc chủ đã chết.
+鲨鱼龙卷会追击敌人，并发射红粉飞鲨，接触攻击和飞鲨的基础召唤伤害均为 50。最终伤害会受到召唤倍率、召唤栏上限、暴击和鞭类标记影响。	Lốc Cá Mập đuổi theo kẻ địch và bắn Cá Mập Bay Hồng, sát thương triệu hồi cơ bản của đòn chạm và cá mập bay đều là 50. Sát thương cuối chịu ảnh hưởng của hệ số triệu hồi, giới hạn ô triệu hồi, chí mạng và dấu roi.
+由<0>暴风雨法杖</0>召唤的飞行龙卷随从，每个占用 1 个召唤栏。龙卷无敌，不会成为敌人普通攻击的目标，主人死亡或失效后消失。	Vật đi theo dạng lốc xoáy biết bay do <0>Trượng Bão Tố</0> triệu hồi, mỗi cái chiếm 1 ô triệu hồi. Lốc xoáy vô địch, không trở thành mục tiêu đòn đánh thường của kẻ địch, biến mất khi chủ chết hoặc mất hiệu lực.
+作战	Chiến đấu
+龙卷优先追击主人正在攻击或最近指定的有效目标，也会寻找主人 22 距离内的敌人。距离主人超过 35 时会返回主人身边。	Lốc xoáy ưu tiên đuổi mục tiêu hợp lệ mà chủ đang đánh hoặc chỉ định gần nhất, cũng tìm kẻ địch trong khoảng cách 22 quanh chủ. Cách chủ quá 35 thì quay về bên chủ.
+追击期间每 0.6 秒发射一条红粉飞鲨，飞鲨沿直线飞行，碰到有效敌人后命中并消失。龙卷本身接触敌人时也能造成伤害；同一目标的接触伤害间隔至少约 0.167 秒。两种攻击的基础召唤伤害均为 50。	Trong lúc truy đuổi, cứ 0,6 giây bắn một con Cá Mập Bay Hồng, cá mập bay theo đường thẳng, chạm kẻ địch hợp lệ thì trúng rồi biến mất. Bản thân lốc xoáy chạm kẻ địch cũng gây sát thương; giãn cách sát thương chạm lên cùng một mục tiêu ít nhất khoảng 0,167 giây. Sát thương triệu hồi cơ bản của cả hai kiểu tấn công đều là 50.
+召唤倍率、召唤栏上限和鞭类标记会改变实际伤害。红粉飞鲨是龙卷的攻击，不额外占用召唤栏。	Hệ số triệu hồi, giới hạn ô triệu hồi và dấu roi làm thay đổi sát thương thực tế. Cá Mập Bay Hồng là đòn tấn công của lốc xoáy, không chiếm thêm ô triệu hồi.
+击败 <0/>恐怖之眼时，30 距离内每名可见玩家各获得 1 个。右键打开后才随机抽取内容，消耗 1 个袋子；开袋概率不受幸运值影响。	Khi đánh bại <0/>Nhãn Cầu Khiếp Đảm, mỗi người chơi nhìn thấy được trong khoảng cách 30 nhận 1 túi. Nội dung chỉ được rút ngẫu nhiên sau khi nhấp chuột phải mở, tốn 1 túi; xác suất mở túi không chịu ảnh hưởng của may mắn.
+必定	Chắc chắn
+袋子放在地面时也能右键打开，需要靠近至 4 距离内；属于其他玩家或其容器的袋子不能直接打开。	Túi đặt trên đất cũng nhấp chuột phải mở được, cần lại gần trong khoảng cách 4; không thể mở trực tiếp túi thuộc người chơi khác hoặc nằm trong vật chứa của họ.
+击败<0>光之女皇</0>时，30 距离内每名可见玩家各获得 1 个。右键打开时抽取战利品，袋子随后消耗；不受幸运值影响，不能堆叠。	Khi đánh bại <0>Nữ Hoàng Ánh Sáng</0>, mỗi người chơi nhìn thấy được trong khoảng cách 30 nhận 1 túi. Chiến lợi phẩm được rút khi nhấp chuột phải mở, sau đó túi bị tiêu hao; không chịu ảnh hưởng của may mắn, không xếp chồng được.
+概率或条件	Xác suất hoặc điều kiện
+仅白天击杀得到的袋子必定含有	Túi nhận được khi tiêu diệt vào ban ngày chắc chắn chứa
+三把概率武器分别独立抽取，可同时获得，也可能全部没有。袋子保存击杀发生时是否为白天；夜间得到的袋子不会因白天打开而产生泰拉棱镜，白天得到的袋子也可留到夜间打开。	Ba vũ khí theo xác suất được rút độc lập, có thể nhận cùng lúc, cũng có thể không có cái nào. Túi lưu việc lúc tiêu diệt có phải ban ngày hay không; túi nhận ban đêm không vì mở ban ngày mà ra Lăng Kính Terra, túi nhận ban ngày cũng có thể để đến đêm mới mở.
+击败 <0/>蜂王时，30 距离内每名可见玩家各获得 1 个。右键开袋才随机抽取内容，消耗 1 个袋子；各项概率不受幸运值影响。	Khi đánh bại <0/>Ong Chúa, mỗi người chơi nhìn thấy được trong khoảng cách 30 nhận 1 túi. Nhấp chuột phải mở túi mới rút nội dung ngẫu nhiên, tốn 1 túi; các xác suất không chịu ảnh hưởng của may mắn.
+完整内容	Toàn bộ nội dung
+各项概率分别判定，同一袋可获得多件概率战利品。袋内奖励与蜂王在地面的普通掉落分别结算。	Các xác suất được xét riêng, một túi có thể nhận nhiều chiến lợi phẩm theo xác suất. Phần thưởng trong túi và vật rơi thường của Ong Chúa trên đất được kết toán riêng.
+击败<0>世纪之花</0>的第二阶段时，30 距离内每名可见玩家各获得 1 个。右键开袋才抽取奖励，消耗 1 个袋子，不受幸运值影响。	Khi đánh bại giai đoạn hai của <0>Hoa Thế Kỷ</0>, mỗi người chơi nhìn thấy được trong khoảng cách 30 nhận 1 túi. Nhấp chuột phải mở túi mới rút thưởng, tốn 1 túi, không chịu ảnh hưởng của may mắn.
+所有概率项独立判定，可以同时开出。神庙钥匙用于打开神庙入口，不是远古钥匙。	Mọi mục xác suất được xét độc lập, có thể mở ra cùng lúc. Chìa Khóa Đền Thờ dùng để mở lối vào đền, không phải Chìa Khóa Cổ.
+击败 <0/>天体英雄第三阶段时，30 距离内每名可见玩家各获得 1 个。右键开袋后抽取以下内容并消耗袋子，概率不受幸运值影响。	Khi đánh bại <0/>Chiến Binh Thiên Hà giai đoạn ba, mỗi người chơi nhìn thấy được trong khoảng cách 30 nhận 1 túi. Nhấp chuột phải mở túi để rút các nội dung sau và tiêu hao túi, xác suất không chịu ảnh hưởng của may mắn.
+各件概率物品分别独立抽取，可同时获得。	Mỗi vật phẩm theo xác suất được rút độc lập riêng, có thể nhận cùng lúc.
+击败<0>远古铁巨人</0>时，30 距离内每名可见玩家各获得 1 个。右键打开才抽取奖励并消耗袋子，概率不受幸运值影响。	Khi đánh bại <0>Người Sắt Khổng Lồ Cổ Đại</0>, mỗi người chơi nhìn thấy được trong khoảng cách 30 nhận 1 túi. Nhấp chuột phải mở mới rút thưởng và tiêu hao túi, xác suất không chịu ảnh hưởng của may mắn.
+袋子的名字沿用机械骷髅王奖励主题，实际来源为远古铁巨人。	Tên của túi theo chủ đề phần thưởng Vua Bộ Xương Cơ Khí, nguồn thực tế là Người Sắt Khổng Lồ Cổ Đại.
+击败史莱姆皇后时，30 距离内每名可见玩家各获得 1 个。右键开袋才随机抽取内容，消耗 1 个袋子；不受幸运值影响。	Khi đánh bại Nữ Hoàng Slime, mỗi người chơi nhìn thấy được trong khoảng cách 30 nhận 1 túi. Nhấp chuột phải mở túi mới rút nội dung ngẫu nhiên, tốn 1 túi; không chịu ảnh hưởng của may mắn.
+护甲抽取有三种等概率结果：只给兜帽、只给上衣、同时给两件。因此每袋至少有一件水晶刺客护甲，两项 <0/> 不是独立判定。	Rút giáp có ba kết quả xác suất bằng nhau: chỉ cho mũ trùm, chỉ cho áo, cho cả hai. Do đó mỗi túi có ít nhất một món giáp Sát Thủ Pha Lê, hai mục <0/> không được xét độc lập.
+击败猪龙鱼公爵时，30 距离内每名可见玩家各获得 1 个。右键打开才抽取奖励，消耗 1 个袋子；各项概率独立判定，不受幸运值影响。	Khi đánh bại Công Tước Cá Rồng Heo, mỗi người chơi nhìn thấy được trong khoảng cách 30 nhận 1 túi. Nhấp chuột phải mở mới rút thưởng, tốn 1 túi; các xác suất được xét độc lập, không chịu ảnh hưởng của may mắn.
+一次开袋可能同时得到多件概率装备，也可能只得到固定材料。	Một lần mở túi có thể nhận cùng lúc nhiều trang bị theo xác suất, cũng có thể chỉ nhận nguyên liệu cố định.
+击败神庙中的石巨人时，30 距离内每名可见玩家各获得 1 个。右键打开消耗袋子并获得固定奖励，不需要随机抽取。	Khi đánh bại Golem Đá trong đền, mỗi người chơi nhìn thấy được trong khoảng cách 30 nhận 1 túi. Nhấp chuột phải mở sẽ tiêu hao túi và nhận phần thưởng cố định, không cần rút ngẫu nhiên.
+地面上的袋子也可以右键打开，需要靠近至 4 距离内；属于其他玩家或其容器的袋子不能直接打开。	Túi trên đất cũng nhấp chuột phải mở được, cần lại gần trong khoảng cách 4; không thể mở trực tiếp túi thuộc người chơi khác hoặc nằm trong vật chứa của họ.
+击败<0>毁灭者</0>头部时，30 距离内每名可见玩家各获得 1 个。右键开袋时随机抽取内容并消耗袋子，不受幸运值影响。	Khi đánh bại phần đầu của <0>Kẻ Hủy Diệt</0>, mỗi người chơi nhìn thấy được trong khoảng cách 30 nhận 1 túi. Nhấp chuột phải mở túi sẽ rút nội dung ngẫu nhiên và tiêu hao túi, không chịu ảnh hưởng của may mắn.
+固定与随机奖励	Phần thưởng cố định và ngẫu nhiên
+数量规则	Quy tắc số lượng
+固定 6 个	Cố định 6 cái
+固定 2 个	Cố định 2 cái
+固定 8 个，再作 5 次独立 50% 判定，每次成功增加 1 个	Cố định 8 cái, sau đó xét độc lập xác suất 50% 5 lần, mỗi lần thành công thêm 1 cái
+固定 3 个，再作 8 次独立 50% 判定，每次成功增加 1 个	Cố định 3 cái, sau đó xét độc lập xác suất 50% 8 lần, mỗi lần thành công thêm 1 cái
+每袋神圣锭总量为 8–13 个，力量之魂为 3–11 个。袋内抽取与毁灭者体节在地面的掉落分别结算；开袋者的幸运值不会提高上述 50% 判定。	Tổng số Thỏi Thần Thánh mỗi túi là 8–13, Linh Hồn Sức Mạnh là 3–11. Việc rút trong túi được kết toán riêng với vật rơi trên đất của các đốt thân Kẻ Hủy Diệt; may mắn của người mở túi không làm tăng các lần xét 50% nói trên.
+击败 <0/>独眼巨鹿时，30 距离内每名可见玩家各获得 1 个。右键打开消耗袋子，固定获得<1>冰雪刃</1>×1，不进行概率抽取。	Khi đánh bại <0/>Deerclops, mỗi người chơi nhìn thấy được trong khoảng cách 30 nhận 1 túi. Nhấp chuột phải mở sẽ tiêu hao túi, chắc chắn nhận <1>Kiếm Băng Tuyết</1>×1, không rút theo xác suất.
+冰雪刃的奖励已转入宝藏袋，独眼巨鹿的其他地面掉落仍按各自规则结算。地面袋子可在 4 距离内右键打开，幽灵无法开袋。	Phần thưởng Kiếm Băng Tuyết đã chuyển vào Túi Báu, các vật rơi trên đất khác của Deerclops vẫn kết toán theo quy tắc riêng. Túi trên đất có thể nhấp chuột phải mở trong khoảng cách 4, hồn ma không mở được túi.
+由<0>明胶水晶</0>召唤的 Boss，基础生命为 36720，普通接触伤害为 180，砸地伤害为 240，免疫火焰伤害。每次正的普通来袭伤害减少 13 点，最低仍受到 1 点；这不等同于位面防御。	Boss được triệu hồi bằng <0>Pha Lê Gelatin</0>, máu cơ bản 36720, sát thương chạm thường 180, sát thương dậm đất 240, miễn nhiễm sát thương lửa. Mỗi lần sát thương thường dương nhận vào giảm 13 điểm, thấp nhất vẫn chịu 1 điểm; điều này không tương đương phòng thủ vị diện.
+召唤与战斗	Triệu hồi và chiến đấu
+在宽阔陆地上使用明胶水晶，消耗 1 个并在玩家附近召唤皇后。当前世界已有存活皇后时不能重复召唤。	Dùng Pha Lê Gelatin trên đất liền rộng rãi, tốn 1 viên và triệu hồi nữ hoàng gần người chơi. Khi thế giới hiện tại đã có nữ hoàng còn sống thì không thể triệu hồi lặp.
+第一阶段通过连续跳跃接近玩家，发射凝胶弹并跳起砸地；被地形阻挡或距离目标过远时会传送。砸地影响以落点为中心、边长约 12 的方形区域。	Giai đoạn một nữ hoàng áp sát người chơi bằng các cú nhảy liên tiếp, bắn đạn keo và nhảy lên dậm đất; khi bị địa hình chặn hoặc cách mục tiêu quá xa sẽ dịch chuyển. Cú dậm ảnh hưởng vùng vuông cạnh khoảng 12 lấy điểm rơi làm tâm.
+生命降至 50% 后进入飞行阶段，可以越过障碍追击，并发射更多凝胶弹。受到足够伤害时会召唤 1–2 只随机种类的水晶史莱姆、弹力史莱姆或天后史莱姆；召唤门槛在第二阶段降低。	Khi máu giảm còn 50% thì vào giai đoạn bay, có thể vượt chướng ngại vật để truy đuổi và bắn nhiều đạn keo hơn. Khi chịu đủ sát thương sẽ gọi 1–2 con thuộc loại ngẫu nhiên trong Slime Pha Lê, Slime Đàn Hồi hoặc Slime Thiên Hậu; ngưỡng triệu hồi giảm ở giai đoạn hai.
+死亡时固定在地面留下史莱姆皇后圣物，30 距离内每名可见玩家各获得<0>史莱姆皇后宝藏袋</0>×1。袋内固定包含刃杖、绚彩明胶和材料，并至少包含一件水晶刺客护甲。	Khi chết luôn để lại Thánh Vật Nữ Hoàng Slime trên đất, mỗi người chơi nhìn thấy được trong khoảng cách 30 nhận <0>Túi Báu Nữ Hoàng Slime</0>×1. Trong túi luôn có Trượng Lưỡi Đao, Gel Ngũ Sắc và nguyên liệu, và chứa ít nhất một món giáp Sát Thủ Pha Lê.
+没有存活玩家留在附近时，皇后会停止追击并在约 15 秒后消失。生物生命值调节配置可改变上述基础生命，默认不额外增加。	Khi không còn người chơi sống nào ở gần, nữ hoàng ngừng truy đuổi và biến mất sau khoảng 15 giây. Cấu hình Điều Chỉnh Máu sinh vật có thể thay đổi máu cơ bản nói trên, mặc định không tăng thêm.
+以<0>松露虫</0>海钓召唤的飞行 Boss，基础生命为 60000。降临时会强制下雨，通过冲刺、爆炸泡泡和鲨卷风攻击玩家。	Boss biết bay được triệu hồi bằng cách câu biển với <0>Sâu Nấm Cục</0>, máu cơ bản 60000. Khi giáng lâm sẽ ép trời mưa, tấn công người chơi bằng lao tới, bong bóng nổ và lốc cá mập.
+将松露虫装在 <0/>海钓竿上，向海面抛竿。等待约 6 秒后出现咬钩提示，再收竿，消耗 1 只松露虫并在钩位召唤公爵。中途停止钓鱼不会消耗松露虫。	Gắn Sâu Nấm Cục vào <0/>Cần Câu Biển, quăng cần xuống mặt biển. Chờ khoảng 6 giây sẽ có báo cá cắn câu, rồi thu cần, tốn 1 Sâu Nấm Cục và triệu hồi công tước tại vị trí lưỡi câu. Ngừng câu giữa chừng không tốn Sâu Nấm Cục.
+生命范围	Khoảng máu
+冲刺基础普通伤害	Sát thương thường cơ bản khi lao tới
+普通来袭伤害减免	Giảm sát thương thường nhận vào
+高于 50%	Trên 50%
+减少 25 点	Giảm 25 điểm
+减少 20 点	Giảm 20 điểm
+不高于 10%	Không quá 10%
+不再减免	Không còn giảm
+第二阶段增加冲刺速度与泡泡数量；第三阶段会隐去大部分身体、传送并连续冲刺。阶段转换期间无敌。普通来袭伤害经上述固定减免后最低为 1 点。	Giai đoạn hai tăng tốc độ lao và số bong bóng; giai đoạn ba ẩn đi phần lớn cơ thể, dịch chuyển và lao liên tiếp. Trong lúc chuyển giai đoạn thì vô địch. Sát thương thường nhận vào sau mức giảm cố định nói trên thấp nhất là 1 điểm.
+离召唤位置超过 60 距离，或海上召唤后被引到陆地时，会狂暴，冲刺基础伤害提高至 280、速度提高至 38。100 距离内没有存活玩家约 15 秒后会消失。	Khi cách vị trí triệu hồi quá 60, hoặc được triệu hồi trên biển rồi bị dụ lên đất liền, công tước sẽ cuồng nộ, sát thương lao cơ bản tăng lên 280, tốc độ tăng lên 38. Không có người chơi sống trong khoảng cách 100 thì biến mất sau khoảng 15 giây.
+击败后，30 距离内每名可见玩家各获得<0>猪龙鱼公爵宝藏袋</0>×1。猪鲨翅膀、海啸、电鳗和暴风雨法杖通过开袋抽取，原先材料也由袋子发放。	Sau khi bị đánh bại, mỗi người chơi nhìn thấy được trong khoảng cách 30 nhận <0>Túi Báu Công Tước Cá Rồng Heo</0>×1. Cánh Cá Mập Heo, Sóng Thần, Lươn Điện và Trượng Bão Tố được rút qua mở túi, các nguyên liệu trước đây cũng do túi phát.
+满月夜海钓出现的飞行 Boss，基础生命为 14000，接触基础普通伤害为 110。每次正的普通来袭伤害减少 12 点，最低仍为 1 点。	Boss biết bay xuất hiện khi câu biển vào đêm trăng tròn, máu cơ bản 14000, sát thương chạm thường cơ bản 110. Mỗi lần sát thương thường dương nhận vào giảm 12 điểm, thấp nhất vẫn là 1 điểm.
+出现条件	Điều kiện xuất hiện
+地表击败天体英雄或启用天体裂隙进度后，在满月夜将<0>猩红矿</0>作为 <1/>海钓竿的鱼饵，向海面抛竿并成功收竿或钓起鱼，可召唤恐惧鹦鹉螺。世界中只能有一只处于活动状态，洞穴不能触发。	Sau khi trên mặt đất đã đánh bại Chiến Binh Thiên Hà hoặc đã kích hoạt tiến độ khe nứt thiên thể, vào đêm trăng tròn dùng <0>Quặng Huyết Hồng</0> làm mồi cho <1/>Cần Câu Biển, quăng xuống biển và thu cần thành công hoặc câu được cá thì có thể triệu hồi Ốc Anh Vũ Kinh Hoàng. Thế giới chỉ có một con hoạt động cùng lúc, trong hang không kích hoạt được.
+出现后会将地表维持在夜晚并暂停昼夜时钟，直到它死亡或离开。100 距离内没有存活玩家持续约 15 秒后，会消失并恢复时钟。	Sau khi xuất hiện, nó giữ mặt đất ở ban đêm và tạm dừng đồng hồ ngày đêm cho đến khi chết hoặc rời đi. Khi không có người chơi sống trong khoảng cách 100 liên tục khoảng 15 giây thì nó biến mất và đồng hồ chạy lại.
+攻击与防御	Tấn công và phòng thủ
+它会蓄力冲刺、绕目标盘旋，或朝玩家发射扇形血弹，每颗血弹基础普通伤害为 100；还会召来最多 3 只血乌贼。	Nó tụ lực lao tới, bay vòng quanh mục tiêu, hoặc bắn đạn máu hình quạt về phía người chơi, mỗi viên đạn máu sát thương thường cơ bản 100; còn gọi tối đa 3 con Mực Máu.
+冲刺蓄力阶段会挡下投射物攻击，并朝投射物来源发射血弹反击。此时近战攻击仍按通常伤害规则结算。	Giai đoạn tụ lực lao tới sẽ chặn các đòn bằng vật phóng, và bắn đạn máu phản công về nguồn phóng. Lúc này đòn cận chiến vẫn kết toán theo quy tắc sát thương thông thường.
+死亡固定掉落 <0/>鱼食×3–5，并有 20% 的基础概率掉落<1>血红法杖</1>×1。法杖掉落受击杀者幸运值影响：正幸运值 <2/> 下为 <3/>。它不发放个人宝藏袋。	Khi chết luôn rơi <0/>Mồi Dụ Cá×3–5, và có xác suất cơ bản 20% rơi <1>Trượng Huyết Hồng</1>×1. Việc rơi pháp trượng chịu ảnh hưởng may mắn của người tiêu diệt: với may mắn dương <2/> là <3/>. Nó không phát Túi Báu cá nhân.
+在<0>丛林蜥蜴祭坛</0>交付丛林蜥蜴电池后出现的神庙 Boss，基础生命为 58500，普通攻击基础伤害为 150，激光基础普通伤害为 100。	Boss đền thờ xuất hiện sau khi giao Pin Thằn Lằn Rừng Rậm tại <0>Tế Đàn Thằn Lằn Rừng Rậm</0>, máu cơ bản 58500, sát thương đòn đánh thường cơ bản 150, sát thương thường cơ bản của laser 100.
+祭坛附近没有存活石巨人时，交付 1 个丛林蜥蜴电池会消耗电池并召唤石巨人。战斗局限在祭坛房间，离开房间的玩家不会被它继续追击。	Khi gần tế đàn không có Golem Đá còn sống, giao 1 Pin Thằn Lằn Rừng Rậm sẽ tiêu hao pin và triệu hồi Golem Đá. Trận đấu giới hạn trong phòng tế đàn, người chơi rời phòng sẽ không bị nó tiếp tục truy đuổi.
+战斗阶段	Các giai đoạn chiến đấu
+石巨人会近身攻击、跳跃和旋转攻击。生命越低动作越快：速度倍率为 <0/>，其中 <1/> 为剩余生命比例。	Golem Đá đánh cận chiến, nhảy đánh và xoay đánh. Máu càng thấp động tác càng nhanh: hệ số tốc độ là <0/>, trong đó <1/> là tỷ lệ máu còn lại.
+每累计损失 20% 最大生命，会在房间角落生成一个<0>石巨人分身</0>，最多生成 4 个。每个分身基础生命为 11700，会对玩家发射激光。	Mỗi khi mất cộng dồn 20% máu tối đa, một <0>Phân Thân Golem Đá</0> được sinh ra ở góc phòng, tối đa 4 phân thân. Mỗi phân thân có máu cơ bản 11700, bắn laser vào người chơi.
+本体生命不高于 50% 后，头部脱离身体并在空中发射激光；头部受到的伤害会转移给本体，两者共用本体生命。距离本体超过 8 的玩家还会遭遇落点激光，站得越远，发射间隔越短，最低为 0.1 秒；每次都有约 0.5 秒预警。	Khi máu bản thể không quá 50%, đầu tách khỏi thân và bắn laser trên không; sát thương đầu nhận vào được chuyển sang bản thể, hai phần dùng chung máu bản thể. Người chơi cách bản thể quá 8 còn bị laser giáng điểm, đứng càng xa giãn cách bắn càng ngắn, thấp nhất 0,1 giây; mỗi lần đều có cảnh báo trước khoảng 0,5 giây.
+击败后，30 距离内每名可见玩家各获得<0>石巨人宝藏袋</0>×1，固定包含 <1/>铥矿×3、<2/>金块×2和 <3/>齿轮×1。头部及幻影随本体死亡清除。	Sau khi bị đánh bại, mỗi người chơi nhìn thấy được trong khoảng cách 30 nhận <0>Túi Báu Golem Đá</0>×1, luôn chứa <1/>Thulecite×3, <2/>Vàng Thỏi×2 và <3/>Bánh Răng×1. Đầu và ảo ảnh bị dọn theo khi bản thể chết.
+召唤<0>史莱姆皇后</0>的消耗品，可堆叠至 40 个。采矿破坏明胶水晶簇后固定得到 1 个。	Vật phẩm tiêu hao triệu hồi <0>Nữ Hoàng Slime</0>, xếp chồng tối đa 40. Khai thác phá Cụm Pha Lê Gelatin chắc chắn nhận 1 viên.
+在物品栏中使用，会在玩家附近 8–12 距离的可通行陆地召唤皇后，并消耗 1 个水晶。附近找不到足够空旷的陆地、使用者死亡或变成幽灵，或当前世界已有存活皇后时，召唤失败且不消耗。	Dùng trong túi đồ, sẽ triệu hồi nữ hoàng trên đất liền đi lại được cách người chơi 8–12 và tiêu hao 1 pha lê. Nếu gần đó không tìm được đất đủ trống trải, người dùng đã chết hoặc thành hồn ma, hoặc thế giới hiện tại đã có nữ hoàng còn sống, thì triệu hồi thất bại và không tiêu hao.
+召唤不要求特定时间或天气，水晶没有使用冷却。	Triệu hồi không yêu cầu thời điểm hay thời tiết cụ thể, pha lê không có hồi chiêu sử dụng.
+生长在天体裂隙附近的晶簇。使用 <0/>鹤嘴锄采矿 2 次可破坏，固定掉落<1>明胶水晶</1>×1，用于召唤史莱姆皇后。	Cụm tinh thể mọc gần khe nứt thiên thể. Dùng <0/>Cuốc Chim khai thác 2 lần để phá, chắc chắn rơi <1>Pha Lê Gelatin</1>×1, dùng để triệu hồi Nữ Hoàng Slime.
+每处天体裂隙每个游戏日有 30% 的概率尝试生成一簇，在裂隙周围 6–14 距离寻找空地；18 距离内已有 3 簇时不再生成。树、建筑、岩石等障碍或地面不适合时，生成可能失败。	Mỗi khe nứt thiên thể có xác suất 30% mỗi ngày trong game thử sinh một cụm, tìm chỗ trống cách khe nứt 6–14; trong khoảng cách 18 đã có 3 cụm thì không sinh nữa. Khi vướng chướng ngại như cây, công trình, đá hoặc mặt đất không phù hợp, việc sinh có thể thất bại.
+这项生成概率不受幸运值影响。已生成的晶簇可保留在世界中，采矿后不在原位置自动再生。	Xác suất sinh này không chịu ảnh hưởng của may mắn. Cụm đã sinh có thể ở lại trong thế giới, khai thác xong không tự mọc lại tại chỗ cũ.
+发出蓝光的蘑菇食材，可直接食用或种成<0>发光蘑菇树</0>。直接食用恢复 <1/>生命 3 点和 <2/>饥饿 12.5 点，<3/>理智不变；没有腐败时间。	Nguyên liệu nấm phát ánh xanh, có thể ăn trực tiếp hoặc trồng thành <0>Cây Nấm Phát Sáng</0>. Ăn trực tiếp hồi <1/>máu 3 điểm và <2/>độ no 12,5 điểm, <3/>tinh thần không đổi; không có thời gian ôi thiu.
+新生成的默认洞穴中会出现发光蘑菇区域。采集<0>发光蘑菇丛</0>可获得 1 个，砍伐发光蘑菇树可按成长阶段获得 1–3 个。	Hang động mặc định tạo mới sẽ có khu nấm phát sáng. Hái <0>Bụi Nấm Phát Sáng</0> nhận 1 cái, chặt Cây Nấm Phát Sáng nhận 1–3 cái tùy giai đoạn sinh trưởng.
+作为 <0/>烹饪锅食材计为 1 份蔬菜和 1 份蘑菇。直接种在可通行陆地上会消耗 1 个，生成幼苗阶段的发光蘑菇树。	Làm nguyên liệu <0/>Nồi Hầm được tính 1 phần rau và 1 phần nấm. Trồng trực tiếp xuống đất liền đi lại được sẽ tốn 1 cái, sinh ra Cây Nấm Phát Sáng giai đoạn cây non.
+蘑菇放在地面时发光，放入物品栏或容器后不再照明。	Nấm phát sáng khi đặt trên đất, bỏ vào túi đồ hoặc vật chứa thì không chiếu sáng nữa.
+生长在新生成默认洞穴的发光蘑菇区域中的可采植物。成熟时采集得到<0>发光蘑菇</0>×1，采后约 2 个游戏日重新长出，不需要施肥。	Thực vật hái được, mọc ở khu nấm phát sáng của hang động mặc định tạo mới. Khi chín, hái nhận <0>Nấm Phát Sáng</0>×1, sau khi hái khoảng 2 ngày trong game thì mọc lại, không cần bón phân.
+蘑菇丛持续发出蓝光，采后光照范围变小。用 <0/>铲子挖掘可移除蘑菇丛：成熟状态额外掉落发光蘑菇×1，空丛没有产物。	Bụi nấm liên tục phát ánh xanh, sau khi hái vùng sáng nhỏ lại. Dùng <0/>Xẻng đào có thể gỡ bụi nấm: trạng thái chín rơi thêm Nấm Phát Sáng×1, bụi trống không có sản phẩm.
+挖掘不会获得可移植的蘑菇丛。需要扩种时，可将获得的发光蘑菇种为<0>发光蘑菇树</0>。	Đào lên không nhận được bụi nấm cấy lại được. Khi cần mở rộng trồng trọt, có thể trồng Nấm Phát Sáng thu được thành <0>Cây Nấm Phát Sáng</0>.
+持续发出蓝光的洞穴树木，自然生成于新默认洞穴的发光蘑菇区域，也可用<0>发光蘑菇</0>种植。树有两种外形和随机大小，玩法相同。	Cây hang động liên tục phát ánh xanh, mọc tự nhiên ở khu nấm phát sáng của hang động mặc định mới, cũng có thể trồng bằng <0>Nấm Phát Sáng</0>. Cây có hai hình dáng và kích thước ngẫu nhiên, lối chơi giống nhau.
+成长与收获	Sinh trưởng và thu hoạch
+种植后从幼苗成长：幼苗到小树需 0.5–1 个游戏日，小树到中树需 1–1.5 日，中树到大树需 1.5–2 日。	Sau khi trồng, cây lớn dần từ cây non: cây non thành cây nhỏ cần 0,5–1 ngày trong game, cây nhỏ thành cây vừa cần 1–1,5 ngày, cây vừa thành cây lớn cần 1,5–2 ngày.
+普通工具次数	Số lần dùng công cụ thường
+幼苗	Cây non
+<0/>铲子挖掘 1 次	<0/>Xẻng đào 1 lần
+<0/>斧头砍伐 3 次	<0/>Rìu chặt 3 lần
+发光蘑菇×1、<0/>木头×1	Nấm Phát Sáng×1, <0/>Gỗ×1
+<0/>斧头砍伐 5 次	<0/>Rìu chặt 5 lần
+发光蘑菇×2、<0/>木头×1	Nấm Phát Sáng×2, <0/>Gỗ×1
+<0/>斧头砍伐 7 次	<0/>Rìu chặt 7 lần
+发光蘑菇×3、<0/>木头×2	Nấm Phát Sáng×3, <0/>Gỗ×2
+砍伐后留下树桩，挖掘树桩再得木头×1；树桩不会再长成树。	Chặt xong để lại gốc cây, đào gốc nhận thêm Gỗ×1; gốc cây không mọc lại thành cây.
+孢子与松露虫	Bào tử và Sâu Nấm Cục
+中树和大树在玩家附近时，约每 120 秒尝试释放 <0/>蓝色孢子；周围 12 距离内已有 6 个孢子时停止释放。	Khi có người chơi ở gần cây vừa và cây lớn, khoảng mỗi 120 giây cây thử thả <0/>Bào Tử Nấm Xanh; trong khoảng cách 12 quanh đó đã có 6 bào tử thì ngừng thả.
+修复远古大门并触发查理剧情后，幼苗以外的发光蘑菇树可在附近生成<0>松露虫</0>，用于海钓召唤猪龙鱼公爵。	Sau khi sửa Cổng Cổ Xưa và kích hoạt cốt truyện Charlie, các Cây Nấm Phát Sáng không phải cây non có thể sinh <0>Sâu Nấm Cục</0> ở gần, dùng để câu biển triệu hồi Công Tước Cá Rồng Heo.
+可用 <0/>捕虫网捕捉的地下小生物，基础生命为 10，会避开靠近的玩家。被捕获后可携带，丢下后重新活动，死亡不会留下战利品。	Sinh vật nhỏ dưới lòng đất bắt được bằng <0/>Lưới Côn Trùng, máu cơ bản 10, sẽ tránh người chơi đến gần. Sau khi bị bắt có thể mang theo, thả xuống thì hoạt động trở lại, chết không để lại chiến lợi phẩm.
+修复 <0/>远古大门并触发查理剧情后，发光蘑菇树解锁松露虫生成。每棵幼苗以外、未被砍成树桩的<1>发光蘑菇树</1>每 10 秒有 1% 的概率尝试在附近生成一只；周围 10 距离已有 4 只活着的地面松露虫时不再增加。持有在玩家或容器中的松露虫不计入此限制。	Sau khi sửa <0/>Cổng Cổ Xưa và kích hoạt cốt truyện Charlie, Cây Nấm Phát Sáng mở khóa việc sinh Sâu Nấm Cục. Mỗi <1>Cây Nấm Phát Sáng</1> không phải cây non và chưa bị chặt thành gốc cứ 10 giây có xác suất 1% thử sinh một con ở gần; trong khoảng cách 10 đã có 4 Sâu Nấm Cục sống trên đất thì không tăng thêm. Sâu Nấm Cục đang được người chơi giữ hoặc nằm trong vật chứa không tính vào giới hạn này.
+远古大门	Cổng Cổ Xưa
+海钓召唤	Triệu hồi bằng câu biển
+将松露虫装入 <0/>海钓竿作为鱼饵。向海面抛竿约 6 秒后出现咬钩提示，再收竿即可消耗 1 只并召唤<1>猪龙鱼公爵</1>。松露虫不会吸引普通鱼类，中途取消钓鱼不消耗它。	Gắn Sâu Nấm Cục vào <0/>Cần Câu Biển làm mồi. Quăng cần xuống biển, khoảng 6 giây sau có báo cá cắn câu, thu cần là tốn 1 con và triệu hồi <1>Công Tước Cá Rồng Heo</1>. Sâu Nấm Cục không thu hút cá thường, hủy câu giữa chừng không tốn nó.
+提供冲刺的饰品，装备或放入有效饰品栏后增加 4 个百分点暴击率，并提供 2% 生命伤害减免。打开<0>克苏鲁之眼宝藏袋</0>固定获得 1 个。	Phụ kiện cho khả năng lướt, khi trang bị hoặc đặt vào ô phụ kiện hợp lệ tăng 4 điểm phần trăm tỷ lệ chí mạng, và cho 2% giảm sát thương máu. Mở <0>Túi Báu Mắt Cthulhu</0> chắc chắn nhận 1 cái.
+冲刺	Lướt
+在正常游戏界面中，0.3 秒内双击同一方向键可发动持续 0.2 秒的冲刺，冷却为 1 秒。同时按住其他方向键可合成斜向冲刺。	Trong giao diện chơi bình thường, nhấn đúp cùng một phím hướng trong 0,3 giây để lướt kéo dài 0,2 giây, hồi chiêu 1 giây. Giữ đồng thời phím hướng khác có thể ghép thành lướt chéo.

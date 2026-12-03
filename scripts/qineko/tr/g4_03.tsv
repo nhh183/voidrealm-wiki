@@ -1,0 +1,257 @@
+每消耗 1 颗宝石增加 1% 充能，最多储存 100%。达到上限后停止消耗；其他物品即使放在这 3 格中也不会被处理。查看建筑名称时会显示当前充能百分比。	Mỗi viên đá quý tiêu thụ tăng 1% nạp, trữ tối đa 100%. Đạt giới hạn thì ngừng tiêu; vật phẩm khác dù đặt trong 3 ô này cũng không được xử lý. Xem tên công trình sẽ hiện phần trăm nạp hiện tại.
+切换世界状态	Chuyển trạng thái thế giới
+对已开启的节点右键并持续引导 5 秒，即可尝试切换对应状态。开始与结算时都必须至少有 30% 充能；中途停止引导不会扣除充能。任何玩家均可操作，没有管理员权限限制。	Chuột phải vào nút đã mở và dẫn truyền liên tục 5 giây là thử chuyển được trạng thái tương ứng. Lúc bắt đầu và lúc kết toán đều phải có ít nhất 30% nạp; ngừng dẫn truyền giữa chừng không trừ nạp. Người chơi nào cũng thao tác được, không giới hạn quyền quản trị.
+格位	Vị trí ô
+节点	Nút
+成功后的状态	Trạng thái sau khi thành công
+特殊规则	Quy tắc đặc biệt
+转换-春	Chuyển - Xuân
+切换为春季	Chuyển sang mùa xuân
+即使当前已经是春季，也会消耗 30% 充能	Dù hiện đã là mùa xuân cũng tốn 30% nạp
+转换-夏	Chuyển - Hạ
+切换为夏季	Chuyển sang mùa hè
+即使当前已经是夏季，也会消耗 30% 充能	Dù hiện đã là mùa hè cũng tốn 30% nạp
+转换-秋	Chuyển - Thu
+切换为秋季	Chuyển sang mùa thu
+即使当前已经是秋季，也会消耗 30% 充能	Dù hiện đã là mùa thu cũng tốn 30% nạp
+转换-冬	Chuyển - Đông
+切换为冬季	Chuyển sang mùa đông
+即使当前已经是冬季，也会消耗 30% 充能	Dù hiện đã là mùa đông cũng tốn 30% nạp
+转换-月黑	Chuyển - Trăng Non
+切换为新月，并将昼、昏、夜分段改为 0、0、16	Chuyển sang trăng non, và đổi các phân đoạn ngày, hoàng hôn, đêm thành 0, 0, 16
+已是新月时不生效，也不扣充能	Khi đã là trăng non thì không có hiệu lực, cũng không trừ nạp
+转换-月圆	Chuyển - Trăng Tròn
+切换为满月，并将昼、昏、夜分段改为 0、0、16	Chuyển sang trăng tròn, và đổi các phân đoạn ngày, hoàng hôn, đêm thành 0, 0, 16
+已是满月时不生效，也不扣充能	Khi đã là trăng tròn thì không có hiệu lực, cũng không trừ nạp
+每次成功切换消耗 30% 充能，并向全服公告操作者和结果。洞穴中完成引导不会改变世界状态，也不会扣除充能。	Mỗi lần chuyển thành công tốn 30% nạp, và thông báo toàn máy chủ người thao tác cùng kết quả. Hoàn thành dẫn truyền trong hang động không đổi trạng thái thế giới, cũng không trừ nạp.
+存档与拆除	Lưu và phá dỡ
+9 个格子中的物品会随存档保存，但充能不会保存；重新载入世界后充能回到 0%。如果第 7 至 9 格仍留有宝石，建筑会在载入后再次消耗它们来恢复充能。前 6 格的环绕节点也会根据已保存的物品重新生成。	Vật phẩm trong 9 ô được lưu theo bản lưu, nhưng mức nạp không được lưu; sau khi tải lại thế giới, nạp về 0%. Nếu ô thứ 7 đến 9 còn đá quý, công trình sẽ tiêu chúng lần nữa sau khi tải để khôi phục nạp. Các nút bay quanh của 6 ô đầu cũng được sinh lại theo vật phẩm đã lưu.
+建筑旁会出现一个不可交互、不会随存档保存的月灵幻影，仅作为视觉效果。建筑放置后不能用锤子正常拆除，也没有常规回收方式。	Cạnh công trình xuất hiện một ảo ảnh linh hồn mặt trăng không tương tác được, không lưu theo bản lưu, chỉ là hiệu ứng hình ảnh. Công trình sau khi đặt không thể dùng Búa phá dỡ bình thường, cũng không có cách thu hồi thông thường.
+这是一座可扩容的冷藏建筑，初始有 16 格，可保存具有新鲜度的物品、六色宝石与暖石；它还支持叠建扩容和弹性空间升级。	Đây là công trình trữ lạnh mở rộng được dung lượng, ban đầu có 16 ô, cất được vật phẩm có độ tươi, đá quý sáu màu và Đá Nhiệt; nó còn hỗ trợ xây chồng để mở rộng và nâng cấp không gian đàn hồi.
+靠近<0/>炼金引擎时，可用以下材料制作：	Đứng gần <0/>Máy giả kim, có thể chế tạo bằng các nguyên liệu sau:
+收纳与扩容	Cất giữ và mở rộng
+容器只接收具有新鲜、变质或腐烂状态的物品、<0/>暖石，以及以下六种宝石：	Hộp chứa chỉ nhận vật phẩm có trạng thái tươi, ôi hoặc thối, <0/>Đá Nhiệt, và sáu loại đá quý sau:
+初始界面为 <0/>，共 16 格。在距离未满级萝卜冰箱 1.5 单位内再次建造时，建造预览会吸附到最近的目标；新建筑会被消耗，原建筑的行列各增加 1。容量变化如下：	Giao diện ban đầu là <0/>, tổng 16 ô. Khi xây thêm trong khoảng 1,5 đơn vị quanh Tủ Lạnh Củ Cải chưa đạt cấp tối đa, bản xem trước sẽ hít vào mục tiêu gần nhất; công trình mới bị tiêu mất, số hàng và cột của công trình cũ mỗi bên tăng 1. Dung lượng thay đổi như sau:
+界面	Giao diện
+容量	Dung lượng
+累计消耗的萝卜冰箱配方	Số công thức Tủ Lạnh Củ Cải tiêu tích lũy
+初始	Ban đầu
+16 格	16 ô
+1 份	1 phần
+第 1 次扩容	Mở rộng lần 1
+25 格	25 ô
+2 份	2 phần
+第 2 次扩容	Mở rộng lần 2
+36 格	36 ô
+3 份	3 phần
+第 3 次扩容	Mở rộng lần 3
+49 格	49 ô
+4 份	4 phần
+达到 49 格后不能继续叠建扩容。扩容等级会随存档保存；若旧存档载入时出现超出当前容量的物品，无法放回的物品会落在冰箱旁。	Đạt 49 ô thì không thể xây chồng mở rộng tiếp. Cấp mở rộng được lưu theo bản lưu; nếu khi tải bản lưu cũ có vật phẩm vượt dung lượng hiện tại, vật phẩm không trả lại được sẽ rơi cạnh tủ.
+每座冰箱还可使用 1 个<0/>弹性空间制造器。升级后，所有可堆叠物品在冰箱内不再受常规单格堆叠上限限制，建筑外观放大至原来的 1.2 倍；此升级不会增加格数，并会随存档保存。	Mỗi tủ còn dùng được 1 <0/>Bộ Mở Rộng Không Gian. Sau khi nâng cấp, mọi vật phẩm xếp chồng được trong tủ không còn bị giới hạn chồng mỗi ô thông thường, ngoại hình công trình phóng to 1,2 lần so với ban đầu; nâng cấp này không tăng số ô và được lưu theo bản lưu.
+保鲜	Bảo quản tươi
+默认配置下，除<0/>冰以外的可腐坏物品按正常速度的 0.1 倍腐坏，即 10 倍保鲜。冰始终按 0 倍腐坏速度处理，不受服务器配置影响。	Ở cấu hình mặc định, vật hư hỏng được ngoại trừ <0/>Nước Đá hư theo 0,1 lần tốc độ thường, tức bảo quản gấp 10 lần. Nước Đá luôn xử lý theo tốc độ hư 0 lần, không chịu ảnh hưởng của cấu hình máy chủ.
+服务器选项	Tùy chọn máy chủ
+腐坏倍率	Hệ số hư hỏng
+快速返鲜	Hồi tươi nhanh
+仍在腐坏计时的物品反向恢复新鲜度，基础速度为正常腐坏速度的 1 倍	Vật còn đang đếm giờ hư được hồi ngược độ tươi, tốc độ cơ bản gấp 1 lần tốc độ hư thường
+缓慢返鲜	Hồi tươi chậm
+仍在腐坏计时的物品反向恢复新鲜度，基础速度为正常腐坏速度的 0.5 倍	Vật còn đang đếm giờ hư được hồi ngược độ tươi, tốc độ cơ bản gấp 0,5 lần tốc độ hư thường
+永久保鲜	Giữ tươi vĩnh viễn
+新鲜度停止变化	Độ tươi ngừng thay đổi
+10 倍保鲜（默认）	Bảo quản gấp 10 (mặc định)
+腐坏速度降为正常的 1/10	Tốc độ hư giảm còn 1/10 mức thường
+5 倍保鲜	Bảo quản gấp 5
+腐坏速度降为正常的 1/5	Tốc độ hư giảm còn 1/5 mức thường
+2 倍保鲜	Bảo quản gấp 2
+腐坏速度降为正常的 1/2	Tốc độ hư giảm còn 1/2 mức thường
+返鲜只会恢复当前物品仍保有的新鲜度进度，不会把已经转化成其他物品的腐烂产物还原。	Hồi tươi chỉ khôi phục tiến độ độ tươi mà vật phẩm hiện còn giữ, không hoàn nguyên đồ thối đã chuyển thành vật phẩm khác.
+冰箱也会冷却暖石与带温度的热食物。	Tủ lạnh cũng làm lạnh Đá Nhiệt và đồ ăn nóng có nhiệt độ.
+第一次锤击就会关闭容器并倒出全部内容；使用普通锤子累计锤击 4 次后，建筑被拆除。	Nhát búa đầu tiên sẽ đóng hộp chứa và đổ hết nội dung; dùng Búa thường đập tổng 4 lần thì công trình bị phá dỡ.
+拆除不返还制作材料，也不返还曾用于叠建扩容的额外萝卜冰箱或弹性空间制造器。	Phá dỡ không hoàn nguyên liệu chế tạo, cũng không hoàn Tủ Lạnh Củ Cải thêm hay Bộ Mở Rộng Không Gian đã dùng để xây chồng mở rộng.
+这是一座具有 49 格、无限堆叠、自动收集和一键整理功能的大型储物建筑。	Đây là công trình trữ đồ cỡ lớn có 49 ô, xếp chồng vô hạn, tự thu gom và sắp xếp một nút.
+靠近<0/>炼金引擎时，可消耗 20 个<1/>木板制作。	Đứng gần <0/>Máy giả kim, có thể tốn 20 <1/>Ván Ép để chế tạo.
+储物与整理	Cất trữ và sắp xếp
+容器为 <0/>，共 49 格，没有物品种类限制。所有可堆叠物品放入后均不受常规单格堆叠上限限制；不可堆叠物品仍各占 1 格。	Hộp chứa là <0/>, tổng 49 ô, không giới hạn loại vật phẩm. Mọi vật phẩm xếp chồng được khi bỏ vào đều không bị giới hạn chồng mỗi ô thông thường; vật không xếp chồng vẫn mỗi cái chiếm 1 ô.
+界面中的“整理”按钮会按物品种类的固定代码顺序重排内容，并把能够合并的同类物品堆叠到一起；它不按中文名称或物品类别排序。	Nút “Sắp xếp” trên giao diện xếp lại nội dung theo thứ tự mã cố định của loại vật phẩm, và gộp chồng các vật cùng loại gộp được; nó không sắp theo tên tiếng Trung hay hạng mục vật phẩm.
+箩筐没有保鲜或返鲜能力。	Sọt Tre không có khả năng bảo quản hay hồi tươi.
+自动收集	Tự thu gom
+每次关闭容器时，箩筐会记录当时箱内已有的物品种类，并立即尝试收集同种地面物品；此外每 120 秒也会按当时的箱内内容自动执行一次，不要求容器先关闭。	Mỗi lần đóng hộp chứa, Sọt Tre ghi lại các loại vật phẩm đang có trong sọt lúc đó và lập tức thử thu gom vật cùng loại trên đất; ngoài ra cứ 120 giây cũng tự thực hiện một lần theo nội dung trong sọt lúc đó, không cần hộp chứa đóng trước.
+收集半径	Bán kính thu gom
+箱内没有<0/>橙宝石	Trong sọt không có <0/>Ngọc Cam
+箱内至少有 1 个橙宝石	Trong sọt có ít nhất 1 Ngọc Cam
+橙宝石不会被消耗；它本身也会成为一种收集样本。	Ngọc Cam không bị tiêu; bản thân nó cũng trở thành một mẫu thu gom.
+自动收集只处理未被角色或容器持有的普通地面物品。不可替代物品、诅咒物品、重物、超出交互范围的物品、已激活的地雷、火焰及其他危险或不可点击对象不会被吸取。	Tự thu gom chỉ xử lý vật phẩm thường trên đất không do nhân vật hay hộp chứa nào giữ. Vật không thể thay thế, vật nguyền rủa, vật nặng, vật ngoài phạm vi tương tác, mìn đã kích hoạt, lửa và đối tượng nguy hiểm hay không nhấp được khác sẽ không bị hút.
+只有箱内已存在的种类才会被收集，因此空箩筐不会吸取任何物品。目标物品还必须能放入容器：若没有空格且不能与已有堆叠合并，则会留在原地。	Chỉ loại đã có trong sọt mới được thu, nên sọt trống không hút vật nào. Vật mục tiêu còn phải bỏ vừa hộp chứa: nếu không có ô trống và không gộp được vào chồng có sẵn thì nằm lại chỗ cũ.
+第一次使用<0/>锤子敲击就会关闭容器并倒出全部内容；使用普通锤子累计锤击 12 次后，箩筐被拆除。	Nhát gõ đầu tiên bằng <0/>Búa sẽ đóng hộp chứa và đổ hết nội dung; dùng Búa thường đập tổng 12 lần thì Sọt Tre bị phá dỡ.
+拆除不返还 20 个木板或其他制作材料。	Phá dỡ không hoàn 20 Ván Ép hay nguyên liệu chế tạo khác.
+这是一座无需燃料的照明与农业建筑。它会积累花露、记录附近农作物的生长阶段，并在花意充足后进入盛花期；插槽中的花会改变盛花效果。	Đây là công trình chiếu sáng và nông nghiệp không cần nhiên liệu. Nó tích sương hoa, ghi nhận giai đoạn sinh trưởng của cây trồng gần đó, và vào mùa hoa rộ khi đủ ý hoa; hoa trong khe cắm sẽ thay đổi hiệu ứng mùa hoa rộ.
+蓝图与制作	Bản vẽ và chế tạo
+需要先学习玫瑰灯蓝图。蓝图有两种来源：	Cần học Bản Vẽ Đèn Hoa Hồng trước. Bản vẽ có hai nguồn:
+寄居蟹奶奶商店第一档	Bậc một cửa hàng của Bà Cua Ẩn Sĩ
+交付 5 个<0/>空瓶子	Giao 5 <0/>Chai Rỗng
+获得 1 张玫瑰灯蓝图；没有库存次数限制	Nhận 1 Bản Vẽ Đèn Hoa Hồng; không giới hạn số lần theo kho hàng
+击杀<0/>蔷薇狼	Hạ <0/>Sói Bụi Gai
+每只独立判定	Mỗi con phán định độc lập
+基础 5% 概率掉落 1 张玫瑰灯蓝图	Xác suất cơ bản 5% rơi 1 Bản Vẽ Đèn Hoa Hồng
+蔷薇狼的蓝图掉率受击杀者的正幸运值修正；没有正幸运值时保持 5%。	Tỉ lệ rơi bản vẽ của Sói Bụi Gai được điều chỉnh theo may mắn dương của người hạ gục; không có may mắn dương thì giữ 5%.
+学习蓝图后，可随时使用以下材料制作：	Sau khi học bản vẽ, có thể chế tạo bất cứ lúc nào bằng các nguyên liệu sau:
+基础照明与插槽	Chiếu sáng cơ bản và khe cắm
+灯光只在黄昏和夜晚开启，基础半径为 6，不消耗燃料。	Đèn chỉ bật vào hoàng hôn và ban đêm, bán kính cơ bản 6, không tốn nhiên liệu.
+建筑有 1 个花朵插槽，只接收月树花、深色花瓣、必忘我、太阳花或月光草。插入的花不会被消耗；空插槽不影响基础机制。	Công trình có 1 khe cắm hoa, chỉ nhận Hoa Nguyệt Phong, Cánh Hoa Đen, Hoa Lưu Ly, Hoa Mặt Trời hoặc Cỏ Ánh Trăng. Hoa cắm vào không bị tiêu; khe trống không ảnh hưởng cơ chế cơ bản.
+花露	Sương hoa
+白天每分钟获得 20 点花露，最多 100 点；黄昏和夜晚每分钟消耗 5 点。花露大于 0 时：	Ban ngày mỗi phút nhận 20 điểm sương hoa, tối đa 100 điểm; hoàng hôn và ban đêm mỗi phút tốn 5 điểm. Khi sương hoa lớn hơn 0:
+10 范围内的玩家获得理智光环，基础恢复量为每个完整昼夜 50 点。	Người chơi trong phạm vi 10 nhận hào quang tinh thần, lượng hồi cơ bản là 50 điểm mỗi ngày đêm trọn vẹn.
+夜晚时，10 范围内未燃烧的农作物可以继续生长。	Ban đêm, cây trồng không bị cháy trong phạm vi 10 có thể tiếp tục lớn.
+花露耗尽后，上述理智恢复与夜间生长效果停止，但灯光和盛花期的其他效果不受影响。	Khi hết sương hoa, hiệu ứng hồi tinh thần và sinh trưởng ban đêm nói trên dừng lại, nhưng ánh đèn và các hiệu ứng khác của mùa hoa rộ không bị ảnh hưởng.
+花意与盛花期	Ý hoa và mùa hoa rộ
+10 范围内的农作物每完成 1 个有效生长阶段，玫瑰灯获得 1 点花意。每累计 12 点花意，就增加 60 秒盛花时间，并扣除 12 点花意；多余花意与多次触发的时间都会保留。盛花计时只在夜晚减少，白天和黄昏暂停。	Cứ cây trồng trong phạm vi 10 hoàn thành 1 giai đoạn sinh trưởng hiệu lực, Đèn Hoa Hồng nhận 1 điểm ý hoa. Cứ tích đủ 12 điểm ý hoa thì thêm 60 giây thời gian hoa rộ và trừ 12 điểm ý hoa; ý hoa dư và thời gian của nhiều lần kích hoạt đều được giữ lại. Bộ đếm hoa rộ chỉ giảm vào ban đêm, tạm dừng ban ngày và hoàng hôn.
+盛花期提供以下通用效果：	Mùa hoa rộ cho các hiệu ứng chung sau:
+灯光半径由 6 提高到 12。	Bán kính ánh đèn tăng từ 6 lên 12.
+每 2 秒自动照料一次 12 范围内可照料的农作物。	Mỗi 2 giây tự chăm sóc một lần các cây trồng chăm sóc được trong phạm vi 12.
+每 10 秒为 12 范围内存活玩家恢复 1 点生命。	Mỗi 10 giây hồi 1 máu cho người chơi còn sống trong phạm vi 12.
+收获 12 范围内的农作物时，每株有 15% 概率额外获得 1 份该作物种子。	Khi thu hoạch cây trồng trong phạm vi 12, mỗi cây có 15% xác suất nhận thêm 1 phần hạt giống của cây đó.
+花露大于 0 时，理智光环范围由 10 提高到 12。	Khi sương hoa lớn hơn 0, phạm vi hào quang tinh thần tăng từ 10 lên 12.
+额外种子的 15% 判定使用独立随机，不受幸运值影响。	Phán định 15% hạt giống thêm dùng ngẫu nhiên độc lập, không chịu ảnh hưởng của may mắn.
+插花效果	Hiệu ứng cắm hoa
+花朵	Hoa
+盛花期修正	Điều chỉnh mùa hoa rộ
+理智光环翻倍为每个完整昼夜 100 点	Hào quang tinh thần tăng gấp đôi thành 100 điểm mỗi ngày đêm trọn vẹn
+将 12 范围内玩家的理智锁定在进入效果时的数值，期间理智增减都会被抵消	Khóa tinh thần của người chơi trong phạm vi 12 ở giá trị lúc vào hiệu ứng, trong thời gian đó mọi tăng giảm tinh thần đều bị triệt tiêu
+每次消耗 12 点花意时增加 90 秒盛花时间，而非 60 秒	Mỗi lần tiêu 12 điểm ý hoa thì thêm 90 giây thời gian hoa rộ thay vì 60 giây
+每 10 秒生命恢复量由 1 提高到 2	Lượng hồi máu mỗi 10 giây tăng từ 1 lên 2
+盛花期灯光半径由 12 提高到 16	Bán kính ánh đèn mùa hoa rộ tăng từ 12 lên 16
+盛花期间更换花朵会立即改变当前特殊效果；但已经加入的盛花时间不会因之后放入或取出必忘我而重新计算。	Đổi hoa trong mùa hoa rộ sẽ lập tức đổi hiệu ứng đặc biệt hiện tại; nhưng thời gian hoa rộ đã cộng vào không được tính lại do sau đó bỏ vào hay lấy ra Hoa Lưu Ly.
+花露、花意和剩余盛花时间都会随存档保存，插槽中的花也会正常保存。	Sương hoa, ý hoa và thời gian hoa rộ còn lại đều được lưu theo bản lưu, hoa trong khe cắm cũng được lưu bình thường.
+使用普通锤子锤击 4 次可拆除建筑；插槽中的花会掉落。	Dùng Búa thường đập 4 lần là phá dỡ được công trình; hoa trong khe cắm sẽ rơi ra.
+拆除不返还石砖、花瓣或荧光果。	Phá dỡ không hoàn Đá Mài, Cánh Hoa hay Trái Đèn.
+这是一座兼具无限水源与返鲜鱼箱功能的建筑。它可以装满浇水工具，也能保存小型海洋生物，但不会自动灌溉附近农田。	Đây là công trình vừa là nguồn nước vô hạn vừa là rương cá hồi tươi. Nó múc đầy được dụng cụ tưới và cũng nuôi giữ được sinh vật biển nhỏ, nhưng không tự tưới ruộng gần đó.
+需要先学习玫瑰花水池蓝图。蓝图有两种来源：	Cần học Bản Vẽ Hồ Nước Hoa Hồng trước. Bản vẽ có hai nguồn:
+获得 1 张玫瑰花水池蓝图；没有库存次数限制	Nhận 1 Bản Vẽ Hồ Nước Hoa Hồng; không giới hạn số lần theo kho hàng
+基础 5% 概率掉落 1 张玫瑰花水池蓝图	Xác suất cơ bản 5% rơi 1 Bản Vẽ Hồ Nước Hoa Hồng
+学习蓝图后，可使用以下材料制作：	Sau khi học bản vẽ, có thể chế tạo bằng các nguyên liệu sau:
+水源	Nguồn nước
+手持浇水壶、鸟嘴壶或其他可装水工具对水池使用装水动作，会一次补满该工具。取水不消耗水池储量，没有次数或恢复时间限制。	Cầm Bình Tưới Nước, bình vòi dài hoặc dụng cụ chứa nước khác thực hiện động tác múc nước lên hồ sẽ đổ đầy dụng cụ trong một lần. Lấy nước không tốn trữ lượng hồ, không giới hạn số lần hay thời gian hồi.
+水池本身不会自动给农田浇水，也不会直接改变附近地块的湿度。	Bản thân hồ không tự tưới ruộng, cũng không trực tiếp đổi độ ẩm của mảng đất gần đó.
+鱼箱与返鲜	Rương cá và hồi tươi
+水池使用 <0/> 的鱼箱界面，共 20 格，只接收具有“小型海洋生物”类别的活体海洋生物；其他普通物品不能放入。	Hồ dùng giao diện rương cá <0/>, tổng 20 ô, chỉ nhận sinh vật biển sống thuộc loại “sinh vật biển nhỏ”; vật phẩm thường khác không bỏ vào được.
+箱内可腐坏生物以正常腐坏速度的 1 倍反向恢复剩余新鲜度，最高恢复到满值。	Sinh vật hư hỏng được trong rương hồi ngược độ tươi còn lại với tốc độ 1 lần tốc độ hư thường, tối đa đến đầy.
+使用普通<0/>锤子累计锤击 15 次可拆除水池。	Dùng <0/>Búa thường đập tổng 15 lần là phá dỡ được hồ.
+拆除不会返还制作材料，也不会主动倒出鱼箱内容。拆除前必须先清空，否则箱内生物会随建筑一同消失。	Phá dỡ không hoàn nguyên liệu chế tạo, cũng không chủ động đổ nội dung rương cá ra. Phải dọn trống trước khi phá, nếu không sinh vật trong rương sẽ biến mất cùng công trình.
+这是一座持续恢复附近玩家理智、并在每次进入夜晚时生成蝴蝶的装饰建筑。	Đây là công trình trang trí liên tục hồi tinh thần cho người chơi gần đó và sinh bướm mỗi khi vào đêm.
+需要先学习玫瑰花坛蓝图。蓝图有两种来源：	Cần học Bản Vẽ Bồn Hoa Hồng trước. Bản vẽ có hai nguồn:
+获得 1 张玫瑰花坛蓝图；没有库存次数限制	Nhận 1 Bản Vẽ Bồn Hoa Hồng; không giới hạn số lần theo kho hàng
+基础 5% 概率掉落 1 张玫瑰花坛蓝图	Xác suất cơ bản 5% rơi 1 Bản Vẽ Bồn Hoa Hồng
+理智光环	Hào quang tinh thần
+花坛对中心 10 范围内的玩家持续提供正理智光环。设玩家与花坛中心的距离为 <0/>，每个完整昼夜的恢复量为：	Bồn hoa liên tục cung cấp hào quang tinh thần dương cho người chơi trong phạm vi 10 từ tâm. Gọi khoảng cách giữa người chơi và tâm bồn là <0/>, lượng hồi mỗi ngày đêm trọn vẹn là:
+中心距离不超过 1 时，理论上限为每昼夜 320 点，即每分钟 40 点；但花坛本身有较大的碰撞体积，玩家正常情况下无法进入这一距离，因此实际恢复量会按距离平方降低。距离超过 10 后不再生效。	Khi khoảng cách đến tâm không quá 1, giới hạn lý thuyết là 320 điểm mỗi ngày đêm, tức 40 điểm mỗi phút; nhưng bản thân bồn hoa có thể tích va chạm lớn, người chơi bình thường không vào được khoảng cách này, nên lượng hồi thực tế giảm theo bình phương khoảng cách. Quá khoảng cách 10 thì không còn hiệu lực.
+每次世界从黄昏进入夜晚时，花坛会在自身位置生成 1 至 16 只<0/>蝴蝶，每个数量等概率。	Mỗi khi thế giới chuyển từ hoàng hôn sang đêm, bồn hoa sinh 1 đến 16 con <0/>Bướm tại vị trí của nó, mỗi số lượng có xác suất bằng nhau.
+蝴蝶只在进入夜晚的瞬间生成，不会在清晨生成，也不会在白天持续产出。该数量使用独立随机，不受幸运值影响。	Bướm chỉ sinh ngay khoảnh khắc vào đêm, không sinh lúc sáng sớm, cũng không sản xuất liên tục ban ngày. Số lượng này dùng ngẫu nhiên độc lập, không chịu ảnh hưởng của may mắn.
+花坛自身不能采集，不会产出花瓣，也没有花朵再生周期。	Bản thân bồn hoa không hái được, không cho ra Cánh Hoa, cũng không có chu kỳ tái sinh hoa.
+使用普通<0/>锤子累计锤击 15 次可拆除花坛。	Dùng <0/>Búa thường đập tổng 15 lần là phá dỡ được bồn hoa.
+拆除不返还石砖、花瓣、大理石或其他物品。	Phá dỡ không hoàn Đá Mài, Cánh Hoa, Cẩm Thạch hay vật phẩm khác.
+这是一座可无限次使用的夜间睡眠建筑。睡眠会快速消耗饥饿，恢复生命与理智，同时调节体温、干燥潮湿度并消除生命上限惩罚。	Đây là công trình ngủ ban đêm dùng được vô hạn. Ngủ sẽ tiêu độ no nhanh, hồi máu và tinh thần, đồng thời điều hòa thân nhiệt, làm khô độ ẩm và xóa hình phạt giới hạn máu.
+需要先在寄居蟹奶奶商店第一档交付 5 个<0/>空瓶子，换取并学习 1 张玫瑰帐篷蓝图。该交易没有库存次数限制；蔷薇狼不会掉落这张蓝图。	Cần giao 5 <0/>Chai Rỗng ở bậc một cửa hàng của Bà Cua Ẩn Sĩ trước, đổi lấy và học 1 Bản Vẽ Lều Hoa Hồng. Giao dịch này không giới hạn số lần theo kho hàng; Sói Bụi Gai không rơi bản vẽ này.
+睡眠效果	Hiệu ứng khi ngủ
+帐篷按夜间睡眠设施运行；睡眠开始后，当世界阶段不再是夜晚时会自动醒来。饥饿耗尽、帐篷被锤击或开始燃烧时也会中断睡眠。	Lều hoạt động theo kiểu chỗ ngủ ban đêm; sau khi bắt đầu ngủ, khi giai đoạn thế giới không còn là đêm sẽ tự tỉnh. Cạn độ no, lều bị đập búa hoặc bắt đầu cháy cũng làm gián đoạn giấc ngủ.
+每 0.2 秒进行一次基础结算：	Kết toán cơ bản mỗi 0,2 giây:
+每次结算	Mỗi lần kết toán
+每秒基础值	Giá trị cơ bản mỗi giây
+实际三维变化仍会受到角色自身的睡眠倍率、睡眠辅助装备和饥饿状态影响；饥饿耗尽后不再恢复生命，并立即醒来。	Thay đổi thực tế của ba chỉ số vẫn chịu ảnh hưởng của hệ số ngủ của chính nhân vật, trang bị hỗ trợ ngủ và trạng thái đói; cạn độ no thì không hồi máu nữa và tỉnh ngay.
+每 0.2 秒还会：	Mỗi 0,2 giây còn:
+将体温向 40° 调整 1°，即每秒最多调整 5°。	Điều chỉnh thân nhiệt 1° về phía 40°, tức tối đa 5° mỗi giây.
+减少 1 个百分点的生命上限惩罚，即每秒最多消除 5 个百分点。	Giảm 1 điểm phần trăm hình phạt giới hạn máu, tức xóa tối đa 5 điểm phần trăm mỗi giây.
+按每秒 1 点的速度降低潮湿度。	Giảm độ ẩm với tốc độ 1 điểm mỗi giây.
+帐篷没有耐久或使用次数，正常睡眠不会使其损耗。	Lều không có độ bền hay số lần dùng, ngủ bình thường không làm nó hao mòn.
+角色联动	Liên động nhân vật
+当睡眠角色具有对应扩展组件时，每 0.2 秒还会触发：	Khi nhân vật ngủ có thành phần mở rộng tương ứng, mỗi 0,2 giây còn kích hoạt:
+联动资源	Tài nguyên liên động
+每秒	Mỗi giây
+mcw 魔力	ma lực mcw
+甜度	Độ ngọt
+具有 Sama 系统的角色还会在每次结算时执行其脱离死亡状态逻辑。上述联动只在对应角色或扩展实际提供该资源时生效。	Nhân vật có hệ thống Sama còn thực thi logic thoát trạng thái tử vong của nó ở mỗi lần kết toán. Các liên động trên chỉ có hiệu lực khi nhân vật hoặc bản mở rộng tương ứng thực sự cung cấp tài nguyên đó.
+燃烧与拆除	Cháy và phá dỡ
+帐篷可以燃烧；点燃时会立即唤醒睡眠者，燃烧状态会随存档保存。	Lều cháy được; khi bị đốt sẽ lập tức đánh thức người ngủ, trạng thái cháy được lưu theo bản lưu.
+使用普通<0/>锤子累计锤击 4 次可拆除帐篷，锤击过程中也会唤醒睡眠者。	Dùng <0/>Búa thường đập tổng 4 lần là phá dỡ được lều, trong lúc đập cũng đánh thức người ngủ.
+拆除不返还制作材料。	Phá dỡ không hoàn nguyên liệu chế tạo.
+一种从微光湖钓起的可开启物品，占该湖钓取结果的 30%。打开后只生成 1 个加权随机结果。	Vật phẩm mở được câu lên từ Hồ Ánh Sáng Le Lói, chiếm 30% kết quả câu của hồ này. Mở ra chỉ sinh 1 kết quả ngẫu nhiên theo trọng số.
+权重	Trọng số
+红、黄、橙、绿、紫、蓝宝石，金块，丛林孢子，暗影鳞片，水上漂、暴怒、怒气、宝匣、再生、敏捷、铁皮、黑曜石药水，魔矿，黑色羽毛，骨头碎片，太阳花小苗，月光草小苗	Ngọc đỏ, vàng, cam, lục, tím, lam, Vàng Thỏi, Bào Tử Rừng Rậm, Vảy Bóng Tối, thuốc Lướt Nước, Cuồng Nộ, Nộ Khí, Rương Báu, Tái Sinh, Nhanh Nhẹn, Da Sắt, Hắc Diệu Thạch, Quặng Quỷ, Lông Chim Đen, Mảnh Xương, Cây Con Hoa Mặt Trời, Cây Con Cỏ Ánh Trăng
+树精守卫、钢羊、彩虹宝石	Thần Rừng, Cừu Nhầy, Đá Quý Ánh Kim
+0.1 或 0.8	0,1 hoặc 0,8
+蜂蜜权重只取决于开启者是否已经学会沙漠护目镜配方：未学会时为 0.1，已学会时为 0.8。先写入的时髦护目镜与多肉盆栽条件会被后续赋值覆盖，实际不影响结果。	Trọng số của Mật Ong chỉ phụ thuộc việc người mở đã học công thức Kính Chắn Bụi hay chưa: chưa học là 0,1, đã học là 0,8. Điều kiện Kính Thời Thượng và Chậu Cây Mọng Nước viết trước đó bị phép gán sau ghi đè, thực tế không ảnh hưởng kết quả.
+未学会沙漠护目镜时，总权重为 26.42：淡水鱼约 15.14%，每个权重 1 的结果约 3.79%，每个权重 0.1 的结果与蜂蜜各约 0.38%，坎普斯背包约 0.076%。已学会时总权重为 27.12：蜂蜜约 2.95%，淡水鱼约 14.75%，每个权重 1 的结果约 3.69%，每个权重 0.1 的结果约 0.37%，坎普斯背包约 0.074%。	Khi chưa học Kính Chắn Bụi, tổng trọng số là 26,42: Cá Nước Ngọt khoảng 15,14%, mỗi kết quả trọng số 1 khoảng 3,79%, mỗi kết quả trọng số 0,1 và Mật Ong mỗi thứ khoảng 0,38%, Balô Krampus khoảng 0,076%. Khi đã học, tổng trọng số là 27,12: Mật Ong khoảng 2,95%, Cá Nước Ngọt khoảng 14,75%, mỗi kết quả trọng số 1 khoảng 3,69%, mỗi kết quả trọng số 0,1 khoảng 0,37%, Balô Krampus khoảng 0,074%.
+这是一种生成在洞穴腐化区的可开采矿簇，是获取<0>魔矿</0>的固定来源。	Đây là cụm khoáng khai thác được, sinh ở khu thối rữa trong hang động, là nguồn cố định để lấy <0>Quặng Quỷ</0>.
+生成	Sinh ra
+新建洞穴会在洞穴深处加入 3 个腐化区块。每个区块固定生成 5 至 10 座魔矿石，三个区块合计固定生成 15 至 30 座；区块内还会按地形随机散布额外魔矿石，因此实际总数通常更高。	Hang động mới tạo sẽ thêm 3 khu thối rữa ở sâu trong hang. Mỗi khu sinh cố định 5 đến 10 Quặng Ma Thạch, ba khu tổng sinh cố định 15 đến 30; trong khu còn rải ngẫu nhiên thêm Quặng Ma Thạch theo địa hình, nên tổng thực tế thường cao hơn.
+在模组加入前已经生成的旧洞穴中，会补建一个独立腐化区。该区域固定放置 5 座魔矿石，并额外随机散布更多魔矿石。	Với hang cũ đã tạo trước khi thêm mod, sẽ dựng bù một khu thối rữa độc lập. Khu này đặt cố định 5 Quặng Ma Thạch và rải thêm ngẫu nhiên nhiều Quặng Ma Thạch hơn.
+已注释的猩红区生成入口当前不生效，不构成额外来源。	Lối sinh ở khu huyết tanh đã bị chú thích bỏ hiện không có hiệu lực, không tạo thêm nguồn.
+开采与掉落	Khai thác và rơi đồ
+使用普通<0/>鹤嘴锄开采 6 次会摧毁矿簇，并固定掉落 6 个<1>魔矿</1>。	Dùng <0/>Cuốc Chim thường đào 6 lần sẽ phá cụm khoáng và rơi cố định 6 <1>Quặng Quỷ</1>.
+掉落数量固定，不受幸运值影响。魔矿石被挖毁后不会自行再生。	Số lượng rơi cố định, không chịu ảnh hưởng của may mắn. Quặng Ma Thạch bị đào phá thì không tự tái sinh.
+这是一种由沙虫掉落的可堆叠战利品。把它放在地面并敲开，可以获得沙之石和基础矿物。	Đây là chiến lợi phẩm xếp chồng được do Sâu Cát rơi ra. Đặt nó xuống đất rồi đập mở, có thể nhận Đá Sa Mạc và khoáng sản cơ bản.
+获取与堆叠	Cách nhận và xếp chồng
+每只沙虫死亡时固定掉落 1 片泥虫鳞，不受幸运值影响。	Mỗi con Sâu Cát khi chết rơi cố định 1 Vảy Sâu Bùn, không chịu ảnh hưởng của may mắn.
+泥虫鳞使用小型物品堆叠上限，默认每组最多 40 片。	Vảy Sâu Bùn dùng giới hạn chồng của vật phẩm nhỏ, mặc định tối đa 40 vảy mỗi chồng.
+敲开	Đập mở
+将泥虫鳞放在地面后，使用普通<0/>锤子敲击 1 次即可打开。若地面上是一组多片堆叠，每次只消耗其中 1 片，其余仍留在原地。	Sau khi đặt Vảy Sâu Bùn xuống đất, dùng <0/>Búa thường gõ 1 lần là mở được. Nếu trên đất là một chồng nhiều vảy, mỗi lần chỉ tốn 1 vảy, phần còn lại vẫn nằm tại chỗ.
+每片会产生以下全部物品：	Mỗi vảy sinh ra toàn bộ vật phẩm sau:
+规则	Quy tắc
+固定	Cố định
+三种数量等概率	Ba số lượng có xác suất bằng nhau
+三个矿物数量分别独立抽取，因此每片总共产生 4 至 10 件物品。产物生成在敲击者身边；这些自定义随机不受幸运值影响。	Số lượng ba loại khoáng được rút độc lập, nên mỗi vảy tổng cộng sinh 4 đến 10 món. Sản phẩm sinh quanh người đập; các ngẫu nhiên tùy chỉnh này không chịu ảnh hưởng của may mắn.
+这是一座外观贴地的浅池建筑，而不是可铺设地皮。它是无限水源，并在白天生成小史莱姆；冻结后会暂时停止供水和生成。	Đây là công trình hồ nông có ngoại hình áp sát mặt đất, không phải nền đất lát được. Nó là nguồn nước vô hạn và sinh Slime Nhỏ vào ban ngày; khi đóng băng sẽ tạm ngừng cấp nước và sinh quái.
+靠近炼金引擎时，可使用以下材料制作：	Đứng gần Máy giả kim, có thể chế tạo bằng các nguyên liệu sau:
+放置时会额外占用周围空间，并阻止自身范围内形成蚁狮地陷或成为鸟类落点。	Khi đặt sẽ chiếm thêm không gian xung quanh, và ngăn Kiến Sư Tử tạo hố sụt trong phạm vi của nó hay chim đáp xuống đó.
+水源与冻结	Nguồn nước và đóng băng
+手持浇水壶、鸟嘴壶或其他可装水工具使用装水动作，会一次补满工具。正常状态下取水不限次数，也没有储量或恢复时间。	Cầm Bình Tưới Nước, bình vòi dài hoặc dụng cụ chứa nước khác thực hiện động tác múc nước sẽ đổ đầy dụng cụ trong một lần. Ở trạng thái bình thường lấy nước không giới hạn số lần, cũng không có trữ lượng hay thời gian hồi.
+积雪水平超过 2% 时，地块进入冻结形态，停止生成小史莱姆，并暂时不再作为水源。积雪降回阈值以下后解冻，供水和生成恢复。	Khi mức tuyết đọng vượt 2%, mảng đất chuyển sang dạng đóng băng, ngừng sinh Slime Nhỏ và tạm không còn là nguồn nước. Tuyết đọng xuống dưới ngưỡng thì tan băng, cấp nước và sinh quái được khôi phục.
+该建筑生成的生物见<0>小史莱姆</0>。	Sinh vật do công trình này sinh ra xem <0>Slime Nhỏ</0>.
+默认世界设置下，地块只在白天生成小史莱姆：	Ở thiết lập thế giới mặc định, nền đất chỉ sinh Slime Nhỏ vào ban ngày:
+约每 108～132 秒尝试生成 1 只。	Khoảng mỗi 108～132 giây thử sinh 1 con.
+死亡或离开后的补充名额约需 216～264 秒，恢复后再于数秒内放出。	Suất bổ sung sau khi chết hoặc rời đi cần khoảng 216～264 giây, hồi xong thì thả ra trong vài giây.
+每座地块建成时随机确定 1 或 2 只的同时存在上限，两种上限等概率。	Mỗi nền đất khi xây xong được định ngẫu nhiên giới hạn tồn tại cùng lúc 1 hoặc 2 con, hai mức giới hạn xác suất bằng nhau.
+进入夜晚后会停止生成，并召回仍在外活动的小史莱姆。	Vào đêm sẽ ngừng sinh và gọi về Slime Nhỏ còn đang hoạt động bên ngoài.
+如果世界设置关闭青蛙池塘生物，黏液地块也不会生成小史莱姆。生成周期还会随对应世界设置调整。	Nếu thiết lập thế giới tắt sinh vật ao Ếch, Nền Đất Nhầy cũng không sinh Slime Nhỏ. Chu kỳ sinh cũng điều chỉnh theo thiết lập thế giới tương ứng.
+铲除	Xúc bỏ
+使用普通<0/>铲子铲掘 3 次可移除地块，并固定掉落 1 个<1>史莱姆黏液</1>。	Dùng <0/>Xẻng thường xúc 3 lần là gỡ được nền đất, và rơi cố định 1 <1>Chất Nhầy Slime</1>.
+掉落固定，不受幸运值影响；铲除不会返还蛞蝓龟黏液或水球。	Rơi đồ cố định, không chịu ảnh hưởng của may mắn; xúc bỏ không hoàn Nhớt Sên Rùa hay Bóng Nước.
+这是一种可部署的矿物生产盆栽。放置后会定期生成随机矿物，并兼作 6 格容器。	Đây là chậu cảnh sản xuất khoáng triển khai được. Sau khi đặt sẽ định kỳ sinh khoáng ngẫu nhiên, kiêm hộp chứa 6 ô.
+获取与部署	Cách nhận và triển khai
+开启<0>黑曜石匣</0>时只会从战利品池中抽取 1 件物品。盆栽火荆棘在池中的权重为 0.3：	Mở <0>Rương Hắc Diệu Thạch</0> chỉ rút 1 vật phẩm từ bể chiến lợi phẩm. Chậu Gai Lửa có trọng số 0,3 trong bể:
+开匣者尚未掌握沙漠护目镜配方时，获得概率约为 2.36%。	Khi người mở rương chưa nắm công thức Kính Chắn Bụi, xác suất nhận khoảng 2,36%.
+开匣者已经掌握沙漠护目镜配方时，狱石的池内权重提高，盆栽火荆棘的概率约为 2.24%。	Khi người mở rương đã nắm công thức Kính Chắn Bụi, trọng số trong bể của Ngục Thạch tăng, xác suất của Chậu Gai Lửa khoảng 2,24%.
+该抽取使用自定义权重池，不受幸运值影响。	Lượt rút này dùng bể trọng số tùy chỉnh, không chịu ảnh hưởng của may mắn.
+携带态可以部署在地面，部署后物品会被消耗并转为生产建筑。	Dạng mang theo triển khai được xuống đất, sau khi triển khai vật phẩm bị tiêu và chuyển thành công trình sản xuất.
+矿物生产	Sản xuất khoáng
+每轮会等概率选择以下 1 种矿物并生成 1 个，每项概率均为 <0/>：	Mỗi lượt chọn với xác suất bằng nhau 1 trong các khoáng dưới đây và sinh 1 cái, xác suất mỗi mục đều là <0/>:
+单轮数量	Số lượng mỗi lượt
+生产周期由新一轮开始时的季节决定：	Chu kỳ sản xuất do mùa lúc lượt mới bắt đầu quyết định:
+季节	Mùa
+每轮时间	Thời gian mỗi lượt
+240 秒	240 giây
+360 秒	360 giây
+春季、秋季	Mùa xuân, mùa thu
+300 秒	300 giây
+季节在当前轮次中途变化时，不会重算已经开始的计时；下一轮才使用新季节的周期。剩余计时随存档保存，重新加载不会重置当前轮次。	Khi mùa đổi giữa chừng lượt hiện tại, bộ đếm đã bắt đầu không được tính lại; lượt sau mới dùng chu kỳ của mùa mới. Thời gian còn lại được lưu theo bản lưu, tải lại không đặt lại lượt hiện tại.
+部署态具有 6 格容器。除带有“不可替代”属性的物品外，其他物品均可放入，并不限于矿物。	Dạng triển khai có hộp chứa 6 ô. Ngoại trừ vật có thuộc tính “không thể thay thế”, vật phẩm khác đều bỏ vào được, không giới hạn ở khoáng sản.
+新矿物会优先与容器内同类物品堆叠，其次进入空格。没有可用空间时，新矿物会掉在盆栽旁，生产计时仍会继续。容器内容随存档保存。	Khoáng mới ưu tiên gộp chồng với đồ cùng loại trong hộp chứa, kế đến vào ô trống. Khi không còn chỗ, khoáng mới rơi cạnh chậu, bộ đếm sản xuất vẫn tiếp tục. Nội dung hộp chứa được lưu theo bản lưu.
+使用普通<0/>锤子锤击 1 次即可拆除。容器内物品会全部掉出，并固定返还 1 个可再次部署的盆栽火荆棘；该返还不受幸运值影响。	Dùng <0/>Búa thường đập 1 lần là phá dỡ được. Vật phẩm trong hộp chứa rơi ra hết, và hoàn cố định 1 Chậu Gai Lửa triển khai lại được; việc hoàn này không chịu ảnh hưởng của may mắn.
+这是一种可部署的矿物生产盆栽。部署后成为带 6 格容器的建筑，并按季节周期产出随机矿物。	Đây là chậu cảnh sản xuất khoáng triển khai được. Sau khi triển khai thành công trình có hộp chứa 6 ô, và cho ra khoáng ngẫu nhiên theo chu kỳ mùa.
+打开<0>黑曜石匣</0>时会从战利品池中抽取 1 件物品。盆栽硫磺灌木的池内权重为 0.3：开匣者尚未掌握沙漠护目镜配方时，获得概率约为 2.36%；已经掌握时约为 2.24%。	Mở <0>Rương Hắc Diệu Thạch</0> sẽ rút 1 vật phẩm từ bể chiến lợi phẩm. Chậu Bụi Lưu Huỳnh có trọng số 0,3 trong bể: khi người mở rương chưa nắm công thức Kính Chắn Bụi, xác suất nhận khoảng 2,36%; khi đã nắm thì khoảng 2,24%.
+该权重抽取不受幸运值影响。获得的携带态可直接部署，部署时物品被消耗并生成对应建筑。	Lượt rút theo trọng số này không chịu ảnh hưởng của may mắn. Dạng mang theo nhận được triển khai trực tiếp được, khi triển khai vật phẩm bị tiêu và sinh công trình tương ứng.
+生产	Sản xuất
+每轮生成 1 个矿物，六种结果等概率：	Mỗi lượt sinh 1 khoáng, sáu kết quả xác suất bằng nhau:
+单轮概率	Xác suất mỗi lượt
+夏季每 240 秒、冬季每 360 秒、春季和秋季每 300 秒完成一轮。周期在每轮开始时按当季确定；轮次进行中改变季节不会调整剩余时间，下一轮才采用新季节周期。当前轮剩余时间会随存档保存。	Mùa hè mỗi 240 giây, mùa đông mỗi 360 giây, mùa xuân và mùa thu mỗi 300 giây hoàn thành một lượt. Chu kỳ xác định theo mùa lúc mỗi lượt bắt đầu; đổi mùa khi lượt đang chạy không điều chỉnh thời gian còn lại, lượt sau mới dùng chu kỳ mùa mới. Thời gian còn lại của lượt hiện tại được lưu theo bản lưu.
+容器与满仓	Hộp chứa và đầy kho
+部署态的 6 格容器可放入除“不可替代”物品外的其他物品，并非矿物专用。自动生成的矿物会先尝试堆叠，再寻找空格；容器无法接收时，矿物会落在建筑旁，之后仍会正常开始下一轮计时。容器内容随存档保存。	Hộp chứa 6 ô của dạng triển khai bỏ được các vật khác ngoài vật “không thể thay thế”, không dành riêng cho khoáng. Khoáng tự sinh trước tiên thử gộp chồng, rồi tìm ô trống; khi hộp chứa không nhận được, khoáng rơi cạnh công trình, sau đó vẫn bắt đầu đếm giờ lượt sau bình thường. Nội dung hộp chứa được lưu theo bản lưu.
+普通<0/>锤子锤击 1 次即可拆除。拆除时容器内容全部掉出，并固定返还 1 个携带态盆栽硫磺灌木，可再次部署。固定返还不受幸运值影响。	Đập <0/>Búa thường 1 lần là phá dỡ được. Khi phá, nội dung hộp chứa rơi ra hết, và hoàn cố định 1 Chậu Bụi Lưu Huỳnh dạng mang theo, triển khai lại được. Việc hoàn cố định không chịu ảnh hưởng của may mắn.
+这是一种可部署的矿物生产盆栽。放置后提供 6 格储物空间，并按季节决定的周期自动生成矿物。	Đây là chậu cảnh sản xuất khoáng triển khai được. Sau khi đặt cung cấp không gian trữ 6 ô, và tự sinh khoáng theo chu kỳ do mùa quyết định.
+开启<0>黑曜石匣</0>时只抽取 1 件战利品。盆栽熔岩球茎的权重为 0.3：开匣者未掌握沙漠护目镜配方时，获得概率约 2.36%；已经掌握时约 2.24%。该自定义权重抽取不受幸运值影响。	Mở <0>Rương Hắc Diệu Thạch</0> chỉ rút 1 chiến lợi phẩm. Chậu Củ Dung Nham có trọng số 0,3: khi người mở rương chưa nắm công thức Kính Chắn Bụi, xác suất nhận khoảng 2,36%; khi đã nắm thì khoảng 2,24%. Lượt rút trọng số tùy chỉnh này không chịu ảnh hưởng của may mắn.
+携带态部署后会被消耗，原地生成对应的生产建筑。	Dạng mang theo sau khi triển khai bị tiêu, sinh công trình sản xuất tương ứng tại chỗ.
+产出	Sản phẩm
+每轮等概率生成以下 1 个物品：	Mỗi lượt sinh 1 trong các vật phẩm sau với xác suất bằng nhau:
+夏季每轮 240 秒，冬季 360 秒，春季和秋季 300 秒。当前轮开始后，即使季节改变也不会重算剩余时间；下一轮才读取新季节。计时剩余量随存档保存。	Mùa hè mỗi lượt 240 giây, mùa đông 360 giây, mùa xuân và mùa thu 300 giây. Sau khi lượt hiện tại bắt đầu, dù đổi mùa cũng không tính lại thời gian còn lại; lượt sau mới đọc mùa mới. Lượng đếm còn lại được lưu theo bản lưu.
+储物与满仓	Cất trữ và đầy kho
+建筑具有 6 格容器，除“不可替代”物品外均可存放。生成物优先堆叠到同类物品，再进入空格；容器满且无法堆叠时，产物会落在盆栽旁，下一轮生产仍会启动。容器内容随存档保存。	Công trình có hộp chứa 6 ô, ngoại trừ vật “không thể thay thế” đều cất được. Sản phẩm sinh ra ưu tiên gộp chồng vào vật cùng loại, rồi vào ô trống; hộp chứa đầy và không gộp được thì sản phẩm rơi cạnh chậu, lượt sản xuất sau vẫn khởi động. Nội dung hộp chứa được lưu theo bản lưu.

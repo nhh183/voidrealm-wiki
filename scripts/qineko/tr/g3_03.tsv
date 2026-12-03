@@ -1,0 +1,191 @@
+季节限定模式	Chế độ giới hạn theo mùa
+春季图标作为默认主图；其余季节会自动切换手持外观和物品栏图标：	Biểu tượng mùa xuân là hình chính mặc định; các mùa khác tự đổi ngoại hình cầm tay và biểu tượng trong kho đồ:
+<0><1/></0>夏季	<0><1/></0>Mùa hạ
+<0><1/></0>秋季	<0><1/></0>Mùa thu
+<0><1/></0>冬季	<0><1/></0>Mùa đông
+夏季	Mùa hạ
+秋季	Mùa thu
+冬季	Mùa đông
+季节与第一格物品	Mùa và vật phẩm ô đầu
+春季：<0/>蜂蜜	Xuân: <0/>Mật Ong
+半径 16；消耗 175 魔力	Bán kính 16; tốn 175 ma lực
+将范围内可收获建筑的当前产量直接设为 6。	Đặt sản lượng hiện tại của các công trình thu hoạch được trong phạm vi thành 6.
+夏季：<0/>沙之石	Hạ: <0/>Đá Sa Mạc
+半径 4；不消耗魔力	Bán kính 4; không tốn ma lực
+移除范围内的蚁狮地陷及其阻挡体。	Gỡ hố sụt của Kiến Sư Tử trong phạm vi cùng vật cản của chúng.
+夏季：<0/>蓝宝石	Hạ: <0/>Ngọc Lam
+半径 20；不消耗魔力	Bán kính 20; không tốn ma lực
+扑灭非营火目标的燃烧和闷烧状态。	Dập trạng thái cháy và âm ỉ của các mục tiêu không phải Lửa Trại.
+夏季：<0/>红宝石	Hạ: <0/>Ngọc Đỏ
+消耗 125 魔力	Tốn 125 ma lực
+在目标点生成一个孢子云。	Sinh một đám mây bào tử tại điểm mục tiêu.
+秋季：<0/>牛角	Thu: <0/>Sừng Bò Lai
+半径 8；每个目标消耗 45 魔力	Bán kính 8; mỗi mục tiêu tốn 45 ma lực
+将范围内具有跟随关系且尚未跟随施法者的对象改为跟随施法者，并清除其当前攻击目标。	Chuyển các đối tượng trong phạm vi có quan hệ đi theo và chưa theo người thi pháp sang đi theo người thi pháp, đồng thời xóa mục tiêu tấn công hiện tại của chúng.
+冬季：<0/>冰	Đông: <0/>Nước Đá
+半径 6；每个目标消耗 45 魔力	Bán kính 6; mỗi mục tiêu tốn 45 ma lực
+将每个可腐烂目标的腐烂时间设为 9,999,999 秒。魔力不足后，后续目标停止处理。	Đặt thời gian thối rữa của mỗi mục tiêu thối được thành 9,999,999 giây. Hết ma lực thì các mục tiêu sau ngừng xử lý.
+冬季：<0/>蓝宝石	Đông: <0/>Ngọc Lam
+半径 8；每个目标消耗 55 魔力	Bán kính 8; mỗi mục tiêu tốn 55 ma lực
+为每个可冻结目标增加 99 点冰冻积累，通常会立即冻结。魔力不足后，后续目标停止处理。	Thêm 99 điểm tích lũy đóng băng cho mỗi mục tiêu đóng băng được, thường sẽ đông ngay. Hết ma lực thì các mục tiêu sau ngừng xử lý.
+权限与限制	Quyền và giới hạn
+四时生允许对水面选点，施法目标判定始终有效；具体效果是否成功仍取决于触媒、季节、目标组件和剩余魔力。	Tứ Thời Sinh cho phép chọn điểm trên mặt nước, phép xét mục tiêu thi pháp luôn hợp lệ; hiệu ứng cụ thể có thành công hay không vẫn phụ thuộc chất xúc tác, mùa, thành phần mục tiêu và ma lực còn lại.
+没有正常制作标记的四时生会在尝试装备时直接消失。已记录制作标记但装备者不再具备权限时，物品会在装备后短暂延迟并掉回地面。	Tứ Thời Sinh không có dấu chế tạo hợp lệ sẽ biến mất ngay khi thử trang bị. Khi đã ghi dấu chế tạo nhưng người trang bị không còn quyền, vật phẩm sẽ rơi lại xuống đất sau một độ trễ ngắn kể từ lúc trang bị.
+四季外观只跟随当前世界季节。换季时已装备的四时生会立即更新手持形态和物品栏图标，容器内容及制作标记会随存档保留。	Ngoại hình bốn mùa chỉ theo mùa hiện tại của thế giới. Khi đổi mùa, Tứ Thời Sinh đang trang bị sẽ cập nhật ngay hình cầm tay và biểu tượng trong kho đồ, nội dung hộp và dấu chế tạo được giữ theo dữ liệu lưu.
+一件在“沉浸模式”开启时替代四时生的九格手持武器。它通过轮盘独立开关种植、催熟与批量工作模式，不要求特殊权限；功能少于<0>四时生</0>，但多数模式会先确认有效目标再扣除魔力。	Vũ khí cầm tay chín ô thay cho Tứ Thời Sinh khi bật “Chế độ nhập vai”. Nó bật tắt riêng các chế độ trồng trọt, thúc chín và làm việc hàng loạt qua vòng chọn, không yêu cầu quyền đặc biệt; ít chức năng hơn <0>Tứ Thời Sinh</0>, nhưng đa số chế độ xác nhận có mục tiêu hợp lệ rồi mới trừ ma lực.
+开启“沉浸模式”时，使用以下材料制作：	Khi bật “Chế độ nhập vai”, chế tạo bằng các nguyên liệu sau:
+<0/>黄金园艺锄×2。	<0/>Cuốc Làm Vườn Lộng Lẫy×2.
+<0/>必忘我×5。	<0/>Hoa Lưu Ly×5.
+<0/>犁地草×5。	<0/>Hạt Thìa Lìa×5.
+<0/>火荨麻叶×5。	<0/>Lá Tầm Ma Lửa×5.
+它造成 36 点伤害，装备时移动速度变为 1.25 倍，没有使用次数。装备后自动打开九格容器，卸下时关闭；与完整版本不同，它不会持续恢复魔力。	Nó gây 36 sát thương, khi trang bị tốc độ chạy thành 1,25 lần, không có số lần dùng. Sau khi trang bị tự mở hộp chín ô, tháo ra thì đóng; khác bản đầy đủ, nó không hồi ma lực liên tục.
+轮盘模式	Chế độ vòng chọn
+新制作的四时生-简默认没有开启任何轮盘模式。打开轮盘可分别切换 9 种功能，多种模式可以同时开启；每次施法会依次尝试所有已开启模式，各自判断目标和魔力并分别结算消耗。	Tứ Thời Sinh - Giản mới chế tạo mặc định không bật chế độ vòng chọn nào. Mở vòng chọn để bật tắt riêng 9 chức năng, có thể bật nhiều chế độ cùng lúc; mỗi lần thi pháp lần lượt thử mọi chế độ đã bật, mỗi chế độ tự xét mục tiêu, ma lực và tính tiêu hao riêng.
+春、夏、秋、冬专属模式只能在对应季节开启。换季离开对应季节时，该模式会自动关闭；进入新季节不会替玩家自动开启新模式。	Chế độ riêng của xuân, hạ, thu, đông chỉ bật được trong mùa tương ứng. Đổi mùa rời khỏi mùa đó thì chế độ tự tắt; vào mùa mới không tự bật chế độ mới thay người chơi.
+播种	Gieo hạt
+3×3；不消耗魔力	3×3; không tốn ma lực
+农田地皮上清理原有土堆并重排 9 个位置，空格生成土堆，种子格生成作物；树种也可在普通地面按 3×3 位置正常部署。每格会取出整叠种子，却只部署或种植一次。	Trên ô đất nông trại, dọn các ụ đất cũ và sắp lại 9 vị trí, ô trống sinh ụ đất, ô có hạt sinh cây trồng; hạt cây gỗ cũng đặt bình thường được trên đất thường theo vị trí 3×3. Mỗi ô lấy ra cả chồng hạt giống nhưng chỉ đặt hoặc trồng một lần.
+茁壮成长	Sinh trưởng mạnh mẽ
+生长半径 15、照料半径 25；整次消耗 75 魔力	Bán kính sinh trưởng 15, bán kính chăm sóc 25; cả lần tốn 75 ma lực
+至少存在一个有效生长目标时，先扣除魔力，再照料附近农作物并推进全部有效目标生长。	Khi có ít nhất một mục tiêu sinh trưởng hợp lệ, trừ ma lực trước, rồi chăm sóc cây trồng gần đó và thúc đẩy mọi mục tiêu hợp lệ sinh trưởng.
+勤劳酿蜜（春）	Chăm chỉ làm mật (xuân)
+半径 16；整次消耗 175 魔力	Bán kính 16; cả lần tốn 175 ma lực
+春季且至少存在一个可收获建筑时，将全部目标当前产量设为 6。	Vào mùa xuân và có ít nhất một công trình thu hoạch được, đặt sản lượng hiện tại của mọi mục tiêu thành 6.
+填平沙坑（夏）	Lấp hố cát (hạ)
+夏季移除蚁狮地陷及其阻挡体。	Mùa hạ gỡ hố sụt của Kiến Sư Tử cùng vật cản của chúng.
+造林术（秋）	Thuật tạo rừng (thu)
+半径 50；整次消耗 45 魔力	Bán kính 50; cả lần tốn 45 ma lực
+秋季且存在有效林业目标时，对范围内树木、树精守卫及其他可成长林业对象施放造林效果。	Vào mùa thu và có mục tiêu lâm nghiệp hợp lệ, thi triển hiệu ứng tạo rừng lên cây, Thần Rừng và các đối tượng lâm nghiệp sinh trưởng được khác trong phạm vi.
+锤击	Đập
+砍伐	Chặt cây
+批量砍伐，对普通目标通常一次完成；魔力不足后停止处理后续目标。	Chặt hàng loạt, với mục tiêu thường thì xong trong một lần; hết ma lực thì ngừng xử lý các mục tiêu sau.
+批量采矿，对普通目标通常一次完成；魔力不足后停止处理后续目标。	Đào mỏ hàng loạt, với mục tiêu thường thì xong trong một lần; hết ma lực thì ngừng xử lý các mục tiêu sau.
+永恒保鲜（冬）	Tươi mãi (đông)
+半径 6；整次消耗 45 魔力	Bán kính 6; cả lần tốn 45 ma lực
+冬季且至少存在一个可腐烂目标时，把范围内全部目标的腐烂时间设为 5000 秒。	Vào mùa đông và có ít nhất một mục tiêu thối được, đặt thời gian thối rữa của mọi mục tiêu trong phạm vi thành 5000 giây.
+第一格触媒	Chất xúc tác ô đầu
+以下三种模式不需要在轮盘中开启，只要对应物品位于容器第一格，每次施法都会在轮盘模式之后额外尝试：	Ba chế độ sau không cần bật ở vòng chọn, chỉ cần vật phẩm tương ứng nằm ở ô đầu của hộp, mỗi lần thi pháp sẽ thử thêm sau các chế độ vòng chọn:
+半径 25；整次消耗 70 魔力	Bán kính 25; cả lần tốn 70 ma lực
+至少存在一个蛛巢时，使范围内全部可成长蛛巢推进一个阶段。	Khi có ít nhất một tổ nhện, khiến mọi tổ nhện sinh trưởng được trong phạm vi tiến một giai đoạn.
+半径 4；整次消耗 70 魔力	Bán kính 4; cả lần tốn 70 ma lực
+至少存在一个有效目标时，每个目标优先推进一个生长阶段；否则恢复相当于最大值 30% 的工具或护甲耐久，且不会超过上限。	Khi có ít nhất một mục tiêu hợp lệ, mỗi mục tiêu ưu tiên tiến một giai đoạn sinh trưởng; nếu không thì hồi độ bền công cụ hoặc giáp bằng 30% giá trị tối đa, không vượt giới hạn.
+至少存在一个有效目标时，每个目标优先推进一个生长阶段；否则削减相当于最大值 30% 的工具或护甲耐久，最低降至 0。	Khi có ít nhất một mục tiêu hợp lệ, mỗi mục tiêu ưu tiên tiến một giai đoạn sinh trưởng; nếu không thì bào độ bền công cụ hoặc giáp bằng 30% giá trị tối đa, thấp nhất còn 0.
+三种触媒都不会在施法时消耗。若范围内没有有效目标或魔力不足，对应效果不执行且不扣费。	Cả ba chất xúc tác đều không bị tiêu hao khi thi pháp. Nếu trong phạm vi không có mục tiêu hợp lệ hoặc không đủ ma lực, hiệu ứng tương ứng không chạy và không trừ phí.
+季节外观	Ngoại hình theo mùa
+限制与差异	Giới hạn và khác biệt
+四时生-简允许对水面选点，选点本身始终有效；实际施法仍要求相应模式已开启、季节正确、范围内存在合适目标且魔力足够。	Tứ Thời Sinh - Giản cho phép chọn điểm trên mặt nước, bản thân việc chọn điểm luôn hợp lệ; thi pháp thực tế vẫn đòi hỏi chế độ tương ứng đã bật, đúng mùa, trong phạm vi có mục tiêu phù hợp và đủ ma lực.
+它没有完整版本的便便桶广域催熟、捕虫、铲掘、强制整叠部署、灭火、孢子云、转移跟随关系、冰冻、宝石树掉落和魔力恢复能力。	Nó không có các khả năng của bản đầy đủ: thúc chín diện rộng bằng Xô Bón Phân, bắt côn trùng, đào xúc, buộc đặt cả chồng, dập lửa, mây bào tử, chuyển quan hệ đi theo, đóng băng, rơi đồ cây ngọc và hồi ma lực.
+一件兼顾输出、防护与 WX-78 充电的无耐久饰品。装备在专用饰品栏时，最终伤害变为 1.25 倍，并获得 10% 伤害吸收。	Phụ kiện không độ bền gồm sát thương, phòng hộ và sạc điện cho WX-78. Khi trang bị vào ô phụ kiện chuyên dụng, sát thương cuối thành 1,25 lần và nhận 10% hấp thụ sát thương.
+靠近激活探测器时，使用以下材料制作：	Đứng gần Máy Dò Đã Kích Hoạt, chế tạo bằng các nguyên liệu sau:
+伤害倍率变为 1.25 倍，与其他独立伤害倍率继续相乘。	Hệ số sát thương thành 1,25 lần, tiếp tục nhân với các hệ số sát thương độc lập khác.
+获得 10% 伤害吸收；它不是 10 点固定减伤。	Nhận 10% hấp thụ sát thương; đây không phải 10 điểm giảm sát thương cố định.
+直接装备时计为绝缘装备，参与原版电气绝缘判定；它没有温度保暖或隔热数值。	Khi trang bị trực tiếp được tính là trang bị cách điện, tham gia xét cách điện của game gốc; nó không có giá trị giữ ấm hay cách nhiệt.
+<0/>WX-78 装备后，若电量未满，每 3 秒恢复 1 点电量。其他角色没有这一项效果。	<0/>WX-78 sau khi trang bị, nếu pin chưa đầy thì cứ 3 giây hồi 1 điểm điện. Nhân vật khác không có hiệu ứng này.
+碎裂核心不会赋予电击攻击。电击攻击属于后续的星航核心，不能由碎裂核心或重铸自动获得。	Lõi Vỡ Nát không ban đòn đánh giật điện. Đòn đánh giật điện thuộc về Lõi Tinh Hàng phía sau, không thể tự có từ Lõi Vỡ Nát hay rèn đúc.
+直接装备碎裂核心，或把它放入已装备的<0>瓶装噩梦</0>、<1>恶魔之心</1>或<2>失衡</2>中，都会应用伤害、吸收与 WX-78 充电回调。同一容器不能稳定保留两个碎裂核心，后放入的重复饰品会自动掉出。	Trang bị trực tiếp Lõi Vỡ Nát, hoặc bỏ nó vào <0>Ác Mộng Trong Chai</0>, <1>Trái Tim Ác Quỷ</1> hay <2>Mất Cân Bằng</2> đang trang bị, đều áp hàm gọi sát thương, hấp thụ và sạc điện WX-78. Một hộp không giữ ổn định được hai Lõi Vỡ Nát, phụ kiện trùng bỏ vào sau sẽ tự rơi ra.
+容器代理并不是真正装备碎裂核心，因此不会获得“绝缘装备”状态。饰品容器批量启用还有约 0.17 秒延迟；若在延迟结束前立即卸下容器，伤害、吸收或充电任务可能随后才被重新启用，再次装备并正常卸下可执行完整移除。	Hộp áp thay không phải là thực sự trang bị Lõi Vỡ Nát, nên không nhận trạng thái “trang bị cách điện”. Hộp phụ kiện bật hàng loạt còn có độ trễ khoảng 0,17 giây; nếu tháo hộp ngay trước khi hết trễ, sát thương, hấp thụ hay tác vụ sạc có thể bị bật lại sau đó, trang bị lại rồi tháo bình thường sẽ gỡ đầy đủ.
+打开饰品容器时，内部碎裂核心会参与制作材料查找。	Khi mở hộp phụ kiện, Lõi Vỡ Nát bên trong được tính khi tìm nguyên liệu chế tạo.
+升级与重铸	Nâng cấp và rèn đúc
+制作星航核心会消耗碎裂核心×1、<0/>硬化橡胶塞×2、<1/>机器人玩偶×2和神圣锭×128。	Chế tạo Lõi Tinh Hàng tốn Lõi Vỡ Nát×1, <0/>Nút Cao Su Cứng×2, <1/>Rô bốt dối lừa×2 và Thỏi Thần Thánh×128.
+一件通过通用召唤栏生成彩色光剑、并指挥它们持续攻击的无耐久手部武器。泰拉棱镜本体伤害为 0，实际输出来自光剑使用的隐藏武器。	Vũ khí cầm tay không độ bền, sinh các kiếm ánh sáng nhiều màu qua ô triệu hồi chung và chỉ huy chúng tấn công liên tục. Bản thân Lăng Kính Terra có sát thương 0, đầu ra thực đến từ vũ khí ẩn mà kiếm ánh sáng sử dụng.
+光之女皇死亡时，会向 30 距离内每名有效且可见的玩家发放 1 个<0><1/></0><2>光之女皇宝藏袋</2>。白天击杀所得的袋子，打开时固定获得泰拉棱镜×1；夜晚击杀所得的袋子没有这一奖励。	Khi Nữ Hoàng Ánh Sáng chết, mỗi người chơi hợp lệ và hiện hữu trong khoảng cách 30 được phát 1 <0><1/></0><2>Túi Báu Nữ Hoàng Ánh Sáng</2>. Túi nhận từ lần hạ ban ngày, khi mở nhận cố định Lăng Kính Terra×1; túi từ lần hạ ban đêm không có phần thưởng này.
+袋子保存的是击杀时的昼夜，留到白天打开夜间所得的袋子不会获得泰拉棱镜。奖励不检查击杀归属、玩家是否存活或幸运值。	Túi lưu thời điểm ngày đêm lúc hạ, để túi nhận ban đêm đến ban ngày mới mở cũng không nhận được Lăng Kính Terra. Phần thưởng không kiểm tra quyền kết liễu, người chơi còn sống hay không, hay may mắn.
+泰拉棱镜没有制作配方。	Lăng Kính Terra không có công thức chế tạo.
+在<0>虚空回廊</0>商店中，它可能出现在武器行的召唤武器格。该格从 10 件召唤武器中等概率抽取；再考虑武器行有 5% 概率随机用饰品替换一个格子，单次商店生成时泰拉棱镜的实际出现率为 9.9%。基础售价为 360 回廊金币，实际价格还会受到契约和商店倍率影响；购买的版本不能带出回廊。	Trong cửa hàng <0>Hành Lang Hư Không</0>, nó có thể xuất hiện ở ô vũ khí triệu hồi của hàng vũ khí. Ô đó rút đều từ 10 vũ khí triệu hồi; tính thêm việc hàng vũ khí có 5% xác suất thay ngẫu nhiên một ô bằng phụ kiện, tỉ lệ Lăng Kính Terra thực xuất hiện mỗi lần sinh cửa hàng là 9,9%. Giá bán cơ bản 360 Tiền Vàng Hành Lang, giá thực còn chịu ảnh hưởng của khế ước và hệ số cửa hàng; bản mua được không mang ra khỏi hành lang.
+装备栏位	Ô trang bị
+手部	Tay
+本体伤害	Sát thương bản thân
+攻击与手动指挥距离	Tầm đánh và khoảng cách chỉ huy thủ công
+当前版本没有伤害、耐久、装备栏位或修复配置。旧修复逻辑不会加载，宝石与启迪之冠碎片不能为泰拉棱镜充能。	Phiên bản hiện tại không có cấu hình sát thương, độ bền, ô trang bị hay sửa chữa. Logic sửa chữa cũ không được tải, đá quý và mảnh Vương Miện Khai Sáng không sạc được cho Lăng Kính Terra.
+召唤光剑	Triệu hồi kiếm ánh sáng
+装备后右键地面或水面，每次尝试召唤 1 把随机颜色的光剑，不消耗魔力且没有冷却。光剑有红、绿、蓝、黄、橙、紫六种外观，颜色不改变数值或行为。	Sau khi trang bị, nhấp chuột phải xuống đất hoặc mặt nước, mỗi lần thử triệu hồi 1 kiếm ánh sáng màu ngẫu nhiên, không tốn ma lực và không hồi chiêu. Kiếm có sáu ngoại hình đỏ, xanh lá, xanh dương, vàng, cam, tím, màu không đổi chỉ số hay hành vi.
+每把光剑占用 1 个通用召唤栏；达到当前召唤栏上限后施法失败。默认初始上限为 1，因此没有其他加成时只能同时维持 1 把。它与其他模组召唤物共用上限。	Mỗi kiếm chiếm 1 ô triệu hồi chung; đạt giới hạn ô triệu hồi hiện tại thì thi pháp thất bại. Giới hạn ban đầu mặc định là 1, nên khi không có điểm cộng khác chỉ duy trì được 1 kiếm cùng lúc. Nó dùng chung giới hạn với các vật triệu hồi mod khác.
+卸下泰拉棱镜不会移除已经召唤的光剑；武器留在物品栏时，光剑仍可继续自动作战。玩家死亡、点击“取消全部召唤物”按钮、武器实体失效或重新载入世界时，光剑会消失。取消按钮会同时清除玩家的其他通用召唤物，并非只清除泰拉光剑。	Tháo Lăng Kính Terra không gỡ kiếm đã triệu hồi; vũ khí còn trong kho đồ thì kiếm vẫn tiếp tục tự chiến đấu. Kiếm biến mất khi người chơi chết, bấm nút “Hủy toàn bộ vật triệu hồi”, thực thể vũ khí mất hiệu lực hoặc tải lại thế giới. Nút hủy đồng thời xóa các vật triệu hồi chung khác của người chơi, không chỉ kiếm ánh sáng Terra.
+每把光剑命中时，以玩家为攻击者并使用 <0>90 点普通伤害 + 45 点位面伤害</0>的隐藏武器。普通伤害会读取玩家的常规伤害倍率；位面部分按位面伤害规则结算。	Mỗi lần kiếm trúng, lấy người chơi làm người tấn công và dùng vũ khí ẩn <0>90 sát thương thường + 45 sát thương vị diện</0>. Sát thương thường đọc hệ số sát thương thường của người chơi; phần vị diện tính theo quy tắc sát thương vị diện.
+光剑虽然占用召唤栏，但正常命中的攻击者实际是玩家，不是光剑实体。因此通用召唤伤害倍率、召唤栏伤害成长和召唤暴击不会自动乘入这次攻击。与泰拉棱镜或召唤玩法明确绑定的<0>海克斯</0>仍按各自效果生效。	Kiếm ánh sáng tuy chiếm ô triệu hồi, nhưng người tấn công khi trúng bình thường thực ra là người chơi, không phải thực thể kiếm. Vì vậy hệ số sát thương triệu hồi chung, tăng trưởng sát thương theo ô triệu hồi và chí mạng triệu hồi không tự nhân vào đòn này. <0>Hextech</0> gắn rõ với Lăng Kính Terra hoặc lối chơi triệu hồi vẫn có hiệu lực theo hiệu ứng riêng.
+现行实现另保留了“60 点位面伤害”的无战斗组件兜底分支；正常玩家拥有战斗能力，不会走到该分支，不能据此把常规位面伤害写成 60。	Bản cài đặt hiện hành còn giữ nhánh dự phòng “60 sát thương vị diện” khi không có thành phần chiến đấu; người chơi bình thường có khả năng chiến đấu nên không đi vào nhánh này, không thể dựa vào đó mà ghi sát thương vị diện thường là 60.
+指挥与自动攻击	Chỉ huy và tự động tấn công
+玩家用泰拉棱镜普通攻击目标时，本体不会造成伤害，而是命令这件棱镜已召唤的全部有效光剑攻击该目标。装备时也可在 16 范围内右键敌人进行手动集火。	Khi người chơi dùng Lăng Kính Terra đánh thường mục tiêu, bản thân vũ khí không gây sát thương mà ra lệnh cho mọi kiếm hợp lệ do lăng kính này triệu hồi tấn công mục tiêu đó. Khi trang bị cũng có thể nhấp chuột phải kẻ địch trong phạm vi 16 để tập trung hỏa lực thủ công.
+新玩家默认开启自动攻击。光剑会优先追击玩家当前的战斗目标，否则搜索玩家 16 范围内的可攻击对象；命中后会环绕并反复穿刺，直至目标失效或收到其他指令。装备时显示自动攻击开关，开关状态按玩家保存。	Người chơi mới mặc định bật tự động tấn công. Kiếm ưu tiên truy đánh mục tiêu giao chiến hiện tại của người chơi, nếu không thì tìm đối tượng tấn công được trong phạm vi 16 quanh người chơi; trúng rồi sẽ lượn quanh và đâm xuyên liên tục đến khi mục tiêu mất hiệu lực hoặc nhận lệnh khác. Khi trang bị hiện công tắc tự động tấn công, trạng thái công tắc lưu theo người chơi.
+“自动攻击”模组配置项目前不会改变新玩家的初始状态：即使配置为关闭，新玩家仍从开启开始，之后可用界面按钮手动关闭。关闭自动攻击不会删除光剑，手动指定目标仍可让它们攻击。	Mục cấu hình mod “Tự động tấn công” hiện không đổi trạng thái ban đầu của người chơi mới: dù cấu hình tắt, người chơi mới vẫn bắt đầu ở trạng thái bật, sau đó có thể tắt bằng nút trên giao diện. Tắt tự động tấn công không xóa kiếm, chỉ định mục tiêu thủ công vẫn khiến chúng tấn công.
+默认外观为彩虹显示且不启用泛光；这两项可以在模组配置中调整，只改变视觉效果。	Ngoại hình mặc định hiển thị cầu vồng và không bật hiệu ứng phát sáng lóa; hai mục này chỉnh được trong cấu hình mod, chỉ đổi hiệu ứng hình ảnh.
+一把每次近战命中都会治疗持有者，并在周围连续触发多层范围伤害的无耐久武器。它的默认面板伤害为 127，另有 100 点位面伤害。	Vũ khí không độ bền, mỗi lần cận chiến trúng sẽ hồi máu cho người cầm và liên tiếp kích hoạt nhiều tầng sát thương phạm vi xung quanh. Sát thương bảng mặc định 127, kèm 100 sát thương vị diện.
+制作与用途	Chế tạo và công dụng
+靠近恶魔祭坛时，消耗真·断钢剑×1和真永夜刃×1制作。	Đứng gần Tế Đàn Ác Quỷ, tốn Excalibur Chân Chính×1 và Kiếm Vĩnh Dạ Chân Chính×1 để chế tạo.
+泰拉刃也是制作天顶剑所需的八把武器之一，制作时消耗 1 把。	Kiếm Terra cũng là một trong tám vũ khí cần để chế tạo Kiếm Thiên Đỉnh, khi chế tạo tốn 1 cây.
+普通伤害	Sát thương thường
+位面伤害	Sát thương vị diện
+1.35 倍	1,35 lần
+理智恢复	Hồi tinh thần
+每分钟 15 点，约每个游戏日 120 点	15 mỗi phút, khoảng 120 mỗi ngày trong game
+每次命中治疗	Hồi máu mỗi lần trúng
+5 生命	5 máu
+武器自身持续发出半径 1.5 的绿色光，并被视为近战与暗影物品。它支持武器重铸，重铸后的面板伤害会同步影响两次圆环伤害与剑气初始数值。	Bản thân vũ khí liên tục phát ánh sáng xanh lá bán kính 1,5, và được coi là vật phẩm cận chiến, bóng tối. Nó hỗ trợ rèn đúc vũ khí, sát thương bảng sau rèn đúc đồng thời ảnh hưởng hai lần sát thương vòng tròn và giá trị ban đầu của kiếm khí.
+每次攻击的伤害层	Các tầng sát thương mỗi đòn
+普通攻击命中后，会在基础近战伤害之外依次结算以下效果：	Sau khi đòn đánh thường trúng, ngoài sát thương cận chiến cơ bản sẽ lần lượt tính các hiệu ứng sau:
+立即以攻击瞬间的持有者位置为中心，对 3 范围内敌人造成一次等于当前面板伤害的普通伤害。	Ngay lập tức lấy vị trí người cầm lúc đánh làm tâm, gây cho kẻ địch trong phạm vi 3 một lần sát thương thường bằng sát thương bảng hiện tại.
+0.2 秒后仍以攻击瞬间的位置为中心，对 6 范围内敌人再次造成同额伤害；玩家随后移动不会改变该圆环中心。	Sau 0,2 giây vẫn lấy vị trí lúc đánh làm tâm, gây lần nữa cùng mức sát thương cho kẻ địch trong phạm vi 6; người chơi di chuyển sau đó không đổi tâm vòng tròn.
+同时向目标方向生成一段持续 1.5 秒、速度 30 的剑气。默认外观的剑气在生成 0.05 秒后，对自身 7 范围内敌人造成一次 124 点普通伤害。	Đồng thời sinh về phía mục tiêu một đạo kiếm khí kéo dài 1,5 giây, tốc độ 30. Kiếm khí ngoại hình mặc định, 0,05 giây sau khi sinh, gây một lần 124 sát thương thường cho kẻ địch trong phạm vi 7 quanh nó.
+两次圆环只读取角色自身的基础伤害倍率，不读取装备等来源提供的外部伤害倍率；默认剑气的 124 点范围伤害同样只读取该基础倍率。基础近战命中仍按正常武器攻击规则读取完整伤害倍率，100 点位面伤害按位面规则结算。	Hai vòng tròn chỉ đọc hệ số sát thương cơ bản của nhân vật, không đọc hệ số bên ngoài do trang bị và nguồn khác cho; sát thương phạm vi 124 của kiếm khí mặc định cũng chỉ đọc hệ số cơ bản đó. Đòn cận chiến cơ bản vẫn đọc đầy đủ hệ số sát thương theo quy tắc đánh vũ khí bình thường, 100 sát thương vị diện tính theo quy tắc vị diện.
+在默认面板伤害 127、角色基础与外部倍率均为 1，且同一目标位于全部范围内时，一次攻击可结算 505 点普通伤害与 100 点位面伤害：127 点近战、两次各 127 点圆环，以及 124 点默认剑气范围伤害。	Với sát thương bảng mặc định 127, hệ số cơ bản và bên ngoài của nhân vật đều bằng 1, và cùng một mục tiêu nằm trong mọi phạm vi, một đòn tính được 505 sát thương thường và 100 sát thương vị diện: 127 cận chiến, hai vòng tròn mỗi vòng 127, và 124 sát thương phạm vi kiếm khí mặc định.
+剑气限制	Giới hạn của kiếm khí
+剑气虽然定义了“命中后继续穿透、每个后续目标衰减 25%”的处理，但当前生成流程没有启动投射物的目标追踪与碰撞更新，因此这条逐目标穿透链实际不会触发。现行有效的是剑气沿直线移动时自身定时产生的范围伤害。	Kiếm khí tuy có định nghĩa xử lý “xuyên tiếp sau khi trúng, mỗi mục tiêu sau giảm 25%”, nhưng quy trình sinh hiện tại không khởi động việc truy đuổi mục tiêu và cập nhật va chạm của đạn, nên chuỗi xuyên từng mục tiêu này thực tế không kích hoạt. Phần đang có hiệu lực là sát thương phạm vi do kiếm khí tự gây theo thời gian khi bay thẳng.
+皮肤差异	Khác biệt giữa các skin
+<0>花溪之舞</0>	<0>Vũ Điệu Suối Hoa</0>
+使用粉色剑气；剑气从生成 0.05 秒后开始，每 0.1 秒对自身 7 范围造成 100 点固定普通伤害，持续到约 1.5 秒后消失，最多触发 15 次。	Dùng kiếm khí màu hồng; từ 0,05 giây sau khi sinh, kiếm khí cứ 0,1 giây gây 100 sát thương thường cố định trong phạm vi 7 quanh nó, kéo dài đến khoảng 1,5 giây thì biến mất, kích hoạt tối đa 15 lần.
+<0>魔剑·提尔锋</0>	<0>Ma Kiếm · Tyrfing</0>
+使用放大的紫黑剑气，并具有持有与行走特效；伤害脉冲与花溪之舞相同。	Dùng kiếm khí tím đen phóng to, kèm hiệu ứng khi cầm và khi đi; xung sát thương giống Vũ Điệu Suối Hoa.
+<0>暴虐公</0>	<0>Nahemah</0>
+使用与魔剑·提尔锋相同的紫黑剑气；伤害脉冲与花溪之舞相同。	Dùng kiếm khí tím đen giống Ma Kiếm · Tyrfing; xung sát thương giống Vũ Điệu Suối Hoa.
+花溪之舞	Vũ Điệu Suối Hoa
+魔剑·提尔锋	Ma Kiếm · Tyrfing
+暴虐公	Nahemah
+三款皮肤的 100 点脉冲不读取玩家伤害倍率，也没有每目标一次的限制；同一目标只要持续处于移动剑气的 7 范围内，就可能连续受到多次伤害。皮肤因此会实质改变泰拉刃输出，而不只是更换外观。	Xung 100 sát thương của ba skin không đọc hệ số sát thương người chơi, cũng không giới hạn mỗi mục tiêu một lần; cùng một mục tiêu chỉ cần liên tục ở trong phạm vi 7 của kiếm khí đang di chuyển thì có thể chịu sát thương nhiều lần liên tiếp. Vì vậy skin thay đổi thực chất đầu ra của Kiếm Terra, không chỉ đổi ngoại hình.
+在<0>虚空回廊</0>商店中，泰拉刃位于普通武器池。单次商店生成的基础出现率为 <1/>；考虑 5% 饰品替换随机占用一个武器格后，实际出现率约为 7.07%。基础售价为 427 回廊金币，再受契约与商店倍率影响，且不能带出回廊。	Trong cửa hàng <0>Hành Lang Hư Không</0>, Kiếm Terra thuộc bể vũ khí thường. Tỉ lệ xuất hiện cơ bản mỗi lần sinh cửa hàng là <1/>; tính việc 5% thay bằng phụ kiện chiếm ngẫu nhiên một ô vũ khí, tỉ lệ thực khoảng 7,07%. Giá bán cơ bản 427 Tiền Vàng Hành Lang, còn chịu ảnh hưởng của khế ước và hệ số cửa hàng, và không mang ra khỏi hành lang được.
+一件提供持续移动加速、踏水、恒温、火焰免疫、冻结抗性与沙尘视野的无耐久饰品。它装备在专用饰品栏，固定装备移速为 1.08 倍，并另有三阶段加速。	Phụ kiện không độ bền cho gia tốc khi di chuyển liên tục, đi trên nước, ổn nhiệt, miễn nhiễm lửa, kháng đóng băng và tầm nhìn trong bão cát. Nó trang bị vào ô phụ kiện chuyên dụng, tốc độ chạy trang bị cố định 1,08 lần, kèm gia tốc ba giai đoạn.
+泰拉闪耀靴的普通配方已停用，只能在<0>虚空回廊</0>商店购买。每次生成武器行时，有 5% 概率随机选择一个格子并替换为饰品；饰品池共有 12 项，因此单次生成出现泰拉闪耀靴的基础概率约为 0.4167%。	Công thức thường của Giày Lấp Lánh Terraria đã ngừng dùng, chỉ mua được ở cửa hàng <0>Hành Lang Hư Không</0>. Mỗi lần sinh hàng vũ khí, có 5% xác suất chọn ngẫu nhiên một ô thay bằng phụ kiện; bể phụ kiện có tổng cộng 12 món, nên xác suất cơ bản để Giày Lấp Lánh Terraria xuất hiện trong một lần sinh khoảng 0,4167%.
+基础价格为 50 回廊金币，实际价格受契约和商店倍率影响；同一轮商店只能购买一次。它不能带出回廊。	Giá cơ bản 50 Tiền Vàng Hành Lang, giá thực chịu ảnh hưởng của khế ước và hệ số cửa hàng; cùng một lượt cửa hàng chỉ mua được một lần. Nó không mang ra khỏi hành lang được.
+停止移动会立即回到第一阶段并停止当前计时。直接装备并骑乘时，固定 1.08 倍不计入坐骑速度，但阶段倍率仍生效。	Ngừng di chuyển sẽ về ngay giai đoạn một và dừng bộ đếm hiện tại. Khi trang bị trực tiếp và cưỡi thú, 1,08 lần cố định không tính vào tốc độ thú cưỡi, nhưng hệ số giai đoạn vẫn có hiệu lực.
+环境能力	Năng lực môi trường
+每 0.5 秒把体温直接设为 35 度，因此低温会被加热，高温也会被降到 35 度。	Cứ 0,5 giây đặt thẳng thân nhiệt thành 35 độ, nên nhiệt độ thấp được sưởi lên, nhiệt độ cao cũng được hạ về 35 độ.
+火焰伤害倍率降为 0，完全免疫通过火焰伤害通道结算的伤害。	Hệ số sát thương lửa về 0, miễn nhiễm hoàn toàn sát thương tính qua kênh sát thương lửa.
+获得沙尘护目镜视野，可消除沙尘暴遮挡。	Nhận tầm nhìn của kính bảo hộ chống cát, xóa che khuất do bão cát.
+不会因湿滑地面摔倒。	Không bị ngã do mặt đất trơn ướt.
+关闭落水判定并修改海岸碰撞，使角色可以在海面移动；移动时会周期生成水花。	Tắt phép xét rơi xuống nước và sửa va chạm bờ biển, giúp nhân vật di chuyển trên mặt biển; khi di chuyển sinh bọt nước theo chu kỳ.
+玩家基础冻结抗性为 4。装备时申请额外 30 点，但会被上限钳制，初始总冻结抗性实际为 10。额外抗性每 30 秒衰减 0.1 且不会自动刷新：约 20.5 分钟后总抗性开始低于 10，约 50 分钟后回到基础 4；重新启用效果会重置抗性。	Kháng đóng băng cơ bản của người chơi là 4. Khi trang bị xin thêm 30 điểm, nhưng bị giới hạn trên cắt bớt, tổng kháng đóng băng ban đầu thực tế là 10. Phần kháng thêm cứ 30 giây giảm 0,1 và không tự làm mới: sau khoảng 20,5 phút tổng kháng bắt đầu thấp hơn 10, sau khoảng 50 phút về mức cơ bản 4; bật lại hiệu ứng sẽ đặt lại kháng.
+移除与冲突	Gỡ bỏ và xung đột
+卸下时会把额外冻结抗性直接设为 0，并清除防滑和沙尘视野标记；这些是共享状态，与其他同类装备同时生效时，卸下一件可能提前移除另一件仍应提供的效果。	Khi tháo, kháng đóng băng thêm bị đặt thẳng về 0, đồng thời xóa đánh dấu chống trượt và tầm nhìn bão cát; đây là trạng thái dùng chung, khi cùng có hiệu lực với trang bị cùng loại khác, tháo một món có thể gỡ sớm hiệu ứng mà món kia đáng lẽ vẫn cung cấp.
+踏水标记在卸下时没有清除。卸下动作会暂时恢复落水和海岸碰撞，但之后若角色动作再次重置物理碰撞，残留标记可能重新启用踏水，直至其他逻辑清理该状态或角色重载。	Đánh dấu đi trên nước không được xóa khi tháo. Động tác tháo tạm khôi phục việc rơi xuống nước và va chạm bờ biển, nhưng sau đó nếu động tác của nhân vật đặt lại va chạm vật lý, đánh dấu còn sót có thể bật lại việc đi trên nước, cho đến khi logic khác dọn trạng thái hoặc nhân vật được tải lại.
+放入已装备的<0>瓶装噩梦</0>、<1>恶魔之心</1>或<2>失衡</2>时，容器会代理恒温、火焰免疫、冻结抗性、防滑、沙尘视野、踏水与阶段加速，并把固定 1.08 倍作为外部移速处理。因此容器路径在骑乘时也可保留完整的 1.296、1.458、1.62 倍总倍率。	Khi bỏ vào <0>Ác Mộng Trong Chai</0>, <1>Trái Tim Ác Quỷ</1> hay <2>Mất Cân Bằng</2> đang trang bị, hộp áp thay ổn nhiệt, miễn nhiễm lửa, kháng đóng băng, chống trượt, tầm nhìn bão cát, đi trên nước và gia tốc giai đoạn, đồng thời xử lý 1,08 lần cố định như tốc độ bên ngoài. Vì vậy theo đường hộp, khi cưỡi cũng giữ đủ tổng hệ số 1,296, 1,458, 1,62 lần.
+泰拉闪耀靴与闪电靴、赫尔墨斯靴、极地靴、霜花靴等共用同一加速阶段字段和计时器。多种靴类同时生效时，计时结束、停止移动或移除其中一件都可能连续推进、重置或干扰其他靴子的阶段。	Giày Lấp Lánh Terraria dùng chung trường giai đoạn gia tốc và bộ đếm với Giày Tia Chớp, Giày Hermes, Giày Địa Cực, Giày Hoa Sương và các loại khác. Khi nhiều loại giày cùng có hiệu lực, đếm xong, ngừng di chuyển hoặc gỡ một món đều có thể đẩy tiếp, đặt lại hay làm nhiễu giai đoạn của giày khác.
+同一容器不能稳定保留两个泰拉闪耀靴。它没有主动技能、护甲、防水、耐久、皮肤或重铸支持。	Một hộp không giữ ổn định được hai Giày Lấp Lánh Terraria. Nó không có kỹ năng chủ động, giáp, chống nước, độ bền, skin hay hỗ trợ rèn đúc.
+一把兼具高额普通攻击与连续飞剑攻击的无耐久手部武器。普通攻击造成 380 点普通伤害与 240 点位面伤害，并向目标追加飞剑；按住左键或使用“御剑”还能向选定位置持续发射剑刃。	Vũ khí cầm tay không độ bền gồm đòn đánh thường sát thương cao và đòn phi kiếm liên tục. Đánh thường gây 380 sát thương thường và 240 sát thương vị diện, đồng thời phóng thêm phi kiếm vào mục tiêu; giữ chuột trái hoặc dùng “Ngự Kiếm” còn có thể liên tục phóng lưỡi kiếm đến vị trí đã chọn.
+靠近激活探测器时，以下八把武器各消耗 1 把制作：	Đứng gần Máy Dò Đã Kích Hoạt, chế tạo bằng cách tốn mỗi loại 1 cây của tám vũ khí sau:
+铜制短剑。	Đoản Kiếm Đồng.
+养蜂人。	Người Nuôi Ong.
+星怒。	Tinh Nộ.
+无头骑士之刃。	Kiếm Kỵ Sĩ Không Đầu.
+文件中另有一套“长矛、玻璃刀、晨星锤、奔雷矛、铥矿棒、亮茄剑”配方，但当前没有被加载，不是现行制作入口。	Trong tệp còn một bộ công thức khác “Trường Thương, Cưa Bóng Bẩy, Sao Mai, Giáo Cổ, Chùy Thulecite, Kiếm Ánh Sáng”, nhưng hiện không được tải, không phải lối chế tạo đang dùng.
+普通攻击伤害	Sát thương đánh thường
+380 普通 + 240 位面	380 thường + 240 vị diện
+普通攻击距离	Khoảng cách đánh thường
+飞剑单次命中	Một lần phi kiếm trúng
+190 普通 + 120 位面	190 thường + 120 vị diện
+1.65 倍	1,65 lần
+普通攻击使用天顶剑本体的双倍伤害。2.4.2 起普通攻击距离为 15，并会以被攻击对象的位置作为飞剑目标；追加飞剑与主动御剑共用发射间隔，因此紧接着主动发射后攻击不一定再追加一把。飞剑使用独立隐藏武器，普通伤害会读取玩家的常规伤害倍率，位面部分按位面伤害规则结算。	Đánh thường dùng sát thương gấp đôi của bản thân Kiếm Thiên Đỉnh. Từ 2.4.2 khoảng cách đánh thường là 15, và lấy vị trí đối tượng bị đánh làm mục tiêu phi kiếm; phi kiếm kèm theo và ngự kiếm chủ động dùng chung khoảng cách phóng, nên đánh ngay sau khi phóng chủ động không nhất thiết kèm thêm một thanh. Phi kiếm dùng vũ khí ẩn riêng, sát thương thường đọc hệ số sát thương thường của người chơi, phần vị diện tính theo quy tắc sát thương vị diện.
+天顶剑支持武器重铸。重铸修改本体面板伤害，但飞剑仍使用固定的 190 点普通伤害，因此伤害类重铸主要影响普通近战攻击。	Kiếm Thiên Đỉnh hỗ trợ rèn đúc vũ khí. Rèn đúc sửa sát thương bảng của bản thân vũ khí, nhưng phi kiếm vẫn dùng 190 sát thương thường cố định, nên rèn đúc loại sát thương chủ yếu ảnh hưởng đòn cận chiến thường.
+飞剑攻击	Đòn phi kiếm
+装备后进入范围选点状态。按住左键且鼠标不在界面上时，最快约每 0.15 秒生成一把飞剑；骑乘时不能使用。连续攻击中若距离上次生成至少 0.6 秒，首把固定使用天顶剑外观，其余从九种剑刃外观中随机选择。	Sau khi trang bị vào trạng thái chọn điểm phạm vi. Giữ chuột trái và chuột không nằm trên giao diện, nhanh nhất khoảng mỗi 0,15 giây sinh một phi kiếm; không dùng được khi cưỡi. Trong đợt tấn công liên tục, nếu cách lần sinh trước ít nhất 0,6 giây thì thanh đầu cố định dùng ngoại hình Kiếm Thiên Đỉnh, còn lại chọn ngẫu nhiên từ chín ngoại hình lưỡi kiếm.
+鼠标点附近 8 范围内存在合法敌人时，轨迹终点会吸附到搜索到的敌人；否则使用鼠标位置。椭圆长轴直径最小 16、最大 40，飞剑以约 90 的速度完成整圈轨迹。	Khi có kẻ địch hợp lệ trong phạm vi 8 gần điểm chuột, điểm cuối quỹ đạo sẽ hút vào kẻ địch tìm được; nếu không thì dùng vị trí chuột. Đường kính trục dài của elip nhỏ nhất 16, lớn nhất 40, phi kiếm bay trọn vòng quỹ đạo với tốc độ khoảng 90.
+飞剑沿途每两个游戏帧检查自身 4 范围内的敌人。每把飞剑对同一目标最多命中一次，但可在一圈内分别击中多个目标；每个目标各承受 190 点普通伤害与 120 点位面伤害。	Dọc đường phi kiếm cứ hai khung hình game kiểm tra kẻ địch trong phạm vi 4 quanh nó. Mỗi phi kiếm trúng cùng một mục tiêu tối đa một lần, nhưng trong một vòng có thể lần lượt trúng nhiều mục tiêu; mỗi mục tiêu chịu 190 sát thương thường và 120 sát thương vị diện.
+连续发射时角色会持续面向鼠标，但仍可按原移动方向走位。装备天顶剑期间，沃拓克斯的地面灵魂跳跃入口会被屏蔽，以免与飞剑操作冲突。	Khi phóng liên tục, nhân vật luôn quay mặt về chuột nhưng vẫn đi theo hướng di chuyển để né. Trong thời gian trang bị Kiếm Thiên Đỉnh, lối nhảy linh hồn xuống đất của Wortox bị chặn để tránh xung đột với thao tác phi kiếm.
+裱花魔杖玩法	Lối chơi Đũa Bắt Kem
+天顶剑使用<0><1/></0>“裱花魔杖”形态时，主动投射间隔改为 0.4 秒，按固定顺序循环投出九种甜点。甜点沿抛物线飞往选定位置，落地时才检查周围 4 距离的敌人，不沿飞行路径持续攻击，也不会再走整圈椭圆轨迹。	Khi Kiếm Thiên Đỉnh dùng hình thái <0><1/></0>“Đũa Bắt Kem”, khoảng cách phóng chủ động đổi thành 0,4 giây, ném lần lượt chín món ngọt theo thứ tự cố định. Món ngọt bay theo đường parabol đến vị trí đã chọn, chạm đất mới kiểm tra kẻ địch trong khoảng cách 4, không tấn công liên tục dọc đường bay, cũng không đi trọn vòng elip nữa.
+裱花魔杖	Đũa Bắt Kem
+每个落点可命中多个敌人，每个目标承受的投射伤害仍为 190 普通伤害与 120 位面伤害；天顶剑本体的普通攻击、15 距离和无耐久属性不变。该形态需要已拥有相应皮肤后为天顶剑换装。	Mỗi điểm rơi trúng được nhiều kẻ địch, sát thương phóng mỗi mục tiêu chịu vẫn là 190 sát thương thường và 120 sát thương vị diện; đòn đánh thường, khoảng cách 15 và thuộc tính không độ bền của bản thân Kiếm Thiên Đỉnh không đổi. Hình thái này cần đã sở hữu skin tương ứng rồi thay đồ cho Kiếm Thiên Đỉnh.
+步行时会使用女巫扫帚移动状态：忽略地皮速度倍率、不进入谨慎行走，并避免触发原版海星陷阱。它没有提供跨海移动能力，也不会免疫神庙机关；骑乘、伍迪变身或成为幽灵时不能使用这一移动状态。	Khi đi bộ dùng trạng thái di chuyển chổi phù thủy: bỏ qua hệ số tốc độ của nền đất, không đi rón rén thận trọng, và tránh kích hoạt bẫy sao biển của game gốc. Nó không cho khả năng vượt biển, cũng không miễn nhiễm cơ quan Cổng Đền Thờ; không dùng được trạng thái di chuyển này khi cưỡi, khi Woodie biến hình hoặc khi thành hồn ma.
+实现边界	Phạm vi cài đặt
+现行实体没有使用次数，因此常量中声明的 999 耐久不会生效，飞剑攻击和普通攻击都不消耗耐久。修理逻辑虽然为亮茄修理包登记了材料类型，但天顶剑没有可修复的耐久组件，无法实际修理。	Thực thể hiện hành không có số lần dùng, nên độ bền 999 khai báo trong hằng số không có hiệu lực, đòn phi kiếm và đánh thường đều không tốn độ bền. Logic sửa chữa tuy đã đăng ký loại nguyên liệu cho Bộ Sửa Chữa Ánh Sáng, nhưng Kiếm Thiên Đỉnh không có thành phần độ bền để sửa, thực tế không sửa được.
+飞剑轨迹保留了砍伐和采矿处理，但对应开关当前未赋值，实际不会执行砍树、采矿、锤击或挖掘。	Quỹ đạo phi kiếm còn giữ phần xử lý chặt và đào mỏ, nhưng công tắc tương ứng hiện chưa được gán giá trị, thực tế không chặt cây, đào mỏ, đập hay đào xúc.
+<0>海克斯</0>“天顶剑冢”会在使用武器技能或主动道具时额外生成三把同类轨迹飞剑；该效果属于海克斯，不要求持有天顶剑，也不改变天顶剑自身的飞剑数值。	<0>Hextech</0> “Mộ Kiếm Thiên Đỉnh” sinh thêm ba phi kiếm quỹ đạo cùng loại khi dùng kỹ năng vũ khí hoặc đạo cụ chủ động; hiệu ứng này thuộc Hextech, không yêu cầu cầm Kiếm Thiên Đỉnh, cũng không đổi giá trị phi kiếm của bản thân Kiếm Thiên Đỉnh.
+天顶剑位于<0>虚空回廊</0>普通武器池。单次商店生成的基础出现率为 <1/>；考虑 5% 饰品替换随机占用一个武器格后，实际出现率约为 7.07%。	Kiếm Thiên Đỉnh nằm trong bể vũ khí thường của <0>Hành Lang Hư Không</0>. Tỉ lệ xuất hiện cơ bản mỗi lần sinh cửa hàng là <1/>; tính việc 5% thay bằng phụ kiện chiếm ngẫu nhiên một ô vũ khí, tỉ lệ thực khoảng 7,07%.

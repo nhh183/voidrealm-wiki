@@ -1,0 +1,175 @@
+当 <0/> 或没有有效击杀者时，概率保持 10%；正幸运值不断提高时，概率逐渐趋近 30%。	Khi <0/> hoặc không có người kết liễu hợp lệ, xác suất giữ 10%; may mắn dương càng tăng, xác suất càng tiến dần đến 30%.
+伤害与修复	Sát thương và sửa chữa
+每次普通攻击造成 86 点武器伤害，并通常消耗 1 点耐久。耐久耗尽后武器立即消失；角色的耐久消耗效率与重铸词条仍可改变实际可攻击次数。	Mỗi đòn đánh thường gây 86 sát thương vũ khí, và thường tốn 1 độ bền. Hết độ bền thì vũ khí biến mất ngay; hiệu suất tiêu hao độ bền của nhân vật và dòng rèn đúc vẫn có thể đổi số lần tấn công thực tế.
+耐久未满时，可给予圣诞树剑 1 个 <0/>木头，消耗木头并修复 68 点耐久，不会超过 1350。满耐久时不接受木头；耐久归零后武器已经消失，无法再修复。	Khi độ bền chưa đầy, có thể đưa Kiếm Cây Thông Noel 1 <0/>Gỗ, tốn gỗ và sửa 68 độ bền, không vượt quá 1350. Đầy độ bền thì không nhận gỗ; độ bền về 0 thì vũ khí đã biến mất, không sửa được nữa.
+挂饰效果	Hiệu ứng đồ trang trí
+圣诞树剑有 5 个挂饰槽，只接受带有冬季盛宴挂饰属性的物品，每格放 1 个。挂饰会随武器保存，不会因攻击消耗，也不会作为制作材料被自动取用。	Kiếm Cây Thông Noel có 5 ô trang trí, chỉ nhận vật phẩm có thuộc tính đồ trang trí Lễ Hội Mùa Đông, mỗi ô 1 món. Đồ trang trí được lưu cùng vũ khí, không bị tiêu hao khi tấn công và không bị tự động lấy làm nguyên liệu chế tạo.
+基础 86 点伤害先结算；只有目标仍存活且具有生命时，才根据槽内挂饰触发后续效果。	86 sát thương cơ bản được tính trước; chỉ khi mục tiêu còn sống và có máu mới kích hoạt hiệu ứng tiếp theo dựa trên đồ trang trí trong ô.
+挂饰	Đồ trang trí
+每个挂饰的效果	Hiệu ứng mỗi món
+5 个时的效果	Hiệu ứng khi có 5 món
+<0/>红色圣诞灯	<0/>Đèn Giáng Sinh đỏ
+目标额外损失 20 点生命	Mục tiêu mất thêm 20 máu
+额外损失 100 点生命	Mất thêm 100 máu
+<0/>绿色圣诞灯	<0/>Đèn Giáng Sinh xanh lá
+攻击者恢复 3 点生命	Người tấn công hồi 3 máu
+恢复 15 点生命	Hồi 15 máu
+<0/>蓝色圣诞灯	<0/>Đèn Giáng Sinh xanh dương
+可冰冻目标增加 1 点寒冷值	Mục tiêu đóng băng được tăng 1 điểm độ lạnh
+增加 5 点寒冷值	Tăng 5 điểm độ lạnh
+其他冬季盛宴挂饰	Đồ trang trí Lễ Hội Mùa Đông khác
+无专属战斗效果	Không có hiệu ứng chiến đấu riêng
+红色圣诞灯	Đèn Giáng Sinh đỏ
+绿色圣诞灯	Đèn Giáng Sinh xanh lá
+蓝色圣诞灯	Đèn Giáng Sinh xanh dương
+红色圣诞灯造成的是绕过普通护甲与伤害吸收的直接生命损失，但仍会被无敌状态阻止。绿色圣诞灯只能把攻击者恢复到生命上限；蓝色圣诞灯对没有冰冻能力的目标无效。	Đèn Giáng Sinh đỏ gây mất máu trực tiếp xuyên qua giáp thường và hấp thụ sát thương, nhưng vẫn bị trạng thái vô địch chặn. Đèn Giáng Sinh xanh lá chỉ hồi người tấn công tới giới hạn máu; đèn Giáng Sinh xanh dương vô hiệu với mục tiêu không có khả năng đóng băng.
+当前没有任何可放入的挂饰能触发预留的移速加成。<0/>蚁狮样式的华丽装饰会被识别，但没有对应效果；第四种基础圣诞小玩意也不会增加移速。	Hiện không có đồ trang trí bỏ vào được nào kích hoạt được phần tăng tốc độ chạy dự phòng. <0/>Đồ trang trí lộng lẫy kiểu Kiến Sư Tử được nhận diện nhưng không có hiệu ứng tương ứng; món đồ trang trí Giáng Sinh cơ bản thứ tư cũng không tăng tốc độ chạy.
+蚁狮样式华丽的装饰	Đồ trang trí lộng lẫy kiểu Kiến Sư Tử
+重铸与外观	Rèn đúc và ngoại hình
+圣诞树剑支持近战武器重铸，词条上限默认是 1，可由服务器配置为 1 至 10。	Kiếm Cây Thông Noel hỗ trợ rèn đúc vũ khí cận chiến, giới hạn dòng mặc định là 1, máy chủ có thể cấu hình từ 1 đến 10.
+<0>卡通树剑-长柄</0>	<0>Kiếm Cây Hoạt Hình - Cán Dài</0>
+特殊获取外观，只改变物品栏图标和持握造型。	Ngoại hình nhận theo cách đặc biệt, chỉ thay biểu tượng trong kho đồ và tạo hình khi cầm.
+<0>卡通树剑-短柄</0>	<0>Kiếm Cây Hoạt Hình - Cán Ngắn</0>
+特殊获取外观，只改变物品栏图标和持握造型。当前皮肤注册把它也显示为“卡通树剑-长柄”，可通过短柄图标区分。	Ngoại hình nhận theo cách đặc biệt, chỉ thay biểu tượng trong kho đồ và tạo hình khi cầm. Đăng ký skin hiện tại cũng hiển thị nó là “Kiếm Cây Hoạt Hình - Cán Dài”, có thể phân biệt qua biểu tượng cán ngắn.
+卡通树剑-长柄	Kiếm Cây Hoạt Hình - Cán Dài
+卡通树剑-短柄	Kiếm Cây Hoạt Hình - Cán Ngắn
+一件装备在专用饰品栏的 8 格饰品容器。失衡本身没有属性加成或耐久；装备后会打开容器，并代理其中饰品的部分装备效果。	Hộp phụ kiện 8 ô trang bị vào ô phụ kiện chuyên dụng. Bản thân Mất Cân Bằng không có điểm cộng thuộc tính hay độ bền; trang bị sẽ mở hộp và áp thay một phần hiệu ứng trang bị của các phụ kiện bên trong.
+<0><1/></0>光明之魂×40。	<0><1/></0>Linh Hồn Ánh Sáng×40.
+<0><1/></0>暗影之魂×40。	<0><1/></0>Linh Hồn Bóng Đêm×40.
+<0/>纯粹恐惧×99。	<0/>Kinh Dị Thuần Túy×99.
+<0/>纯粹辉煌×99。	<0/>Quang Thạch Tinh Khiết×99.
+每次虚空回廊流程开始时，所有参与者也会在基础套装中获得 1 个临时失衡。流程结束时临时物品栏会被清空，再恢复进入前的物品栏，因此这一个不能带出回廊。	Mỗi khi một lượt Hành Lang Hư Không bắt đầu, mọi người tham gia cũng nhận 1 Mất Cân Bằng tạm thời trong bộ đồ cơ bản. Khi lượt kết thúc, kho đồ tạm bị xóa rồi khôi phục kho đồ trước khi vào, nên không mang món này ra khỏi hành lang được.
+饰品代理	Áp thay phụ kiện
+8 个槽位都只接受饰品。装备失衡后，容器会逐一启用已有饰品；佩戴期间新放入的饰品会立即启用，取出最后一个同类饰品或卸下失衡时则移除对应效果。	Cả 8 ô chỉ nhận phụ kiện. Sau khi trang bị Mất Cân Bằng, hộp lần lượt bật các phụ kiện đang có; phụ kiện mới bỏ vào khi đang đeo được bật ngay, lấy ra phụ kiện cuối cùng cùng loại hoặc tháo Mất Cân Bằng thì gỡ hiệu ứng tương ứng.
+代理范围包括饰品自身在装备、卸下时执行的效果，以及饰品固定移速倍率和绝缘电击防护。不同类型的移速饰品会相乘后作为一个外部移速倍率生效。	Phạm vi áp thay gồm các hiệu ứng chạy khi trang bị, tháo của chính phụ kiện, cùng hệ số tốc độ chạy cố định và bảo vệ cách điện chống giật của phụ kiện. Các loại phụ kiện tăng tốc độ chạy khác nhau được nhân với nhau rồi có hiệu lực như một hệ số tốc độ bên ngoài.
+容器中的物品并不被视为真正穿在饰品栏。只依赖实际装备状态、且没有写入装备回调的通用属性不会自动生效，例如单纯挂在饰品上的防水、保暖或理智光环。	Vật phẩm trong hộp không được coi là thực sự mặc ở ô phụ kiện. Các thuộc tính chung chỉ phụ thuộc trạng thái trang bị thực và không viết vào hàm gọi khi trang bị sẽ không tự có hiệu lực, ví dụ chống nước, giữ ấm hay hào quang tinh thần đơn thuần gắn trên phụ kiện.
+同一失衡不能稳定保留两个同类型饰品。放入第二个相同对象后，它不会重复启用，并会在下一次即时任务中自动掉出；不同类型饰品可以同时生效。	Một Mất Cân Bằng không giữ ổn định được hai phụ kiện cùng loại. Sau khi bỏ vào món giống hệt thứ hai, nó không bật lại mà tự rơi ra ở tác vụ tức thời kế tiếp; phụ kiện khác loại có thể cùng có hiệu lực.
+打开失衡时，内部饰品会参与制作材料查找。被制作消耗的饰品会从容器中移除，对应代理效果也会随之撤销。	Khi mở Mất Cân Bằng, phụ kiện bên trong được tính khi tìm nguyên liệu chế tạo. Phụ kiện bị dùng khi chế tạo sẽ rời hộp, hiệu ứng áp thay tương ứng cũng bị thu hồi.
+失衡不支持饰品重铸，也没有主动技能、固有移速、额外防护或皮肤之外的形态差异。	Mất Cân Bằng không hỗ trợ rèn đúc phụ kiện, cũng không có kỹ năng chủ động, tốc độ chạy cố hữu, phòng hộ thêm hay khác biệt hình thái ngoài skin.
+失衡有粉、紫、红、蓝、黄五套“灵魂宝石”特殊获取外观。它们只替换物品图标、世界造型和容器背景，均保持 8 格容量与相同代理规则。	Mất Cân Bằng có năm bộ ngoại hình “Đá Linh Hồn” nhận theo cách đặc biệt màu hồng, tím, đỏ, xanh, vàng. Chúng chỉ thay biểu tượng vật phẩm, tạo hình ngoài thế giới và nền hộp, đều giữ sức chứa 8 ô và cùng quy tắc áp thay.
+<0><1/></0>灵魂宝石·粉	<0><1/></0>Đá Linh Hồn · Hồng
+<0><1/></0>灵魂宝石·紫	<0><1/></0>Đá Linh Hồn · Tím
+<0><1/></0>灵魂宝石·红	<0><1/></0>Đá Linh Hồn · Đỏ
+<0><1/></0>灵魂宝石·蓝	<0><1/></0>Đá Linh Hồn · Xanh
+<0><1/></0>灵魂宝石·黄	<0><1/></0>Đá Linh Hồn · Vàng
+灵魂宝石·粉	Đá Linh Hồn · Hồng
+灵魂宝石·紫	Đá Linh Hồn · Tím
+灵魂宝石·红	Đá Linh Hồn · Đỏ
+灵魂宝石·蓝	Đá Linh Hồn · Xanh
+灵魂宝石·黄	Đá Linh Hồn · Vàng
+一件在受击后短暂保护佩戴者的无耐久饰品。它装备在专用饰品栏，每次触发后提供 0.6 秒无敌。	Phụ kiện không độ bền bảo vệ người đeo trong chốc lát sau khi bị đánh. Nó trang bị vào ô phụ kiện chuyên dụng, mỗi lần kích hoạt cho 0,6 giây vô địch.
+<0/>重生护符×1。	<0/>Bùa Phục Sinh×1.
+<0/>噩梦燃料×40。	<0/>Nhiên Liệu Ác Mộng×40.
+<0><1/></0>光明之魂×20。	<0><1/></0>Linh Hồn Ánh Sáng×20.
+受击保护	Bảo vệ khi bị đánh
+十字项链生成后先冷却 1 秒；每次直接装备或由饰品容器启用时，冷却也会重置为 1 秒。冷却结束后收到一次未被格挡的受击事件，会开启 0.6 秒无敌，同时进入 0.6 秒冷却。	Dây Chuyền Thánh Giá vừa sinh ra sẽ hồi chiêu 1 giây trước; mỗi lần trang bị trực tiếp hoặc được hộp phụ kiện bật, hồi chiêu cũng đặt lại thành 1 giây. Sau khi hồi xong, nhận một sự kiện bị đánh không bị đỡ sẽ mở 0,6 giây vô địch, đồng thời vào hồi chiêu 0,6 giây.
+触发事件发生在本次伤害结算之后，因此项链不能抵挡触发它的那次攻击，也不能挽救被该次攻击击杀的角色。它只阻止随后 0.6 秒内没有显式绕过无敌的伤害；明确忽略无敌的直接生命损失仍然有效。	Sự kiện kích hoạt xảy ra sau khi sát thương lần đó đã tính xong, nên dây chuyền không chặn được đòn kích hoạt nó, cũng không cứu được nhân vật bị đòn đó giết. Nó chỉ chặn sát thương không ghi rõ là xuyên vô địch trong 0,6 giây tiếp theo; mất máu trực tiếp xác định bỏ qua vô địch vẫn có hiệu lực.
+触发不要求佩戴者实际损失生命。被护甲完全吸收、闪避后伤害归零，或其他效果主动发送的零伤害受击事件，也可能消耗已充满的项链并开启无敌；真正被格挡并只产生格挡事件的攻击不会触发。	Kích hoạt không yêu cầu người đeo thực sự mất máu. Bị giáp hấp thụ hoàn toàn, sát thương về 0 sau khi né, hoặc sự kiện bị đánh 0 sát thương do hiệu ứng khác chủ động gửi, cũng có thể tiêu hao dây chuyền đã nạp và mở vô địch; đòn thực sự bị đỡ và chỉ sinh sự kiện đỡ thì không kích hoạt.
+无敌时再次收到受击事件不会刷新持续时间，因为 0.6 秒冷却尚未结束。无敌与冷却同时结束后，下一次受击可以再次触发。	Nhận thêm sự kiện bị đánh trong lúc vô địch không làm mới thời gian, vì hồi chiêu 0,6 giây chưa hết. Sau khi vô địch và hồi chiêu cùng kết thúc, lần bị đánh tiếp theo lại kích hoạt được.
+生效方式与冲突	Cách có hiệu lực và xung đột
+直接装备十字项链，或把它放入已装备的<0>瓶装噩梦</0>、<1>恶魔之心</1>或<2>失衡</2>中，均可启用效果。同一容器不能稳定保留两个十字项链，后放入的重复饰品会自动掉出。	Trang bị trực tiếp Dây Chuyền Thánh Giá, hoặc bỏ nó vào <0>Ác Mộng Trong Chai</0>, <1>Trái Tim Ác Quỷ</1> hay <2>Mất Cân Bằng</2> đang trang bị, đều bật hiệu ứng. Một hộp không giữ ổn định được hai Dây Chuyền Thánh Giá, phụ kiện trùng bỏ vào sau sẽ tự rơi ra.
+饰品容器批量启用内部饰品有约 0.17 秒延迟。如果在延迟结束前立刻卸下容器，十字项链仍可能在之后启用并留下受击监听；重新装备容器并正常卸下可执行一次完整的移除流程。	Hộp phụ kiện bật hàng loạt các phụ kiện bên trong có độ trễ khoảng 0,17 giây. Nếu tháo hộp ngay trước khi hết trễ, Dây Chuyền Thánh Giá vẫn có thể được bật sau đó và để lại bộ lắng nghe bị đánh; trang bị lại hộp rồi tháo bình thường sẽ thực hiện một lần gỡ đầy đủ.
+无敌结束和项链停用时都会直接关闭角色的无敌状态，不区分来源。因此它可能提前终止神圣套装、技能或其他物品提供的无敌；已经安排的 0.6 秒结束任务也可能关闭角色后来新获得的无敌。	Khi hết vô địch và khi dây chuyền bị tắt, trạng thái vô địch của nhân vật đều bị tắt thẳng, không phân biệt nguồn. Vì vậy nó có thể kết thúc sớm vô địch do bộ Thần Thánh, kỹ năng hoặc vật phẩm khác cho; tác vụ kết thúc 0,6 giây đã hẹn cũng có thể tắt vô địch mà nhân vật mới nhận sau đó.
+十字项链支持饰品重铸，重铸词条上限默认是 1，可由服务器配置为 1 至 10。它没有耐久、固有减伤、主动技能或皮肤；虽然内部保留了复活处理，但当前没有接入作祟能力，鬼魂不能用它复活。	Dây Chuyền Thánh Giá hỗ trợ rèn đúc phụ kiện, giới hạn dòng rèn đúc mặc định là 1, máy chủ có thể cấu hình từ 1 đến 10. Nó không có độ bền, giảm sát thương cố hữu, kỹ năng chủ động hay skin; tuy bên trong còn giữ phần xử lý hồi sinh, hiện chưa nối khả năng ám, hồn ma không dùng nó để hồi sinh được.
+一件装备在头部的无耐久帽子。佩戴时提供 100% 防水，并持续恢复 <0/>理智，但不提供护甲或位面防御。	Mũ không độ bền trang bị lên đầu. Khi đội cho 100% chống nước và hồi <0/>tinh thần liên tục, nhưng không cho giáp hay phòng thủ vị diện.
+打开<0>宝藏袋-史莱姆王</0>固定获得 1 个史莱姆球。史莱姆王每次死亡固定掉落 1 个宝藏袋，因此正常流程中每次击败史莱姆王可获得 1 个；这两步都不受幸运值影响。	Mở <0>Túi Báu - Vua Slime</0> nhận cố định 1 Bóng Slime. Mỗi lần chết Vua Slime rơi cố định 1 Túi Báu, nên theo quy trình bình thường mỗi lần đánh bại Vua Slime nhận được 1 quả; cả hai bước đều không chịu ảnh hưởng may mắn.
+装备后理智恢复速度为每分钟约 6.67 点，即完整一天约恢复 53.3 点。该恢复与其他装备及角色自身的理智光环相加。	Sau khi trang bị, tốc độ hồi tinh thần khoảng 6,67 mỗi phút, tức một ngày trọn hồi khoảng 53,3. Phần hồi này cộng với hào quang tinh thần của trang bị khác và của chính nhân vật.
+100% 防水会阻止雨水继续增加潮湿度，但不会主动清除佩戴前已有的潮湿。史莱姆球没有普通减伤、位面防御、保暖、隔热或移速加成。	100% chống nước ngăn mưa tiếp tục làm tăng độ ẩm ướt, nhưng không chủ động xóa độ ẩm đã có trước khi đội. Bóng Slime không có giảm sát thương thường, phòng thủ vị diện, giữ ấm, cách nhiệt hay tăng tốc độ chạy.
+装备逻辑虽然保留了燃料消耗判断，但史莱姆球没有燃料或光源，因此不会发光、不会随时间消耗，也不能补充燃料。	Logic trang bị tuy còn giữ phần xét tiêu hao nhiên liệu, nhưng Bóng Slime không có nhiên liệu hay nguồn sáng, nên không phát sáng, không hao theo thời gian và cũng không nạp nhiên liệu được.
+史莱姆球带有可交易属性，但交易价值为 0；<0/>猪王不会接受它，也不会返还金块。	Bóng Slime có thuộc tính trao đổi được, nhưng giá trị trao đổi là 0; <0/>Vua Lợn không nhận, cũng không trả Vàng Thỏi.
+它没有皮肤。鬼魂作祟只会使其弹飞；当前不会腐坏、损失耐久或消失。	Nó không có skin. Hồn ma ám chỉ làm nó văng đi; hiện không thối rữa, mất độ bền hay biến mất.
+一件提高召唤容量、召唤伤害与移动速度的无耐久饰品。装备在专用饰品栏时，召唤槽上限增加 3，基础召唤倍率增加 0.75，移动速度变为 1.1 倍。	Phụ kiện không độ bền tăng sức chứa triệu hồi, sát thương triệu hồi và tốc độ chạy. Khi trang bị vào ô phụ kiện chuyên dụng, giới hạn ô triệu hồi tăng 3, hệ số triệu hồi cơ bản tăng 0,75, tốc độ chạy thành 1,1 lần.
+<0><1/></0>甲虫莎草纸×1。	<0><1/></0>Giấy Cói Bọ Hung×1.
+<0><1/></0>大力士甲虫×1。	<0><1/></0>Bọ Hung Lực Sĩ×1.
+当前召唤伤害会同时读取佩戴者的基础召唤倍率和召唤槽上限。忽略海克斯、暴击及其他装备时，设服务器配置的初始召唤槽为 <0/>，装备双生之魂后的倍率为：	Sát thương triệu hồi hiện tại đọc cùng lúc hệ số triệu hồi cơ bản và giới hạn ô triệu hồi của người đeo. Bỏ qua Hextech, chí mạng và trang bị khác, đặt số ô triệu hồi ban đầu theo cấu hình máy chủ là <0/>, hệ số sau khi trang bị Linh Hồn Song Sinh là:
+初始召唤槽配置	Cấu hình ô triệu hồi ban đầu
+未装备倍率	Hệ số khi chưa trang bị
+装备后槽位	Số ô sau khi trang bị
+相对提高	Mức tăng tương đối
+约 259.9%	Khoảng 259,9%
+约 225.8%	Khoảng 225,8%
+所以当前默认配置下，双生之魂不是只提高 45% 召唤伤害：它直接把基础倍率从 1 提高到 1.75，增加的 3 个召唤槽又参与槽位增长层，最终达到 4.165 倍。海克斯扩展系数、其他召唤倍率来源和召唤暴击会继续在此基础上结算。	Vì vậy với cấu hình mặc định hiện tại, Linh Hồn Song Sinh không chỉ tăng 45% sát thương triệu hồi: nó nâng thẳng hệ số cơ bản từ 1 lên 1,75, 3 ô triệu hồi thêm lại tham gia tầng tăng trưởng theo ô, cuối cùng đạt 4,165 lần. Hệ số mở rộng Hextech, các nguồn hệ số triệu hồi khác và chí mạng triệu hồi tiếp tục được tính trên nền này.
+该倍率只作用于模组召唤系统创建、带有召唤随从标记且仍绑定有效主人的对象；普通雇佣随从不会因此获得伤害加成。普通攻击与直接生命伤害都会经过同一召唤倍率入口。	Hệ số này chỉ tác dụng lên đối tượng do hệ thống triệu hồi của mod tạo ra, có đánh dấu tùy tùng triệu hồi và vẫn gắn với chủ hợp lệ; tùy tùng thuê thông thường không vì thế mà được cộng sát thương. Đòn đánh thường và sát thương máu trực tiếp đều đi qua cùng một cửa hệ số triệu hồi.
+卸下后召唤槽上限减少 3，但已经存在的超额召唤物不会被主动清除；在现存数量低于恢复后的上限前，不能继续召唤新对象。	Sau khi tháo, giới hạn ô triệu hồi giảm 3, nhưng vật triệu hồi vượt mức đã tồn tại không bị chủ động xóa; trước khi số đang có xuống dưới giới hạn đã khôi phục thì không triệu hồi thêm được.
+移动、容器与用途	Di chuyển, hộp chứa và công dụng
+直接装备时，1.1 倍移速属于普通装备倍率，骑乘时不计入坐骑速度。放入已装备的<0>瓶装噩梦</0>、<1>恶魔之心</1>或<2>失衡</2>时，容器会代理召唤增益，并把 1.1 倍移速作为外部倍率处理，因此骑乘时仍生效。	Khi trang bị trực tiếp, tốc độ 1,1 lần thuộc hệ số trang bị thường, khi cưỡi không tính vào tốc độ thú cưỡi. Khi bỏ vào <0>Ác Mộng Trong Chai</0>, <1>Trái Tim Ác Quỷ</1> hay <2>Mất Cân Bằng</2> đang trang bị, hộp áp thay tăng ích triệu hồi và xử lý tốc độ 1,1 lần như hệ số bên ngoài, nên khi cưỡi vẫn có hiệu lực.
+同一饰品容器不能稳定保留两个双生之魂。容器批量启用有约 0.17 秒延迟；若在延迟结束前立即卸下容器，召唤槽、倍率和移速可能在之后被重新启用，需再次装备并正常卸下清理。	Một hộp phụ kiện không giữ ổn định được hai Linh Hồn Song Sinh. Hộp bật hàng loạt có độ trễ khoảng 0,17 giây; nếu tháo hộp ngay trước khi hết trễ, ô triệu hồi, hệ số và tốc độ chạy có thể bị bật lại sau đó, cần trang bị lại rồi tháo bình thường để dọn.
+双生之魂支持饰品重铸，默认词条上限为 1，可配置为 1 至 10。它还可与 <0/>绝望石×198、<1/>注能月光玻璃×68在工匠作坊制作印刻石板-双生之魂；制作会消耗双生之魂。它没有主动技能、耐久或皮肤。	Linh Hồn Song Sinh hỗ trợ rèn đúc phụ kiện, giới hạn dòng mặc định 1, cấu hình được từ 1 đến 10. Nó còn có thể cùng <0/>Đá Kinh Hoàng×198, <1/>Mảnh Trăng Truyền×68 chế tạo Bia Khắc - Linh Hồn Song Sinh ở Xưởng Thủ Công; chế tạo sẽ tiêu hao Linh Hồn Song Sinh. Nó không có kỹ năng chủ động, độ bền hay skin.
+一件兼具持续移动加速、低温保护、冻结抗性与防滑能力的无耐久饰品。它装备在专用饰品栏，固定装备移速为 1.3 倍，并另有三阶段外部加速。	Phụ kiện không độ bền gồm gia tốc khi di chuyển liên tục, bảo vệ nhiệt độ thấp, kháng đóng băng và chống trượt. Nó trang bị vào ô phụ kiện chuyên dụng, tốc độ chạy trang bị cố định 1,3 lần, kèm gia tốc bên ngoài ba giai đoạn.
+霜花靴没有现行普通配方，只能在<0>虚空回廊</0>商店中购买。每次生成武器行时，有 5% 概率把其中一个位置替换为随机饰品；饰品池共有 12 项，因此单次刷新武器行出现霜花靴的基础概率约为 0.4167%。	Giày Hoa Sương hiện không có công thức thường, chỉ mua được trong cửa hàng của <0>Hành Lang Hư Không</0>. Mỗi lần sinh hàng vũ khí, có 5% xác suất thay một vị trí trong đó bằng phụ kiện ngẫu nhiên; bể phụ kiện có tổng cộng 12 món, nên xác suất cơ bản để Giày Hoa Sương xuất hiện trong một lần làm mới hàng vũ khí khoảng 0,4167%.
+基础价格为 50 回廊金币，且同一轮商店中只能购买一次。契约与事件会继续修改实际价格；例如商店价格倍率提高 30% 时为 65 金币。回廊结束时临时物品栏会被清空，再恢复进入前的物品栏，因此霜花靴不能带出回廊。	Giá cơ bản là 50 Tiền Vàng Hành Lang, và trong cùng một lượt cửa hàng chỉ mua được một lần. Khế ước và sự kiện còn thay đổi giá thực tế; ví dụ hệ số giá cửa hàng tăng 30% thì là 65 tiền vàng. Khi hành lang kết thúc, kho đồ tạm bị xóa rồi khôi phục kho đồ trước khi vào, nên không mang Giày Hoa Sương ra khỏi hành lang được.
+步行总倍率为固定 1.3 倍与当前阶段倍率相乘。达到第三阶段后持续移动即可维持 1.95 倍；停止移动会回到第一阶段并停止当前加速计时。	Tổng hệ số đi bộ là 1,3 lần cố định nhân với hệ số giai đoạn hiện tại. Đạt giai đoạn ba rồi tiếp tục di chuyển thì duy trì 1,95 lần; ngừng di chuyển sẽ về giai đoạn một và dừng bộ đếm gia tốc hiện tại.
+直接装备并骑乘时，普通装备的固定 1.3 倍不会计入坐骑速度，但阶段倍率仍生效，因此坐骑只获得 1.20、1.35 或 1.50 倍加速。	Khi trang bị trực tiếp và cưỡi thú, 1,3 lần cố định của trang bị thường không tính vào tốc độ thú cưỡi, nhưng hệ số giai đoạn vẫn có hiệu lực, nên thú cưỡi chỉ được gia tốc 1,20, 1,35 hoặc 1,50 lần.
+低温、冻结与防滑	Nhiệt độ thấp, đóng băng và chống trượt
+装备后每 0.5 秒检查一次体温；低于 10 度时直接恢复到 10 度。它不会降低高温，也不提供保暖值、隔热值或恒温效果。	Sau khi trang bị, cứ 0,5 giây kiểm tra thân nhiệt một lần; thấp hơn 10 độ thì đưa thẳng về 10 độ. Nó không hạ nhiệt độ cao, cũng không cho giá trị giữ ấm, cách nhiệt hay hiệu ứng ổn nhiệt.
+玩家基础冻结抗性为 4。霜花靴启用时申请额外 30 点抗性，但会被上限钳制，初始总冻结抗性实际为 10。额外抗性每 30 秒自动衰减 0.1，且佩戴期间不会刷新：约 20.5 分钟后总抗性开始低于 10，约 50 分钟后回到基础 4；重新启用霜花靴会重置这段抗性。	Kháng đóng băng cơ bản của người chơi là 4. Giày Hoa Sương khi bật xin thêm 30 điểm kháng, nhưng bị giới hạn trên cắt bớt, tổng kháng đóng băng ban đầu thực tế là 10. Phần kháng thêm cứ 30 giây tự giảm 0,1 và không được làm mới khi đang đeo: sau khoảng 20,5 phút tổng kháng bắt đầu thấp hơn 10, sau khoảng 50 phút về mức cơ bản 4; bật lại Giày Hoa Sương sẽ đặt lại phần kháng này.
+佩戴期间不会因湿滑地面摔倒。该效果不等于踏水，霜花靴不能让角色在海面行走。	Khi đeo sẽ không bị ngã do mặt đất trơn ướt. Hiệu ứng này không phải đi trên nước, Giày Hoa Sương không giúp nhân vật đi trên mặt biển.
+卸下时会直接把额外冻结抗性设为 0，并清除防滑标记，不保留其他同类装备提供的共享状态；与极地靴或泰拉闪耀靴等同时通过饰品容器生效时，移除其中一件可能提前清除另一件的冻结抗性或防滑效果。	Khi tháo, kháng đóng băng thêm bị đặt thẳng về 0 và xóa đánh dấu chống trượt, không giữ trạng thái dùng chung do trang bị cùng loại khác cho; khi có hiệu lực cùng Giày Địa Cực hay Giày Lấp Lánh Terraria qua hộp phụ kiện, gỡ một món có thể xóa sớm kháng đóng băng hoặc hiệu ứng chống trượt của món kia.
+放入已装备的<0>瓶装噩梦</0>、<1>恶魔之心</1>或<2>失衡</2>时，容器会代理温控、冻结抗性、防滑与阶段加速，并把固定 1.3 倍作为外部移速处理。因此容器路径在骑乘时也保留完整的 1.56、1.755、1.95 倍总倍率。	Khi bỏ vào <0>Ác Mộng Trong Chai</0>, <1>Trái Tim Ác Quỷ</1> hay <2>Mất Cân Bằng</2> đang trang bị, hộp áp thay điều nhiệt, kháng đóng băng, chống trượt và gia tốc giai đoạn, đồng thời xử lý 1,3 lần cố định như tốc độ bên ngoài. Vì vậy theo đường hộp, khi cưỡi cũng giữ đủ tổng hệ số 1,56, 1,755, 1,95 lần.
+霜花靴与闪电靴、赫尔墨斯靴、极地靴、泰拉闪耀靴等共用同一个加速阶段字段和计时器。多种靴类同时生效时，一次计时结束可能被多个监听连续推进，停止移动或移除其中一件也会重置、停止或干扰其他靴子的阶段。	Giày Hoa Sương dùng chung một trường giai đoạn gia tốc và bộ đếm với Giày Tia Chớp, Giày Hermes, Giày Địa Cực, Giày Lấp Lánh Terraria và các loại khác. Khi nhiều loại giày cùng có hiệu lực, một lần đếm xong có thể bị nhiều bộ lắng nghe đẩy tiếp liên tiếp, ngừng di chuyển hoặc gỡ một món cũng sẽ đặt lại, dừng hay làm nhiễu giai đoạn của giày khác.
+卸下或取出霜花靴会移除它的移速倍率和监听，但不会主动停止已经运行的共享加速计时器。若另一种靴仍在监听，该计时结束后可能继续改变共享阶段。	Tháo hoặc lấy Giày Hoa Sương ra sẽ gỡ hệ số tốc độ và bộ lắng nghe của nó, nhưng không chủ động dừng bộ đếm gia tốc dùng chung đang chạy. Nếu loại giày khác vẫn đang lắng nghe, đếm xong có thể tiếp tục đổi giai đoạn dùng chung.
+同一容器不能稳定保留两个霜花靴。霜花靴支持饰品重铸，默认词条上限为 1，可配置为 1 至 10；它没有主动技能、护甲、防水、踏水或皮肤。	Một hộp không giữ ổn định được hai Giày Hoa Sương. Giày Hoa Sương hỗ trợ rèn đúc phụ kiện, giới hạn dòng mặc định 1, cấu hình được từ 1 đến 10; nó không có kỹ năng chủ động, giáp, chống nước, đi trên nước hay skin.
+一把消耗魔力发射追踪花弹的远程魔法武器。持有时移动速度变为 1.25 倍，并额外恢复魔力。	Vũ khí phép tầm xa tốn ma lực để bắn đạn hoa truy đuổi. Khi cầm, tốc độ chạy thành 1,25 lần và hồi thêm ma lực.
+烁兰的普通配方已经停用，只能在<0>虚空回廊</0>商店的法杖位置随机出现。基础价格按 106 点伤害计算为 530 回廊金币，并会继续受到契约与事件的商店价格倍率影响。	Công thức thường của Lan Lấp Lánh đã ngừng dùng, chỉ xuất hiện ngẫu nhiên ở vị trí pháp trượng trong cửa hàng <0>Hành Lang Hư Không</0>. Giá cơ bản tính theo 106 sát thương là 530 Tiền Vàng Hành Lang, và còn chịu ảnh hưởng hệ số giá cửa hàng của khế ước và sự kiện.
+购买时会移除武器耐久，因此正常可获得的烁兰没有使用次数限制。回廊结束时临时物品栏会被清空，再恢复进入前的物品栏，烁兰不能带出回廊。	Khi mua, độ bền vũ khí bị gỡ, nên Lan Lấp Lánh nhận được theo cách bình thường không giới hạn số lần dùng. Khi hành lang kết thúc, kho đồ tạm bị xóa rồi khôi phục kho đồ trước khi vào, không mang Lan Lấp Lánh ra khỏi hành lang được.
+烁兰的攻击距离为 9、命中距离为 10。发射主弹需要当前魔力至少为 11；主弹发射后消耗 11 点魔力，魔力减耗可以降低实际扣除量，但不会降低 11 点发射门槛。	Tầm đánh của Lan Lấp Lánh là 9, khoảng cách trúng là 10. Bắn đạn chính cần ma lực hiện tại ít nhất 11; sau khi bắn tốn 11 ma lực, giảm tiêu hao ma lực có thể hạ lượng trừ thực tế nhưng không hạ ngưỡng bắn 11.
+主弹命中造成 106 点武器伤害，并在目标周围半径 4 内生成 6 枚分裂弹。分裂弹会在随机 0–0.5 秒延迟后追踪同一目标，每枚造成 10 点武器伤害；全部命中时，单次攻击理论总伤害为 166。	Đạn chính trúng gây 106 sát thương vũ khí và sinh 6 đạn tách trong bán kính 4 quanh mục tiêu. Đạn tách truy đuổi cùng mục tiêu sau độ trễ ngẫu nhiên 0–0,5 giây, mỗi viên gây 10 sát thương vũ khí; nếu trúng hết, tổng sát thương lý thuyết một đòn là 166.
+分裂弹生成后即使烁兰被卸下，仍会继续飞向原目标。目标提前失效时，对应弹体不会产生有效伤害。	Sau khi đạn tách đã sinh, dù tháo Lan Lấp Lánh chúng vẫn bay tiếp đến mục tiêu cũ. Mục tiêu mất hiệu lực sớm thì viên đạn tương ứng không gây sát thương hữu hiệu.
+武器原始实现具有 3350 点耐久，主弹命中才消耗 1 点，落空不消耗；但回廊商店移除了该耐久组件，所以玩家正常购买到的版本不会因此消失。	Bản cài đặt gốc của vũ khí có 3350 độ bền, chỉ tốn 1 khi đạn chính trúng, trượt không tốn; nhưng cửa hàng hành lang đã gỡ thành phần độ bền này, nên bản người chơi mua bình thường không vì thế mà biến mất.
+装备烁兰时每 0.2 秒恢复 1 点魔力，即每秒 5 点；该恢复独立于角色原有的自然恢复。达到魔力上限后不会溢出。	Khi trang bị Lan Lấp Lánh, cứ 0,2 giây hồi 1 ma lực, tức 5 mỗi giây; phần hồi này độc lập với hồi tự nhiên vốn có của nhân vật. Đạt giới hạn ma lực thì không tràn.
+魔力低于 11 时，周期检查会暂时移除烁兰的武器能力，无法发起攻击；魔力重新达到门槛后，下次检查恢复武器能力。若一次攻击在弹体生成后、扣费前失去足够魔力，主弹会被移除并取消本次攻击。	Khi ma lực dưới 11, lần kiểm tra định kỳ tạm gỡ khả năng vũ khí của Lan Lấp Lánh, không tấn công được; ma lực đạt lại ngưỡng thì lần kiểm tra sau khôi phục. Nếu một đòn đánh mất đủ ma lực sau khi đạn đã sinh nhưng trước khi trừ phí, đạn chính bị gỡ và đòn đó bị hủy.
+从 0 魔力开始持续装备时，约 2.4 秒后恢复攻击能力：前 2.2 秒把魔力恢复到 11，下一次 0.2 秒检查才重新添加武器能力。	Trang bị liên tục từ 0 ma lực, sau khoảng 2,4 giây khôi phục khả năng tấn công: 2,2 giây đầu hồi ma lực lên 11, lần kiểm tra 0,2 giây kế tiếp mới thêm lại khả năng vũ khí.
+1.25 倍移速属于普通装备倍率，骑乘时不计入坐骑速度。烁兰没有主动地面技能、额外防护或皮肤；回廊购买版本无耐久限制。	Tốc độ 1,25 lần thuộc hệ số trang bị thường, khi cưỡi không tính vào tốc độ thú cưỡi. Lan Lấp Lánh không có kỹ năng chủ động nhắm mặt đất, phòng hộ thêm hay skin; bản mua trong hành lang không giới hạn độ bền.
+一件提高召唤槽上限的无耐久饰品。装备在专用饰品栏时，召唤槽上限增加 1；它不会主动召唤亡灵，也没有使用动作。	Phụ kiện không độ bền tăng giới hạn ô triệu hồi. Khi trang bị vào ô phụ kiện chuyên dụng, giới hạn ô triệu hồi tăng 1; nó không chủ động triệu hồi vong linh, cũng không có động tác sử dụng.
+<0/>噩梦燃料×5。	<0/>Nhiên Liệu Ác Mộng×5.
+<0/>纯粹恐惧×3。	<0/>Kinh Dị Thuần Túy×3.
+<0/>莎草纸×2。	<0/>Giấy Cói×2.
+召唤槽与伤害	Ô triệu hồi và sát thương
+当前召唤伤害公式会根据召唤槽上限额外成长，因此死灵卷轴虽然没有直接修改基础召唤倍率，仍会提高模组召唤物的最终伤害。	Công thức sát thương triệu hồi hiện tại còn tăng trưởng thêm theo giới hạn ô triệu hồi, nên Quyển Trục Tử Linh tuy không sửa trực tiếp hệ số triệu hồi cơ bản, vẫn tăng sát thương cuối của vật triệu hồi mod.
+约 32.4%	Khoảng 32,4%
+约 26.6%	Khoảng 26,6%
+表中忽略海克斯、其他装备、公开召唤增益和暴击。伤害增长只作用于模组召唤系统创建、带有召唤随从标记且仍绑定有效主人的对象；普通雇佣随从不受影响。	Bảng bỏ qua Hextech, trang bị khác, tăng ích triệu hồi công khai và chí mạng. Phần tăng sát thương chỉ tác dụng lên đối tượng do hệ thống triệu hồi của mod tạo ra, có đánh dấu tùy tùng triệu hồi và vẫn gắn với chủ hợp lệ; tùy tùng thuê thông thường không bị ảnh hưởng.
+卸下后召唤槽上限立即减少 1，但已存在的超额召唤物不会被主动清除；在现存数量低于恢复后的上限前，不能继续召唤新对象。	Sau khi tháo, giới hạn ô triệu hồi giảm 1 ngay, nhưng vật triệu hồi vượt mức đã tồn tại không bị chủ động xóa; trước khi số đang có xuống dưới giới hạn đã khôi phục thì không triệu hồi thêm được.
+直接装备死灵卷轴，或把它放入已装备的<0>瓶装噩梦</0>、<1>恶魔之心</1>或<2>失衡</2>中，都会增加 1 个召唤槽。同一容器不能稳定保留两个死灵卷轴，后放入的重复饰品会自动掉出。	Trang bị trực tiếp Quyển Trục Tử Linh, hoặc bỏ nó vào <0>Ác Mộng Trong Chai</0>, <1>Trái Tim Ác Quỷ</1> hay <2>Mất Cân Bằng</2> đang trang bị, đều tăng 1 ô triệu hồi. Một hộp không giữ ổn định được hai Quyển Trục Tử Linh, phụ kiện trùng bỏ vào sau sẽ tự rơi ra.
+饰品容器批量启用有约 0.17 秒延迟。如果在延迟结束前立即卸下容器，召唤槽可能在之后被重新增加；再次装备并正常卸下可执行一次完整移除。	Hộp phụ kiện bật hàng loạt có độ trễ khoảng 0,17 giây. Nếu tháo hộp ngay trước khi hết trễ, ô triệu hồi có thể bị tăng lại sau đó; trang bị lại rồi tháo bình thường sẽ thực hiện một lần gỡ đầy đủ.
+打开饰品容器时，内部死灵卷轴会参与制作材料查找。制作 <0><1/></0>甲虫莎草纸需要消耗死灵卷轴×1和大力士甲虫×1；卷轴被消耗时，对应召唤槽加成立即移除。	Khi mở hộp phụ kiện, Quyển Trục Tử Linh bên trong được tính khi tìm nguyên liệu chế tạo. Chế tạo <0><1/></0>Giấy Cói Bọ Hung cần tốn Quyển Trục Tử Linh×1 và Bọ Hung Lực Sĩ×1; khi quyển trục bị tiêu hao, phần cộng ô triệu hồi tương ứng bị gỡ ngay.
+一件随世界季节改变外观、以第一格物品决定施法效果的九格手持武器。它造成 36 点伤害，装备时移动速度变为 1.25 倍，并以每 0.5 秒 5 点的速度恢复持有者魔力，即每秒 10 点。	Vũ khí cầm tay chín ô, đổi ngoại hình theo mùa của thế giới và quyết định hiệu ứng thi pháp bằng vật phẩm ở ô đầu tiên. Nó gây 36 sát thương, khi trang bị tốc độ chạy thành 1,25 lần, và hồi ma lực cho người cầm với tốc độ 5 mỗi 0,5 giây, tức 10 mỗi giây.
+获取与基础属性	Cách nhận và thuộc tính cơ bản
+关闭“沉浸模式”时，获得对应权限的玩家可以使用以下材料制作：	Khi tắt “Chế độ nhập vai”, người chơi có quyền tương ứng có thể chế tạo bằng các nguyên liệu sau:
+<0/>彩虹宝石×1。	<0/>Đá Quý Ánh Kim×1.
+<0/>活木头×4。	<0/>Gỗ sống×4.
+该配方只在“沉浸模式”关闭时注册；这是默认设置。制作时会核验玩家权限，成功制作的物品会记录制作标记。	Công thức này chỉ đăng ký khi “Chế độ nhập vai” tắt; đây là thiết lập mặc định. Khi chế tạo sẽ kiểm tra quyền của người chơi, vật phẩm chế tạo thành công sẽ ghi dấu chế tạo.
+装备后自动打开九格容器，卸下时关闭。武器没有使用次数，普通攻击、施法和容器操作均不会消耗耐久。	Sau khi trang bị tự mở hộp chín ô, tháo ra thì đóng. Vũ khí không có số lần dùng, đánh thường, thi pháp và thao tác hộp đều không tốn độ bền.
+容器与施法	Hộp chứa và thi pháp
+九格容器只有第一格决定当前模式。装备后对目标位置施法，四时生会读取第一格物品并执行相应效果；除种植、成林与整叠部署外，作为触媒的第一格物品不会被消耗。	Hộp chín ô chỉ ô đầu tiên quyết định chế độ hiện tại. Sau khi trang bị, thi pháp vào vị trí mục tiêu, Tứ Thời Sinh đọc vật phẩm ô đầu và thực hiện hiệu ứng tương ứng; trừ trồng trọt, tạo rừng và đặt cả chồng, vật phẩm ô đầu làm chất xúc tác không bị tiêu hao.
+“一键分配”会按连续放置的同类物品区段重新均分堆叠，便于整理九格种子。它不会改变第一格优先决定模式的规则。	“Chia một chạm” chia đều lại các chồng theo từng đoạn vật phẩm cùng loại đặt liên tiếp, tiện sắp xếp chín ô hạt giống. Nó không đổi quy tắc ô đầu tiên được ưu tiên quyết định chế độ.
+通用模式	Chế độ chung
+第一格物品	Vật phẩm ô đầu
+范围与消耗	Phạm vi và tiêu hao
+可种植种子或其他常规物品	Hạt giống trồng được hoặc vật phẩm thường khác
+农田地皮；不消耗魔力	Ô đất nông trại; không tốn ma lực
+清理目标农田上的土堆并重排为 3×3。九格中对应位置若放有可种植种子，会生成一株作物；每个位置会取出该格整叠种子，因此堆叠种子也只生成一株，其余同叠种子一并消失。	Dọn các ụ đất trên ruộng mục tiêu và sắp lại thành 3×3. Nếu vị trí tương ứng trong chín ô có hạt giống trồng được, sẽ sinh một cây; mỗi vị trí lấy ra cả chồng của ô đó, nên hạt giống xếp chồng cũng chỉ sinh một cây, phần còn lại của chồng biến mất.
+照料半径 25；生长半径 15；成功生长时消耗 75 魔力	Bán kính chăm sóc 25; bán kính sinh trưởng 15; tốn 75 ma lực khi sinh trưởng thành công
+免费照料范围内农作物；魔力至少 75 时再尝试推进附近非树木生长，至少一个目标有效才扣除魔力。	Chăm sóc miễn phí cây trồng trong phạm vi; khi ma lực ít nhất 75 thì thử thúc đẩy thêm sinh trưởng của thực vật không phải cây gỗ gần đó, có ít nhất một mục tiêu hợp lệ mới trừ ma lực.
+半径 45；标称消耗 200 魔力	Bán kính 45; tiêu hao danh nghĩa 200 ma lực
+对范围内大量可成长对象执行广域催熟。当前魔力至少 200 时扣除 200；低于 200 时效果仍会照常执行且不扣魔力。	Thúc chín diện rộng cho lượng lớn đối tượng sinh trưởng được trong phạm vi. Khi ma lực hiện tại ít nhất 200 thì trừ 200; dưới 200 thì hiệu ứng vẫn thực hiện bình thường và không trừ ma lực.
+半径 3；不消耗魔力	Bán kính 3; không tốn ma lực
+对每个可锤击目标执行一次普通锤击。	Đập thường một lần lên mỗi mục tiêu đập được.
+<0/>斧头、<1/>鹤嘴锄、<2/>捕虫网或<3/>铲子	<0/>Rìu, <1/>Cuốc Chim, <2/>Lưới Côn Trùng hoặc <3/>Xẻng
+半径 8；每个有效目标消耗 2 魔力	Bán kính 8; mỗi mục tiêu hợp lệ tốn 2 ma lực
+分别批量砍伐、采矿、捕捉或挖掘；对普通目标通常一次完成。魔力不足后，后续目标停止处理。	Lần lượt chặt, đào mỏ, bắt hoặc đào hàng loạt; với mục tiêu thường thì xong trong một lần. Hết ma lực thì các mục tiêu sau ngừng xử lý.
+<0/>松果或<1/>棕榈松果树芽	<0/>Quả Thông hoặc <1/>Mầm Cọ Chóp
+消耗 45 魔力	Tốn 45 ma lực
+消耗第一格整叠物品，在同一目标点生成等量树苗。	Tiêu hao cả chồng vật phẩm ô đầu, sinh số cây non tương ứng tại cùng một điểm mục tiêu.
+其他可部署物品	Vật phẩm đặt được khác
+不消耗魔力	Không tốn ma lực
+将第一格整叠物品全部部署到同一目标点，并绕过常规放置检查。地皮、便便桶和宝石树种子不适用。	Đặt cả chồng vật phẩm ô đầu vào cùng một điểm mục tiêu, bỏ qua kiểm tra đặt thông thường. Không áp dụng cho ô nền, Xô Bón Phân và hạt giống cây ngọc.
+半径 50；有效目标存在时消耗 45 魔力	Bán kính 50; tốn 45 ma lực khi có mục tiêu hợp lệ
+对范围内树木、树精守卫及其他可成长林业对象施放造林效果。	Thi triển hiệu ứng tạo rừng lên cây, Thần Rừng và các đối tượng lâm nghiệp sinh trưởng được khác trong phạm vi.
+半径 25；消耗 70 魔力	Bán kính 25; tốn 70 ma lực
+让每棵宝石树连续触发 4 次掉落。即使范围内没有目标也会扣除魔力。	Khiến mỗi cây ngọc kích hoạt rơi đồ 4 lần liên tiếp. Dù trong phạm vi không có mục tiêu vẫn trừ ma lực.
+使范围内每个蛛巢推进一个生长阶段。即使范围内没有目标也会扣除魔力。	Khiến mỗi tổ nhện trong phạm vi tiến một giai đoạn sinh trưởng. Dù trong phạm vi không có mục tiêu vẫn trừ ma lực.
+半径 4；消耗 70 魔力	Bán kính 4; tốn 70 ma lực
+每个目标优先推进一个生长阶段；否则恢复相当于最大值 30% 的工具或护甲耐久。即使没有有效目标也会扣除魔力。	Mỗi mục tiêu ưu tiên tiến một giai đoạn sinh trưởng; nếu không thì hồi độ bền công cụ hoặc giáp bằng 30% giá trị tối đa. Dù không có mục tiêu hợp lệ vẫn trừ ma lực.
+每个目标优先推进一个生长阶段；否则削减相当于最大值 30% 的工具或护甲耐久。即使没有有效目标也会扣除魔力。	Mỗi mục tiêu ưu tiên tiến một giai đoạn sinh trưởng; nếu không thì bào độ bền công cụ hoặc giáp bằng 30% giá trị tối đa. Dù không có mục tiêu hợp lệ vẫn trừ ma lực.
+同一次施法会继续检查所有符合条件的模式。某些触媒兼具可部署属性时，可能在触发专属效果后同时被整叠部署。	Cùng một lần thi pháp sẽ tiếp tục kiểm tra mọi chế độ đủ điều kiện. Khi một chất xúc tác cũng có thuộc tính đặt được, nó có thể vừa kích hoạt hiệu ứng riêng vừa bị đặt cả chồng.

@@ -1,0 +1,147 @@
+靠近 <0/>科学机器时，使用 <1/>仙人掌肉×10 制作。	Đứng gần <0/>Máy Khoa Học, dùng <1/>Xác Xương Rồng×10 để chế tạo.
+300 次攻击	300 lần tấn công
+荆棘范围	Phạm vi gai
+约 3	Khoảng 3
+荆棘基础伤害	Sát thương cơ bản của gai
+约 22.67	Khoảng 22,67
+每次近战命中后，会以持有者为中心释放一圈荆棘，对范围内每个有效敌人最多命中一次。荆棘会读取持有者的正常伤害倍率；它没有位面伤害，非 PvP 世界也不会伤害玩家或玩家随从。	Sau mỗi lần cận chiến trúng, lấy người cầm làm tâm phóng một vòng gai, đánh mỗi kẻ địch hợp lệ trong phạm vi tối đa một lần. Gai đọc hệ số sát thương bình thường của người cầm; nó không có sát thương vị diện, thế giới không PvP cũng không làm hại người chơi hay tùy tùng của người chơi.
+若近战与荆棘都命中同一目标、持有者伤害倍率为 1，一次攻击共造成约 64.67 点普通伤害。荆棘还可能同时命中周围其他敌人。	Nếu cận chiến và gai cùng trúng một mục tiêu, hệ số sát thương người cầm là 1, một đòn gây tổng khoảng 64,67 sát thương thường. Gai còn có thể đồng thời trúng các kẻ địch khác xung quanh.
+耐久耗尽时武器直接消失。仙人掌剑支持武器重铸；重铸后的面板伤害只改变近战部分，荆棘基础伤害仍约为 22.67。它没有移速、照明、主动技能或皮肤。	Hết độ bền thì vũ khí biến mất ngay. Kiếm Xương Rồng hỗ trợ rèn đúc vũ khí; sát thương bảng sau rèn đúc chỉ đổi phần cận chiến, sát thương cơ bản của gai vẫn khoảng 22,67. Nó không có tốc độ chạy, chiếu sáng, kỹ năng chủ động hay skin.
+仙人掌剑位于普通武器池。两个普通武器位从 29 件武器中无放回抽取；考虑 5% 饰品替换随机覆盖一个武器位后，单轮实际出现率约为 6.76%。基础售价为 42 回廊金币，再受契约与商店倍率影响。	Kiếm Xương Rồng nằm trong bể vũ khí thường. Hai ô vũ khí thường rút không hoàn lại từ 29 vũ khí; tính việc 5% thay bằng phụ kiện ghi đè ngẫu nhiên một ô vũ khí, tỉ lệ xuất hiện thực mỗi lượt khoảng 6,76%. Giá bán cơ bản 42 Tiền Vàng Hành Lang, còn chịu ảnh hưởng của khế ước và hệ số cửa hàng.
+回廊购买版会移除耐久限制，且不能带出回廊。	Bản mua trong hành lang bị gỡ giới hạn độ bền, và không mang ra khỏi hành lang được.
+一件拥有 70% 普通伤害减免和 650 耐久的头部护甲，也是仙人掌套装反击效果的触发部件。	Giáp đầu có 70% giảm sát thương thường và 650 độ bền, cũng là bộ phận kích hoạt hiệu ứng phản đòn của bộ Xương Rồng.
+靠近 <0/>炼金引擎时，使用 <1/>仙人掌肉×5和 <2/>绳子×1 制作。	Đứng gần <0/>Máy giả kim, dùng <1/>Xác Xương Rồng×5 và <2/>Dây thừng×1 để chế tạo.
+作为唯一护甲承受普通伤害时，650 点耐久约可覆盖 928.57 点减伤前伤害。它没有位面防御、保暖、理智或移速效果。	Khi là món giáp duy nhất chịu sát thương thường, 650 độ bền đỡ được khoảng 928,57 sát thương trước giảm. Nó không có phòng thủ vị diện, giữ ấm, tinh thần hay hiệu ứng tốc độ chạy.
+头盔生成时自身湿度为 80%，随后会按普通物品规则自然干燥；这不是 80% 防水，也不会降低佩戴者的潮湿增长。鬼魂作祟只会将其弹飞，不会加速腐烂。	Khi sinh ra mũ có độ ẩm 80%, sau đó khô tự nhiên theo quy tắc vật phẩm thường; đây không phải 80% chống nước, cũng không giảm mức tăng ẩm ướt của người đội. Hồn ma ám chỉ làm nó văng đi, không đẩy nhanh thối rữa.
+同时装备仙人掌护甲时，每次仙人掌头盔实际承受护甲损耗，都会以佩戴者为中心释放一圈荆棘。荆棘对约 3 范围内每个有效敌人最多命中一次，造成约 22.67 点普通伤害，并读取佩戴者的正常伤害倍率。胸甲受损而头盔未损失耐久时不会触发。	Khi trang bị cùng Giáp Ngực Xương Rồng, mỗi lần Mũ Xương Rồng thực sự chịu hao giáp, sẽ lấy người mặc làm tâm phóng một vòng gai. Gai đánh mỗi kẻ địch hợp lệ trong phạm vi khoảng 3 tối đa một lần, gây khoảng 22,67 sát thương thường, và đọc hệ số sát thương bình thường của người mặc. Khi giáp ngực hao mà mũ không mất độ bền thì không kích hoạt.
+仙人掌头盔位于 13 件头盔组成的商店池；每轮无放回抽取 5 件，基础出现率为 <0/>。基础售价为 7 回廊金币，再受契约与商店倍率影响。	Mũ Xương Rồng nằm trong bể cửa hàng gồm 13 mũ giáp; mỗi lượt rút không hoàn lại 5 món, tỉ lệ xuất hiện cơ bản là <0/>. Giá bán cơ bản 7 Tiền Vàng Hành Lang, còn chịu ảnh hưởng của khế ước và hệ số cửa hàng.
+回廊购买版仍有 650 耐久，可重复购买且不能带出回廊。仙人掌头盔没有皮肤。	Bản mua trong hành lang vẫn có 650 độ bền, mua lặp được và không mang ra khỏi hành lang được. Mũ Xương Rồng không có skin.
+一件通过战斗升级的饰品。初始即为 1 级；装备时每级增加 1 点最大生命，并使造成的伤害乘以 <0/>，其中 <1/> 为当前生效等级。	Phụ kiện nâng cấp qua chiến đấu. Ban đầu là cấp 1; khi trang bị mỗi cấp tăng 1 máu tối đa, và nhân sát thương gây ra với <0/>, trong đó <1/> là cấp đang có hiệu lực.
+靠近工匠作坊时，使用 <0/>红宝石×5、<1/>月亮碎片×15、<2/>告密的心×3和 <3><4/></3>猩红矿×120 制作。	Đứng gần Xưởng Thủ Công, dùng <0/>Ngọc Đỏ×5, <1/>Đá Vụn Trăng×15, <2/>Tim Mách Lẻo×3 và <3><4/></3>Quặng Huyết Hồng×120 để chế tạo.
+等级与属性	Cấp và thuộc tính
+默认等级上限为 200，可在世界配置中设为 20、50、100、200、500、999 或 9999。	Giới hạn cấp mặc định là 200, trong cấu hình thế giới đặt được 20, 50, 100, 200, 500, 999 hoặc 9999.
+生效等级	Cấp có hiệu lực
+最大生命加成	Cộng máu tối đa
+伤害倍率	Hệ số sát thương
+1.01 倍	1,01 lần
+约 1.220 倍	Khoảng 1,220 lần
+约 1.645 倍	Khoảng 1,645 lần
+约 2.705 倍	Khoảng 2,705 lần
+200（默认满级）	200 (cấp tối đa mặc định)
+约 7.316 倍	Khoảng 7,316 lần
+最大生命变化会保持角色当前生命百分比。卸下时只移除鲜血宝石自身提供的生命和伤害加成，不覆盖角色成长或其他装备效果；重新装备会按保存等级重新应用。	Thay đổi máu tối đa giữ nguyên tỉ lệ phần trăm máu hiện tại của nhân vật. Khi tháo chỉ gỡ phần cộng máu và sát thương của chính Huyết Ngọc, không ghi đè trưởng thành nhân vật hay hiệu ứng trang bị khác; trang bị lại sẽ áp lại theo cấp đã lưu.
+鲜血宝石的等级和击杀进度都会保存。若将配置上限调低到现有保存等级以下，实际保存等级不会下降，但生效生命与伤害按新上限截断；名称仍显示保存等级并标记满级。	Cấp và tiến độ hạ gục của Huyết Ngọc đều được lưu. Nếu hạ giới hạn cấu hình xuống dưới cấp đang lưu, cấp lưu thực tế không giảm, nhưng máu và sát thương có hiệu lực bị cắt theo giới hạn mới; tên vẫn hiển thị cấp lưu và đánh dấu đầy cấp.
+击杀进度	Tiến độ hạ gục
+佩戴者命中目标后，会为当前宝石留下持续 30 秒的击杀标记。目标在标记有效期内死亡即可计分，不要求佩戴者完成最后一击：普通目标增加 1 点，具有史诗标签的目标增加 5 点。	Sau khi người đeo đánh trúng mục tiêu, sẽ để lại dấu hạ gục kéo dài 30 giây cho viên ngọc hiện tại. Mục tiêu chết trong thời gian dấu còn hiệu lực là được tính điểm, không yêu cầu người đeo ra đòn kết liễu: mục tiêu thường thêm 1 điểm, mục tiêu có nhãn sử thi thêm 5 điểm.
+每累计 100 点进度提升 1 级并扣除 100 点。一次死亡最多触发一次升级；升级后若仍剩余 100 点以上，需要后续有效死亡再次触发升级检查。	Cứ tích 100 điểm tiến độ thì lên 1 cấp và trừ 100 điểm. Một lần chết chỉ kích hoạt tối đa một lần lên cấp; nếu lên cấp rồi vẫn còn hơn 100 điểm, cần lần chết hợp lệ sau mới kích hoạt kiểm tra lên cấp tiếp.
+多名佩戴者可同时标记同一目标；目标死亡时，每颗仍有效且标记未过期的宝石都会分别获得进度。重新命中会把该宝石对目标的 30 秒标记刷新。	Nhiều người đeo có thể cùng đánh dấu một mục tiêu; khi mục tiêu chết, mỗi viên ngọc còn hợp lệ và dấu chưa hết hạn đều nhận tiến độ riêng. Đánh trúng lại sẽ làm mới dấu 30 giây của viên ngọc đó trên mục tiêu.
+达到当前配置上限后，击杀进度仍会继续累计并存档，但不再扣除或升级。之后调高上限时，仍需再完成一次有效击杀才会进行一次升级检查。	Sau khi đạt giới hạn cấu hình hiện tại, tiến độ hạ gục vẫn tiếp tục tích và lưu, nhưng không trừ hay lên cấp nữa. Sau này nâng giới hạn, vẫn cần thêm một lần hạ gục hợp lệ mới kiểm tra lên cấp một lần.
+鲜血宝石没有耐久、主动技能、照明、移速或皮肤，并支持饰品重铸；默认重铸词条上限为 1，可配置为 1 至 10。	Huyết Ngọc không có độ bền, kỹ năng chủ động, chiếu sáng, tốc độ chạy hay skin, và hỗ trợ rèn đúc phụ kiện; giới hạn dòng rèn đúc mặc định 1, cấu hình được từ 1 đến 10.
+一种由小机器人法杖召唤的飞行战斗随从，会跟随主人并用电击废料弹攻击威胁主人或自身的敌人。每台占用 1 个召唤栏。	Tùy tùng chiến đấu biết bay do Trượng Người Máy Tí Hon triệu hồi, đi theo chủ và dùng Đạn Điện Phế Liệu tấn công kẻ địch đe dọa chủ hoặc bản thân. Mỗi con chiếm 1 ô triệu hồi.
+装备小机器人法杖后，可对有效地面或水面位置快速施法。每次施法最多尝试召唤 4 台，但会在召唤栏用尽后停止成功生成；默认只有 1 个空闲召唤栏时，通常只能得到 1 台。	Sau khi trang bị Trượng Người Máy Tí Hon, có thể thi pháp nhanh vào vị trí hợp lệ trên đất hoặc mặt nước. Mỗi lần thi pháp thử triệu hồi tối đa 4 con, nhưng sẽ ngừng sinh thành công khi hết ô triệu hồi; mặc định chỉ có 1 ô trống thì thường chỉ được 1 con.
+法杖每次施法固定消耗 5 点耐久，无论实际成功召唤 0、1 或更多台。没有空闲召唤栏时仍会消耗耐久。	Pháp trượng mỗi lần thi pháp tốn cố định 5 độ bền, bất kể thực tế triệu hồi thành công 0, 1 hay nhiều con. Không có ô triệu hồi trống vẫn tốn độ bền.
+攻击间隔	Khoảng cách đánh
+2 秒	2 giây
+1，但处于无敌状态	1, nhưng đang ở trạng thái vô địch
+机器人发射 <0/>电击废料弹。弹体自身覆盖机器人武器上标记的 27 点伤害，实际基础伤害为 39.1；对非电击免疫目标，干燥时乘以 1.2，造成 46.92 点普通伤害，完全潮湿时乘以 1.9，造成 74.29 点，再乘主人当前的召唤伤害倍率。	Robot bắn <0/>Đạn Điện Phế Liệu. Bản thân đạn ghi đè 27 sát thương ghi trên vũ khí của robot, sát thương cơ bản thực là 39,1; với mục tiêu không miễn nhiễm điện, khi khô nhân 1,2, gây 46,92 sát thương thường, khi ướt hoàn toàn nhân 1,9, gây 74,29, rồi nhân hệ số sát thương triệu hồi hiện tại của chủ.
+机器人只会主动选择正在攻击主人或机器人的目标。保持目标时要求主人位于约 14 距离内，单次追击最长 15 秒；平时会保持约 2–6 距离跟随。它不会主动采集、搬运或扫描资源。	Robot chỉ chủ động chọn mục tiêu đang tấn công chủ hoặc robot. Để giữ mục tiêu, chủ phải ở trong khoảng cách 14, một đợt truy đánh dài nhất 15 giây; bình thường giữ khoảng cách khoảng 2–6 đi theo. Nó không chủ động thu hái, khuân vác hay quét tài nguyên.
+机器人具有无敌状态、100%生命吸收与火焰伤害免疫，通常无法被常规伤害杀死；敌人也不会把它作为常规主动攻击目标。	Robot có trạng thái vô địch, 100% hấp thụ máu và miễn nhiễm sát thương lửa, thường không thể bị sát thương thông thường giết; kẻ địch cũng không coi nó là mục tiêu chủ động tấn công thông thường.
+持续与清除	Duy trì và gỡ bỏ
+小机器人自身没有 30 秒消失计时，会持续存在。使用“清除随从”按钮、主人死亡、主人实体移除或服务器重载时，机器人会消失并释放召唤栏；它不会随存档恢复。	Bản thân Người Máy Tí Hon không có bộ đếm biến mất 30 giây, sẽ tồn tại liên tục. Khi dùng nút “Xóa tùy tùng”, chủ chết, thực thể chủ bị gỡ hoặc máy chủ tải lại, robot biến mất và giải phóng ô triệu hồi; nó không được khôi phục theo dữ liệu lưu.
+小机器人法杖位于召唤武器位的 10 件武器池。考虑 5% 饰品替换随机覆盖一个武器位后，单轮实际出现率约为 9.9%，基础售价为 108 回廊金币。回廊内召唤的小机器人行为与伤害规则相同，并受该局召唤属性影响。	Trượng Người Máy Tí Hon nằm trong bể 10 vũ khí của ô vũ khí triệu hồi. Tính việc 5% thay bằng phụ kiện ghi đè ngẫu nhiên một ô vũ khí, tỉ lệ xuất hiện thực mỗi lượt khoảng 9,9%, giá bán cơ bản 108 Tiền Vàng Hành Lang. Hành vi và quy tắc sát thương của Người Máy Tí Hon triệu hồi trong hành lang giống vậy, và chịu ảnh hưởng thuộc tính triệu hồi của ván đó.
+一把用于召唤<0>小机器人</0>的无伤害法杖。它可对地面或水面位置快速施法，每次最多尝试召唤 4 台机器人。	Pháp trượng không sát thương dùng để triệu hồi <0>Người Máy Tí Hon</0>. Nó thi pháp nhanh được vào vị trí trên đất hoặc mặt nước, mỗi lần thử triệu hồi tối đa 4 robot.
+靠近 <0/>炼金引擎时，使用 <1/>废料×8和 <2/>电子元件×4 制作。	Đứng gần <0/>Máy giả kim, dùng <1/>Sắt Vụn×8 và <2/>Doodad Điện×4 để chế tạo.
+直接攻击伤害	Sát thương tấn công trực tiếp
+每次施法消耗	Tiêu hao mỗi lần thi pháp
+5 耐久	5 độ bền
+理论施法次数	Số lần thi pháp lý thuyết
+70 次	70 lần
+直接攻击没有额外效果。耐久耗尽时法杖直接消失。	Tấn công trực tiếp không có hiệu ứng thêm. Hết độ bền thì pháp trượng biến mất ngay.
+每次施法会围绕所选位置约 3 距离依次尝试生成 4 台小机器人。每台机器人占用 1 个召唤栏；空闲栏位不足时，后续生成尝试失败。默认只有 1 个空闲召唤栏时，一次通常只召出 1 台。	Mỗi lần thi pháp lần lượt thử sinh 4 Người Máy Tí Hon ở khoảng cách khoảng 3 quanh vị trí đã chọn. Mỗi robot chiếm 1 ô triệu hồi; khi không đủ ô trống, các lần thử sinh sau thất bại. Mặc định chỉ có 1 ô trống thì một lần thường chỉ gọi ra 1 con.
+法杖无论实际成功召出 0、1 或更多台，都会固定消耗 5 耐久。施法没有冷却、魔力或额外材料消耗；即使召唤栏已满，仍可执行施法并损失耐久。	Dù thực tế gọi ra thành công 0, 1 hay nhiều con, pháp trượng đều tốn cố định 5 độ bền. Thi pháp không có hồi chiêu, tiêu hao ma lực hay nguyên liệu thêm; dù ô triệu hồi đã đầy vẫn thi pháp được và mất độ bền.
+法杖支持武器重铸并带召唤杖分类，可抽取召唤专属词条。百分比武器伤害词条不会让 0 点直接攻击产生伤害；召唤伤害与召唤破甲词条则通过持有者属性影响机器人。	Pháp trượng hỗ trợ rèn đúc vũ khí và thuộc loại trượng triệu hồi, rút được dòng riêng cho triệu hồi. Dòng phần trăm sát thương vũ khí không làm đòn trực tiếp 0 điểm sinh sát thương; dòng sát thương triệu hồi và phá giáp triệu hồi ảnh hưởng robot qua thuộc tính người cầm.
+小机器人法杖位于召唤武器位的 10 件武器池。考虑 5% 饰品替换随机覆盖一个武器位后，单轮实际出现率约为 9.9%。商店按机器人的 27 点登记伤害计算基础售价，为 108 回廊金币。	Trượng Người Máy Tí Hon nằm trong bể 10 vũ khí của ô vũ khí triệu hồi. Tính việc 5% thay bằng phụ kiện ghi đè ngẫu nhiên một ô vũ khí, tỉ lệ xuất hiện thực mỗi lượt khoảng 9,9%. Cửa hàng tính giá bán cơ bản theo 27 sát thương đăng ký của robot, là 108 Tiền Vàng Hành Lang.
+一件占用饰品栏的防诅咒饰品。装备后可阻止新的猴子诅咒计数施加到佩戴者身上。	Phụ kiện chống nguyền chiếm ô phụ kiện. Khi trang bị ngăn được số đếm lời nguyền khỉ mới áp lên người đeo.
+靠近工匠作坊时，使用 <0/>紫宝石×5和 <1/>噩梦燃料×5 制作。	Đứng gần Xưởng Thủ Công, dùng <0/>Ngọc Tím×5 và <1/>Nhiên Liệu Ác Mộng×5 để chế tạo.
+装备时获得诅咒免疫标记，卸下时移除。原版诅咒饰品尝试附着时仍可能进入物品栏，但不会增加猴子诅咒计数，也不会因这次附着触发猴子形态变化。	Khi trang bị nhận dấu miễn nhiễm lời nguyền, tháo ra thì gỡ. Khi vật nguyền của game gốc thử bám vào vẫn có thể vào kho đồ, nhưng không tăng số đếm lời nguyền khỉ, cũng không vì lần bám này mà kích hoạt biến đổi hình khỉ.
+邪眼不会清除装备前已经累积的猴子诅咒，不会自动移除背包中的诅咒饰品，也不阻止诅咒饰品强制靠近或占用物品栏。已经变成芜猴的玩家装备邪眼也不会立即恢复。	Tà Nhãn không xóa lời nguyền khỉ đã tích trước khi trang bị, không tự gỡ vật nguyền trong balo, cũng không ngăn vật nguyền cưỡng bức lại gần hay chiếm kho đồ. Người chơi đã biến thành khỉ Wonkey đeo Tà Nhãn cũng không phục hồi ngay.
+该免疫只拦截原版诅咒组件的施加流程，不会免疫恐慌、诅咒焰、鱼人诅咒或其他普通减益。	Miễn nhiễm này chỉ chặn quy trình áp của thành phần lời nguyền game gốc, không miễn nhiễm Hoảng Loạn, Lửa Nguyền, lời nguyền người cá hay các hiệu ứng bất lợi thường khác.
+邪眼没有耐久、主动技能、照明、移速或皮肤，并支持饰品重铸；默认重铸词条上限为 1，可配置为 1 至 10。	Tà Nhãn không có độ bền, kỹ năng chủ động, chiếu sáng, tốc độ chạy hay skin, và hỗ trợ rèn đúc phụ kiện; giới hạn dòng rèn đúc mặc định 1, cấu hình được từ 1 đến 10.
+在工匠作坊制作<0>反诅咒咒语</0>时，需要消耗邪眼×1和扩音器×1。反诅咒咒语会进一步移除已有诅咒饰品，因此与邪眼的单纯防止新诅咒不同。	Khi chế tạo <0>Chú Ngữ Giải Nguyền</0> ở Xưởng Thủ Công, cần tốn Tà Nhãn×1 và Loa Phóng Thanh×1. Chú Ngữ Giải Nguyền còn gỡ thêm vật nguyền đã có, nên khác với việc Tà Nhãn chỉ đơn thuần ngăn lời nguyền mới.
+一件偏向战斗与机械角色续航的饰品。装备后提高伤害与生存能力，使通常攻击带电，并能快速补充 WX-78 的电量。	Phụ kiện thiên về chiến đấu và sức bền cho nhân vật máy. Khi trang bị tăng sát thương và khả năng sống sót, khiến đòn đánh thường mang điện, và bổ sung nhanh điện cho WX-78.
+靠近激活探测器时，使用<0>碎裂核心</0>×1、<1/>硬化橡胶塞×2、<2/>机器人玩偶×2和<3>神圣锭</3>×128制作。	Đứng gần Máy Dò Đã Kích Hoạt, dùng <0>Lõi Vỡ Nát</0>×1, <1/>Nút Cao Su Cứng×2, <2/>Rô bốt dối lừa×2 và <3>Thỏi Thần Thánh</3>×128 để chế tạo.
+装备后，佩戴者造成的伤害变为原来的1.5倍，受到的剩余伤害降低20%，并获得绝缘效果。绝缘只在星航核心直接装备于饰品栏时成立。	Sau khi trang bị, sát thương người đeo gây ra thành 1,5 lần ban đầu, sát thương còn lại phải chịu giảm 20%, và nhận hiệu ứng cách điện. Cách điện chỉ đúng khi Lõi Tinh Hàng được trang bị trực tiếp ở ô phụ kiện.
+佩戴者通常攻击会转为电击伤害，并在身上显示持续的电弧特效。对不免疫电击的目标，电击倍率会随目标湿度从1.5倍提高至2.5倍；叠加星航核心自身的伤害倍率后，攻击干燥目标约为原始伤害的2.25倍，攻击完全潮湿目标约为3.75倍。电击免疫目标不会获得这层电击增伤，但仍会受到星航核心本身的1.5倍伤害修正。	Đòn đánh thường của người đeo chuyển thành sát thương điện, và trên người hiện hiệu ứng hồ quang liên tục. Với mục tiêu không miễn nhiễm điện, hệ số điện tăng theo độ ẩm mục tiêu từ 1,5 lần đến 2,5 lần; cộng dồn hệ số sát thương của chính Lõi Tinh Hàng, đánh mục tiêu khô khoảng 2,25 lần sát thương gốc, đánh mục tiêu ướt hoàn toàn khoảng 3,75 lần. Mục tiêu miễn nhiễm điện không chịu tầng tăng sát thương điện này, nhưng vẫn chịu hiệu chỉnh sát thương 1,5 lần của bản thân Lõi Tinh Hàng.
+带有明确伤害类型的特殊攻击可能保留自身类型，不一定转为电击。	Đòn đặc biệt có loại sát thương xác định có thể giữ loại của nó, không nhất định chuyển thành điện.
+WX-78充电	Sạc cho WX-78
+WX-78在电量未满时装备星航核心，会先获得2点电量；之后每0.5秒补充5点，相当于每秒10点，直到电量充满。卸下后立即停止充电。	WX-78 trang bị Lõi Tinh Hàng khi pin chưa đầy sẽ nhận 2 điểm điện trước; sau đó cứ 0,5 giây bổ sung 5 điểm, tức 10 điểm mỗi giây, đến khi đầy pin. Tháo ra thì ngừng sạc ngay.
+其他角色没有电量组件，因此不会获得充电效果，但伤害、减伤、电击和绝缘仍正常生效。	Nhân vật khác không có thành phần điện, nên không nhận hiệu ứng sạc, nhưng sát thương, giảm sát thương, điện giật và cách điện vẫn có hiệu lực bình thường.
+直接装备星航核心，或把它放入已装备的<0>瓶装噩梦</0>、<1>恶魔之心</1>或<2>失衡</2>中，都会应用伤害、减伤、电击和 WX-78 充电回调。	Trang bị trực tiếp Lõi Tinh Hàng, hoặc bỏ nó vào <0>Ác Mộng Trong Chai</0>, <1>Trái Tim Ác Quỷ</1> hay <2>Mất Cân Bằng</2> đang trang bị, đều áp hàm gọi sát thương, giảm sát thương, điện giật và sạc điện WX-78.
+容器代理并不是真正装备星航核心，因此不会获得绝缘效果。电弧特效仍会跟随佩戴者显示。	Hộp áp thay không phải là thực sự trang bị Lõi Tinh Hàng, nên không nhận hiệu ứng cách điện. Hiệu ứng hồ quang vẫn hiển thị đi theo người đeo.
+星航核心没有耐久、主动技能或皮肤，并支持饰品重铸；默认重铸词条上限为1，可配置为1至10。	Lõi Tinh Hàng không có độ bền, kỹ năng chủ động hay skin, và hỗ trợ rèn đúc phụ kiện; giới hạn dòng rèn đúc mặc định 1, cấu hình được từ 1 đến 10.
+一把每次命中都会召来落星的近战武器。它没有耐久限制，并在装备时提高15%移动速度。	Vũ khí cận chiến mỗi lần trúng đều gọi sao rơi. Nó không giới hạn độ bền, và khi trang bị tăng 15% tốc độ chạy.
+靠近炼金引擎时，使用<0/>月岩×40制作。	Đứng gần Máy giả kim, dùng <0/>Đá Mặt Trăng×40 để chế tạo.
+敲碎月岛陨石形成的岩石时，另有基础2%概率掉落1把星怒。该独立概率会受最后敲击者的幸运值修正。	Khi đập vỡ đá tạo từ thiên thạch ở đảo trăng, còn có xác suất cơ bản 2% rơi 1 Tinh Nộ. Xác suất độc lập này được hiệu chỉnh theo may mắn của người đập cuối.
+星怒的近战伤害为66。每次成功命中目标都会在目标当时的位置生成1颗落星；落星先显示预警阴影，约1.33秒后坠落。	Sát thương cận chiến của Tinh Nộ là 66. Mỗi lần đánh trúng thành công sinh 1 sao rơi tại vị trí mục tiêu lúc đó; sao rơi hiện bóng cảnh báo trước, sau khoảng 1,33 giây mới rơi xuống.
+落星对落点周围5范围内的有效目标造成固定50普通伤害，因此原目标留在落点时，一次攻击通常合计造成116普通伤害。落星不会追踪已经移动的目标。	Sao rơi gây 50 sát thương thường cố định cho mục tiêu hợp lệ trong phạm vi 5 quanh điểm rơi, nên khi mục tiêu cũ đứng lại ở điểm rơi, một đòn thường gây tổng 116 sát thương thường. Sao rơi không đuổi theo mục tiêu đã di chuyển.
+落星不会伤害玩家，但没有排除玩家随从，可能击中落点附近的友方随从。落点在无效地面或水面上时只产生水花，不造成范围伤害。	Sao rơi không làm hại người chơi, nhưng không loại tùy tùng của người chơi, có thể trúng tùy tùng phe mình gần điểm rơi. Khi điểm rơi ở mặt đất không hợp lệ hoặc trên nước thì chỉ tóe nước, không gây sát thương phạm vi.
+落星伤害由落星本身结算，不读取持有者的伤害倍率。重铸伤害词条只强化66点近战本体，不会提高固定50点落星伤害。	Sát thương sao rơi do chính sao rơi tính, không đọc hệ số sát thương của người cầm. Dòng sát thương rèn đúc chỉ cường hóa 66 điểm cận chiến, không tăng 50 sát thương sao rơi cố định.
+星怒支持武器重铸并带近战分类；默认重铸词条上限为1，可配置为1至10。它没有主动技能或皮肤。	Tinh Nộ hỗ trợ rèn đúc vũ khí và thuộc loại cận chiến; giới hạn dòng rèn đúc mặc định 1, cấu hình được từ 1 đến 10. Nó không có kỹ năng chủ động hay skin.
+制作<0>破碎方舟</0>和<1>天顶剑</1>时，各需要消耗星怒×1。	Chế tạo <0>Con Thuyền Vỡ Nát</0> và <1>Kiếm Thiên Đỉnh</1>, mỗi thứ cần tốn Tinh Nộ×1.
+一把受专属权限限制的远程镰刀。它投出不追踪目标的高速本体，在命中后寻找其他敌对目标连续折返，并随每次命中追加基于目标已损失生命的伤害。	Lưỡi hái tầm xa bị giới hạn bởi quyền riêng. Nó ném ra thân chính tốc độ cao không truy đuổi mục tiêu, sau khi trúng thì tìm mục tiêu thù địch khác để bật qua lại liên tục, và mỗi lần trúng cộng thêm sát thương dựa trên máu đã mất của mục tiêu.
+该配方只在“沉浸模式”关闭时注册；这是默认设置。制作无需靠近科技站，但会核验制作者是否拥有星神之杀权限。	Công thức này chỉ đăng ký khi “Chế độ nhập vai” tắt; đây là thiết lập mặc định. Chế tạo không cần đứng gần trạm khoa học, nhưng sẽ kiểm tra người chế tạo có quyền Tinh Thần Chi Sát không.
+“星流系列武器制作配方”配置决定材料：	Cấu hình “Công thức chế tạo vũ khí dòng Tinh Lưu” quyết định nguyên liệu:
+难度	Độ khó
+<0/>暗影收割者×1、<1>神圣锭</1>×45	<0/>Lưỡi Hái Bóng Đêm×1, <1>Thỏi Thần Thánh</1>×45
+<0/>暗影收割者×1、<1>神圣锭</1>×45、<2/>充能火花柜×15	<0/>Lưỡi Hái Bóng Đêm×1, <1>Thỏi Thần Thánh</1>×45, <2/>Hòm Thu Tia Sáng×15
+成功制作的成品会记录制作标记，且该标记随存档保留。没有正常制作标记的生成物在尝试装备时会直接消失；合法成品由没有权限的玩家装备时，会在约0.1秒后被强制丢到地面。	Thành phẩm chế tạo thành công sẽ ghi dấu chế tạo, và dấu được giữ theo dữ liệu lưu. Vật phẩm sinh ra không có dấu chế tạo hợp lệ sẽ biến mất ngay khi thử trang bị; thành phẩm hợp lệ do người chơi không có quyền trang bị sẽ bị buộc ném xuống đất sau khoảng 0,1 giây.
+星神之杀没有耐久，基础伤害为280，攻击距离为20，装备时移动速度变为1.55倍。投掷物速度为25，单段飞行距离上限为30，并在生成6秒后消失。	Tinh Thần Chi Sát không có độ bền, sát thương cơ bản 280, tầm đánh 20, khi trang bị tốc độ chạy thành 1,55 lần. Vật ném có tốc độ 25, giới hạn khoảng bay mỗi đoạn 30, và biến mất sau khi sinh 6 giây.
+投掷物不追踪移动中的目标，只沿出手时锁定的方向直线飞行；目标及时侧移时可以躲开。命中后会在30范围内选择另一名可攻击且非友方的目标，以更高速度折返。弹跳不会选择玩家、随从、飞行单位、墙体或不可选中的目标。	Vật ném không truy đuổi mục tiêu đang di chuyển, chỉ bay thẳng theo hướng khóa lúc ra tay; mục tiêu né ngang kịp thời thì tránh được. Sau khi trúng sẽ chọn một mục tiêu khác tấn công được và không phải phe mình trong phạm vi 30, bật qua với tốc độ cao hơn. Cú bật không chọn người chơi, tùy tùng, đơn vị bay, tường hay mục tiêu không chọn được.
+每次命中先造成受持有者伤害倍率影响的280点普通伤害，再追加一段伤害：目标当时已损失生命的3%，除以其剩余内置吸收比例。这段追加伤害跳过伤害吸收，因此目标生命越低、内置吸收越高，追加扣血越多。	Mỗi lần trúng trước hết gây 280 sát thương thường chịu ảnh hưởng hệ số sát thương người cầm, rồi cộng thêm một đoạn sát thương: 3% máu đã mất của mục tiêu lúc đó, chia cho tỉ lệ hấp thụ cố hữu còn lại của nó. Đoạn sát thương thêm này bỏ qua hấp thụ sát thương, nên máu mục tiêu càng thấp, hấp thụ cố hữu càng cao thì trừ máu thêm càng nhiều.
+当前实现没有生成描述中提到的额外幻影镰刀；只有主投掷物本身持续折返。	Bản cài đặt hiện tại không sinh lưỡi hái ảo ảnh thêm được nhắc trong mô tả; chỉ có bản thân vật ném chính bật liên tục.
+弹跳边界	Giới hạn bật nảy
+主投掷物初始记录5次弹跳；装备<0/>亮茄头盔时初始值为7。但当前终止阈值并不是0，而是-93，因此理论命中上限分别为99次和101次，而不是通常理解的6次和8次总命中。	Vật ném chính ban đầu ghi 5 lần bật; khi trang bị <0/>Nón Ánh Sáng giá trị ban đầu là 7. Nhưng ngưỡng kết thúc hiện tại không phải 0 mà là -93, nên giới hạn trúng lý thuyết lần lượt là 99 và 101 lần, không phải tổng 6 và 8 lần trúng như thường hiểu.
+实际命中数通常远低于理论上限：只有一个有效目标时，首次命中后便会消失；至少有两个目标时才可能来回折返，并且仍受6秒总寿命、每次折返前0.1秒延迟、飞行距离和目标有效性限制。	Số lần trúng thực thường thấp xa giới hạn lý thuyết: khi chỉ có một mục tiêu hợp lệ, trúng lần đầu xong là biến mất; có ít nhất hai mục tiêu mới có thể bật qua lại, và vẫn bị giới hạn bởi tổng tuổi thọ 6 giây, độ trễ 0,1 giây trước mỗi lần bật, khoảng bay và tính hợp lệ của mục tiêu.
+默认“仅兼容的武器重铸”设置下，星神之杀不属于兼容名单，不能重铸。服务器改为“让所有武器可重铸”后，它才会获得通用武器重铸能力。	Ở thiết lập mặc định “Chỉ rèn đúc vũ khí tương thích”, Tinh Thần Chi Sát không thuộc danh sách tương thích, không rèn đúc được. Khi máy chủ đổi thành “Cho phép rèn đúc mọi vũ khí”, nó mới có khả năng rèn đúc vũ khí chung.
+装备时会在镰刀周围显示红橙色火焰。它没有主动技能或额外皮肤。	Khi trang bị, quanh lưỡi hái hiện lửa đỏ cam. Nó không có kỹ năng chủ động hay skin thêm.
+一件以降低输出换取生存和受击反击的饰品。装备后减少20%承受伤害，但自身造成的伤害降至原来的90%。	Phụ kiện hạ đầu ra để đổi lấy sinh tồn và phản đòn khi bị đánh. Sau khi trang bị giảm 20% sát thương phải chịu, nhưng sát thương bản thân gây ra giảm còn 90% ban đầu.
+靠近工匠作坊时，使用<0/>噩梦燃料×40和光明之魂×40制作。	Đứng gần Xưởng Thủ Công, dùng <0/>Nhiên Liệu Ác Mộng×40 và Linh Hồn Ánh Sáng×40 để chế tạo.
+受击落星	Sao rơi khi bị đánh
+佩戴者受到攻击时，会以自己当时的位置为落点召来2至4颗落星，并开始5秒共享冷却。冷却期间再次受击不会生成落星；卸下斗篷不会清除已经开始的冷却。	Khi người đeo bị tấn công, sẽ lấy vị trí bản thân lúc đó làm điểm rơi gọi 2 đến 4 sao rơi, và bắt đầu hồi chiêu chung 5 giây. Bị đánh tiếp trong thời gian hồi không sinh sao rơi; tháo áo choàng không xóa hồi chiêu đã bắt đầu.
+每次触发固定生成2颗，另有两个互相独立的追加判定：50%概率增加第3颗，30%概率增加第4颗。	Mỗi lần kích hoạt sinh cố định 2 sao, thêm hai lần xét bổ sung độc lập nhau: 50% xác suất thêm sao thứ 3, 30% xác suất thêm sao thứ 4.
+落星数量	Số sao rơi
+同一目标完整承受的固定伤害	Sát thương cố định cùng một mục tiêu chịu trọn
+2颗	2 sao
+3颗	3 sao
+4颗	4 sao
+平均每次触发生成2.8颗落星，对留在落点的同一目标平均造成140普通伤害。每颗落星约1.33秒后坠落，在落点周围5范围造成固定50普通伤害；伤害不读取佩戴者的伤害倍率。	Trung bình mỗi lần kích hoạt sinh 2,8 sao rơi, gây trung bình 140 sát thương thường cho cùng một mục tiêu đứng lại ở điểm rơi. Mỗi sao rơi xuống sau khoảng 1,33 giây, gây 50 sát thương thường cố định trong phạm vi 5 quanh điểm rơi; sát thương không đọc hệ số sát thương người đeo.
+落星不会伤害玩家，但没有排除玩家随从，可能击中佩戴者附近的友方随从。佩戴者或敌人及时离开原位置也能避开伤害；落点在无效地面或水面上时只产生水花。	Sao rơi không làm hại người chơi, nhưng không loại tùy tùng của người chơi, có thể trúng tùy tùng phe mình gần người đeo. Người đeo hoặc kẻ địch rời vị trí cũ kịp thời cũng tránh được sát thương; điểm rơi ở mặt đất không hợp lệ hoặc trên nước chỉ tóe nước.
+饰品容器与重铸	Hộp phụ kiện và rèn đúc
+直接装备星星斗篷，或把它放入已装备的<0>瓶装噩梦</0>、<1>恶魔之心</1>或<2>失衡</2>中，都会应用减伤、伤害降低和受击落星。冷却记录在佩戴者身上，因此不同启用方式共享同一个5秒计时。	Trang bị trực tiếp Áo Choàng Sao, hoặc bỏ nó vào <0>Ác Mộng Trong Chai</0>, <1>Trái Tim Ác Quỷ</1> hay <2>Mất Cân Bằng</2> đang trang bị, đều áp giảm sát thương nhận, giảm sát thương gây ra và sao rơi khi bị đánh. Hồi chiêu được ghi trên người đeo, nên các cách bật khác nhau dùng chung một bộ đếm 5 giây.
+星星斗篷没有耐久、主动技能或皮肤，并支持饰品重铸；默认重铸词条上限为1，可配置为1至10。	Áo Choàng Sao không có độ bền, kỹ năng chủ động hay skin, và hỗ trợ rèn đúc phụ kiện; giới hạn dòng rèn đúc mặc định 1, cấu hình được từ 1 đến 10.
+一件可与猩红胸甲组成回复套装的头部护甲。单独装备时只提供80%普通伤害减免和3250耐久；套装的增伤、受伤惩罚与延迟治疗均由头盔实际损失耐久触发。	Giáp đầu có thể hợp với Giáp Ngực Huyết Hồng thành bộ hồi phục. Mặc riêng chỉ cho 80% giảm sát thương thường và 3250 độ bền; tăng sát thương, phạt sát thương nhận và hồi máu trễ của bộ đều do mũ thực sự mất độ bền kích hoạt.
+获取与护甲	Cách nhận và giáp
+靠近<0/>炼金引擎时，使用<1>猩红锭</1>×5制作。	Đứng gần <0/>Máy giả kim, dùng <1>Thỏi Huyết Hồng</1>×5 để chế tạo.
+单独承受普通伤害时，每100点减伤前伤害消耗80耐久并使佩戴者失去20生命；满耐久约可覆盖4062.5点减伤前普通伤害。头盔没有防水、保暖、理智或移速效果。	Khi chịu sát thương thường một mình, cứ 100 sát thương trước giảm thì tốn 80 độ bền và khiến người đội mất 20 máu; đầy độ bền đỡ được khoảng 4062,5 sát thương thường trước giảm. Mũ không có chống nước, giữ ấm, tinh thần hay hiệu ứng tốc độ chạy.
+猩红套装	Bộ Huyết Hồng
+同时装备猩红头盔与猩红胸甲后，套装才会启用。两件护甲均为80%减伤，原版护甲分摊会把被吸收的80%伤害平均分给两件：每100点减伤前普通伤害，各损失40耐久。	Bộ chỉ bật khi trang bị cùng Mũ Huyết Hồng và Giáp Ngực Huyết Hồng. Hai món đều giảm 80% sát thương, việc chia giáp của game gốc chia đều 80% sát thương được hấp thụ cho hai món: cứ 100 sát thương thường trước giảm, mỗi món mất 40 độ bền.
+头盔每次实际损失耐久都会施加持续10秒的猩红增益：造成伤害变为1.25倍，但剩余生命伤害也变为1.25倍。由于护甲先留下20%伤害，套装激活时玩家实际承受原始普通伤害的25%，等效减伤为75%。持续受击会重新施加该状态。	Mỗi lần mũ thực sự mất độ bền sẽ áp tăng ích Huyết Hồng kéo dài 10 giây: sát thương gây ra thành 1,25 lần, nhưng sát thương máu còn lại cũng thành 1,25 lần. Vì giáp đã để lại 20% sát thương trước, khi bộ kích hoạt người chơi thực chịu 25% sát thương thường gốc, tương đương giảm sát thương 75%. Bị đánh liên tục sẽ áp lại trạng thái này.
+套装触发治疗时，头盔与胸甲必须都已结束共享冷却。首次符合条件的头盔耐久损失会记录一次治疗，并让两件护甲同时进入8秒冷却；冷却期间后续受击仍会刷新增益，但不会更新治疗量。	Khi bộ kích hoạt hồi máu, cả mũ và giáp ngực đều phải đã xong hồi chiêu chung. Lần mũ mất độ bền đủ điều kiện đầu tiên ghi một lần hồi, và cho hai món giáp cùng vào hồi chiêu 8 giây; bị đánh tiếp trong thời gian hồi vẫn làm mới tăng ích, nhưng không cập nhật lượng hồi.
+8秒结束时恢复 <0>头盔本次损失耐久×0.1+8</0> 生命。两件完整套装平均分摊普通伤害时，相当于 <1>减伤前伤害×0.04+8</1>；例如100点攻击会在8秒后恢复12生命。	Khi hết 8 giây hồi <0>độ bền mũ mất lần này×0,1+8</0> máu. Khi hai món của bộ đầy đủ chia đều sát thương thường, tương đương <1>sát thương trước giảm×0,04+8</1>; ví dụ đòn 100 điểm sau 8 giây sẽ hồi 12 máu.
+治疗记录属于触发时的佩戴者。单纯卸下头盔或胸甲不会取消已经排队的治疗，只要头盔物品仍存在并完成充能便会恢复；头盔在完成前损毁或被移除则不会治疗。	Bản ghi hồi máu thuộc về người mặc lúc kích hoạt. Chỉ tháo mũ hoặc giáp ngực không hủy lần hồi đã xếp hàng, chỉ cần vật phẩm mũ còn tồn tại và nạp xong thì vẫn hồi; mũ bị hỏng hoặc bị gỡ trước khi xong thì không hồi.
+耐久边界	Giới hạn độ bền
+两件满耐久套装会同步损耗，约可共同覆盖8125点减伤前普通伤害，随后两件接近同时耗尽。只有胸甲损失耐久而头盔未受损时不会触发增益或治疗。	Hai món đầy độ bền hao đồng bộ, cùng đỡ được khoảng 8125 sát thương thường trước giảm, sau đó hai món gần như cạn cùng lúc. Chỉ giáp ngực mất độ bền mà mũ không hỏng hao thì không kích hoạt tăng ích hay hồi máu.
+猩红头盔没有主动技能、皮肤或重铸能力。	Mũ Huyết Hồng không có kỹ năng chủ động, skin hay khả năng rèn đúc.
+一件可与<0>猩红头盔</0>组成回复套装的身体护甲。单独装备时只提供80%普通伤害减免和3250耐久。	Giáp thân có thể hợp với <0>Mũ Huyết Hồng</0> thành bộ hồi phục. Mặc riêng chỉ cho 80% giảm sát thương thường và 3250 độ bền.
+靠近<0/>炼金引擎时，使用<1>猩红锭</1>×6制作。	Đứng gần <0/>Máy giả kim, dùng <1>Thỏi Huyết Hồng</1>×6 để chế tạo.
+单独承受普通伤害时，每100点减伤前伤害消耗80耐久并使佩戴者失去20生命；满耐久约可覆盖4062.5点减伤前普通伤害。胸甲没有防水、保暖、移速或其他单件属性。	Khi chịu sát thương thường một mình, cứ 100 sát thương trước giảm thì tốn 80 độ bền và khiến người mặc mất 20 máu; đầy độ bền đỡ được khoảng 4062,5 sát thương thường trước giảm. Giáp ngực không có chống nước, giữ ấm, tốc độ chạy hay thuộc tính đơn món nào khác.
+同时装备猩红头盔后，两件80%减伤护甲会平均分摊被吸收伤害：每100点减伤前普通伤害，头盔与胸甲各损失40耐久。两件满耐久时约可共同覆盖8125点减伤前普通伤害。	Sau khi trang bị cùng Mũ Huyết Hồng, hai món giáp giảm 80% chia đều sát thương được hấp thụ: cứ 100 sát thương thường trước giảm, mũ và giáp ngực mỗi món mất 40 độ bền. Hai món đầy độ bền cùng đỡ được khoảng 8125 sát thương thường trước giảm.
+套装增益与治疗由头盔实际损失耐久触发，胸甲自身没有对应回调。触发后10秒内造成伤害变为1.25倍、剩余生命伤害也变为1.25倍，使整体普通减伤由80%降为75%。	Tăng ích và hồi máu của bộ do mũ thực sự mất độ bền kích hoạt, bản thân giáp ngực không có hàm gọi tương ứng. Sau khi kích hoạt, trong 10 giây sát thương gây ra thành 1,25 lần, sát thương máu còn lại cũng thành 1,25 lần, khiến giảm sát thương thường tổng từ 80% xuống 75%.
+头盔记录本次耐久损失后，两件护甲同时进入8秒共享冷却；结束时由头盔恢复 <0>头盔耐久损失×0.1+8</0> 生命。完整套装平均分摊时，相当于 <1>减伤前伤害×0.04+8</1>。冷却期间胸甲继续损耗，但不会更新治疗量。	Sau khi mũ ghi độ bền mất lần này, hai món giáp cùng vào hồi chiêu chung 8 giây; khi kết thúc mũ hồi <0>độ bền mũ mất×0,1+8</0> máu. Khi bộ đầy đủ chia đều, tương đương <1>sát thương trước giảm×0,04+8</1>. Trong thời gian hồi giáp ngực tiếp tục hao, nhưng không cập nhật lượng hồi.
+卸下或损毁胸甲不会取消已经由头盔排队的治疗。反过来，只有胸甲损失耐久而头盔没有实际受损时，不会触发套装增益或治疗。	Tháo hoặc làm hỏng giáp ngực không hủy lần hồi mà mũ đã xếp hàng. Ngược lại, chỉ giáp ngực mất độ bền mà mũ không thực bị hao thì không kích hoạt tăng ích hay hồi máu của bộ.
+猩红胸甲没有主动技能、皮肤或重铸能力。	Giáp Ngực Huyết Hồng không có kỹ năng chủ động, skin hay khả năng rèn đúc.
+一把以魔力驱动的远程法杖。它可进行单发攻击，也可持续引导提高全局输出并每秒刷新6颗自动攻击法球。	Pháp trượng tầm xa chạy bằng ma lực. Nó đánh đơn phát được, cũng niệm liên tục được để tăng đầu ra toàn cục và làm mới mỗi giây 6 pháp cầu tự tấn công.
+靠近暗影操控器时，使用<0>奥秘花</0>×3、<1/>花瓣×15和<2/>纯粹辉煌×8制作。	Đứng gần Tay Máy Bóng Tối, dùng <0>Hoa Huyền Bí</0>×3, <1/>Cánh Hoa×15 và <2/>Quang Thạch Tinh Khiết×8 để chế tạo.
+法杖基础伤害为75，攻击距离为15，装备时移动速度变为1.45倍。它没有耐久，并支持魔法武器重铸；伤害词条会同时影响普通弹体和引导法球的实际攻击。	Sát thương cơ bản của pháp trượng là 75, tầm đánh 15, khi trang bị tốc độ chạy thành 1,45 lần. Nó không có độ bền, và hỗ trợ rèn đúc vũ khí phép; dòng sát thương ảnh hưởng đồng thời đạn thường và đòn thực của pháp cầu khi niệm.
+魔力与普通攻击	Ma lực và đòn đánh thường
+装备期间每0.2秒恢复2魔力，相当于每秒10点。当前魔力低于10时，法杖会暂时失去武器能力并停止引导；恢复到至少10点后自动重新获得75伤害、15距离和对应外观弹体。	Trong thời gian trang bị cứ 0,2 giây hồi 2 ma lực, tức 10 mỗi giây. Khi ma lực hiện tại dưới 10, pháp trượng tạm mất khả năng vũ khí và ngừng niệm; hồi lại ít nhất 10 thì tự nhận lại 75 sát thương, tầm 15 và đạn ngoại hình tương ứng.

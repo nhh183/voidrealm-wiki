@@ -1,0 +1,166 @@
+章鱼王第 20 次成功交易的宝箱固定额外包含 1 个。交易计数达到 50 后从 1 重新循环，因此第 70、120 次成功交易也会再次获得。	Rương của giao dịch thành công thứ 20 với Vua Bạch Tuộc chứa thêm cố định 1 cái. Khi số đếm giao dịch đạt 50 thì lặp lại từ 1, nên giao dịch thành công thứ 70, 120 cũng nhận lại được.
+部署与容器	Triển khai và hộp chứa
+部署携带态会消耗该物品并生成装置。容器有 2 格：上格只接受 <0/>冰魔杖、<1/>火魔杖、<2/>传送魔杖、<3/>懒人魔杖、<4/>拆解魔杖、<5/>唤星者魔杖或 <6/>唤月者魔杖；下格只接受红、黄、橙、绿、蓝、紫六色宝石。	Triển khai dạng mang theo sẽ tiêu vật phẩm đó và sinh thiết bị. Hộp chứa có 2 ô: ô trên chỉ nhận <0/>Trượng Băng, <1/>Trượng Lửa, <2/>Trượng Dịch Chuyển, <3/>Gậy Biếng, <4/>Gậy Giải Cấu Trúc, <5/>Gậy Gọi Sao hoặc <6/>Gậy Gọi Trăng; ô dưới chỉ nhận đá quý sáu màu đỏ, vàng, cam, lục, lam, tím.
+六种宝石在所有触发中完全等价。成功触发时，代码会把 1 颗宝石从槽位移回世界而不销毁，因此它不是实际消耗品，可在装置附近重新拾取。	Sáu loại đá quý hoàn toàn tương đương trong mọi lần kích hoạt. Khi kích hoạt thành công, mã lệnh chuyển 1 viên đá quý từ ô trở ra thế giới mà không hủy nó, nên nó không phải vật tiêu hao thực sự, có thể nhặt lại gần thiết bị.
+环境维护	Bảo dưỡng môi trường
+部署后 5 秒开始工作，之后每 3 秒执行一次：	Triển khai 5 giây thì bắt đầu làm việc, sau đó cứ 3 giây thực hiện một lần:
+扑灭 40 距离内带有火焰或闷烧状态的对象，但不处理营火类建筑和点火器。	Dập tắt đối tượng đang có lửa hoặc âm ỉ cháy trong khoảng cách 40, nhưng không xử lý công trình loại Lửa Trại và vật đánh lửa.
+发现 40 距离内已经枯萎的可枯萎植物时，立即使其恢复，并提供 960 秒枯萎保护；持续运行会反复刷新需要处理的目标。	Khi phát hiện cây héo được đã héo trong khoảng cách 40, lập tức phục hồi và cho 960 giây bảo vệ chống héo; chạy liên tục sẽ làm mới lặp lại các mục tiêu cần xử lý.
+每次世界阶段进入夜晚时，还会把 40 距离内可耕种土壤的湿度提高至 100 点上限。该灌溉发生在入夜，而不是早晨。	Mỗi khi giai đoạn thế giới vào đêm, còn nâng độ ẩm của đất canh tác được trong khoảng cách 40 lên giới hạn 100 điểm. Việc tưới này diễn ra lúc vào đêm, không phải buổi sáng.
+魔杖效果	Hiệu ứng pháp trượng
+触发条件与效果	Điều kiện kích hoạt và hiệu ứng
+法杖消耗	Tiêu hao pháp trượng
+当前分片未下雨且宝石槽有宝石时，立即开始降雨；只要魔杖与剩余宝石仍在槽内，每次停雨都会再次触发	Khi phân vùng hiện tại chưa mưa và ô đá quý có đá, lập tức bắt đầu mưa; chỉ cần pháp trượng và đá quý còn lại vẫn trong ô, mỗi lần tạnh mưa sẽ kích hoạt lại
+当前分片正在下雨且宝石槽有宝石时，立即停雨；只要魔杖与剩余宝石仍在槽内，每次开始下雨都会再次触发	Khi phân vùng hiện tại đang mưa và ô đá quý có đá, lập tức tạnh mưa; chỉ cần pháp trượng và đá quý còn lại vẫn trong ô, mỗi lần bắt đầu mưa sẽ kích hoạt lại
+仅地表、当前不是满月且剩余耐久严格大于 5% 时触发；把当前分片月相设为满月，并把时钟分段改为白天 0、黄昏 0、夜晚 16	Chỉ ở mặt đất, kích hoạt khi hiện không phải trăng tròn và độ bền còn lại lớn hơn hẳn 5%; đặt pha trăng của phân vùng hiện tại thành trăng tròn, và đổi phân đoạn đồng hồ thành ngày 0, hoàng hôn 0, đêm 16
+5% 耐久	5% độ bền
+仅地表、当前不是新月且剩余耐久严格大于 10% 时触发；把当前分片月相设为新月并进入渐盈方向，同时把时钟分段改为白天 0、黄昏 0、夜晚 16	Chỉ ở mặt đất, kích hoạt khi hiện không phải trăng non và độ bền còn lại lớn hơn hẳn 10%; đặt pha trăng của phân vùng hiện tại thành trăng non và chuyển sang chiều trăng lên, đồng thời đổi phân đoạn đồng hồ thành ngày 0, hoàng hôn 0, đêm 16
+10% 耐久	10% độ bền
+可放入，但当前没有对应效果	Bỏ vào được, nhưng hiện không có hiệu ứng tương ứng
+月相魔杖只在两格物品凑齐时触发一次，不会随月相变化自动重复。月相之后按正常周期推进；全天夜晚分段没有自带恢复计时，会保持到季节系统或其他事件再次改写时钟分段。	Pháp trượng pha trăng chỉ kích hoạt một lần khi hai ô đủ vật phẩm, không tự lặp theo thay đổi pha trăng. Pha trăng sau đó tiến theo chu kỳ bình thường; phân đoạn toàn đêm không có bộ đếm khôi phục đi kèm, sẽ giữ đến khi hệ thống mùa hoặc sự kiện khác ghi lại phân đoạn đồng hồ.
+收回与拆除	Thu hồi và phá dỡ
+容器为空且未被其他玩家打开时，可以右键“拆除”无损收回携带态。使用普通<0/>锤击 1 次也会拆除装置：两槽内容全部掉出，并固定返还 1 个携带态天蓝石，不受幸运值影响。	Khi hộp chứa trống và không bị người chơi khác mở, có thể chuột phải “Phá dỡ” để thu lại dạng mang theo không hao tổn. Dùng <0/>Búa thường đập 1 lần cũng phá dỡ thiết bị: nội dung hai ô rơi ra hết, và hoàn cố định 1 Đá Thiên Lam dạng mang theo, không chịu ảnh hưởng của may mắn.
+这是一只会跟随收养者的宠物，同时提供 9 格移动储物和返鲜功能。它没有生命值，不参与战斗，也不会因饥饿死亡。	Đây là thú cưng đi theo người nhận nuôi, đồng thời cung cấp 9 ô trữ đồ di động và hồi tươi. Nó không có máu, không tham chiến, cũng không chết đói.
+收养	Nhận nuôi
+在岩穴旁消耗<0>芝士</0>×1收养。配方只在岩穴科技范围内可用且不会永久解锁；制作成功后直接在玩家附近生成宠物，不会得到可携带物品。	Tốn <0>Phô Mai</0>×1 để nhận nuôi cạnh Hang Đá. Công thức chỉ dùng được trong phạm vi khoa học Hang Đá và không mở khóa vĩnh viễn; chế tạo thành công thì sinh thú cưng ngay gần người chơi, không nhận được vật phẩm mang theo.
+每名玩家最多拥有 1 只常规宠物。已有任意常规宠物时，收养配方会被阻止，不会消耗芝士。	Mỗi người chơi sở hữu tối đa 1 thú cưng thường. Khi đã có thú cưng thường bất kỳ, công thức nhận nuôi bị chặn và không tốn Phô Mai.
+9 格容器	Hộp chứa 9 ô
+宠物自带 3×3 共 9 格容器，可以放入任意物品，没有食物或不可替代物品限制。容器内具有新鲜度的物品以正常变质速度反向恢复新鲜度，直至回到 100%；这不是单纯停止变质。	Thú cưng có sẵn hộp chứa 3×3 tổng 9 ô, bỏ được vật phẩm bất kỳ, không giới hạn thức ăn hay vật không thể thay thế. Vật có độ tươi trong hộp được hồi ngược độ tươi với tốc độ ôi thiu thường, cho đến khi về lại 100%; đây không chỉ đơn thuần là ngừng ôi thiu.
+“一键分配”会处理当前容器内连续摆放的同种物品：把该连续区段中的总数量尽量平均分回原有格数。它不会自动分类不同物品，也不会主动把物品扩展到原本未占用的空格。	“Phân chia một nút” sẽ xử lý các vật phẩm cùng loại đặt liên tiếp trong hộp hiện tại: chia tổng số trong đoạn liên tiếp đó đều nhất có thể về lại số ô ban đầu. Nó không tự phân loại vật phẩm khác nhau, cũng không chủ động trải vật phẩm sang các ô vốn chưa chiếm.
+容器内容与宠物状态会随玩家存档保存，并在重新进入世界时恢复。	Nội dung hộp chứa và trạng thái thú cưng được lưu theo bản lưu người chơi, và khôi phục khi vào lại thế giới.
+饥饿与喂食	Độ no và cho ăn
+宠物可食用任意食物，偏好食物为芝士。初始饥饿周期为 3.25 个游戏日；剩余比例降至 50% 时开始表现饥饿，降至 20% 时不再进入亲昵和玩耍状态。归零后仍会跟随且不会死亡，只会更频繁地做出饥饿动作。	Thú cưng ăn được thức ăn bất kỳ, món ưa thích là Phô Mai. Chu kỳ đói ban đầu là 3,25 ngày trong game; khi tỉ lệ còn lại giảm tới 50% bắt đầu tỏ ra đói, giảm tới 20% thì không còn vào trạng thái thân mật và chơi đùa. Về 0 vẫn đi theo và không chết, chỉ làm động tác đói thường hơn.
+喂食任意食物都会把剩余比例恢复至 100%。每次喂食还会调整下一轮总饥饿时长：	Cho ăn thức ăn bất kỳ đều khôi phục tỉ lệ còn lại về 100%. Mỗi lần cho ăn còn điều chỉnh tổng thời gian đói của lượt sau:
+在 20% 或以下喂食时缩短 0.5 个游戏日，最低 2 日。	Cho ăn ở mức 20% trở xuống thì rút ngắn 0,5 ngày trong game, thấp nhất 2 ngày.
+在 20%–50% 间喂食时延长 0.5 个游戏日，最高 4.5 日。	Cho ăn trong khoảng 20%–50% thì kéo dài 0,5 ngày trong game, cao nhất 4,5 ngày.
+已形成饱食主导性格且在 50% 以上喂食时，总时长至少保持 3.25 日。	Khi đã hình thành tính cách chủ đạo no đủ và cho ăn ở trên 50%, tổng thời gian ít nhất giữ 3,25 ngày.
+跟随与睡眠	Đi theo và ngủ
+移动速度为 6。主人睡眠时，宠物在 5 距离内会一起睡眠；与主人距离超过 6 时会醒来继续跟随。主人受到攻击不会解除宠物的跟随关系，主人死亡时也会继续保留主人关联。	Tốc độ chạy là 6. Khi chủ nhân ngủ, thú cưng trong khoảng cách 5 sẽ ngủ cùng; cách chủ nhân quá 6 thì tỉnh dậy đi theo tiếp. Chủ nhân bị tấn công không hủy quan hệ đi theo của thú cưng, chủ nhân chết cũng vẫn giữ liên kết chủ nhân.
+遗弃与外观	Bỏ rơi và ngoại hình
+在岩穴附近可执行“遗弃”。遗弃会直接移除宠物，不会先掉出容器内容，因此必须提前清空 9 格，否则其中物品会一并消失。	Gần Hang Đá có thể thực hiện “Bỏ rơi”. Bỏ rơi sẽ gỡ thẳng thú cưng, không đổ nội dung hộp ra trước, nên phải dọn trống 9 ô trước, nếu không vật phẩm trong đó cũng biến mất.
+当前版本登记了璐、冬雪莲、流萤、爱莉希雅、怪盗基德和杜林六套替代外观，但宠物的外观应用流程会强制恢复默认造型，制作占位形态也没有可选皮肤，因此这些替代外观目前不能作为稳定可用的宠物皮肤。	Phiên bản hiện tại đăng ký sáu bộ ngoại hình thay thế Lộ, Đông Tuyết Liên, Lưu Huỳnh, Elysia, Siêu Đạo Chích Kid và Durin, nhưng quy trình áp ngoại hình của thú cưng ép khôi phục tạo hình mặc định, dạng giữ chỗ khi chế tạo cũng không có skin chọn được, nên các ngoại hình thay thế này hiện không dùng được ổn định làm skin thú cưng.
+这是一座可定时复制槽内堆叠物品的建筑。初始只有 1 个储物格，可通过叠建扩至 16 格，并可用弹性空间制造器解除槽内堆叠上限。	Đây là công trình định kỳ nhân bản vật phẩm xếp chồng trong ô. Ban đầu chỉ có 1 ô trữ, mở rộng bằng xây chồng được tới 16 ô, và dùng được Bộ Mở Rộng Không Gian để gỡ giới hạn chồng trong ô.
+解锁与制作	Mở khóa và chế tạo
+阅读<0>小熊雕塑蓝图</0>后解锁配方。蓝图有两种现行来源：	Đọc <0>Bản Vẽ Tượng Gấu Nhỏ</0> để mở khóa công thức. Bản vẽ hiện có hai nguồn:
+在珍珠的最低等级“瓶罐交易”中，用 <0/>空瓶子×5兑换 1 张。	Trong “giao dịch chai lọ” cấp thấp nhất của Cua Ẩn Sĩ Pearl, dùng <0/>Chai Rỗng×5 đổi 1 tờ.
+蔷薇狼死亡时进行一次基础 5% 的独立掉落判定。该判定会读取击杀者的幸运值。	Khi Sói Bụi Gai chết, tiến hành một phán định rơi độc lập cơ bản 5%. Phán định này đọc may mắn của người hạ gục.
+配方需要 <0/>石砖×3、<1/>花瓣×5、<2/>大理石×2。单独建造新雕塑时，放置点周围 3.2 距离必须可部署；用于叠建升级时会自动吸附到附近雕塑。	Công thức cần <0/>Đá Mài×3, <1/>Cánh Hoa×5, <2/>Cẩm Thạch×2. Khi xây tượng mới riêng lẻ, khoảng cách 3,2 quanh điểm đặt phải triển khai được; khi dùng để xây chồng nâng cấp thì tự hít vào tượng gần đó.
+建成时立即开始复制计时。每次计时结束后，逐格检查全部已解锁槽位：	Xây xong lập tức bắt đầu đếm giờ nhân bản. Mỗi lần hết giờ, kiểm tra từng ô trong mọi ô đã mở khóa:
+槽内物品必须可堆叠且当前未达到该槽适用的堆叠上限。	Vật phẩm trong ô phải xếp chồng được và hiện chưa đạt giới hạn chồng áp dụng cho ô đó.
+每个符合条件的槽位只增加 1 件，不会按当前堆叠数量倍增。	Mỗi ô thỏa điều kiện chỉ tăng 1 cái, không nhân theo số lượng đang chồng.
+空槽与不可堆叠物品不产出任何物品。	Ô trống và vật không xếp chồng không sản ra gì.
+一次周期最多让 16 个槽位各增加 1 件。	Một chu kỳ cho tối đa 16 ô mỗi ô tăng 1 cái.
+首格物品的图标会显示在雕塑上方，便于从外部识别当前首格内容；其他格不会显示标记。	Biểu tượng vật phẩm ở ô đầu hiển thị phía trên tượng, tiện nhận biết từ bên ngoài nội dung ô đầu hiện tại; các ô khác không hiện dấu.
+默认复制周期为 480 秒，即 1 个游戏日。服务器可配置为 10、60、120、240、480、960、1920 或 3840 秒；配置界面中的“超级缓慢”和“缓慢”实际都对应 1920 秒。	Chu kỳ nhân bản mặc định là 480 giây, tức 1 ngày trong game. Máy chủ cấu hình được 10, 60, 120, 240, 480, 960, 1920 hoặc 3840 giây; “siêu chậm” và “chậm” trong giao diện cấu hình thực tế đều ứng với 1920 giây.
+复制计时、容器内容、已解锁格数与堆叠升级状态均随存档保存。	Bộ đếm nhân bản, nội dung hộp chứa, số ô đã mở khóa và trạng thái nâng cấp chồng đều được lưu theo bản lưu.
+扩充槽位	Mở rộng ô
+在已有雕塑 1.5 距离内继续建造小熊雕塑，会消耗新建雕塑并升级距离最近的可升级雕塑。第一次叠建把容量从 1 格提升到 2 格，此后每座增加 1 格，最高 16 格。	Xây tiếp Tượng Gấu Nhỏ trong khoảng cách 1,5 quanh tượng đã có sẽ tiêu tượng mới và nâng cấp tượng nâng được gần nhất. Lần xây chồng đầu nâng dung lượng từ 1 ô lên 2 ô, sau đó mỗi tượng thêm 1 ô, cao nhất 16 ô.
+因此，从零建成满容量雕塑共需 16 份配方，即 <0/>石砖×48、<1/>花瓣×80、<2/>大理石×32。格数与每格的复制过程彼此独立。	Vì vậy, dựng từ đầu thành tượng đầy dung lượng cần tổng 16 phần công thức, tức <0/>Đá Mài×48, <1/>Cánh Hoa×80, <2/>Cẩm Thạch×32. Số ô và quá trình nhân bản từng ô độc lập nhau.
+无限堆叠升级	Nâng cấp chồng vô hạn
+使用 1 个 <0/>弹性空间制造器会关闭容器界面、消耗制造器并完成一次性升级：	Dùng 1 <0/>Bộ Mở Rộng Không Gian sẽ đóng giao diện hộp chứa, tiêu bộ mở rộng và hoàn thành nâng cấp một lần:
+所有槽内可堆叠物品改为无限堆叠，自动复制可突破物品原本的堆叠上限。	Mọi vật xếp chồng được trong các ô chuyển thành chồng vô hạn, tự nhân bản vượt được giới hạn chồng gốc của vật phẩm.
+雕塑模型放大到原来的 1.2 倍。	Mô hình tượng phóng to 1,2 lần so với ban đầu.
+升级后不再接受第二个弹性空间制造器。	Sau nâng cấp không nhận Bộ Mở Rộng Không Gian thứ hai.
+无限堆叠与格数扩充相互独立。把超出原上限的堆叠取出时，容器会按物品原上限拆分；不能由目标位置接收的超额物品会掉在雕塑附近。	Chồng vô hạn và mở rộng số ô độc lập nhau. Khi lấy chồng vượt giới hạn gốc ra, hộp chứa tách theo giới hạn gốc của vật phẩm; phần dư mà vị trí đích không nhận được sẽ rơi gần tượng.
+使用普通<0/>锤击 5 次可拆除，全部容器内容会掉出。拆除不返还本体配方材料、用于扩充槽位的其他雕塑，也不返还已使用的弹性空间制造器。	Dùng <0/>Búa thường đập 5 lần là phá dỡ được, toàn bộ nội dung hộp chứa rơi ra. Phá dỡ không hoàn nguyên liệu công thức của bản thể, các tượng khác dùng để mở rộng ô, cũng không hoàn Bộ Mở Rộng Không Gian đã dùng.
+这是一件可随身携带的 50 格存储容器。任意一只虚空袋都能连接当前玩家的私人空间和全服共用的公共空间，两类空间均可在地面与洞穴之间访问。	Đây là đồ chứa 50 ô mang theo người được. Bất kỳ Túi Hư Không nào cũng nối được tới không gian riêng của người chơi hiện tại và không gian chung toàn máy chủ, cả hai loại đều truy cập được ở mặt đất lẫn hang động.
+需要在<0>恶魔祭坛</0>附近制作原型，材料为 <1><2/></1><3>暗影鳞片</3>×20、<4><5/></4><6>丛林孢子</6>×15 和 <7/>铥矿碎片×8。	Cần chế mẫu gần <0>Tế Đàn Ác Quỷ</0>, nguyên liệu là <1><2/></1><3>Vảy Bóng Tối</3>×20, <4><5/></4><6>Bào Tử Rừng Rậm</6>×15 và <7/>Mảnh Thulecite×8.
+虚空袋可以放在物品栏或普通背包中使用，但不能被打包，也不能放进另一只虚空袋。	Túi Hư Không đặt trong kho đồ hoặc ba lô thường để dùng được, nhưng không thể bị đóng gói, cũng không bỏ vào Túi Hư Không khác.
+私人与公共空间	Không gian riêng và chung
+容器界面为 5 行、每行 10 格，共 50 格。按钮可在两类空间之间切换：	Giao diện hộp chứa 5 hàng, mỗi hàng 10 ô, tổng 50 ô. Nút bấm chuyển được giữa hai loại không gian:
+私人空间按玩家身份分别保存，每名玩家都有自己独立的 50 格；其他玩家无法通过自己的虚空袋看到这些物品。	Không gian riêng lưu riêng theo danh tính người chơi, mỗi người có 50 ô độc lập của mình; người chơi khác không thể thấy các vật phẩm này qua Túi Hư Không của họ.
+公共空间只有一套 50 格，所有玩家通过任意虚空袋看到并修改的都是同一批物品。	Không gian chung chỉ có một bộ 50 ô, mọi người chơi qua bất kỳ Túi Hư Không nào đều thấy và sửa cùng một lô vật phẩm.
+新制作的虚空袋默认打开私人空间。每只虚空袋会分别记住上次选择的空间，保存并重新载入后仍保持该选择。制作更多虚空袋不会增加任一空间的容量，只会增加访问入口。	Túi Hư Không mới chế mặc định mở không gian riêng. Mỗi túi nhớ riêng không gian chọn lần trước, lưu và tải lại vẫn giữ lựa chọn đó. Chế thêm nhiều túi không tăng dung lượng không gian nào, chỉ thêm lối truy cập.
+打开与占用	Mở và chiếm dụng
+同一个空间在同一时刻只能由一只虚空袋占用：	Cùng một không gian tại một thời điểm chỉ được một Túi Hư Không chiếm dụng:
+某名玩家的私人空间已打开时，该玩家不能再从另一只虚空袋或另一分片同时打开它；其他玩家仍可各自打开自己的私人空间。	Khi không gian riêng của một người chơi đã mở, người đó không thể mở đồng thời từ Túi Hư Không khác hay phân vùng khác; người chơi khác vẫn tự mở được không gian riêng của mình.
+公共空间已被任何玩家打开时，其他玩家与其他分片都不能同时打开公共空间。	Khi không gian chung đã được bất kỳ người chơi nào mở, người chơi khác và phân vùng khác đều không thể mở đồng thời.
+关闭容器或切换空间后，当前内容会先保存并释放占用。地面与洞穴共用同一份内容和占用状态，因此切换分片不会产生两套副本。	Sau khi đóng hộp chứa hoặc chuyển không gian, nội dung hiện tại được lưu trước rồi nhả chiếm dụng. Mặt đất và hang động dùng chung một bản nội dung và trạng thái chiếm dụng, nên chuyển phân vùng không sinh ra hai bản sao.
+直接存入	Cất thẳng vào
+把物品拖到未打开的虚空袋上，可以直接存入该袋当前选中的空间，无需先打开界面。整组物品占用 1 格，并放入第一个空格；直接存入不会主动与已有堆叠合并。	Kéo vật phẩm lên Túi Hư Không chưa mở là cất thẳng được vào không gian đang chọn của túi đó, không cần mở giao diện. Cả chồng vật phẩm chiếm 1 ô và vào ô trống đầu tiên; cất thẳng không chủ động gộp với chồng đã có.
+虚空袋拒绝带有不可替代保护的关键物品，也拒绝其他虚空袋。空间已满、正在被占用或跨分片同步失败时，物品会退回玩家物品栏；物品栏无法接收时会回到虚空袋附近，不会因本次失败被吞掉。	Túi Hư Không từ chối vật phẩm then chốt có bảo vệ không thể thay thế, cũng từ chối Túi Hư Không khác. Khi không gian đầy, đang bị chiếm hoặc đồng bộ xuyên phân vùng thất bại, vật phẩm trả về kho đồ người chơi; kho đồ không nhận được thì trở về gần Túi Hư Không, không bị nuốt mất vì lần thất bại này.
+保存与新鲜度	Lưu và độ tươi
+两类空间的内容保存在当前存档中，而不是绑定在某一只实体虚空袋上。只要存档仍在，即使原来的虚空袋遗失，之后通过另一只虚空袋仍可取回对应空间的物品。	Nội dung hai loại không gian lưu trong bản lưu hiện tại, không gắn với một Túi Hư Không thực thể nào. Chỉ cần bản lưu còn, dù túi cũ bị mất, sau đó vẫn lấy lại được vật phẩm của không gian tương ứng qua túi khác.
+空间关闭时，物品会转为保存记录，不再作为世界中的活动实体运行。因此易腐物在空间关闭期间会暂停新鲜度变化；重新打开后才继续按正常规则变化。空间处于打开状态时，槽内物品仍正常运行，不会获得额外保鲜倍率。	Khi không gian đóng, vật phẩm chuyển thành bản ghi lưu, không còn chạy như thực thể hoạt động trong thế giới. Vì vậy đồ dễ hỏng tạm ngừng thay đổi độ tươi trong lúc không gian đóng; mở lại mới tiếp tục thay đổi theo quy tắc thường. Khi không gian đang mở, vật trong ô vẫn chạy bình thường, không nhận thêm hệ số bảo quản.
+当前另注册受所有权限制的“镂金彩囊”外观，会同时改变袋体与容器界面造型；容量、空间归属、跨分片同步和存取规则不变。	Hiện còn đăng ký ngoại hình “Túi Gấm Chạm Vàng” bị giới hạn theo quyền sở hữu, đổi cả tạo hình thân túi lẫn giao diện hộp chứa; dung lượng, quyền sở hữu không gian, đồng bộ xuyên phân vùng và quy tắc cất lấy không đổi.
+这是默认世界雪地区域中的可挖掘资源点，也会由<0>雾松</0>持续生成。挖开后可获得 <1/>冰，但雪堆自身不会再生。	Đây là điểm tài nguyên đào được ở khu đất tuyết của thế giới mặc định, cũng được <0>Sương Tùng</0> sinh liên tục. Đào mở sẽ nhận <1/>Nước Đá, nhưng bản thân đống tuyết không tái sinh.
+新建默认世界时，月岛碎片区域会加入 4 个雪地区块，每个区块初始固定放置 7 个雪堆。	Khi tạo thế giới mặc định mới, khu mảnh đảo trăng thêm 4 khu đất tuyết, ban đầu mỗi khu đặt cố định 7 Đống Tuyết.
+旧存档若尚未具备模组的完整地表区域，加载后会尝试补建一片综合地表区域，其中的雪地区域固定放置 4 个雪堆。补建只执行至区域成功存在，不会在每次加载时重复添加。	Bản lưu cũ chưa có đủ các khu mặt đất của mod thì sau khi tải sẽ thử dựng bù một khu mặt đất tổng hợp, trong đó khu đất tuyết đặt cố định 4 Đống Tuyết. Việc dựng bù chỉ thực hiện đến khi khu tồn tại thành công, không thêm lặp mỗi lần tải.
+每棵<0>雾松</0>生成后会立即检查一次，此后每 960 秒检查自身 8 距离内的雪堆：少于 5 个时，在 8 距离内新增 1 个；达到 5 个后，随机强化其中一个尚未满级的雪堆。	Mỗi cây <0>Sương Tùng</0> sinh ra sẽ kiểm tra ngay một lần, sau đó cứ 960 giây kiểm tra Đống Tuyết trong khoảng cách 8 quanh nó: ít hơn 5 thì thêm 1 đống trong khoảng cách 8; đủ 5 thì cường hóa ngẫu nhiên một đống chưa đầy cấp.
+<0>虚空回廊专属世界</0>不生成这些默认世界区域，也不执行地表补建，因此该模式中没有正常出现雪堆的入口。	<0>Thế giới riêng của Hành Lang Hư Không</0> không sinh các khu của thế giới mặc định này, cũng không dựng bù mặt đất, nên chế độ này không có đường để Đống Tuyết xuất hiện bình thường.
+使用普通<0/>铲子挖掘。每次有效挖掘都会等概率获得 1 或 2 个<1/>冰，并对以下六种额外产物分别进行独立的 5% 判定：	Dùng <0/>Xẻng thường để đào. Mỗi lần đào hiệu lực nhận 1 hoặc 2 <1/>Nước Đá với xác suất bằng nhau, và phán định độc lập 5% riêng cho từng sản phẩm phụ trong sáu loại sau:
+每次挖掘概率	Xác suất mỗi lần đào
+这些随机判定直接进行，不受幸运值影响。初始雪堆需挖 3 次，因此完整挖开平均获得 4.5 个冰；挖掘次数耗尽后雪堆消失，不自行再生。	Các phán định ngẫu nhiên này tiến hành trực tiếp, không chịu ảnh hưởng của may mắn. Đống Tuyết ban đầu cần đào 3 lần, nên đào hết trung bình nhận 4,5 Nước Đá; hết số lần đào thì Đống Tuyết biến mất, không tự tái sinh.
+温度	Nhiệt độ
+当前雪堆不会实际降低附近玩家或物品的温度。它虽然设有负热值，但仍保留普通热源类型，温度系统不会把它作为吸热源结算；不要把雪堆与确实会降温的雾松混为一谈。	Đống Tuyết hiện thực tế không hạ nhiệt độ của người chơi hay vật phẩm gần đó. Tuy có đặt giá trị nhiệt âm, nó vẫn giữ loại nguồn nhiệt thường, hệ thống nhiệt độ không tính nó là nguồn hút nhiệt; đừng lẫn Đống Tuyết với Sương Tùng, thứ thực sự hạ nhiệt.
+生长等级	Cấp sinh trưởng
+雾松周围 8 距离内已有至少 5 个雪堆时，每 960 秒会随机使一个未满级雪堆生长 1 次，最多生长 10 次。	Khi trong khoảng cách 8 quanh Sương Tùng đã có ít nhất 5 Đống Tuyết, cứ 960 giây sẽ ngẫu nhiên cho một đống chưa đầy cấp lớn thêm 1 lần, tối đa 10 lần.
+每次生长把外观倍率乘以 1.1，并增加 1 次剩余挖掘次数。未经挖掘的满级雪堆需要挖 13 次，完整挖开平均产出 19.5 个冰。生长等级随存档保存；外观增大不会令雪堆变成吸热源。	Mỗi lần lớn nhân hệ số ngoại hình với 1,1, và thêm 1 số lần đào còn lại. Đống Tuyết đầy cấp chưa đào cần đào 13 lần, đào hết trung bình sản ra 19,5 Nước Đá. Cấp sinh trưởng được lưu theo bản lưu; ngoại hình to ra không biến Đống Tuyết thành nguồn hút nhiệt.
+这是犹格·索托斯之使使用<0>星衍·巨镰</0>的“指令-召唤”织造出的永久随从。它会跟随主人战斗，也可根据容器中的工具自动砍伐、挖掘、采矿、锤击特定目标或钓鱼。	Đây là tùy tùng vĩnh viễn do Sứ Giả Yog-Sothoth dệt ra bằng “Chỉ lệnh - Triệu Hồi” của <0>Tinh Diễn · Cự Liêm</0>. Nó đi theo chủ nhân chiến đấu, cũng có thể tự chặt cây, đào đất, đào mỏ, đập mục tiêu nhất định hoặc câu cá tùy theo công cụ trong hộp chứa.
+召唤与上限	Triệu hồi và giới hạn
+服务器默认启用犹格·索托斯之使；关闭该人物配置后，正常流程中无法装备星衍·巨镰，也就无法召唤该随从。召唤本身没有材料消耗或冷却，每只占用 1 个通用召唤栏。	Máy chủ mặc định bật Sứ Giả Yog-Sothoth; khi tắt cấu hình nhân vật này, quy trình bình thường không thể trang bị Tinh Diễn · Cự Liêm, nên cũng không triệu hồi được tùy tùng này. Bản thân việc triệu hồi không tốn nguyên liệu hay có hồi chiêu, mỗi con chiếm 1 ô triệu hồi chung.
+每只随从还会按主人当前知识点锁定一部分理智上限：	Mỗi tùy tùng còn khóa một phần giới hạn tinh thần của chủ nhân theo điểm tri thức hiện tại:
+知识点	Điểm tri thức
+每只锁定	Khóa mỗi con
+理智决定的数量上限	Giới hạn số lượng do tinh thần quyết định
+200 及以上	200 trở lên
+最终数量取“理智上限、通用召唤栏剩余数量、硬上限 6”三者中的最小值。默认 1 个基础召唤栏加巨镰提供的 3 个栏位时，各知识区间最多同时存在 2、2、3、4、4 只。随从被移除后，对应理智上限会立即解锁。	Số lượng cuối cùng lấy giá trị nhỏ nhất trong ba thứ “giới hạn tinh thần, số ô triệu hồi chung còn lại, giới hạn cứng 6”. Với 1 ô triệu hồi cơ bản mặc định cộng 3 ô do cự liêm cấp, mỗi khoảng tri thức cho tồn tại cùng lúc tối đa lần lượt 2, 2, 3, 4, 4 con. Tùy tùng bị gỡ thì giới hạn tinh thần tương ứng mở khóa ngay.
+随从不会自然到期，但不随存档保存。主人死亡、使用清除随从或触发回收全部召唤物的效果时，它会被移除。	Tùy tùng không hết hạn tự nhiên, nhưng không lưu theo bản lưu. Khi chủ nhân chết, dùng lệnh xóa tùy tùng hoặc kích hoạt hiệu ứng thu hồi mọi vật triệu hồi, nó bị gỡ.
+基础属性如下：	Thuộc tính cơ bản như sau:
+远程武器伤害	Sát thương vũ khí tầm xa
+直接命中附加伤害	Sát thương cộng thêm khi trúng trực tiếp
+最远追击距离	Khoảng cách truy đuổi xa nhất
+基础攻击间隔	Giãn cách tấn công cơ bản
+0.2 秒	0,2 giây
+其中 <0/> 为召唤时主人的知识点。生命与武器伤害在生成时确定，之后知识点变化不会自动刷新已有随从。	Trong đó <0/> là điểm tri thức của chủ nhân lúc triệu hồi. Máu và sát thương vũ khí được xác định lúc sinh ra, điểm tri thức thay đổi sau đó không tự làm mới tùy tùng đã có.
+随从优先攻击主人正在攻击的目标，或 30 距离内正在攻击主人的敌人。多个随从接近同一目标时，最近的一只会尝试吸引目标注意；但召唤攻击结算后，模组的通用仇恨规则仍会把受击目标指向主人。	Tùy tùng ưu tiên tấn công mục tiêu chủ nhân đang đánh, hoặc kẻ địch đang đánh chủ nhân trong khoảng cách 30. Khi nhiều tùy tùng áp sát cùng mục tiêu, con gần nhất sẽ thử thu hút sự chú ý của mục tiêu; nhưng sau khi tính đòn triệu hồi, quy tắc thù hận chung của mod vẫn chuyển mục tiêu bị đánh sang chủ nhân.
+普通外观发射回旋弹体。弹体飞行期间每 0.2 秒对自身 3 距离内的有效敌人造成 <0/> 点伤害；这部分由弹体自身结算，不继承主人的召唤伤害倍率。直接命中还会结算随从武器伤害与额外 10 点伤害，这两部分会受到主人的召唤伤害倍率、召唤栏成长、<1>海克斯</1>与召唤暴击影响。爱莉外观改用另一种弹体视觉，基础计算规则相同。	Ngoại hình thường bắn đạn boomerang. Trong lúc bay, cứ 0,2 giây đạn gây <0/> sát thương lên kẻ địch hợp lệ trong khoảng cách 3 quanh nó; phần này do chính đạn tính, không kế thừa hệ số sát thương triệu hồi của chủ nhân. Trúng trực tiếp còn tính sát thương vũ khí của tùy tùng và 10 sát thương thêm, hai phần này chịu ảnh hưởng của hệ số sát thương triệu hồi của chủ nhân, tăng trưởng ô triệu hồi, <1>Hextech</1> và chí mạng triệu hồi. Ngoại hình Elysia dùng hình ảnh đạn khác, quy tắc tính cơ bản giống nhau.
+随从有 12 格容器，接受任意物品，但其中内容不能参与主人制作。死亡或被移除时，全部容器内容会掉在随从所在位置。	Tùy tùng có hộp chứa 12 ô, nhận vật phẩm bất kỳ, nhưng nội dung trong đó không tham gia được việc chế tạo của chủ nhân. Khi chết hoặc bị gỡ, toàn bộ nội dung rơi tại vị trí tùy tùng.
+前 3 格是自动工作的工具位，后 9 格主要用于存放产物和备用工具：	3 ô đầu là ô công cụ cho làm việc tự động, 9 ô sau chủ yếu để chứa sản phẩm và công cụ dự phòng:
+前 3 格中的<0/>斧头、<1/>铲子、<2/>鹤嘴锄或<3/>锤子决定自动工作类型。	<0/>Rìu, <1/>Xẻng, <2/>Cuốc Chim hoặc <3/>Búa trong 3 ô đầu quyết định loại công việc tự động.
+前 3 格工具耗尽后，会优先从后 9 格补入相同物品；没有相同物品时，再补入能执行同类工作的工具。	Khi công cụ ở 3 ô đầu dùng hết, ưu tiên bổ sung vật phẩm giống hệt từ 9 ô sau; không có thì bổ sung công cụ làm được công việc cùng loại.
+<0/>淡水钓竿等带钓竿功能的工具可放在任意槽位并参与自动钓鱼。	<0/>Cần Câu Cá Nước Ngọt và công cụ khác có chức năng cần câu đặt ở ô nào cũng được và tham gia tự động câu cá.
+工作产物会从目标周围 3.5 距离内收进随从容器；容器放不下时留在原地。	Sản phẩm công việc trong khoảng cách 3,5 quanh mục tiêu được thu vào hộp chứa của tùy tùng; hộp không chứa nổi thì để tại chỗ.
+自动工作	Làm việc tự động
+没有战斗目标且主人未远离 16 距离时，随从会在自身 18 距离内寻找工作：	Khi không có mục tiêu chiến đấu và chủ nhân chưa đi xa quá 16, tùy tùng tìm việc trong khoảng cách 18 quanh nó:
+斧头：砍伐可砍对象，但跳过树桩与宝石树。	Rìu: chặt đối tượng chặt được, nhưng bỏ qua gốc cây và cây đá quý.
+铲子：只挖树桩，不会自动铲除其他可挖对象。	Xẻng: chỉ đào gốc cây, không tự xúc bỏ đối tượng đào được khác.
+鹤嘴锄：采掘矿物；<0/>石果、<1>宝石晶簇</1>、巨石和<2/>岩石类目标优先。	Cuốc Chim: khai thác khoáng; ưu tiên <0/>Trái Cây Đá, <1>Cụm Tinh Thể Đá Quý</1>, đá tảng lớn và mục tiêu loại <2/>Tảng đá.
+锤子：只敲击装有超大作物的<0/>农产品秤，不会自动拆除普通建筑。	Búa: chỉ gõ <0/>Cân Nông Sản đang đặt cây trồng siêu to, không tự phá dỡ công trình thường.
+钓竿：寻找未冻结且仍有鱼的可钓水体，约 5 秒后直接取出 1 条鱼、消耗 1 点钓竿耐久，并把鱼放进容器。	Cần câu: tìm vùng nước câu được chưa đóng băng và còn cá, khoảng 5 giây sau lấy thẳng 1 con cá, tốn 1 độ bền cần câu, và bỏ cá vào hộp chứa.
+当前自动工作选择器不会使用耕地工具，也不会主动采摘作物。主人亲自拾取物品后的 1.5 秒内，随从还会尝试把主人 6 距离内符合条件的散落物直接收进主人物品栏。	Bộ chọn công việc tự động hiện tại không dùng công cụ cày đất, cũng không chủ động hái cây trồng. Trong 1,5 giây sau khi chủ nhân tự nhặt vật phẩm, tùy tùng còn thử thu thẳng đồ rơi vãi thỏa điều kiện trong khoảng cách 6 quanh chủ nhân vào kho đồ chủ nhân.
+跟随、固定与地图交换	Đi theo, cố định và hoán đổi trên bản đồ
+随从通常保持在主人 4 距离附近，超过 16 距离时优先追赶。每只随从都会显示全局地图图标；任意非幽灵玩家都可以在地图上右键该图标，与随从交换位置，不要求随从处于固定状态，也不检查随从归属。	Tùy tùng thường giữ khoảng cách 4 quanh chủ nhân, quá 16 thì ưu tiên đuổi theo. Mỗi tùy tùng đều hiện biểu tượng trên bản đồ toàn cục; bất kỳ người chơi không phải ma nào cũng chuột phải biểu tượng trên bản đồ để hoán đổi vị trí với tùy tùng, không yêu cầu tùy tùng đang cố định, cũng không kiểm tra tùy tùng thuộc về ai.
+犹格·索托斯之使可在 4 距离内右键任意该随从执行“固定”。固定会停止其行为并解除主人关系，使它成为无主锚点。对已经固定的随从再次执行该动作不会恢复跟随，而是在 1 秒后移除它并生成 1 个 <0/>沃拓克斯的灵魂。	Sứ Giả Yog-Sothoth có thể chuột phải bất kỳ tùy tùng loại này trong khoảng cách 4 để “Cố định”. Cố định sẽ dừng hành vi và hủy quan hệ chủ nhân, biến nó thành điểm neo vô chủ. Thực hiện lại động tác đó lên tùy tùng đã cố định không khôi phục đi theo, mà gỡ nó sau 1 giây và sinh 1 <0/>Linh Hồn.
+星衍·巨镰的“指令-汇流”还会寻找 3000 距离内最近的无主固定随从，把施法者周围 4 距离内的所有玩家传送到它的位置；这个群体传送与地图上的位置交换是两套独立操作。	“Chỉ lệnh - Hội Lưu” của Tinh Diễn · Cự Liêm còn tìm tùy tùng cố định vô chủ gần nhất trong khoảng cách 3000, dịch chuyển mọi người chơi trong khoảng cách 4 quanh người thi pháp đến vị trí của nó; dịch chuyển tập thể này và hoán đổi vị trí trên bản đồ là hai thao tác độc lập.
+死亡	Tử vong
+生命降至 0 时，随从会立即关闭容器并掉出全部内容。当前死亡动画结束后不会自动删除尸体，因此它仍留在世界中，也不会自动从主人的召唤登记中释放栏位；使用清除随从等移除流程后才会彻底消失并解除对应理智锁定。	Khi máu về 0, tùy tùng lập tức đóng hộp chứa và làm rơi toàn bộ nội dung. Hiện tại sau khi hoạt ảnh chết kết thúc, xác không tự bị xóa, nên nó vẫn ở trong thế giới, cũng không tự nhả ô khỏi đăng ký triệu hồi của chủ nhân; chỉ sau quy trình gỡ như dùng lệnh xóa tùy tùng mới biến mất hẳn và giải khóa tinh thần tương ứng.
+这是沉没之海中的唯一大型守卫。它会主动攻击角色，可通过常规战斗或反复采矿削减生命；死亡后固定掉落<0>大珍珠</0>。	Đây là hộ vệ cỡ lớn duy nhất trong Biển Chìm. Nó chủ động tấn công nhân vật, có thể bị bào máu bằng chiến đấu thường hoặc đào mỏ nhiều lần; khi chết rơi cố định <0>Ngọc Trai Lớn</0>.
+非<0>虚空回廊专属世界</0>的洞穴加载后，会在远离既有陆地的虚空中尝试生成一整片沉没之海，并在区域中央固定放置 1 只渊螯卫。地表同时生成可进入该区域的漩涡入口。	Hang động không thuộc <0>Thế giới riêng của Hành Lang Hư Không</0> sau khi tải sẽ thử sinh cả một vùng Biển Chìm trong hư không xa đất liền hiện có, và đặt cố định 1 Vệ Binh Càng Vực Thẳm ở giữa vùng. Mặt đất đồng thời sinh lối vào xoáy nước dẫn đến vùng này.
+新存档与缺少该区域的旧存档使用同一套动态补建逻辑。区域成功存在后不会重复生成；渊螯卫死亡也没有自然再生、周期补充或其他召唤入口。“虚空回廊专属世界”会跳过这套区域生成，因此正常流程中不会出现。	Bản lưu mới và bản lưu cũ thiếu vùng này dùng cùng một logic dựng bù động. Sau khi vùng tồn tại thành công thì không sinh lặp; Vệ Binh Càng Vực Thẳm chết cũng không có tái sinh tự nhiên, bổ sung định kỳ hay đường triệu hồi khác. “Thế giới riêng của Hành Lang Hư Không” bỏ qua việc sinh vùng này, nên quy trình bình thường không xuất hiện.
+旧的洞穴房间文件也写有 1 只渊螯卫，但该房间的加载与区域注入均已注释，不是当前入口。	Tệp phòng hang cũ cũng ghi 1 Vệ Binh Càng Vực Thẳm, nhưng việc nạp phòng đó và chèn vào khu đều đã bị chú thích bỏ, không phải đường hiện hành.
+攻击伤害	Sát thương tấn công
+命中距离	Tầm trúng đòn
+生成时在 4–6 秒间确定	Xác định trong khoảng 4–6 giây khi sinh ra
+非春季索敌距离	Khoảng cách tìm địch ngoài mùa xuân
+春季索敌距离	Khoảng cách tìm địch mùa xuân
+行走速度	Tốc độ đi
+约 1.07	Khoảng 1,07
+奔跑速度	Tốc độ chạy
+约 1.33	Khoảng 1,33
+每分钟 -40，约每天 -320	-40 mỗi phút, khoảng -320 mỗi ngày
+睡眠抗性	Kháng ngủ
+模式选择同时放大普通攻击与旋转冲锋伤害，并提高减伤：	Chọn chế độ đồng thời khuếch đại sát thương đòn thường và xung phong xoay, và tăng giảm sát thương:
+普通攻击与冲锋伤害	Sát thương đòn thường và xung phong
+天顶位面伤害	Sát thương vị diện Thiên đỉnh
+采矿完成一轮造成的2001点生命损失会无视吸收，不随上表减伤或攻击倍率变化。	2001 máu mất khi hoàn thành một vòng đào mỏ bỏ qua hấp thụ, không đổi theo mức giảm sát thương hay hệ số tấn công ở bảng trên.
+它会在出生点 32 距离内游荡，并可在<0/>船只等平台之间跳跃。被攻击后，会把攻击者共享给 30 距离内最多 10 个仍存活的蟹类生物；春季共享距离提高至 39.9。	Nó lang thang trong khoảng cách 32 quanh điểm sinh, và nhảy được giữa các sàn như <0/>thuyền. Khi bị tấn công, nó chia sẻ kẻ tấn công cho tối đa 10 sinh vật loài cua còn sống trong khoảng cách 30; mùa xuân khoảng cách chia sẻ tăng lên 39,9.
+目标在 3 距离内时使用一次普通攻击。目标位于更远处但仍在攻击范围内时，会进入约 0.7 秒的旋转冲锋，以速度 8 前进，并对自身前方约 2.5 距离内的每个有效目标最多造成一次 50 点伤害。	Khi mục tiêu trong khoảng cách 3 thì dùng một đòn thường. Khi mục tiêu ở xa hơn nhưng vẫn trong tầm tấn công, nó vào đòn xung phong xoay khoảng 0,7 giây, tiến với tốc độ 8, và gây tối đa một lần 50 sát thương lên mỗi mục tiêu hợp lệ trong khoảng 2,5 phía trước.
+采矿伤害	Sát thương đào mỏ
+渊螯卫可被<0/>鹤嘴锄类工作攻击。每轮需要累计 12 点有效采矿工作：	Vệ Binh Càng Vực Thẳm bị công việc loại <0/>Cuốc Chim tấn công được. Mỗi vòng cần tích đủ 12 điểm công đào hiệu lực:
+具有强力采矿能力的角色、爆炸物或强力采矿工具按完整工作量计算，基准需要 12 次普通效率动作。	Nhân vật có khả năng đào mạnh, vật nổ hoặc công cụ đào mạnh được tính đủ khối lượng công, chuẩn cần 12 động tác hiệu suất thường.
+其他角色和工具每次只计原工作量的 10%，并触发反冲。普通鹤嘴锄、无工作效率修正时实算约需 112 次动作完成一轮。	Nhân vật và công cụ khác mỗi lần chỉ tính 10% khối lượng công gốc, và bị dội ngược. Cuốc Chim thường, không có hiệu chỉnh hiệu suất, thực tính cần khoảng 112 động tác để xong một vòng.
+一轮完成后会造成 2001 点无视吸收的伤害，并使采矿入口失效 20 秒；冷却结束后重新获得 12 点工作量。满生命且不受其他伤害时，需要完成 5 轮才能击败。	Xong một vòng sẽ gây 2001 sát thương bỏ qua hấp thụ, và vô hiệu lối đào mỏ trong 20 giây; hết hồi thì nhận lại 12 điểm công. Khi đầy máu và không chịu sát thương khác, cần hoàn thành 5 vòng mới hạ được.
+采矿工作量会保存，但 20 秒重置任务本身不会保存。如果存档恰好在工作量归零、重置尚未执行时退出并重载，该只渊螯卫会保持 0 工作量，之后无法继续通过采矿触发伤害，只能改用战斗击杀。	Khối lượng công đào được lưu, nhưng tác vụ đặt lại sau 20 giây thì không. Nếu thoát và tải lại đúng lúc khối lượng công đã về 0 mà việc đặt lại chưa chạy, con Vệ Binh Càng Vực Thẳm đó sẽ giữ 0 công, sau đó không thể kích sát thương bằng đào mỏ nữa, chỉ còn cách hạ bằng chiến đấu.
+攻略	Cách đánh
+旋转冲锋会向前移动并覆盖多个目标，但同一轮旋转对每个目标只结算一次。它的移动速度很低，攻击间隔也较长；保持在普通攻击距离外、避开冲锋路径，可以稳定拉开位置。	Xung phong xoay tiến về phía trước và bao nhiều mục tiêu, nhưng trong cùng một lượt xoay mỗi mục tiêu chỉ tính một lần. Tốc độ chạy của nó rất thấp, giãn cách tấn công cũng dài; giữ ở ngoài tầm đòn thường và tránh đường xung phong thì kéo giãn vị trí ổn định.

@@ -1,0 +1,187 @@
+可重复使用的枪械弹药，提供 6 点基础普通伤害。作为弹药装入枪械后，成功射击不会消耗火枪袋。	Đạn súng dùng lại được, gây 6 sát thương thường cơ bản. Sau khi nạp vào súng làm đạn, bắn thành công không tiêu hao túi đạn.
+靠近 <0/>科学机器，将<1>机枪子弹</1>×9999制成 1 个无尽火枪袋。	Đứng gần <0/>Máy Khoa Học, làm <1>Đạn Súng Máy</1>×9999 thành 1 Túi Súng Hỏa Mai Vô Tận.
+装入<0>迷你鲨</0>时，每发基础普通伤害为 12；装入<1>维纳斯万能枪</1>时，每颗为 56。火枪袋占用弹仓，不能与其他弹药同时装入同一弹仓。	Khi nạp vào <0>Cá Mập Mini</0>, sát thương thường cơ bản mỗi viên là 12; khi nạp vào <1>Súng Venus Vạn Năng</1> là 56 mỗi viên. Túi đạn chiếm ổ đạn, không thể nạp cùng loại đạn khác vào cùng một ổ.
+以金块强化的枪械弹药，提供 10 点基础普通伤害，没有额外命中效果。	Đạn súng cường hóa bằng vàng, gây 10 sát thương thường cơ bản, không có hiệu ứng trúng đích bổ sung.
+靠近 <0/>科学机器，消耗<1>机枪子弹</1>×200和 <2/>金块×10，制作金子弹×200。	Đứng gần <0/>Máy Khoa Học, tiêu hao <1>Đạn Súng Máy</1>×200 và <2/>Vàng Thỏi×10 để chế tạo Đạn Vàng×200.
+金块	Vàng Thỏi
+使用<0>迷你鲨</0>时每发基础普通伤害为 16，使用<1>维纳斯万能枪</1>时每颗为 60。枪械及装备的节省弹药效果仍可生效。	Khi dùng <0>Cá Mập Mini</0>, sát thương thường cơ bản mỗi viên là 16; khi dùng <1>Súng Venus Vạn Năng</1> là 60 mỗi viên. Hiệu ứng tiết kiệm đạn của súng và trang bị vẫn có tác dụng.
+提供 10 点基础普通伤害的枪械弹药，自身有 55% 的概率在射击时不被消耗。	Đạn súng gây 10 sát thương thường cơ bản, bản thân có 55% xác suất không bị tiêu hao khi bắn.
+使用<0>机枪子弹</0>×200和 <1/>礼物包装×10，在 <2/>科学机器附近制作派对弹×200。	Dùng <0>Đạn Súng Máy</0>×200 và <1/>Giấy Gói Quà×10, đứng gần <2/>Máy Khoa Học để chế tạo Đạn Tiệc Tùng×200.
+礼物包装	Giấy Gói Quà
+迷你鲨自身的 <0/> 节省概率会另行判定；没有其他节省来源时，使用<1>迷你鲨</1>的实际消耗概率为 30%。<2>维纳斯万能枪</2>自身没有节省概率，因此每轮实际消耗概率为 45%。装备提供的节省效果还可继续降低消耗概率。	Xác suất tiết kiệm <0/> của chính Cá Mập Mini được xét riêng; khi không có nguồn tiết kiệm khác, xác suất tiêu hao thực tế khi dùng <1>Cá Mập Mini</1> là 30%. <2>Súng Venus Vạn Năng</2> không có xác suất tiết kiệm riêng nên xác suất tiêu hao thực tế mỗi loạt là 45%. Hiệu ứng tiết kiệm từ trang bị còn có thể giảm tiếp xác suất tiêu hao.
+枪械弹药，提供 18 点基础普通伤害。命中后在目标处形成群聚恐惧，持续 5 秒，每秒进行一次 18 点普通伤害的攻击；重复命中刷新持续时间，不会在同一目标上无限叠加多个群聚恐惧。	Đạn súng gây 18 sát thương thường cơ bản. Sau khi trúng đích, hình thành Nỗi Sợ Bầy Đàn tại mục tiêu trong 5 giây, mỗi giây tấn công một lần với 18 sát thương thường; trúng lặp lại sẽ làm mới thời lượng, không cộng dồn vô hạn nhiều Nỗi Sợ Bầy Đàn trên cùng mục tiêu.
+靠近 <0/>科学机器，使用<1>机枪子弹</1>×200和 <2/>纯粹恐惧×5，制作恐惧弹×200。	Đứng gần <0/>Máy Khoa Học, dùng <1>Đạn Súng Máy</1>×200 và <2/>Kinh Dị Thuần Túy×5 để chế tạo Đạn Sợ Hãi×200.
+纯粹恐惧	Kinh Dị Thuần Túy
+可供<0>迷你鲨</0>和<1>维纳斯万能枪</1>使用，两者每颗基础普通伤害分别为 24 和 68。群聚恐惧的持续攻击另行结算，目标死亡或移除后结束。	Dùng được cho <0>Cá Mập Mini</0> và <1>Súng Venus Vạn Năng</1>, sát thương thường cơ bản mỗi viên lần lượt là 24 và 68. Đòn tấn công kéo dài của Nỗi Sợ Bầy Đàn được tính riêng, kết thúc khi mục tiêu chết hoặc bị xóa.
+附带位面与范围伤害的枪械弹药，提供 12 点基础普通伤害及 30 点位面伤害。	Đạn súng kèm sát thương vị diện và diện rộng, gây 12 sát thương thường cơ bản và 30 sát thương vị diện.
+靠近 <0/>科学机器，消耗<1>机枪子弹</1>×200和 <2/>纯粹辉煌×5，制作辉耀弹×200。	Đứng gần <0/>Máy Khoa Học, tiêu hao <1>Đạn Súng Máy</1>×200 và <2/>Quang Thạch Tinh Khiết×5 để chế tạo Đạn Huy Diệu×200.
+纯粹辉煌	Quang Thạch Tinh Khiết
+子弹命中后，对目标周围 3 距离内的其他可攻击非友方目标造成等于子弹当前普通伤害的范围伤害，并附加 30 点位面伤害。直接命中的目标不重复承受这次范围攻击。	Sau khi đạn trúng, gây sát thương diện rộng bằng sát thương thường hiện tại của viên đạn lên các mục tiêu không thân thiện có thể tấn công khác trong phạm vi 3 quanh mục tiêu, kèm 30 sát thương vị diện. Mục tiêu bị trúng trực tiếp không chịu thêm đòn diện rộng này.
+装入<0>迷你鲨</0>或<1>维纳斯万能枪</1>后，每颗基础普通伤害分别为 18 和 62，位面伤害单独结算。	Sau khi nạp vào <0>Cá Mập Mini</0> hoặc <1>Súng Venus Vạn Năng</1>, sát thương thường cơ bản mỗi viên lần lượt là 18 và 62, sát thương vị diện tính riêng.
+使用魔力发射星光的远程武器，基础普通伤害为 20，攻击距离为 9，无耐久，也不使用机枪子弹。	Vũ khí tầm xa dùng ma lực bắn ánh sao, gây 20 sát thương thường cơ bản, tầm đánh 9, không có độ bền, cũng không dùng Đạn Súng Máy.
+在 <0/>炼金引擎附近，使用<1>陨石锭</1>×20制作。	Chế tạo ở gần <0/>Máy giả kim bằng <1>Thỏi Thiên Thạch</1>×20.
+射击	Bắn
+每次成功发射消耗 6 点魔力，魔力消耗减免仍可影响实际消耗。魔力不足时无法发射；激光沿直线飞行，不会追踪移动目标。	Mỗi lần bắn thành công tốn 6 ma lực, giảm tiêu hao ma lực vẫn ảnh hưởng đến lượng tiêu thực tế. Không đủ ma lực thì không bắn được; tia laser bay thẳng, không đuổi theo mục tiêu đang di chuyển.
+同时穿戴<0>流星头盔</0>和<1>流星护甲</1>时，太空枪不消耗魔力，也不要求拥有足够魔力才射击。卸下任一件即恢复正常消耗。	Khi mặc đồng thời <0>Mũ Sao Băng</0> và <1>Giáp Sao Băng</1>, Súng Không Gian không tốn ma lực, cũng không yêu cầu đủ ma lực mới bắn. Tháo một trong hai món là trở lại tiêu hao bình thường.
+快速连发的枪械，基础伤害为 6，另加所装弹药的伤害；使用<0>机枪子弹</0>时，每发基础普通伤害为 13。无耐久，攻击距离为 9，射击间隔约 0.133 秒。	Súng bắn liên thanh nhanh, sát thương cơ bản 6, cộng thêm sát thương của đạn đang nạp; khi dùng <0>Đạn Súng Máy</0>, sát thương thường cơ bản mỗi viên là 13. Không có độ bền, tầm đánh 9, giãn cách bắn khoảng 0,133 giây.
+购买	Mua
+在 <0/>流浪商人处使用 <1/>金块×80购买 1 把迷你鲨。这是商人的购买配方，不能在普通科技站解锁制作。	Mua 1 khẩu Cá Mập Mini ở <0/>Thương nhân lang thang bằng <1/>Vàng Thỏi×80. Đây là công thức mua của thương nhân, không thể mở khóa chế tạo ở trạm công nghệ thường.
+流浪商人	Thương nhân lang thang
+装填与消耗	Nạp đạn và tiêu hao
+迷你鲨有 1 格弹仓，可装机枪子弹或特殊弹药。装备枪械会打开弹仓；对弹药使用“设置弹药”时优先装入主手枪械，否则寻找物品栏中的迷你鲨或维纳斯万能枪。没有可用枪械、弹仓不接受该弹药或弹仓没有空间时，装填失败。	Cá Mập Mini có 1 ô băng đạn, nạp được Đạn Súng Máy hoặc đạn đặc biệt. Trang bị súng sẽ mở băng đạn; khi dùng “đặt đạn” lên đạn, ưu tiên nạp vào súng ở tay chính, nếu không thì tìm Cá Mập Mini hoặc Súng Venus Vạn Năng trong kho đồ. Nạp thất bại khi không có súng khả dụng, băng đạn không nhận loại đạn đó hoặc hết chỗ.
+没有弹药就不能射击。每次成功发射有 <0/> 的概率节省弹药，其余情况下消耗 1 发；装备和弹药自身的节省概率分别判定。使用无尽火枪袋不消耗弹药。	Không có đạn thì không bắn được. Mỗi lần bắn thành công có <0/> xác suất tiết kiệm đạn, còn lại tốn 1 viên; xác suất tiết kiệm của trang bị và của bản thân đạn được xét riêng. Dùng Túi Súng Hỏa Mai Vô Tận không tốn đạn.
+子弹沿直线飞行，不追踪目标。卸下枪械会关闭弹仓并撤销其攻击间隔调整。	Đạn bay thẳng, không đuổi mục tiêu. Tháo súng sẽ đóng băng đạn và hủy điều chỉnh giãn cách tấn công của nó.
+供<0>迷你鲨</0>和<1>维纳斯万能枪</1>使用的普通弹药，每发为枪械提供 7 点基础普通伤害。	Đạn thường cho <0>Cá Mập Mini</0> và <1>Súng Venus Vạn Năng</1>, mỗi viên cung cấp 7 sát thương thường cơ bản cho súng.
+制作与装填	Chế tạo và nạp đạn
+靠近 <0/>科学机器，使用 <1/>火药×1制作 200 发。子弹可在同一堆中超过通常物品堆叠上限。	Đứng gần <0/>Máy Khoa Học, dùng <1/>Thuốc Nổ×1 chế tạo 200 viên. Đạn có thể vượt giới hạn xếp chồng thông thường trong cùng một chồng.
+火药	Thuốc Nổ
+将子弹放入枪械的 1 格弹仓，或在携带枪械时对弹药使用“设置弹药”。优先选择主手的迷你鲨或维纳斯万能枪，没有时再寻找物品栏中的枪械。	Đặt đạn vào 1 ô băng đạn của súng, hoặc dùng “đặt đạn” lên đạn khi đang mang súng. Ưu tiên Cá Mập Mini hoặc Súng Venus Vạn Năng ở tay chính, nếu không có thì tìm súng trong kho đồ.
+用途	Công dụng
+使用普通子弹时，迷你鲨每发基础伤害为 13；维纳斯万能枪每颗基础伤害为 57。迷你鲨每次发射判定是否消耗 1 发，维纳斯万能枪每轮 5 颗共消耗 1 发；节省弹药效果仍可生效。	Khi dùng đạn thường, sát thương cơ bản mỗi viên của Cá Mập Mini là 13; của Súng Venus Vạn Năng là 57. Cá Mập Mini xét tiêu 1 viên ở mỗi lần bắn, Súng Venus Vạn Năng tốn chung 1 viên cho mỗi loạt 5 viên; hiệu ứng tiết kiệm đạn vẫn có tác dụng.
+200 发机枪子弹加对应材料可制作 200 发特殊弹药；9999 发可制成 1 个无尽火枪袋。	200 Đạn Súng Máy cộng nguyên liệu tương ứng chế được 200 đạn đặc biệt; 9999 viên làm được 1 Túi Súng Hỏa Mai Vô Tận.
+连发枪械，基础普通伤害为 50，另加弹药伤害，基础暴击率为 4%。使用<0>机枪子弹</0>时，每颗子弹基础普通伤害为 57；武器无耐久，攻击距离为 9。	Súng bắn liên thanh, sát thương thường cơ bản 50, cộng sát thương đạn, tỷ lệ chí mạng cơ bản 4%. Khi dùng <0>Đạn Súng Máy</0>, sát thương thường cơ bản mỗi viên là 57; vũ khí không có độ bền, tầm đánh 9.
+开启世纪之花宝藏袋有 12.5% 的概率获得 1 把。该抽取在开袋时进行，不受幸运值影响。	Mở túi báu Hoa Thế Kỷ có 12,5% xác suất nhận 1 khẩu. Lượt rút này diễn ra khi mở túi, không bị ảnh hưởng bởi vận may.
+五连发	Bắn loạt 5 viên
+攻击间隔为 0.15 秒，每轮射出 5 颗子弹，整轮只消耗 1 发弹药。后续子弹的出射间隔随机为 0.02–0.07 秒，弹速随机为 45–85；卸下枪械会终止尚未发出的连射。	Giãn cách tấn công 0,15 giây, mỗi loạt bắn 5 viên, cả loạt chỉ tốn 1 viên đạn. Giãn cách bắn của các viên sau ngẫu nhiên 0,02–0,07 giây, tốc độ đạn ngẫu nhiên 45–85; tháo súng sẽ hủy các viên chưa kịp bắn.
+每颗子弹最多穿透 3 个目标，每次命中后剩余普通伤害乘以 0.85，并对命中目标施加击退。子弹不追踪目标。	Mỗi viên xuyên tối đa 3 mục tiêu, sau mỗi lần trúng sát thương thường còn lại nhân 0,85 và đẩy lùi mục tiêu bị trúng. Đạn không đuổi mục tiêu.
+弹仓	Băng đạn
+使用与<0>迷你鲨</0>相同的 1 格弹仓，可装普通机枪子弹和特殊弹药。维纳斯万能枪自身没有迷你鲨的 <1/> 节省概率；弹药和装备提供的节省效果仍然有效，无尽火枪袋仍不消耗。	Dùng ô băng đạn 1 ô giống <0>Cá Mập Mini</0>, nạp được Đạn Súng Máy thường và đạn đặc biệt. Súng Venus Vạn Năng không có xác suất tiết kiệm <1/> của Cá Mập Mini; hiệu ứng tiết kiệm từ đạn và trang bị vẫn có hiệu lực, Túi Súng Hỏa Mai Vô Tận vẫn không tiêu hao.
+属性	Thuộc tính
+暗影操控器	Tay Máy Bóng Tối
+<0/>红宝石	<0/>Ngọc Đỏ
+<0/>蓝宝石	<0/>Ngọc Lam
+<0/>紫宝石	<0/>Ngọc Tím
+<0/>橙宝石	<0/>Ngọc Cam
+<0/>黄宝石	<0/>Ngọc Vàng
+<0/>绿宝石	<0/>Ngọc Lục
+红宝石	Ngọc Đỏ
+蓝宝石	Ngọc Lam
+紫宝石	Ngọc Tím
+橙宝石	Ngọc Cam
+黄宝石	Ngọc Vàng
+绿宝石	Ngọc Lục
+世纪之花宝藏袋	Túi Báu Hoa Thế Kỷ
+沙漠护目镜	Kính Chắn Bụi
+采摘的蓝蘑菇	Mũ Nấm Lam
+基础版本可参与装备重铸；重铸词条可能改变最终表现。	Bản cơ bản có thể tham gia rèn đúc trang bị; dòng rèn đúc có thể thay đổi hiệu quả cuối cùng.
+采摘的红蘑菇	Nấm Đỏ
+一把没有耐久限制的召唤武器。装备后可对地面或水面位置施法，消耗空闲召唤栏，按固定顺序召出韦德、伊格内修斯、德米特里和索耶；法杖直接攻击的伤害为 0。	Vũ khí triệu hồi không giới hạn độ bền. Sau khi trang bị có thể thi pháp lên mặt đất hoặc mặt nước, tiêu hao ô triệu hồi trống và gọi ra Wade, Ignatius, Dmitri và Sawyer theo thứ tự cố định; sát thương đánh trực tiếp của trượng là 0.
+开启<0><1/></0><2>世纪之花宝藏袋</2>时，有 50% 概率获得 1 把。宝藏袋由<3>世纪之花</3>第二阶段死亡时发给 30 距离内每名有效且可见的玩家；开袋才抽取，不受幸运值影响。	Khi mở <0><1/></0><2>túi báu Hoa Thế Kỷ</2> có 50% xác suất nhận 1 cây. Túi báu được phát khi giai đoạn hai của <3>Hoa Thế Kỷ</3> chết, cho mỗi người chơi hợp lệ và nhìn thấy được trong phạm vi 30; chỉ rút khi mở túi, không bị ảnh hưởng bởi vận may.
+召唤	Triệu hồi
+法杖只能在装备时施法，不能直接指定生物为目标。每次施法会按以下顺序补齐尚未存在的矮人，直到召唤栏用尽：	Trượng chỉ thi pháp được khi đang trang bị, không thể chỉ định thẳng sinh vật làm mục tiêu. Mỗi lần thi pháp sẽ bổ sung các người lùn chưa có theo thứ tự sau cho đến khi hết ô triệu hồi:
+每种矮人同时最多存在 1 名。其他召唤物也会占用同一组召唤栏，因此可能减少本次能够补齐的矮人数量；没有空闲召唤栏时，施法不会生成新随从。	Mỗi loại người lùn chỉ có tối đa 1 tên cùng lúc. Các vật triệu hồi khác cũng chiếm chung nhóm ô triệu hồi nên có thể làm giảm số người lùn bổ sung được lần này; không có ô triệu hồi trống thì thi pháp không sinh thêm tùy tùng.
+“初始召唤栏数”配置默认为 1，可设为 1、2 或 3。因此仅按默认配置使用法杖时，通常只能召出顺序第一的韦德；要让四名矮人同时存在，最大召唤栏必须通过其他效果提高到至少 4。	Cấu hình “số ô triệu hồi ban đầu” mặc định là 1, có thể đặt 1, 2 hoặc 3. Vì vậy khi dùng trượng theo cấu hình mặc định thường chỉ gọi được Wade đứng đầu thứ tự; muốn bốn người lùn cùng tồn tại thì số ô triệu hồi tối đa phải được tăng lên ít nhất 4 bằng hiệu ứng khác.
+四名矮人已经全部存在后，若仍有空闲召唤栏，再次施法会强化四者：每个空闲召唤栏使其基础伤害提高 50%。设此时空闲召唤栏数为 <0/>，法杖提供的伤害倍率为 <1/>；重复施法只会按当前空闲栏位重算，不会无限叠加。	Khi cả bốn người lùn đã có mặt, nếu còn ô triệu hồi trống thì thi pháp lần nữa sẽ cường hóa cả bốn: mỗi ô triệu hồi trống tăng 50% sát thương cơ bản của chúng. Đặt số ô triệu hồi trống lúc này là <0/>, hệ số sát thương do trượng cung cấp là <1/>; thi pháp lặp lại chỉ tính lại theo số ô trống hiện tại, không cộng dồn vô hạn.
+矮人属性	Thuộc tính người lùn
+四名矮人具有相同的基础战斗属性：	Bốn người lùn có cùng thuộc tính chiến đấu cơ bản:
+数值	Giá trị
+基础攻击伤害	Sát thương đòn đánh cơ bản
+攻击距离	Tầm đánh
+移动速度	Tốc độ chạy
+法杖召出的矮人处于无敌状态，会攻击主人正在攻击的目标，也会还击攻击主人的敌人。它们没有固定持续时间，不会在 30 秒后自动消失；玩家死亡或主动清除随从时会全部消失。	Người lùn do trượng gọi ra ở trạng thái vô địch, sẽ tấn công mục tiêu chủ đang đánh và phản kích kẻ địch tấn công chủ. Chúng không có thời gian tồn tại cố định, không tự biến mất sau 30 giây; khi người chơi chết hoặc chủ động xóa tùy tùng thì biến mất toàn bộ.
+150 是矮人的基础伤害，不是所有配置下的最终伤害。实际伤害还会乘以玩家的召唤伤害倍率和最大召唤栏成长倍率；没有其他相关增益时，设最大召唤栏比 1 多出的数量为 <0/>，栏位成长倍率为 <1/>。	150 là sát thương cơ bản của người lùn, không phải sát thương cuối cùng ở mọi cấu hình. Sát thương thực tế còn nhân với hệ số sát thương triệu hồi của người chơi và hệ số tăng trưởng theo số ô triệu hồi tối đa; khi không có tăng ích liên quan khác, đặt số ô tối đa nhiều hơn 1 là <0/>, hệ số tăng trưởng theo ô là <1/>.
+一把可切换攻击动作的近战长枪。基础伤害为 112，装备时移动速度提高 15%，完整耐久可供普通角色攻击 720 次。	Trường thương cận chiến có thể đổi động tác tấn công. Sát thương cơ bản 112, tốc độ chạy tăng 15% khi trang bị, độ bền đầy đủ đủ cho nhân vật thường tấn công 720 lần.
+暗黑长枪没有制作配方，只能从黑曜石锁盒中抽取。熔岩池每次上钩时会在黑曜石匣与黑曜石鱼之间等概率选择；打开黑曜石匣后，黑曜石锁盒在权重池中的权重为 0.1，随后打开锁盒时，暗黑长枪的权重为 1。	Trường Thương Hắc Ám không có công thức chế tạo, chỉ rút được từ Hộp Khóa Hắc Diệu Thạch. Mỗi lần câu được ở hồ dung nham sẽ chọn xác suất ngang nhau giữa Rương Hắc Diệu Thạch và Cá Hắc Diệu Thạch; sau khi mở Rương Hắc Diệu Thạch, Hộp Khóa Hắc Diệu Thạch có trọng số 0,1 trong bể trọng số, sau đó khi mở hộp khóa, trọng số của Trường Thương Hắc Ám là 1.
+开启者尚未解锁 <0/>沙漠护目镜配方时，黑曜石匣抽到锁盒的概率约为 0.7874%，锁盒抽到长枪的概率约为 24.3902%，折合每次熔岩池上钩最终获得长枪的概率约为 0.0960%。已经解锁该配方时，两级概率分别约为 0.7463% 和 20.8333%，折合每次上钩约为 0.0777%。各级均为直接权重抽取，不受幸运值影响。	Khi người mở chưa mở khóa công thức <0/>Kính Chắn Bụi, xác suất Rương Hắc Diệu Thạch ra hộp khóa khoảng 0,7874%, xác suất hộp khóa ra trường thương khoảng 24,3902%, quy ra mỗi lần câu ở hồ dung nham cuối cùng nhận được trường thương khoảng 0,0960%. Khi đã mở khóa công thức này, xác suất hai cấp lần lượt khoảng 0,7463% và 20,8333%, quy ra mỗi lần câu khoảng 0,0777%. Mỗi cấp đều rút trọng số trực tiếp, không bị ảnh hưởng bởi vận may.
+基础伤害	Sát thương cơ bản
+耐久	Độ bền
+720 次攻击	720 lần tấn công
+命中判定距离	Khoảng cách xác nhận trúng
+装备移速	Tốc độ chạy khi trang bị
+1.15 倍	1,15 lần
+长枪初始使用戳刺攻击动作。在物品栏中使用它可切换为普通攻击动作，再次使用则切回戳刺；切换本身不消耗耐久。两种模式只改变攻击动作，不改变伤害、距离或移速。	Trường thương ban đầu dùng động tác đâm. Dùng nó trong kho đồ để chuyển sang động tác đánh thường, dùng lần nữa để chuyển lại đâm; việc chuyển không tốn độ bền. Hai chế độ chỉ đổi động tác tấn công, không đổi sát thương, tầm đánh hay tốc độ chạy.
+每次命中会在目标位置短暂显示一支发光暗黑长矛，约 1.5 秒后消失。这只是视觉效果，不会追加伤害或状态。	Mỗi lần trúng sẽ hiện thoáng một cây mâu hắc ám phát sáng tại vị trí mục tiêu, biến mất sau khoảng 1,5 giây. Đây chỉ là hiệu ứng hình ảnh, không gây thêm sát thương hay trạng thái.
+一把可镶嵌六色宝石改变攻击效果的魔法武器。未镶嵌时是 34 伤害的短距近战法杖；镶嵌后变为 68 伤害的远程法杖，并按宝石颜色获得额外效果。	Vũ khí phép có thể khảm sáu màu đá quý để đổi hiệu ứng tấn công. Khi chưa khảm là trượng cận chiến tầm ngắn 34 sát thương; sau khi khảm thành trượng tầm xa 68 sát thương và nhận thêm hiệu ứng theo màu đá.
+靠近 <0/>暗影操控器时，使用 <1/>蓝宝石×1和 <2/>长矛×1制作。	Chế tạo khi ở gần <0/>Tay Máy Bóng Tối bằng <1/>Ngọc Lam×1 và <2/>Trường Thương×1.
+在虚空回廊中选择“法师”职业时还会获得 1 把未镶嵌的宝石法杖；这把职业初始武器会移除耐久限制。	Khi chọn nghề “Pháp Sư” trong Hành Lang Hư Không còn nhận thêm 1 Trượng Đá Quý chưa khảm; vũ khí khởi đầu theo nghề này được bỏ giới hạn độ bền.
+状态	Trạng thái
+伤害	Sát thương
+魔力消耗	Tiêu hao ma lực
+未镶嵌	Chưa khảm
+已镶嵌	Đã khảm
+镶嵌黄宝石	Khảm Ngọc Vàng
+普通版本具有 360 次攻击耐久。装备时魔力自然恢复倍率增加 0.3，卸下后正常撤销；基础倍率为 1 时，相当于恢复速度提高 30%。	Bản thường có độ bền 360 lần tấn công. Khi trang bị, hệ số hồi ma lực tự nhiên tăng 0,3, tháo ra thì hủy bình thường; khi hệ số cơ bản là 1 tương đương tăng 30% tốc độ hồi.
+远程攻击会先生成投射物，再检查当前魔力是否达到标称消耗。魔力不足时投射物立即消失、攻击取消，不会命中或消耗耐久。魔力消耗减免会降低实际扣除量，但施法前仍必须至少拥有 5 点魔力；黄宝石形态则必须至少拥有 2.5 点。	Đòn tầm xa sẽ sinh đạn trước rồi mới kiểm tra ma lực hiện tại có đạt mức tiêu hao danh nghĩa không. Không đủ ma lực thì đạn biến mất ngay, đòn tấn công bị hủy, không trúng cũng không tốn độ bền. Giảm tiêu hao ma lực làm giảm lượng thực trừ, nhưng trước khi thi pháp vẫn phải có ít nhất 5 ma lực; hình thái Ngọc Vàng thì phải có ít nhất 2,5.
+宝石镶嵌	Khảm đá quý
+把支持的宝石给予法杖会消耗 1 颗并完成镶嵌。已有宝石时给予另一颗，会先把旧宝石返还给玩家，再消耗新宝石。装备法杖后使用其物品功能可拆出当前宝石并返还；镶嵌状态会随存档保存。	Đưa đá quý được hỗ trợ cho trượng sẽ tốn 1 viên và hoàn tất khảm. Khi đã có đá mà đưa viên khác, đá cũ được trả lại cho người chơi trước rồi mới tiêu viên mới. Sau khi trang bị trượng, dùng chức năng vật phẩm để tháo đá hiện tại và nhận lại; trạng thái khảm được lưu cùng dữ liệu.
+宝石	Đá quý
+命中效果	Hiệu ứng trúng đích
+额外造成 20 点无视常规减伤的伤害。	Gây thêm 20 sát thương bỏ qua giảm sát thương thông thường.
+使使用者移速变为 1.15 倍，持续 3 秒；再次命中刷新持续时间。	Tốc độ chạy của người dùng thành 1,15 lần trong 3 giây; trúng lần nữa làm mới thời lượng.
+将标称魔力消耗从 5 降至 2.5。	Giảm tiêu hao ma lực danh nghĩa từ 5 xuống 2,5.
+为可冻结目标增加 1 点冰冻值。	Thêm 1 điểm đóng băng cho mục tiêu có thể bị đóng băng.
+每秒造成 20 点无视常规减伤的伤害，共 5 次、总计 100 点；重复命中刷新为 5 次，不叠加多组。	Mỗi giây gây 20 sát thương bỏ qua giảm sát thương thông thường, tổng 5 lần, cộng 100; trúng lặp lại làm mới thành 5 lần, không cộng dồn nhiều bộ.
+使目标的外部伤害吸收修正降低 0.2，持续 8 秒；通常相当于后续生命伤害提高 20%，重复命中只刷新时间。	Giảm 0,2 hệ số hấp thụ sát thương bên ngoài của mục tiêu trong 8 giây; thường tương đương sát thương máu về sau tăng 20%, trúng lặp lại chỉ làm mới thời gian.
+镶嵌后法杖、手持特效与投射物会变为对应颜色。六种投射物的基础飞行速度均为 15。	Sau khi khảm, trượng, hiệu ứng cầm tay và đạn đổi sang màu tương ứng. Tốc độ bay cơ bản của sáu loại đạn đều là 15.
+耐久与限制	Độ bền và giới hạn
+每次实际命中消耗 1 点耐久。耐久耗尽时法杖直接消失，已镶嵌的宝石不会返还，因此应在最后一次攻击前主动拆出珍贵宝石。	Mỗi lần trúng thực tế tốn 1 độ bền. Hết độ bền thì trượng biến mất ngay, đá đã khảm không được trả lại, vì vậy nên chủ động tháo đá quý hiếm trước đòn cuối.
+支持武器重铸。<0>海水杖</0>及其配方已在 2.4.2 移除，宝石法杖不再用于制作它。	Hỗ trợ rèn đúc vũ khí. <0>Trượng Nước Biển</0> cùng công thức đã bị gỡ ở bản 2.4.2, Trượng Đá Quý không còn dùng để chế tạo nó nữa.
+攻击	Tấn công
+采摘的绿蘑菇	Mũ Nấm Lục
+一把可切换攻击动作、用三色蘑菇修理的近战武器。它拥有 850 次耐久，每次攻击由 66 点常规武器伤害与 40 点直接生命伤害组成。	Vũ khí cận chiến có thể đổi động tác tấn công, sửa bằng ba màu nấm. Nó có 850 độ bền, mỗi lần tấn công gồm 66 sát thương vũ khí thông thường và 40 sát thương máu trực tiếp.
+靠近 <0/>炼金引擎时，使用 <1/>长矛×1、<2/>采摘的红蘑菇×10、<3/>采摘的蓝蘑菇×10和 <4/>采摘的绿蘑菇×10制作。	Chế tạo khi ở gần <0/>Máy giả kim bằng <1/>Trường Thương×1, <2/>Nấm Đỏ×10, <3/>Mũ Nấm Lam×10 và <4/>Mũ Nấm Lục×10.
+每次命中先结算 66 点常规武器伤害，随后额外尝试造成固定 40 点直接生命伤害。对没有防护和伤害修正的目标，单次合计为 106 点。	Mỗi lần trúng tính 66 sát thương vũ khí thông thường trước, sau đó thử gây thêm 40 sát thương máu trực tiếp cố định. Với mục tiêu không có phòng hộ và điều chỉnh sát thương, tổng một đòn là 106.
+前 66 点会受到攻击者伤害倍率、目标护甲和吸收率影响；后 40 点不继承攻击者伤害倍率，并绕过常规护甲与伤害吸收。目标无敌或其他能够阻止、改写生命变化的特殊效果仍可能挡住或改变后 40 点。武器重铸提高常规攻击时，不会放大这段固定伤害。	66 điểm đầu chịu ảnh hưởng của hệ số sát thương người tấn công, giáp và tỷ lệ hấp thụ của mục tiêu; 40 điểm sau không kế thừa hệ số sát thương người tấn công, đồng thời vượt qua giáp thường và hấp thụ sát thương. Mục tiêu vô địch hoặc hiệu ứng đặc biệt khác có thể chặn, sửa thay đổi máu vẫn có thể chặn hoặc đổi 40 điểm sau. Khi rèn đúc vũ khí tăng đòn thông thường, phần sát thương cố định này không được khuếch đại.
+武器为角色原有攻击距离额外增加 2 距离。对标准玩家而言，未计双方碰撞半径时，通常可在约 5 距离开始攻击。命中距离校验额外增加 10 距离，标准玩家的基础校验距离为 13，因此攻击动作开始后不易因目标短暂移动而挥空。	Vũ khí cộng thêm 2 khoảng cách vào tầm đánh gốc của nhân vật. Với người chơi tiêu chuẩn, chưa tính bán kính va chạm hai bên, thường có thể bắt đầu đánh ở khoảng cách 5. Xác nhận trúng cộng thêm 10 khoảng cách, khoảng cách xác nhận cơ bản của người chơi tiêu chuẩn là 13, nên sau khi bắt đầu động tác ít bị đánh hụt do mục tiêu di chuyển nhẹ.
+每次完成攻击结算默认消耗 1 点耐久；耐久耗尽后武器消失。	Mỗi lần hoàn tất tính đòn mặc định tốn 1 độ bền; hết độ bền thì vũ khí biến mất.
+攻击模式	Chế độ tấn công
+蘑菇长矛初始为戳刺模式。装备后右键使用，可在“戳刺攻击”和“正常攻击”之间切换，不消耗耐久。	Trường Thương Nấm ban đầu ở chế độ đâm. Sau khi trang bị, bấm chuột phải để chuyển giữa “đâm” và “đánh thường”, không tốn độ bền.
+两种模式都在动作开始约 8 帧时结算相同的伤害、距离和耐久消耗。默认角色下，戳刺动作的最低恢复时长约为 21 帧，正常攻击约为 13 帧，因此正常攻击更快恢复行动；角色自身的攻击间隔修正仍会参与最终限制。	Cả hai chế độ đều tính cùng sát thương, tầm đánh và tiêu hao độ bền ở khoảng khung hình thứ 8 sau khi bắt đầu động tác. Với nhân vật mặc định, thời gian hồi tối thiểu của động tác đâm khoảng 21 khung hình, đánh thường khoảng 13 khung hình, nên đánh thường hồi hành động nhanh hơn; điều chỉnh giãn cách tấn công của nhân vật vẫn tham gia giới hạn cuối cùng.
+攻击模式不会保存；重新载入世界后恢复为戳刺模式。	Chế độ tấn công không được lưu; tải lại thế giới thì trở về chế độ đâm.
+修理	Sửa chữa
+耐久未满时，可给予采摘的红蘑菇、蓝蘑菇或绿蘑菇中的任意一种进行修理。每次消耗 1 个并恢复 85 次耐久，最多恢复至 850；满耐久时不会接受蘑菇。	Khi độ bền chưa đầy, có thể đưa một trong Nấm Đỏ, Mũ Nấm Lam hoặc Mũ Nấm Lục để sửa. Mỗi lần tốn 1 cái, hồi 85 độ bền, tối đa 850; khi đầy độ bền sẽ không nhận nấm.
+苍霆之握、注铭晶刃和蘑菇长猫皮肤只改变外观及命中特效或声音，不改变伤害、距离、耐久、修理或攻击模式。蘑菇长矛支持武器重铸。	Các skin Thương Đình Chi Ác, Tinh Nhận Khắc Minh và Trường Mèo Nấm chỉ đổi ngoại hình, hiệu ứng trúng hoặc âm thanh, không đổi sát thương, tầm đánh, độ bền, sửa chữa hay chế độ tấn công. Trường Thương Nấm hỗ trợ rèn đúc vũ khí.
+由<0>星衍</0>转化而来的远程武器。它只能由犹格·索托斯之使持有和装备，擅长随射击距离与知识点提高单次攻击的箭矢数量和斩杀能力。	Vũ khí tầm xa chuyển hóa từ <0>Tinh Diễn</0>. Chỉ Sứ Giả Yog-Sothoth mới cầm và trang bị được, giỏi tăng số mũi tên và khả năng kết liễu mỗi đòn theo khoảng cách bắn và điểm tri thức.
+初次生成时面板伤害为75，攻击距离为12，装备时移动速度变为1.35倍。武器没有耐久，也不消耗箭矢。	Khi mới tạo, chỉ số sát thương là 75, tầm đánh 12, tốc độ chạy thành 1,35 lần khi trang bị. Vũ khí không có độ bền, cũng không tốn tên.
+每次攻击发射 <0>1+floor(知识点/30)</0> 支箭。第一支立即发射，其余箭矢在之后1秒内随机延迟出现；每支箭都独立造成当前面板伤害，并在命中时追加 <1>5×floor(施法者与目标距离)</1> 点无视吸收的伤害。	Mỗi đòn bắn <0>1+floor(điểm tri thức/30)</0> mũi tên. Mũi đầu bắn ngay, các mũi còn lại xuất hiện trễ ngẫu nhiên trong 1 giây sau; mỗi mũi gây độc lập sát thương bằng chỉ số hiện tại, và khi trúng cộng thêm <1>5×floor(khoảng cách người thi triển đến mục tiêu)</1> sát thương bỏ qua hấp thụ.
+普通与往世的飞花·爱之诗外观弹速为22，黑蚀外观弹速为15。三种弹体都不追踪，单段飞行距离上限为30，生成6秒后消失；目标侧移可以躲开。	Ngoại hình thường và Phi Hoa Kiếp Trước · Thơ Tình có tốc độ đạn 22, ngoại hình Hắc Thực là 15. Cả ba loại đạn đều không đuổi mục tiêu, giới hạn bay một đoạn là 30, biến mất sau 6 giây kể từ khi tạo; mục tiêu né ngang có thể tránh được.
+弓本体虽然保留了按距离提高普通伤害倍率的设置，但当前远程命中流程不会应用该倍率。可稳定生效的距离收益只有每支箭命中时追加的无视吸收伤害。例如面板仍为75、距离为12且没有其他倍率时，单支箭合计为75点普通伤害和60点无视吸收伤害。	Thân cung tuy vẫn giữ thiết lập tăng hệ số sát thương thường theo khoảng cách, nhưng quy trình trúng tầm xa hiện tại không áp dụng hệ số này. Lợi ích theo khoảng cách có tác dụng ổn định chỉ là sát thương bỏ qua hấp thụ cộng thêm khi mỗi mũi trúng. Ví dụ chỉ số vẫn 75, khoảng cách 12 và không có hệ số khác, tổng một mũi là 75 sát thương thường và 60 sát thương bỏ qua hấp thụ.
+知识点机制	Cơ chế điểm tri thức
+每支箭命中后都会检查目标当前生命。若目标生命不高于最大生命的 <0>10%+知识点/2000</0>，会直接处决；阈值没有上限，1800知识点时达到100%。	Sau mỗi mũi tên trúng đều kiểm tra máu hiện tại của mục tiêu. Nếu máu mục tiêu không cao hơn <0>10%+điểm tri thức/2000</0> máu tối đa thì bị xử tử ngay; ngưỡng không có trần, đạt 100% ở 1800 điểm tri thức.
+同一目标累计承受30次星衍·弓箭弹体命中后，会永久失去位面实体状态，计数随后归零。计数不会随时间衰减，并由所有使用者与三种外观共享；额外箭矢也分别计数。	Cùng một mục tiêu tích lũy chịu 30 lần trúng đạn của Tinh Diễn · Cung sẽ mất vĩnh viễn trạng thái thực thể vị diện, sau đó bộ đếm về 0. Bộ đếm không giảm theo thời gian, được dùng chung cho mọi người dùng và cả ba ngoại hình; tên phụ cũng được đếm riêng.
+一格容器	Vật chứa một ô
+装备时会打开一个一格容器，可放入任意不带星衍标记的物品，但只有带武器伤害的物品会强化面板。放入伤害为D的武器后，弓的面板伤害变为 <0>75+D/5</0>；材料武器留在容器中，不会被消耗或损失耐久。	Khi trang bị sẽ mở một vật chứa một ô, bỏ được bất kỳ vật phẩm nào không mang dấu Tinh Diễn, nhưng chỉ vật có sát thương vũ khí mới cường hóa chỉ số. Sau khi bỏ vũ khí có sát thương D, chỉ số sát thương của cung thành <0>75+D/5</0>; vũ khí nguyên liệu nằm trong vật chứa, không bị tiêu hao hay mất độ bền.
+当前远程命中流程不会执行从材料武器复制的攻击回调，因此燃烧、召唤弹体等命中特效不会可靠继承。	Quy trình trúng tầm xa hiện tại không thực thi callback tấn công sao chép từ vũ khí nguyên liệu, nên các hiệu ứng trúng như cháy, đạn triệu hồi sẽ không được kế thừa đáng tin cậy.
+从容器取出任意物品后，面板伤害会降为15，而不是恢复到初始75；放入非武器后再取出同样会触发该回退。重新放入武器可再次按 <0>75+D/5</0> 计算。	Lấy bất kỳ vật phẩm nào khỏi vật chứa thì chỉ số sát thương tụt còn 15 thay vì trở về 75 ban đầu; bỏ vật không phải vũ khí vào rồi lấy ra cũng kích hoạt việc tụt này. Bỏ vũ khí vào lại sẽ được tính theo <0>75+D/5</0>.
+受击闪避	Né khi bị đánh
+装备弓箭时，首次受到生命损失会将该次损失归零，并获得 <0>1+知识点/10</0> 秒无敌，随后进入60秒冷却。该效果不要求攻击者仍在附近，也不消耗知识点。	Khi trang bị cung, lần đầu chịu mất máu sẽ đưa lượng mất đó về 0 và nhận <0>1+điểm tri thức/10</0> giây vô địch, sau đó vào hồi chiêu 60 giây. Hiệu ứng này không yêu cầu kẻ tấn công còn ở gần, cũng không tốn điểm tri thức.
+外观与重铸	Ngoại hình và rèn đúc
+黑蚀首次装备时会移除该武器实例的快速拉弓分类；之后即使改回其他外观也不会自动恢复。默认“仅兼容的武器重铸”设置下不能重铸，只有启用“让所有武器可重铸”后才获得通用重铸能力。	Lần đầu trang bị Hắc Thực sẽ gỡ phân loại kéo cung nhanh của món vũ khí đó; sau này dù đổi lại ngoại hình khác cũng không tự khôi phục. Với thiết lập mặc định “chỉ rèn đúc vũ khí tương thích” thì không rèn đúc được, chỉ khi bật “cho phép rèn đúc mọi vũ khí” mới có khả năng rèn đúc chung.
+由<0>星衍</0>转化而来的召唤型巨镰。它只能由犹格·索托斯之使持有和装备，可织造战斗与工作的暗影分身，并用灵魂强化或回收召唤物。	Cự liêm kiểu triệu hồi chuyển hóa từ <0>Tinh Diễn</0>. Chỉ Sứ Giả Yog-Sothoth mới cầm và trang bị được, có thể dệt nên phân thân bóng tối để chiến đấu và làm việc, và dùng linh hồn để cường hóa hoặc thu hồi vật triệu hồi.
+巨镰没有耐久，基础伤害为27，近战攻击距离为2，装备时移动速度变为1.15倍。装备期间通用召唤栏上限增加3，召唤伤害倍率增加0.2，并使有灵魂的击杀目标额外掉落对应数量的<0/>沃拓克斯的灵魂；卸下后移除这些加成。	Cự liêm không có độ bền, sát thương cơ bản 27, tầm đánh cận chiến 2, tốc độ chạy thành 1,15 lần khi trang bị. Trong lúc trang bị, giới hạn ô triệu hồi chung tăng 3, hệ số sát thương triệu hồi tăng 0,2, và mục tiêu có linh hồn khi bị hạ sẽ rơi thêm số <0/>Linh Hồn tương ứng; tháo ra thì gỡ các cộng thêm này.
+沃拓克斯的灵魂	Linh Hồn
+一格容器可放入任意不带星衍标记的物品。放入伤害为D的武器后，巨镰伤害变为 <0>27+D×0.5</0>，攻击距离变为13，并改为发射回旋弹体；每次攻击消耗材料武器1点耐久。材料没有耐久时不会被消耗。	Vật chứa một ô bỏ được bất kỳ vật phẩm không mang dấu Tinh Diễn. Sau khi bỏ vũ khí có sát thương D, sát thương cự liêm thành <0>27+D×0,5</0>, tầm đánh thành 13 và đổi sang bắn đạn boomerang; mỗi đòn tốn 1 độ bền của vũ khí nguyên liệu. Nguyên liệu không có độ bền thì không bị tiêu hao.
+取出容器物品后恢复27伤害、2攻击距离和近战形态。已停用的灵魂宝石不是必需材料，也没有现行正常获取入口。	Lấy vật phẩm khỏi vật chứa thì trở lại 27 sát thương, tầm đánh 2 và hình thái cận chiến. Đá Linh Hồn đã ngừng dùng không phải nguyên liệu bắt buộc, hiện cũng không có cách nhận bình thường.
+指令-召唤	Chỉ lệnh - Triệu Hồi
+在附近可通行位置织造1个犹格的织造暗影，没有冷却或材料消耗。每个分身占1个通用召唤栏，并锁定一部分理智上限：0至49知识点锁定50%，50至99点锁定40%，100至149点锁定30%，150至199点锁定20%，200点起锁定10%。	Dệt 1 Tà Ảnh Của Yog ở vị trí đi được gần đó, không hồi chiêu hay tốn nguyên liệu. Mỗi phân thân chiếm 1 ô triệu hồi chung và khóa một phần giới hạn tinh thần: 0 đến 49 điểm tri thức khóa 50%, 50 đến 99 khóa 40%, 100 đến 149 khóa 30%, 150 đến 199 khóa 20%, từ 200 khóa 10%.
+同时存在的分身最多6个，还受通用召唤栏和理智锁定共同限制。默认1个基础召唤栏加巨镰的3个栏位时，各知识区间的实际上限依次为2、2、3、4和4；其他装备继续增加栏位后，200知识点以上最多可达6个。分身移除后解除对应理智锁定。	Tối đa 6 phân thân cùng tồn tại, còn bị giới hạn chung bởi ô triệu hồi và khóa tinh thần. Với 1 ô triệu hồi cơ bản mặc định cộng 3 ô của cự liêm, giới hạn thực tế theo các khoảng tri thức lần lượt là 2, 2, 3, 4 và 4; sau khi trang bị khác tăng thêm ô, từ 200 điểm tri thức trở lên tối đa đạt 6. Phân thân bị xóa thì giải khóa tinh thần tương ứng.
+<0>犹格的织造暗影</0>生命和武器伤害分别为 <1>50×(1+知识点×0.01)</1> 与 <2>51×(1+知识点×0.01)</2>。它拥有12格容器，可根据前3格工具自动砍伐、采矿、挖掘、敲击特定目标或钓鱼，并优先协助攻击主人当前目标或正在攻击主人的敌人。分身没有自然消失计时，不存档；主人死亡、使用清除随从或其他回收流程时会消失并掉出容器内容。	Máu và sát thương vũ khí của <0>Tà Ảnh Của Yog</0> lần lượt là <1>50×(1+điểm tri thức×0.01)</1> và <2>51×(1+điểm tri thức×0.01)</2>. Nó có vật chứa 12 ô, có thể dựa vào công cụ ở 3 ô đầu để tự chặt cây, đào mỏ, đào đất, gõ mục tiêu đặc định hoặc câu cá, đồng thời ưu tiên hỗ trợ đánh mục tiêu hiện tại của chủ hoặc kẻ địch đang đánh chủ. Phân thân không có thời gian tự biến mất, không được lưu; khi chủ chết, dùng xóa tùy tùng hoặc quy trình thu hồi khác sẽ biến mất và rơi đồ trong vật chứa.
+每只分身均显示全局地图图标，任意非幽灵玩家都能在地图上点击它并与其交换位置，无需先固定。犹格·索托斯之使对分身右键“固定”会让它停止行为并解除主人关系；再次右键已经固定的分身不会恢复跟随，而会在1秒后移除它并生成1个灵魂。	Mỗi phân thân đều hiện biểu tượng trên bản đồ toàn cục, người chơi không phải hồn ma bất kỳ có thể bấm trên bản đồ để đổi chỗ với nó mà không cần cố định trước. Sứ Giả Yog-Sothoth bấm chuột phải “cố định” lên phân thân sẽ khiến nó ngừng hành động và giải quan hệ chủ tớ; bấm phải lần nữa lên phân thân đã cố định sẽ không khôi phục đi theo mà xóa nó sau 1 giây và sinh 1 linh hồn.
+指令-魂火	Chỉ lệnh - Hồn Hỏa
+按当前有主分身逐个消耗背包中的沃拓克斯的灵魂，每个分身最多消耗1个。分身名义上最多叠加3层，每层把其当前基础伤害翻倍并持续30秒；灵魂会在检查3层上限前消耗，因此已满3层的分身仍会浪费1个灵魂。	Lần lượt tiêu Linh Hồn trong ba lô theo số phân thân đang có chủ, mỗi phân thân tối đa 1 cái. Phân thân danh nghĩa cộng dồn tối đa 3 tầng, mỗi tầng nhân đôi sát thương cơ bản hiện tại và kéo dài 30 giây; linh hồn bị tiêu trước khi kiểm tra trần 3 tầng, nên phân thân đã đủ 3 tầng vẫn phí 1 linh hồn.
+分身的常规远程攻击使用独立武器伤害，魂火修改的是分身自身基础伤害字段，因此不会可靠提高其常规弹体伤害。攻击间隔被设为0.2秒，但分身初始攻击间隔已经是0.2秒；效果结束时反而会被重置为1秒。	Đòn tầm xa thông thường của phân thân dùng sát thương vũ khí riêng, Hồn Hỏa sửa trường sát thương cơ bản của bản thân phân thân, nên không tăng đáng tin cậy sát thương đạn thông thường của nó. Giãn cách tấn công được đặt 0,2 giây, nhưng giãn cách ban đầu của phân thân vốn đã là 0,2 giây; khi hiệu ứng kết thúc ngược lại bị đặt về 1 giây.
+指令-汇流	Chỉ lệnh - Hội Lưu
+每个仍在跟随的分身从自身位置发射 <0>max(1,floor(知识点/20))</0> 枚回旋弹体，并启动5秒共享冷却。弹体持续向主人返回，沿途每0.2秒对3范围敌人造成 <1>51+目标已损失生命×0.001</1> 点伤害，直接命中另有10点伤害；默认弹体最多存在6秒，爱莉外观弹体最多4秒。	Mỗi phân thân còn đang đi theo bắn từ vị trí của mình <0>max(1,floor(điểm tri thức/20))</0> viên đạn boomerang và bắt đầu hồi chiêu chung 5 giây. Đạn liên tục quay về chủ, dọc đường cứ 0,2 giây gây <1>51+máu mục tiêu đã mất×0.001</1> sát thương cho kẻ địch trong phạm vi 3, trúng trực tiếp cộng thêm 10 sát thương; đạn mặc định tồn tại tối đa 6 giây, đạn ngoại hình Elysia tối đa 4 giây.
+选择汇流时还会尝试寻找3000范围内最近的无主固定分身，并在0.4秒后把施法者周围4范围内所有玩家传送到该分身位置。没有固定分身时只提示失败，跟随分身的弹体效果仍可执行。	Khi chọn Hội Lưu còn thử tìm phân thân cố định không chủ gần nhất trong phạm vi 3000, và sau 0,4 giây đưa mọi người chơi trong phạm vi 4 quanh người thi triển đến vị trí phân thân đó. Không có phân thân cố định thì chỉ báo thất bại, hiệu ứng đạn của phân thân đi theo vẫn thực thi được.
+指令-附魂	Chỉ lệnh - Phụ Hồn
+立即回收全部通用召唤物，不只回收巨镰分身，并进入30秒冷却。每个被回收且有生命组件的随从，按其最大生命的0.5%依次恢复施法者尚未满的生命、理智或饥饿；三项均满时不产生恢复。	Thu hồi ngay toàn bộ vật triệu hồi chung, không chỉ phân thân cự liêm, và vào hồi chiêu 30 giây. Mỗi tùy tùng bị thu hồi có thành phần máu sẽ lần lượt hồi máu, tinh thần hoặc độ no chưa đầy của người thi triển theo 0,5% máu tối đa của nó; cả ba đã đầy thì không hồi.
+回收后获得30秒攻击修正，倍率直接设为 <0>当前召唤栏上限×0.2+当前召唤伤害倍率×0.005</0>。默认装备巨镰时为 <1>4×0.2+1.2×0.005=0.806</1>，因此会把伤害降至80.6%，不是提高80.6%；召唤栏至少达到5时才可能超过1倍。	Sau khi thu hồi nhận điều chỉnh tấn công 30 giây, hệ số được đặt thẳng là <0>giới hạn ô triệu hồi hiện tại×0,2+hệ số sát thương triệu hồi hiện tại×0,005</0>. Mặc định khi trang bị cự liêm là <1>4×0,2+1,2×0,005=0,806</1>, do đó sẽ giảm sát thương còn 80,6% chứ không phải tăng 80,6%; chỉ khi số ô triệu hồi đạt ít nhất 5 mới có thể vượt 1 lần.
+增益期间每次攻击会在命中结算前临时使目标内置吸收降低0.3，命中后恢复。效果只持续当前一次命中，不会留下永久破甲。	Trong thời gian tăng ích, mỗi đòn tạm thời giảm 0,3 hấp thụ nội tại của mục tiêu trước khi tính trúng, trúng xong thì khôi phục. Hiệu ứng chỉ kéo dài trong lần trúng đó, không để lại phá giáp vĩnh viễn.
+三种外观基础属性与指令相同；爱莉外观会替换分身武器和汇流弹体视觉，黑蚀复用默认回旋弹体。默认“仅兼容的武器重铸”设置下不能重铸，只有启用“让所有武器可重铸”后才获得通用重铸能力。	Thuộc tính cơ bản và chỉ lệnh của ba ngoại hình giống nhau; ngoại hình Elysia thay hình ảnh vũ khí phân thân và đạn Hội Lưu, Hắc Thực dùng lại đạn boomerang mặc định. Với thiết lập mặc định “chỉ rèn đúc vũ khí tương thích” thì không rèn đúc được, chỉ khi bật “cho phép rèn đúc mọi vũ khí” mới có khả năng rèn đúc chung.
+由<0>星衍</0>转化而来的攻防一体重剑。它只能由犹格·索托斯之使持有和装备，可通过普攻织造瞬时斩击分身，并用右键格挡反击和积累星衍护盾。	Trọng kiếm công thủ hợp nhất chuyển hóa từ <0>Tinh Diễn</0>. Chỉ Sứ Giả Yog-Sothoth mới cầm và trang bị được, có thể dệt phân thân chém tức thời qua đòn đánh thường, và dùng chuột phải để đỡ phản kích và tích Khiên Tinh Diễn.
+基础属性与容器	Thuộc tính cơ bản và vật chứa
+重剑没有耐久，基础伤害为51，攻击距离为2.5，装备时移动速度变为1.1倍。	Trọng kiếm không có độ bền, sát thương cơ bản 51, tầm đánh 2,5, tốc độ chạy thành 1,1 lần khi trang bị.
+一格容器可放入任意不带星衍标记的物品。放入伤害为D的武器后，重剑面板伤害变为 <0>51+D</0>；材料不会被消耗或损失耐久。取出物品后恢复51伤害。	Vật chứa một ô bỏ được bất kỳ vật phẩm không mang dấu Tinh Diễn. Sau khi bỏ vũ khí có sát thương D, chỉ số sát thương trọng kiếm thành <0>51+D</0>; nguyên liệu không bị tiêu hao hay mất độ bền. Lấy vật phẩm ra thì trở lại 51 sát thương.
+普攻与斩击分身	Đòn thường và phân thân chém
+每次命中都会尝试生成 <0>1+floor(知识点/100)</0> 个瞬时斩击分身，触发冷却为 <1>max(0.5,10×0.9^floor(知识点/50))</1> 秒。冷却期间命中不会生成新分身。	Mỗi lần trúng sẽ thử sinh <0>1+floor(điểm tri thức/100)</0> phân thân chém tức thời, hồi chiêu kích hoạt là <1>max(0.5,10×0.9^floor(điểm tri thức/50))</1> giây. Trong lúc hồi, trúng đòn không sinh phân thân mới.
+每个分身在目标周围约4.5距离出现，短暂突进后若与目标距离不超过3.5，造成 <0>目标当前生命×(0.01+floor(知识点/20)×0.0001)×1.5</0> 点无视吸收伤害。伤害在生成整组分身前按普通攻击命中后的目标当前生命计算；分身没有命中时不造成伤害。	Mỗi phân thân xuất hiện cách mục tiêu khoảng 4,5, lao tới ngắn, nếu cách mục tiêu không quá 3,5 sẽ gây <0>máu hiện tại của mục tiêu×(0.01+floor(điểm tri thức/20)×0.0001)×1.5</0> sát thương bỏ qua hấp thụ. Sát thương được tính theo máu hiện tại của mục tiêu sau khi đòn thường trúng, trước khi sinh cả nhóm phân thân; phân thân không trúng thì không gây sát thương.
+分身每次命中另有50%概率使目标内置吸收降低0.05，持续3秒。多个命中只刷新恢复时间，不会在同一轮持续叠加降低值。	Mỗi lần phân thân trúng có thêm 50% xác suất giảm 0,05 hấp thụ nội tại của mục tiêu trong 3 giây. Nhiều lần trúng chỉ làm mới thời gian khôi phục, không cộng dồn mức giảm trong cùng một đợt.
+重剑持有者的普通命中也会尝试破甲。充能完成时概率为 <0>50%+知识点/100</0>；格挡技能冷却期间额外增加100个百分点，因此必定触发。当前实现的破甲量固定为0.05、持续3秒，知识点不会提高破甲量。	Đòn thường của người cầm trọng kiếm cũng thử phá giáp. Khi sạc đầy, xác suất là <0>50%+điểm tri thức/100</0>; trong thời gian hồi kỹ năng đỡ cộng thêm 100 điểm phần trăm nên chắc chắn kích hoạt. Mức phá giáp hiện tại cố định 0,05, kéo dài 3 giây, điểm tri thức không tăng mức này.
+格挡与附魔窗口	Đỡ đòn và cửa sổ phụ phép
+右键朝指定方向进入约1秒格挡，格挡弧度为178度，基础冷却10秒；每次装备时至少先进入2秒冷却。格挡期间不能骑乘使用。	Chuột phải hướng chỉ định để vào trạng thái đỡ khoảng 1 giây, góc đỡ 178 độ, hồi chiêu cơ bản 10 giây; mỗi lần trang bị ít nhất vào hồi chiêu 2 giây trước. Không dùng được khi đang cưỡi.
+成功格挡会把冷却重置为0.5秒，对攻击者造成其最大生命1%的无视吸收伤害，并对自身6范围内每个非玩家、非友方目标重复造成51点普通伤害，次数为 <0>floor(知识点/20)+1</0>。	Đỡ thành công đặt lại hồi chiêu còn 0,5 giây, gây cho kẻ tấn công sát thương bỏ qua hấp thụ bằng 1% máu tối đa của nó, và gây lặp lại 51 sát thương thường cho mỗi mục tiêu không phải người chơi, không thân thiện trong phạm vi 6 quanh mình, số lần <0>floor(điểm tri thức/20)+1</0>.
+只要格挡技能处于冷却，普攻还会额外造成等于知识点的无视吸收伤害；冷却结束即停止。界面没有独立模式切换入口，附魔窗口由格挡冷却自动决定。	Chỉ cần kỹ năng đỡ đang hồi, đòn thường còn gây thêm sát thương bỏ qua hấp thụ bằng điểm tri thức; hết hồi thì dừng. Giao diện không có nút chuyển chế độ riêng, cửa sổ phụ phép do hồi chiêu đỡ tự quyết định.
+星衍护盾	Khiên Tinh Diễn
+装备重剑期间，每次由持有者造成伤害都会增加护盾。单次增加量为 <0>min(重新计算的当前武器伤害×(0.01+知识点×0.002),300+世界已完成天数)</0>；普通攻击、分身伤害和格挡范围反击都可分别触发。	Trong lúc trang bị trọng kiếm, mỗi lần người cầm gây sát thương đều tăng khiên. Lượng tăng mỗi lần là <0>min(sát thương vũ khí hiện tại tính lại×(0.01+điểm tri thức×0.002),300+số ngày thế giới đã qua)</0>; đòn thường, sát thương phân thân và phản kích diện rộng khi đỡ đều có thể kích hoạt riêng.
+护盾总量没有由重剑设置上限，会逐次累加并优先抵消之后的生命损失。卸下重剑不会清除现有护盾，但护盾值不写入角色存档，重载后消失。	Tổng khiên không bị trọng kiếm đặt trần, sẽ cộng dần và ưu tiên triệt tiêu máu mất về sau. Tháo trọng kiếm không xóa khiên hiện có, nhưng giá trị khiên không ghi vào dữ liệu nhân vật, tải lại sẽ mất.
+三种外观属性与攻击机制相同，但护盾特效样式不同。默认“仅兼容的武器重铸”设置下不能重铸，只有启用“让所有武器可重铸”后才获得通用重铸能力。	Thuộc tính và cơ chế tấn công của ba ngoại hình giống nhau, nhưng kiểu hiệu ứng khiên khác. Với thiết lập mặc định “chỉ rèn đúc vũ khí tương thích” thì không rèn đúc được, chỉ khi bật “cho phép rèn đúc mọi vũ khí” mới có khả năng rèn đúc chung.

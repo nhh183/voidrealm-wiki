@@ -1,0 +1,186 @@
+采矿路线不会直接产出材料，只是分段扣除生命。强力采矿完成一轮后仍必须等待 20 秒才能开始下一轮，因此可在冷却期间改用武器继续输出。	Đường đào mỏ không trực tiếp cho ra nguyên liệu, chỉ trừ máu theo từng đoạn. Xong một vòng đào mạnh vẫn phải chờ 20 giây mới bắt đầu được vòng sau, nên trong thời gian hồi có thể đổi sang vũ khí để tiếp tục gây sát thương.
+死亡时按以下独立规则生成物品：	Khi chết, vật phẩm sinh theo các quy tắc độc lập sau:
+物品	Vật phẩm
+基础期望总数	Tổng kỳ vọng cơ bản
+2 次 50%	2 lần 50%
+6 次 50%	6 lần 50%
+1 次 25%	1 lần 25%
+石头×1、燧石×1和大珍珠×1是固定掉落，不受幸运值影响。其余 9 次概率判定各自独立，基础概率低于 100%，会读取击杀者的幸运值；通过采矿造成最后一击时，最后采矿者也会作为幸运来源。	Đá×1, Đá Lửa×1 và Ngọc Trai Lớn×1 là rơi cố định, không chịu ảnh hưởng của may mắn. 9 lần phán định xác suất còn lại độc lập nhau, xác suất cơ bản dưới 100%, đọc may mắn của người hạ gục; khi đòn kết liễu bằng đào mỏ, người đào cuối cùng cũng là nguồn may mắn.
+这是一种可堆叠、可部署的移植材料，用于种出<0>月光草</0>植株。每组最多堆叠 40 个。	Đây là vật liệu cấy ghép xếp chồng và triển khai được, dùng để trồng cây <0>Cỏ Ánh Trăng</0>. Mỗi chồng tối đa 40 cái.
+采摘成熟月光草植株时，有 5% 概率在植株旁生成 1 个小苗。该判定使用普通随机数，不受幸运值影响。	Khi hái cây Cỏ Ánh Trăng chín, có 5% xác suất sinh 1 cây con cạnh cây. Phán định này dùng số ngẫu nhiên thường, không chịu ảnh hưởng của may mắn.
+使用普通<0/>铲子铲除月光草植株时，固定返还 1 个小苗；若植株当时已经成熟，还会额外掉落 1 个月光草。未成熟植株只返还小苗。	Dùng <0/>Xẻng thường xúc bỏ cây Cỏ Ánh Trăng sẽ hoàn cố định 1 cây con; nếu lúc đó cây đã chín thì còn rơi thêm 1 Cỏ Ánh Trăng. Cây chưa chín chỉ hoàn cây con.
+开启<0>绿洲匣</0>时，小苗在加权池中的权重为 1。开启者未掌握<1/>沙漠护目镜配方时，最终概率约为 3.79%；已经掌握时约为 3.69%。该权重抽取不受幸运值影响。	Khi mở <0>Rương Ốc Đảo</0>, cây con có trọng số 1 trong bể trọng số. Khi người mở chưa nắm công thức <1/>Kính Chắn Bụi, xác suất cuối khoảng 3,79%; khi đã nắm thì khoảng 3,69%. Lượt rút trọng số này không chịu ảnh hưởng của may mắn.
+默认世界与旧世界补建区域会生成多处成熟月光草，因此可以从这些植株开始取得第一批小苗；小苗本身不直接参与世界生成。	Thế giới mặc định và khu dựng bù của thế giới cũ sinh nhiều chỗ Cỏ Ánh Trăng chín, nên có thể bắt đầu từ các cây này để lấy lứa cây con đầu tiên; bản thân cây con không trực tiếp tham gia sinh thế giới.
+部署 1 个小苗会消耗该物品，并在目标位置生成未成熟月光草植株。2.4.2 起部署间距为 1.5。	Triển khai 1 cây con sẽ tiêu vật phẩm đó và sinh cây Cỏ Ánh Trăng chưa chín tại vị trí mục tiêu. Từ 2.4.2, khoảng cách triển khai là 1,5.
+植株经过 1200 秒成熟，约为 2.5 个游戏日；成熟后可采摘 1 个月光草。采摘会再次开始 1200 秒生长周期，并重新进行 5% 小苗判定。	Cây chín sau 1200 giây, khoảng 2,5 ngày trong game; chín rồi hái được 1 Cỏ Ánh Trăng. Hái xong lại bắt đầu chu kỳ sinh trưởng 1200 giây và phán định cây con 5% lần nữa.
+对未成熟且未枯萎的植株使用任意有效肥料，会立即完成本轮生长并恢复为可采摘状态。成熟植株会发出半径 1 的青色微光，采摘后与生长期熄灭。	Dùng phân bón hiệu lực bất kỳ lên cây chưa chín và chưa héo sẽ hoàn thành ngay lượt sinh trưởng này, khôi phục trạng thái hái được. Cây chín phát ánh sáng xanh lơ nhạt bán kính 1, tắt sau khi hái và trong thời kỳ sinh trưởng.
+一件可部署、可收回的自动农场设施。部署后提供 38 格分类容器，以水分、养分与农场生态计算共鸣，再加速附近农作物生长；还能播种、施肥、收获、处理种子与培育巨大作物。	Một công trình nông trại tự động triển khai và thu hồi được. Sau khi triển khai cung cấp hộp chứa phân loại 38 ô, tính cộng hưởng từ nước, dinh dưỡng và sinh thái nông trại, rồi tăng tốc cây trồng gần đó; còn có thể gieo hạt, bón phân, thu hoạch, xử lý hạt giống và nuôi cây trồng siêu to.
+开启<0><1/></0><2>蜂王宝藏袋</2>时，有 50% 概率获得 1 个绽花石。袋子由 <3/>蜂王死亡时发给 30 距离内每名有效且可见的玩家；打开时才抽取，不受幸运值影响。没有制作配方。	Khi mở <0><1/></0><2>Túi Báu Ong Chúa</2>, có 50% xác suất nhận 1 Đá Nở Hoa. Túi được <3/>Ong Chúa khi chết phát cho mỗi người chơi hợp lệ và hiển thị trong khoảng cách 30; chỉ rút khi mở, không chịu ảnh hưởng của may mắn. Không có công thức chế tạo.
+携带态不可堆叠，部署后从 1 级开始。	Dạng mang theo không xếp chồng, triển khai ra bắt đầu từ cấp 1.
+分类容器	Hộp chứa phân loại
+区域	Khu vực
+格数	Số ô
+肥料	Phân bón
+存放供自动施肥使用的肥料	Cất phân bón dùng cho tự động bón phân
+农产品	Nông sản
+保存自动收获的产物	Giữ sản phẩm thu hoạch tự động
+收获种子	Hạt thu hoạch
+保存收获时得到的种子	Giữ hạt giống nhận khi thu hoạch
+种植种子	Hạt giống gieo
+存放供自动播种使用的种子	Cất hạt giống dùng cho tự động gieo
+种子处理输入	Đầu vào xử lý hạt
+放入可转换为对应种子的农产品	Bỏ vào nông sản chuyển được thành hạt giống tương ứng
+种子处理输出	Đầu ra xử lý hạt
+接收转换后的种子	Nhận hạt giống sau chuyển đổi
+容器内腐烂速度为 0，具有完全保鲜效果。容器会按物品用途分类。播种只消耗 1 个种子，不再消耗该格整组种子；没有空位或产物不符合目标格限制时，相应处理会等待。	Tốc độ thối rữa trong hộp chứa là 0, có hiệu ứng bảo quản hoàn toàn. Hộp chứa phân loại theo công dụng vật phẩm. Gieo hạt chỉ tốn 1 hạt giống, không còn tốn cả chồng hạt của ô đó; khi không có ô trống hoặc sản phẩm không khớp giới hạn của ô đích, xử lý tương ứng sẽ chờ.
+可使用“平均分配种子”整理种植区。种子处理每次消耗 1 份输入，经过 5 秒，等概率产出 1、2 或 3 个对应种子；输出区必须容得下本次产量。	Có thể dùng “chia đều hạt giống” để sắp khu gieo trồng. Xử lý hạt mỗi lần tốn 1 phần đầu vào, qua 5 giây, cho ra 1, 2 hoặc 3 hạt giống tương ứng với xác suất bằng nhau; khu đầu ra phải chứa nổi sản lượng lần này.
+自动化	Tự động hóa
+容器界面可分别切换自动种植、自动收获、自动施肥与吸收杂草。默认自动种植、施肥与吸收杂草开启，自动收获关闭。	Giao diện hộp chứa bật tắt riêng được tự động trồng, tự động thu hoạch, tự động bón phân và hút cỏ dại. Mặc định bật tự động trồng, bón phân và hút cỏ dại, tắt tự động thu hoạch.
+自动整地会在附近耕地中补建种植穴，每次最多补 3 个；播种使用种植区中的种子。开启自动收获后，会采摘成熟的普通农作物，并处理成熟的巨大作物，把农产品和种子分别收入对应区域。	Tự động làm đất sẽ dựng bù hố trồng trong đất canh tác gần đó, mỗi lần bù tối đa 3 hố; gieo hạt dùng hạt giống trong khu gieo trồng. Khi bật tự động thu hoạch, sẽ hái cây trồng thường đã chín, xử lý cây trồng siêu to đã chín, và thu nông sản cùng hạt giống vào khu tương ứng.
+自动施肥会读取作物实际缺少的养分，优先处理缺口较大的地块，并消耗容器中适合的肥料。吸收成熟杂草可以积累堆肥，堆肥也可用于补充养分。	Tự động bón phân đọc dinh dưỡng cây trồng thực sự thiếu, ưu tiên xử lý mảng đất thiếu nhiều, và tiêu phân bón phù hợp trong hộp chứa. Hút cỏ dại đã chín tích được phân ủ, phân ủ cũng dùng để bổ sung dinh dưỡng.
+等级与催生	Cấp và thúc lớn
+每 960 秒提升 1 级，最高 5 级。首次升级至 5 级需 3840 秒，即 8 个游戏日。等级会保存；重载后下一次升级重新计时。	Cứ 960 giây lên 1 cấp, tối đa cấp 5. Lần đầu lên đến cấp 5 cần 3840 giây, tức 8 ngày trong game. Cấp được lưu; sau khi tải lại, lần nâng cấp sau đếm giờ lại.
+催生间隔	Giãn cách thúc lớn
+每次最多加速作物	Số cây tăng tốc tối đa mỗi lần
+满共鸣时每株最多减少生长时间	Thời gian sinh trưởng giảm tối đa mỗi cây khi cộng hưởng đầy
+每轮最多收获	Số thu hoạch tối đa mỗi lượt
+720 秒	720 giây
+660 秒	660 giây
+264 秒	264 giây
+600 秒	600 giây
+330 秒	330 giây
+540 秒	540 giây
+405 秒	405 giây
+480 秒	480 giây
+催生范围为 100。水分占共鸣评分的 40%，养分占 40%，适季、同类陪伴、种植密度与杂草环境合计占 20%。每次按范围内作物的平均评分显示共鸣；实际加速还会乘以各株作物自身的评分。缺水、缺肥、农场生态差或没有正在生长的作物时，不能把表中的满共鸣值当作固定催熟时间。	Phạm vi thúc lớn là 100. Nước chiếm 40% điểm cộng hưởng, dinh dưỡng chiếm 40%, còn đúng mùa, cây cùng loại làm bạn, mật độ trồng và môi trường cỏ dại cộng lại chiếm 20%. Mỗi lần hiển thị cộng hưởng theo điểm trung bình của cây trồng trong phạm vi; mức tăng tốc thực tế còn nhân với điểm riêng của từng cây. Khi thiếu nước, thiếu phân, sinh thái nông trại kém hoặc không có cây đang lớn, không thể coi giá trị cộng hưởng đầy trong bảng là thời gian thúc chín cố định.
+5 级的催生还会清除范围内的<0/>致命亮茄。	Thúc lớn cấp 5 còn dọn <0/>Hoa Sáng Chết Chóc trong phạm vi.
+露水、绽花与巨大作物	Sương, nở hoa và cây trồng siêu to
+露水、堆肥与绽花储量各上限 100。使用有水的<0/>浇水壶注水，每次消耗 1 次使用量并补充最多 20 露水；从 3 级起，下雨时还会收集露水。	Trữ lượng sương, phân ủ và nở hoa đều giới hạn 100. Dùng <0/>Bình Tưới Nước có nước để châm nước, mỗi lần tốn 1 lượt dùng và bổ sung tối đa 20 sương; từ cấp 3, khi mưa còn hứng sương.
+3、4、5 级每次最多为 1、2、3 块缺水地块补水，每块消耗 5 露水并增加 20 水分。	Cấp 3, 4, 5 mỗi lần bù nước tối đa cho 1, 2, 3 mảng đất thiếu nước, mỗi mảng tốn 5 sương và tăng 20 độ nước.
+每次催生按共鸣积累绽花：获得量为共鸣数值的 20%，四舍五入。作物即将成熟时可消耗绽花，强制成为巨大作物；1—4 级每株消耗 25，5 级每株消耗 10。已经是巨大作物或并非适用成长阶段时不会重复消耗。	Mỗi lần thúc lớn tích điểm nở hoa theo cộng hưởng: lượng nhận bằng 20% trị số cộng hưởng, làm tròn theo quy tắc 4 bỏ 5 lên. Khi cây sắp chín, có thể tiêu điểm nở hoa để ép thành cây trồng siêu to; cấp 1—4 mỗi cây tốn 25, cấp 5 mỗi cây tốn 10. Cây đã là siêu to hoặc không ở giai đoạn sinh trưởng áp dụng được thì không tốn lặp lại.
+收回与保存	Thu hồi và lưu
+容器为空且未被其他玩家打开时，可右键“拆除”收回。普通<0/>锤击 1 次也会拆除，并掉出容器内容与 1 个携带态绽花石。	Khi hộp chứa trống và không bị người chơi khác mở, có thể chuột phải “Phá dỡ” để thu hồi. Đập <0/>Búa thường 1 lần cũng phá dỡ, làm rơi nội dung hộp chứa và 1 Đá Nở Hoa dạng mang theo.
+部署态的等级、自动化开关、露水、堆肥、绽花及催生计时会保存。收回后重新部署会从 1 级重新开始。	Cấp, công tắc tự động hóa, sương, phân ủ, điểm nở hoa và bộ đếm thúc lớn của dạng triển khai đều được lưu. Thu hồi rồi triển khai lại sẽ bắt đầu lại từ cấp 1.
+这是<0>世纪之花</0>第一阶段发射的粉色种子陷阱。它落地后短暂漂浮，玩家进入触发范围时爆炸；当前不能被正常收集或由玩家主动投掷。	Đây là bẫy hạt giống màu hồng do <0>Hoa Thế Kỷ</0> giai đoạn một bắn ra. Sau khi rơi xuống nó lơ lửng một lát, người chơi vào phạm vi kích hoạt thì nổ; hiện không thể thu thập bình thường hay được người chơi chủ động ném.
+世纪之花第一阶段战斗开始约 12 秒后首次进入“种子机枪”：每 0.5 秒发射 1 枚，共 8 枚。每发独立以 50% 概率成为粉色种子爆弹，另 50% 成为<0>毒种爆弹</0>；颜色选择使用普通随机数，不受幸运值影响。	Khoảng 12 giây sau khi trận đấu với Hoa Thế Kỷ giai đoạn một bắt đầu sẽ vào “súng máy hạt giống” lần đầu: cứ 0,5 giây bắn 1 quả, tổng 8 quả. Mỗi quả độc lập có 50% xác suất thành Bom Hạt Giống màu hồng, 50% còn lại thành <0>Bom Hạt Độc</0>; việc chọn màu dùng số ngẫu nhiên thường, không chịu ảnh hưởng của may mắn.
+一轮八连发结束后，下一轮随机等待 15–25 秒。每枚爆弹以速度 12 抛向世纪之花周围约 5–12 距离的随机方向，最终位置还会在横纵方向各产生最多约 1 距离偏移。	Sau một lượt bắn liền tám quả, lượt sau chờ ngẫu nhiên 15–25 giây. Mỗi quả bom được ném với tốc độ 12 theo hướng ngẫu nhiên cách quanh Hoa Thế Kỷ khoảng 5–12, vị trí cuối còn lệch tối đa khoảng 1 khoảng cách theo mỗi phương ngang dọc.
+触发与爆炸	Kích hoạt và nổ
+落地后每 0.3 秒检查一次 4 距离内的存活玩家。任一玩家进入范围就会触发，包括当前处于无敌状态的玩家。	Sau khi rơi xuống, cứ 0,3 giây kiểm tra một lần người chơi còn sống trong khoảng cách 4. Bất kỳ người chơi nào vào phạm vi đều kích hoạt, kể cả người đang ở trạng thái vô địch.
+触发后，对爆炸点 4 距离内所有存活、非幽灵且未处于无敌状态的玩家造成 150 点常规伤害，并施加 10 秒剧毒。爆炸伤害受护甲和常规减伤影响；无敌玩家可以引爆陷阱，但不会被本次爆炸选为受伤目标。普通生物与世纪之花不受影响。	Sau khi kích hoạt, gây 150 sát thương thường lên mọi người chơi còn sống, không phải ma và không ở trạng thái vô địch trong khoảng cách 4 quanh điểm nổ, và gây Kịch Độc 10 giây. Sát thương nổ chịu ảnh hưởng của giáp và giảm sát thương thường; người chơi vô địch kích nổ được bẫy nhưng không bị vụ nổ này chọn làm mục tiêu chịu sát thương. Sinh vật thường và Hoa Thế Kỷ không bị ảnh hưởng.
+粉色种子爆弹与绿色毒种爆弹只有名称和颜色不同，触发范围、伤害、剧毒与清理规则完全相同。	Bom Hạt Giống màu hồng và Bom Hạt Độc màu lục chỉ khác tên và màu, phạm vi kích hoạt, sát thương, Kịch Độc và quy tắc dọn dẹp hoàn toàn giống nhau.
+剧毒持续 10 秒，每 0.3 秒直接损失 1 点生命。完整持续时间通常结算 33 次，总计约 33 点直接失血。	Kịch Độc kéo dài 10 giây, mỗi 0,3 giây trừ trực tiếp 1 máu. Trọn thời gian thường tính 33 lần, tổng cộng khoảng 33 máu mất trực tiếp.
+中毒期间治疗倍率降低 1.0；角色默认治疗倍率为 1.0，因此没有其他治疗增益时，正向治疗会被乘为 0。再次命中只刷新持续时间至 10 秒，不会额外叠加一组失血任务，也不会再次降低治疗倍率。	Trong lúc trúng độc, hệ số hồi phục giảm 1,0; hệ số hồi phục mặc định của nhân vật là 1,0, nên khi không có gia tăng hồi phục khác, hồi phục dương bị nhân thành 0. Trúng lại chỉ làm mới thời gian thành 10 giây, không cộng thêm một bộ tác vụ mất máu, cũng không giảm hệ số hồi phục lần nữa.
+生命周期与捕捉	Vòng đời và bắt
+爆弹未被触发时，生成 30 秒后自动移除；存档加载后，地面上的爆弹也会重新从 30 秒计时。	Khi bom không được kích hoạt, sau khi sinh ra 30 giây sẽ tự gỡ; sau khi tải bản lưu, bom trên đất cũng đếm lại từ 30 giây.
+漂浮移动速度为 2，起飞后发出半径 2 的粉色微光。	Tốc độ lơ lửng là 2, sau khi bay lên phát ánh sáng hồng nhạt bán kính 2.
+可以被点燃，燃烧时间为 1 秒。	Có thể bị đốt, thời gian cháy 1 giây.
+虽然可以用<0/>捕虫网执行一次捕捉动作，但实体没有物品栏形态，捕捉回调无法把它交给玩家；动作后工作量归零，爆弹仍留在原地直到爆炸或自动消失。	Tuy có thể dùng <0/>Lưới Côn Trùng thực hiện một lần động tác bắt, nhưng thực thể không có dạng vật phẩm trong kho, hàm xử lý khi bắt không thể giao nó cho người chơi; sau động tác, khối lượng công về 0, bom vẫn ở chỗ cũ đến khi nổ hoặc tự biến mất.
+因此它是世纪之花的临时战斗陷阱，不是可收集弹药。	Vì vậy nó là bẫy chiến đấu tạm thời của Hoa Thế Kỷ, không phải đạn dược thu thập được.
+这是<0>裂隙</0>召唤出的临时飞行随从。它无法被正常选中或伤害，会跟随主人并协助攻击与主人交战的目标，最多存在 1 个游戏日。	Đây là tùy tùng bay tạm thời do <0>Khe Nứt</0> triệu hồi. Nó không thể bị chọn hay gây sát thương theo cách thường, đi theo chủ nhân và hỗ trợ tấn công mục tiêu đang giao chiến với chủ nhân, tồn tại tối đa 1 ngày trong game.
+装备裂隙后右键地面或水面，会在指定位置附近尝试生成 1 只暗物质。召唤本身没有冷却，每只占用 1 个通用召唤栏；没有额外的暗物质专属数量上限。	Sau khi trang bị Khe Nứt, chuột phải xuống đất hoặc mặt nước sẽ thử sinh 1 Vật Chất Tối gần vị trí chỉ định. Bản thân việc triệu hồi không có hồi chiêu, mỗi con chiếm 1 ô triệu hồi chung; không có giới hạn số lượng riêng thêm cho Vật Chất Tối.
+默认通用召唤栏为 1，服务器可设为 1–3，并可由装备或其他效果继续增加。栏位已满时不会生成暗物质，但裂隙仍会消耗 5 点使用次数。裂隙计数归零后立即恢复至 22，因此失败施法不会摧毁武器。	Ô triệu hồi chung mặc định là 1, máy chủ đặt được 1–3, và trang bị hoặc hiệu ứng khác tăng tiếp được. Khi hết ô sẽ không sinh Vật Chất Tối, nhưng Khe Nứt vẫn tốn 5 lượt dùng. Bộ đếm của Khe Nứt về 0 thì lập tức hồi lại 22, nên thi pháp thất bại không phá hủy vũ khí.
+召唤成功后，卸下、丢弃或更换裂隙不会移除已有暗物质；它与召唤武器不保持持续绑定。	Triệu hồi thành công rồi, tháo, vứt hay đổi Khe Nứt đều không gỡ Vật Chất Tối đã có; nó không giữ liên kết liên tục với vũ khí triệu hồi.
+0.1 秒	0,1 giây
+跟随距离	Khoảng cách đi theo
+通常保持在主人 2–6 距离	Thường giữ cách chủ nhân 2–6
+最远交战距离	Khoảng cách giao chiến xa nhất
+主人 15 距离内	Trong khoảng cách 15 quanh chủ nhân
+存在时间	Thời gian tồn tại
+光照半径	Bán kính ánh sáng
+攻击伤害会继承主人的召唤伤害倍率、召唤栏成长、<0>海克斯</0>加成与召唤暴击。它的攻击状态约 0.2 秒完成一次，因此即使基础攻击间隔写为 0.1 秒，也不能理解为稳定每秒攻击 10 次。	Sát thương tấn công kế thừa hệ số sát thương triệu hồi của chủ nhân, tăng trưởng ô triệu hồi, gia tăng <0>Hextech</0> và chí mạng triệu hồi. Trạng thái tấn công của nó hoàn thành một lần trong khoảng 0,2 giây, nên dù giãn cách tấn công cơ bản ghi 0,1 giây, cũng không thể hiểu là tấn công ổn định 10 lần mỗi giây.
+暗物质的生命字段为 1，但同时处于无敌状态、拥有 100% 吸收，并带有不可选取目标标记；正常战斗中不能被敌人击杀。	Trường máu của Vật Chất Tối là 1, nhưng đồng thời ở trạng thái vô địch, có 100% hấp thụ và mang dấu không chọn làm mục tiêu được; trong chiến đấu thường không thể bị địch hạ.
+暗物质不会无条件搜寻附近怪物，只会选择以下目标：	Vật Chất Tối không tìm quái gần đó vô điều kiện, chỉ chọn các mục tiêu sau:
+主人当前正在攻击的目标。	Mục tiêu chủ nhân đang tấn công.
+主人最近 10 秒内攻击过的目标。	Mục tiêu chủ nhân đã tấn công trong 10 giây gần nhất.
+30 距离内正在攻击主人的敌人。	Kẻ địch đang tấn công chủ nhân trong khoảng cách 30.
+有目标时，只有暗物质仍在主人 15 距离内才会追击；离得更远时优先返回主人身边。每次命中还会把受击目标的仇恨转向主人，而不是让暗物质长期承担仇恨。	Khi có mục tiêu, chỉ khi Vật Chất Tối còn trong khoảng cách 15 quanh chủ nhân mới truy đuổi; xa hơn thì ưu tiên về bên chủ nhân. Mỗi lần trúng còn chuyển thù hận của mục tiêu bị đánh sang chủ nhân, chứ không để Vật Chất Tối gánh thù hận lâu dài.
+当前实现中虽然定义了“命中后使目标 5 秒内降至 25% 移速”的函数，但它没有连接到攻击回调，因此暗物质实际不会施加该减速。	Trong bản hiện tại tuy có định nghĩa hàm “sau khi trúng khiến mục tiêu giảm còn 25% tốc độ chạy trong 5 giây”, nhưng nó không được nối vào hàm xử lý đòn đánh, nên Vật Chất Tối thực tế không gây làm chậm này.
+消失	Biến mất
+每只暗物质在生成 480 秒后直接移除并返还召唤栏。它不会掉落物品，也不会随存档保存；主人死亡、使用清除随从或其他回收全部召唤物的效果时，也会提前消失。	Mỗi Vật Chất Tối sau khi sinh ra 480 giây bị gỡ thẳng và trả ô triệu hồi. Nó không rơi vật phẩm, cũng không lưu theo bản lưu; khi chủ nhân chết, dùng lệnh xóa tùy tùng hoặc hiệu ứng thu hồi mọi vật triệu hồi khác cũng biến mất sớm.
+这是一个以冲撞和物品栏寄生蛋为核心机制的首领。自然生成需要先击败世纪之花第二阶段；新月时还可通过腐香囊或敌对信号弹主动召唤。	Đây là boss có cơ chế cốt lõi là húc tông và trứng ký sinh trong kho đồ. Muốn sinh tự nhiên phải hạ Hoa Thế Kỷ giai đoạn hai trước; vào trăng non còn có thể chủ động triệu hồi bằng Túi Hương Thối hoặc Pháo Gây Hấn.
+自然生成	Sinh tự nhiên
+世界记录世纪之花第二阶段已被击败、尚未记录蛾怪死亡且当前不存在蛾怪时，每次从黄昏进入夜晚都会独立进行一次 5% 判定。成功后，在当前分片第一名存活、非幽灵玩家周围 12–18 距离生成 1 只。	Khi thế giới đã ghi nhận Hoa Thế Kỷ giai đoạn hai bị hạ, chưa ghi nhận Yêu Ngài chết và hiện không có Yêu Ngài, mỗi lần từ hoàng hôn vào đêm đều phán định độc lập một lần 5%. Thành công thì sinh 1 con cách 12–18 quanh người chơi còn sống, không phải ma đầu tiên của phân vùng hiện tại.
+任意来源的蛾怪被击败后，本存档都会记录完成，之后不再进行自然生成判定。因此先用腐香囊或<0>巨大蛾怪蛋</0>召唤并击败，也会关闭自然生成；这个限制不阻止玩家继续使用主动召唤方式。	Yêu Ngài từ bất kỳ nguồn nào bị hạ thì bản lưu này đều ghi hoàn thành, sau đó không phán định sinh tự nhiên nữa. Vì vậy triệu hồi và hạ bằng Túi Hương Thối hoặc <0>Trứng Yêu Ngài Khổng Lồ</0> trước cũng tắt sinh tự nhiên; giới hạn này không ngăn người chơi tiếp tục dùng cách triệu hồi chủ động.
+新月时使用 <0><1/></0><2>腐香囊</2>，可在使用者周围 12–18 距离直接生成 1 只蛾怪并消耗 1 个腐香囊。该方式不检查世纪之花是否已击败，也不检查蛾怪是否曾被击败；只要求当前没有另一只蛾怪。	Vào trăng non, dùng <0><1/></0><2>Túi Hương Thối</2> sẽ sinh trực tiếp 1 Yêu Ngài cách 12–18 quanh người dùng và tốn 1 Túi Hương Thối. Cách này không kiểm tra Hoa Thế Kỷ đã bị hạ chưa, cũng không kiểm tra Yêu Ngài từng bị hạ chưa; chỉ yêu cầu hiện không có con Yêu Ngài khác.
+成功后，世界会持续锁定为新月，并把昼夜分段设为 0/0/16，即全天黑夜。锁定状态每 3 秒重新施加，并跨存档保存，直到蛾怪死亡才解除。	Sau khi thành công, thế giới bị khóa liên tục ở trăng non, và phân đoạn ngày đêm đặt thành 0/0/16, tức đêm tối cả ngày. Trạng thái khóa được áp lại mỗi 3 giây, lưu xuyên bản lưu, chỉ giải khi Yêu Ngài chết.
+世纪之花第二阶段已被击败且当前为新月时，发射 <0/>敌对信号弹，会在信号弹落点生成 1 枚<1>巨大蛾怪蛋</1>。前提是当前既没有蛾怪，也没有另一枚巨大蛾怪蛋。	Khi Hoa Thế Kỷ giai đoạn hai đã bị hạ và hiện là trăng non, bắn <0/>Pháo Gây Hấn sẽ sinh 1 quả <1>Trứng Yêu Ngài Khổng Lồ</1> tại điểm rơi của pháo. Điều kiện là hiện không có Yêu Ngài, cũng không có quả Trứng Yêu Ngài Khổng Lồ khác.
+<0>巨大蛾怪蛋</0>从 12 高度落下，生成 10 秒后孵化为蛾怪；该蛾怪在 1 秒后首次产卵。此方式不会启用新月与全天黑夜锁定。	<0>Trứng Yêu Ngài Khổng Lồ</0> rơi từ độ cao 12, sau khi sinh ra 10 giây thì nở thành Yêu Ngài; con Yêu Ngài này đẻ trứng lần đầu sau 1 giây. Cách này không kích hoạt khóa trăng non và đêm tối cả ngày.
+索敌距离	Khoảng cách tìm địch
+冲撞基础伤害	Sát thương cơ bản của cú húc
+冲撞判定范围	Phạm vi phán định húc
+冲撞速度	Tốc độ húc
+蛾怪蛋被烧毁后的冲撞速度	Tốc độ húc sau khi trứng Yêu Ngài bị đốt
+21，持续 30 秒	21, kéo dài 30 giây
+冲撞状态会临时把攻击伤害改写为跑速公式结果，因此不会再乘“模式值+1”；毒粉的百分比失血也不受普通攻击倍率影响。	Trạng thái húc tạm thời ghi đè sát thương tấn công bằng kết quả công thức theo tốc độ chạy, nên không nhân thêm “giá trị chế độ+1”; phần mất máu theo phần trăm của phấn độc cũng không chịu hệ số tấn công thường.
+蛾怪没有普通近战攻击循环。它会围绕附近玩家游荡，主要伤害来自周期冲撞和受击时的毒粉反击。	Yêu Ngài không có vòng đánh cận chiến thường. Nó lượn quanh người chơi gần đó, sát thương chính đến từ cú húc định kỳ và đòn phản bằng phấn độc khi bị đánh.
+冲撞	Húc
+生成 8 秒后首次尝试冲撞，之后每次冲撞结束再进入 8 秒冷却。冷却完成时若 22 距离内没有玩家，或蛾怪正忙，会每 1 秒重试。	Sinh ra 8 giây thì thử húc lần đầu, sau đó mỗi lần húc xong lại vào hồi chiêu 8 giây. Khi hồi xong mà trong khoảng cách 22 không có người chơi, hoặc Yêu Ngài đang bận, sẽ thử lại mỗi 1 giây.
+冲撞开始后持续追踪目标方向，以速度 14 前进，最多 5 秒；命中任意玩家后立即结束。同一轮中每名玩家最多受击一次，但同一判定范围内的多名玩家可以同时受伤。	Sau khi bắt đầu húc, nó liên tục bám theo hướng mục tiêu, tiến với tốc độ 14, tối đa 5 giây; trúng bất kỳ người chơi nào thì kết thúc ngay. Trong cùng một lượt mỗi người chơi chỉ bị trúng tối đa một lần, nhưng nhiều người trong cùng phạm vi phán định có thể cùng bị thương.
+每名目标的伤害为：	Sát thương lên mỗi mục tiêu là:
+因此标准跑速 6 或更低时受 240 点伤害；跑速提高 25% 至 7.5 时受 300 点，跑速 12 时受 480 点。这里读取的是目标当时的实际跑速，而不是冲撞目标与蛾怪之间的距离。	Vì vậy tốc độ chạy chuẩn 6 trở xuống chịu 240 sát thương; tốc độ chạy tăng 25% lên 7,5 chịu 300 điểm, tốc độ chạy 12 chịu 480 điểm. Ở đây đọc tốc độ chạy thực tế của mục tiêu lúc đó, không phải khoảng cách giữa mục tiêu bị húc và Yêu Ngài.
+任意蛾怪蛋因持有者着火而烧成 <0/>灰烬时，会把蛾怪的冲撞速度提高 50% 至 21，持续 30 秒。再次烧毁蛋会把结束时间重新刷新到 30 秒后，不叠加更高倍率。	Khi bất kỳ trứng Yêu Ngài nào cháy thành <0/>Tro do người giữ bốc cháy, tốc độ húc của Yêu Ngài tăng 50% lên 21, kéo dài 30 giây. Đốt thêm trứng sẽ làm mới thời điểm kết thúc về 30 giây sau, không cộng dồn hệ số cao hơn.
+产卵	Đẻ trứng
+普通生成的蛾怪在 30 秒后首次产卵，之后每 30 秒尝试一次。每次选择 22 距离内一名存活玩家，向其主物品栏前几个尚未放置蛾怪蛋的槽位植入最多 3 枚蛋：	Yêu Ngài sinh theo cách thường đẻ trứng lần đầu sau 30 giây, sau đó cứ 30 giây thử một lần. Mỗi lần chọn một người chơi còn sống trong khoảng cách 22, cấy tối đa 3 trứng vào vài ô đầu tiên chưa đặt trứng Yêu Ngài trong kho đồ chính:
+被选槽位若已有其他物品，原物品会先掉到地面。	Nếu ô được chọn đã có vật phẩm khác, vật phẩm cũ rơi xuống đất trước.
+已经装有蛾怪蛋的槽位会跳过；若所有主物品栏槽位都已是蛾怪蛋，本轮不会新增。	Ô đã có trứng Yêu Ngài sẽ bị bỏ qua; nếu mọi ô kho đồ chính đều là trứng Yêu Ngài thì lượt này không thêm.
+蛾怪蛋被主动丢弃后会在下一帧强制回到原持有者物品栏，不能靠普通丢弃解除。	Trứng Yêu Ngài bị chủ động vứt đi sẽ bị ép trở về kho đồ người giữ cũ ở khung hình tiếp theo, không thể gỡ bằng cách vứt thường.
+每枚<0>蛾怪蛋</0>每秒为对应蛾怪恢复其当前最大生命的 1%；多枚蛋独立生效。	Mỗi quả <0>Trứng Yêu Ngài</0> mỗi giây hồi cho Yêu Ngài tương ứng 1% máu tối đa hiện tại của nó; nhiều trứng có hiệu lực độc lập.
+每枚蛾怪蛋基础孵化倒计时为 120 秒。持有者温度 25–40 时，每秒额外减少 1 秒，实际约 60 秒孵化；温度高于 40 时按基础速度，约 120 秒；低于 25 时每秒反而增加 2 秒，抵消自然倒计时后仍净增加约 1 秒，持续低温下不会孵化。	Đếm ngược nở cơ bản của mỗi trứng là 120 giây. Khi nhiệt độ người giữ ở 25–40, mỗi giây giảm thêm 1 giây, thực tế nở sau khoảng 60 giây; nhiệt độ cao hơn 40 theo tốc độ cơ bản, khoảng 120 giây; thấp hơn 25 thì ngược lại mỗi giây tăng 2 giây, bù trừ đếm ngược tự nhiên vẫn tăng ròng khoảng 1 giây, nhiệt độ thấp kéo dài thì không nở.
+持有者着火或开始承受火焰伤害时，蛋立即变为 1 个灰烬并强化蛾怪冲撞。成功孵化则在持有者位置生成 1 只蛾怪幼虫，同时把对应蛾怪最大生命提高 5000，但不会按增加量补回当前生命。	Khi người giữ bốc cháy hoặc bắt đầu chịu sát thương lửa, trứng lập tức thành 1 Tro và cường hóa cú húc của Yêu Ngài. Nở thành công thì sinh 1 Ấu Trùng Yêu Ngài tại vị trí người giữ, đồng thời tăng máu tối đa của Yêu Ngài tương ứng thêm 5000, nhưng không bù máu hiện tại theo lượng tăng.
+毒粉	Phấn độc
+蛾怪受到攻击时，会尝试对攻击者施加毒粉；该能力使用蛾怪自身共享的 15 秒冷却，不是每名攻击者分别冷却。	Khi Yêu Ngài bị tấn công, nó thử gây phấn độc lên kẻ tấn công; năng lực này dùng hồi chiêu 15 giây dùng chung của chính Yêu Ngài, không hồi riêng cho từng kẻ tấn công.
+毒粉持续 10 秒，从命中 2 秒后开始，每 2 秒直接损失目标最大生命的 5%，共 5 次，总计 25% 最大生命。该失血不经过普通护甲吸收。毒粉再次施加时会重置为 5 次并刷新持续时间，不会叠加两套独立任务。	Phấn độc kéo dài 10 giây, bắt đầu từ 2 giây sau khi trúng, cứ 2 giây trừ trực tiếp 5% máu tối đa của mục tiêu, tổng 5 lần, cộng lại 25% máu tối đa. Phần mất máu này không qua hấp thụ của giáp thường. Phấn độc áp lại sẽ đặt lại thành 5 lần và làm mới thời gian, không cộng dồn hai tác vụ độc lập.
+掉落与击败	Rơi đồ và hạ gục
+死亡固定掉落 <0><1/></0><2>英雄断剑</2>×1，不受幸运值影响。死亡后会记录蛾怪已被击败、解除腐香囊造成的月相与全天黑夜锁定，并在 2 秒后移除尸体。	Khi chết rơi cố định <0><1/></0><2>Kiếm Gãy Anh Hùng</2>×1, không chịu ảnh hưởng của may mắn. Sau khi chết sẽ ghi nhận Yêu Ngài đã bị hạ, giải khóa pha trăng và đêm tối cả ngày do Túi Hương Thối gây ra, và gỡ xác sau 2 giây.
+这是<0>蛾怪</0>植入玩家主物品栏的寄生蛋。它会占用槽位并持续治疗对应蛾怪；倒计时结束后孵化为<1>蛾怪幼虫</1>。	Đây là trứng ký sinh do <0>Yêu Ngài</0> cấy vào kho đồ chính của người chơi. Nó chiếm ô và liên tục chữa cho Yêu Ngài tương ứng; hết đếm ngược thì nở thành <1>Ấu Trùng Yêu Ngài</1>.
+产生与占位	Phát sinh và chiếm ô
+普通生成的蛾怪在出现 30 秒后首次产卵，之后每 30 秒尝试一次。由巨大蛾怪蛋孵化的蛾怪会在出现 1 秒后首次产卵，之后同样使用 30 秒周期。	Yêu Ngài sinh theo cách thường đẻ trứng lần đầu sau khi xuất hiện 30 giây, sau đó cứ 30 giây thử một lần. Yêu Ngài nở từ Trứng Yêu Ngài Khổng Lồ đẻ lần đầu sau khi xuất hiện 1 giây, sau đó cũng dùng chu kỳ 30 giây.
+每次选择 22 距离内一名存活玩家，从其主物品栏第 1 格开始寻找最多 3 个尚未放置蛾怪蛋的槽位：	Mỗi lần chọn một người chơi còn sống trong khoảng cách 22, tìm từ ô thứ 1 của kho đồ chính tối đa 3 ô chưa đặt trứng Yêu Ngài:
+空槽会直接放入 1 枚蛋。	Ô trống được đặt thẳng 1 trứng.
+槽内若是其他物品，原物品先完整掉到地面，再由蛋占据该槽。	Nếu trong ô là vật phẩm khác, vật cũ rơi nguyên vẹn xuống đất trước, rồi trứng chiếm ô đó.
+已经装有蛾怪蛋的槽位会跳过；若所有主物品栏槽位都是蛾怪蛋，本轮不会新增。	Ô đã có trứng Yêu Ngài sẽ bị bỏ qua; nếu mọi ô kho đồ chính đều là trứng Yêu Ngài thì lượt này không thêm.
+只扫描玩家主物品栏，不直接覆盖背包或其他容器槽位。	Chỉ quét kho đồ chính của người chơi, không ghi đè trực tiếp ô ba lô hay hộp chứa khác.
+蛾怪蛋不可堆叠，不能装备，也没有主动使用功能。物品栏图标在 5 张蛋图之间每 0.1 秒轮换。	Trứng Yêu Ngài không xếp chồng, không trang bị được, cũng không có chức năng dùng chủ động. Biểu tượng kho đồ luân phiên giữa 5 hình trứng mỗi 0,1 giây.
+丢弃与转移	Vứt và chuyển
+从玩家主物品栏直接丢弃时，蛋会在下一帧重新交还原持有者；普通丢地不能解除寄生。	Khi vứt thẳng từ kho đồ chính của người chơi, trứng được trả lại người giữ cũ ở khung hình tiếp theo; vứt xuống đất thường không gỡ được ký sinh.
+蛋没有禁止进入容器。将它先转移到背包、<0/>箱子或其他普通容器后，绑定对象会改成该容器：	Trứng không bị cấm vào hộp chứa. Chuyển nó vào ba lô, <0/>Rương hoặc hộp chứa thường khác trước thì đối tượng liên kết đổi thành hộp chứa đó:
+再从容器丢到地面时，回弹逻辑找不到玩家物品栏，蛋会留在地面。	Sau đó vứt từ hộp chứa xuống đất, logic bật về không tìm thấy kho đồ người chơi nên trứng nằm lại trên đất.
+温度读取不到角色温度，会使用默认 30℃，因此通常约 60 秒孵化。	Khi không đọc được nhiệt độ nhân vật sẽ dùng mặc định 30℃, nên thường nở sau khoảng 60 giây.
+幼虫在容器所在位置生成；若容器由玩家携带，位置随容器当前所在位置确定。	Ấu trùng sinh tại vị trí hộp chứa; nếu hộp chứa do người chơi mang, vị trí xác định theo chỗ hộp chứa đang ở.
+这是当前实现允许的转移边界，不是只能永久锁在主物品栏的物品。	Đây là kẽ hở chuyển giao mà bản hiện tại cho phép, trứng không phải vật chỉ có thể khóa vĩnh viễn trong kho đồ chính.
+孵化温度	Nhiệt độ ấp
+基础孵化剩余时间为 120 秒。倒计时本身每秒自然减少约 1 秒，另根据当前绑定对象温度每秒调整：	Thời gian nở còn lại cơ bản là 120 giây. Bản thân đếm ngược tự giảm khoảng 1 giây mỗi giây, ngoài ra điều chỉnh mỗi giây theo nhiệt độ của đối tượng đang liên kết:
+每秒额外调整	Điều chỉnh thêm mỗi giây
+持续保持时的结果	Kết quả khi duy trì liên tục
+低于 25℃	Thấp hơn 25℃
++2 秒	+2 giây
+抵消自然倒计时后仍净增加约 1 秒，不会孵化	Bù trừ đếm ngược tự nhiên vẫn tăng ròng khoảng 1 giây, không nở
+-1 秒	-1 giây
+与自然倒计时合计约每秒减少 2 秒，约 60 秒孵化	Cộng với đếm ngược tự nhiên là giảm khoảng 2 giây mỗi giây, nở sau khoảng 60 giây
+高于 40℃	Cao hơn 40℃
+只走基础倒计时，约 120 秒孵化	Chỉ đếm ngược cơ bản, nở sau khoảng 120 giây
+因此温度越高并不一定孵化越快：超过 40℃反而会从约 60 秒恢复为约 120 秒。低温可以无限推迟孵化，但不会销毁蛋。剩余进度会随存档保存。	Vì vậy nhiệt độ càng cao chưa chắc nở càng nhanh: vượt 40℃ thì từ khoảng 60 giây trở lại khoảng 120 giây. Nhiệt độ thấp trì hoãn nở vô hạn được, nhưng không tiêu hủy trứng. Tiến độ còn lại được lưu theo bản lưu.
+孵化时，蛋被移除，并在当前绑定对象位置生成 1 只<0>蛾怪幼虫</0>。若蛋仍保有原蛾怪的运行时关联，还会把该蛾怪最大生命提高 5000；当前生命保持原数值，不会随上限增加而补回。	Khi nở, trứng bị gỡ và sinh 1 <0>Ấu Trùng Yêu Ngài</0> tại vị trí đối tượng đang liên kết. Nếu trứng còn giữ liên kết lúc chạy với Yêu Ngài gốc, còn tăng máu tối đa của con đó thêm 5000; máu hiện tại giữ nguyên, không được bù theo giới hạn tăng.
+治疗	Chữa trị
+每枚蛋每秒使其对应蛾怪恢复当前最大生命的 1%，多枚蛋独立结算。治疗不要求蛋仍在玩家主物品栏；转入容器或暂时落地后，只要原蛾怪关联仍有效，仍会继续治疗。	Mỗi trứng mỗi giây hồi cho Yêu Ngài tương ứng 1% máu tối đa hiện tại, nhiều trứng tính độc lập. Việc chữa không yêu cầu trứng còn trong kho đồ chính; chuyển vào hộp chứa hoặc tạm rơi đất, chỉ cần liên kết với Yêu Ngài gốc còn hiệu lực thì vẫn tiếp tục chữa.
+蛋与蛾怪之间的直接关联不随存档保存。保存并重载后：	Liên kết trực tiếp giữa trứng và Yêu Ngài không lưu theo bản lưu. Sau khi lưu và tải lại:
+孵化倒计时继续保存。	Đếm ngược nở tiếp tục được lưu.
+蛾怪蛋仍会按当前持有者温度调整并正常孵化。	Trứng Yêu Ngài vẫn điều chỉnh theo nhiệt độ người giữ hiện tại và nở bình thường.
+该蛋不再治疗原蛾怪。	Trứng đó không còn chữa cho Yêu Ngài gốc.
+孵化时也不再为原蛾怪增加 5000 最大生命。	Khi nở cũng không còn tăng 5000 máu tối đa cho Yêu Ngài gốc.
+焚烧	Thiêu đốt
+蛋当前绑定的玩家或容器开始燃烧、闷烧或承受火焰伤害时，蛋会立即替换为 1 个 <0/>灰烬。若仍保有原蛾怪关联，同时使其冲撞速度从 14 提高至 21，持续 30 秒。	Khi người chơi hoặc hộp chứa đang liên kết với trứng bắt đầu cháy, âm ỉ cháy hoặc chịu sát thương lửa, trứng lập tức bị thay bằng 1 <0/>Tro. Nếu còn giữ liên kết với Yêu Ngài gốc, đồng thời nâng tốc độ húc của nó từ 14 lên 21, kéo dài 30 giây.
+多枚蛋先后烧毁不会把速度继续叠高；每次只把 30 秒结束时间刷新。存档重载后已失去蛾怪关联的蛋即使烧毁，也只会变成灰烬，不会强化原蛾怪。	Nhiều trứng cháy lần lượt không cộng dồn tốc độ cao thêm; mỗi lần chỉ làm mới thời điểm kết thúc 30 giây. Trứng đã mất liên kết Yêu Ngài sau khi tải lại bản lưu, dù bị đốt cũng chỉ thành tro, không cường hóa Yêu Ngài gốc.
+这是<0>蛾怪蛋</0>孵化出的敌对生物。它会优先追杀孵化时蛋所绑定的玩家，不会成长为<1>蛾怪</1>，也没有自然消失时间。	Đây là sinh vật thù địch nở từ <0>Trứng Yêu Ngài</0>. Nó ưu tiên truy sát người chơi mà trứng liên kết lúc nở, không lớn thành <1>Yêu Ngài</1>, cũng không có thời gian tự biến mất.
+蛾怪蛋完成孵化倒计时后，在当前绑定对象位置生成 1 只幼虫。玩家主物品栏中的蛋以该玩家为初始目标；蛋被转移到容器后，幼虫仍在容器位置生成，但容器不是有效玩家目标，幼虫会改找附近玩家。	Khi trứng Yêu Ngài hoàn tất đếm ngược nở, sinh 1 ấu trùng tại vị trí đối tượng đang liên kết. Trứng trong kho đồ chính lấy người chơi đó làm mục tiêu ban đầu; khi trứng đã chuyển vào hộp chứa, ấu trùng vẫn sinh tại chỗ hộp chứa, nhưng hộp chứa không phải mục tiêu người chơi hợp lệ nên ấu trùng sẽ tìm người chơi gần đó.
+每枚蛋只生成 1 只幼虫。世界生成、配方、掉落和其他召唤流程均不会直接产生幼虫。	Mỗi trứng chỉ sinh 1 ấu trùng. Sinh thế giới, công thức, rơi đồ và các quy trình triệu hồi khác đều không trực tiếp tạo ra ấu trùng.
+1.5 秒	1,5 giây
+重新索敌距离	Khoảng cách tìm lại địch
+当前目标维持距离	Khoảng cách duy trì mục tiêu hiện tại
+攻击动作开始约 0.27 秒后结算普通伤害，受目标常规护甲和减伤影响。模式选择会同时改变伤害与幼虫受到的伤害减免：	Khoảng 0,27 giây sau khi động tác tấn công bắt đầu thì tính sát thương thường, chịu giáp thường và giảm sát thương của mục tiêu. Chọn chế độ đồng thời thay đổi sát thương và mức giảm sát thương ấu trùng nhận:
+实际攻击伤害	Sát thương tấn công thực tế
+900 + 90 位面伤害	900 + 90 sát thương vị diện
+幼虫没有毒粉、冲撞、产卵或治疗蛾怪的能力。	Ấu trùng không có khả năng phấn độc, húc, đẻ trứng hay chữa cho Yêu Ngài.
+幼虫优先把孵化时的蛋持有者设为目标；只要该玩家仍存活且非幽灵，重新索敌时仍会优先选择该玩家。初始目标失效后，改为寻找自身 20 距离内最近的有效玩家。	Ấu trùng ưu tiên đặt người giữ trứng lúc nở làm mục tiêu; chỉ cần người đó còn sống và không phải ma, khi tìm lại địch vẫn ưu tiên chọn người đó. Mục tiêu ban đầu hết hiệu lực thì chuyển sang tìm người chơi hợp lệ gần nhất trong khoảng cách 20 quanh nó.
+当前目标超过 30 距离时不再维持。追击一次最多持续 10 秒，或在目标达到 25 距离时主动放弃；成功攻击后会重新计算这段追击时间。没有可攻击目标时，它在有效目标周围 6 距离内游荡，否则停在原地。	Mục tiêu hiện tại vượt khoảng cách 30 thì không duy trì nữa. Mỗi lần truy đuổi kéo dài tối đa 10 giây, hoặc chủ động bỏ khi mục tiêu đạt khoảng cách 25; sau khi tấn công thành công sẽ tính lại khoảng thời gian truy đuổi này. Khi không có mục tiêu tấn công được, nó lượn trong khoảng cách 6 quanh mục tiêu hợp lệ, nếu không thì đứng yên.
+蛋与玩家的直接目标引用不随存档保存。保存并重载后，幼虫仍会保留在世界中，但不再记得原蛋持有者，只按 20 距离重新寻找玩家。	Liên kết mục tiêu trực tiếp giữa trứng và người chơi không lưu theo bản lưu. Sau khi lưu và tải lại, ấu trùng vẫn ở lại thế giới, nhưng không còn nhớ người giữ trứng cũ, chỉ tìm lại người chơi theo khoảng cách 20.

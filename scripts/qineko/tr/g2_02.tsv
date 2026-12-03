@@ -1,0 +1,146 @@
+游戏内未获得制作权时会提示通过群积分或等级获取。成品还会记录正常制作状态：绕过配方直接生成、缺少该状态的物品在首次装备时会被删除；拥有合法成品但当前账号未通过权限校验时，装备约 0.1 秒后会被强制卸下。	Khi chưa được quyền chế tạo trong game, sẽ có thông báo nhận qua điểm nhóm hoặc theo cấp độ. Thành phẩm còn ghi trạng thái chế tạo hợp lệ: món được sinh trực tiếp bỏ qua công thức, thiếu trạng thái này sẽ bị xóa khi đeo lần đầu; có thành phẩm hợp lệ nhưng tài khoản hiện tại không qua kiểm tra quyền thì sau khi đeo khoảng 0,1 giây sẽ bị buộc tháo ra.
+容器与常驻效果	Hộp chứa và hiệu ứng thường trực
+装备后打开 3 列×14 行的 42 格滚动容器。每格中的可堆叠物可以超过正常堆叠上限；物品取出时会恢复普通堆叠规则并处理超出部分。飞萤流光自身不能放入其他容器。	Khi trang bị sẽ mở hộp cuộn 42 ô gồm 3 cột×14 hàng. Vật xếp chồng được trong mỗi ô có thể vượt giới hạn xếp chồng thường; khi lấy ra sẽ khôi phục quy tắc xếp chồng thường và xử lý phần vượt. Bản thân Phi Huỳnh Lưu Quang không cho vào hộp chứa khác được.
+容器会反向改变尚未腐烂物品的新鲜度。在常温、干燥且世界腐败倍率为默认值时，新鲜度以正常腐败速度的 2 倍回升，最高恢复至满鲜。	Hộp chứa đảo ngược độ tươi của đồ chưa thối. Ở nhiệt độ thường, khô ráo và hệ số thối rữa thế giới mặc định, độ tươi hồi lên với tốc độ gấp 2 lần tốc độ thối bình thường, tối đa đến tươi hoàn toàn.
+飞萤流光无论是否正在发挥装备效果，只要被玩家物品栏系统持有，就会阻止精神控制减益和催眠值增加。由于它不能放入普通容器，正常使用时主要表现为装备期间生效。	Phi Huỳnh Lưu Quang dù có đang phát huy hiệu ứng trang bị hay không, chỉ cần được hệ thống kho đồ của người chơi nắm giữ là sẽ chặn debuff khống chế tinh thần và việc tăng giá trị thôi miên. Vì không cho vào hộp chứa thường được, khi dùng bình thường chủ yếu thể hiện là có hiệu lực trong lúc trang bị.
+每次世界阶段进入夜晚时，若飞萤流光正由玩家持有，会给予该玩家 <0><1/></0><2>橡木蛋糕卷</2>×3。	Mỗi lần giai đoạn thế giới chuyển sang đêm, nếu Phi Huỳnh Lưu Quang đang được người chơi nắm giữ thì cho người đó <0><1/></0><2>Bánh Cuộn Gỗ Sồi</2>×3.
+辅助光剑	Quang kiếm hỗ trợ
+装备后生成 1 把不占召唤栏、不可选中的跟随光剑；卸下时移除。光剑会在 16 距离内寻找正在攻击佩戴者的敌人，以高速穿刺反复攻击，每次命中造成 270 点固定基础伤害，随后仍受目标防御影响。	Sau khi trang bị, sinh 1 thanh quang kiếm đi theo, không chiếm ô triệu hồi, không chọn làm mục tiêu được; tháo ra thì gỡ. Quang kiếm tìm trong phạm vi 16 những kẻ địch đang tấn công người đeo, đâm xuyên tốc độ cao liên tục, mỗi lần trúng gây 270 sát thương cơ bản cố định, sau đó vẫn chịu ảnh hưởng phòng thủ của mục tiêu.
+光剑的自动攻击沿用“光棱剑自动攻击”服务器配置，默认开启。关闭该配置后，飞萤流光没有独立的手动指挥入口，光剑只会跟随。	Tự động tấn công của quang kiếm dùng chung cấu hình máy chủ “Tự động tấn công của Kiếm Lăng Kính”, mặc định bật. Tắt cấu hình này thì Phi Huỳnh Lưu Quang không có cách chỉ huy thủ công riêng, quang kiếm chỉ đi theo.
+防御	Phòng thủ
+设当前世界显示天数为 <0/>，缺失生命比例为 <1/>：	Đặt số ngày thế giới đang hiển thị là <0/>, tỉ lệ máu đã mất là <1/>:
+非寒冷、过热和饥饿来源的伤害先减少 <0/> 点，再进入常规吸收与其他结算。	Sát thương không phải từ lạnh, quá nóng và đói được trừ trước <0/> điểm, rồi mới vào hấp thụ thường và các tính toán khác.
+装备时额外获得随生命变化的减伤。世界不足 40 天时为 <0/>；达到 40 天时为 <1/>。例如在 30 天装备且剩余 50%生命时，该项减伤为 50%；在 40 天装备时为 100%。	Khi trang bị còn nhận thêm mức giảm sát thương thay đổi theo máu. Khi thế giới chưa đủ 40 ngày là <0/>; khi đạt 40 ngày là <1/>. Ví dụ trang bị ở ngày 30 và còn 50% máu thì mức giảm này là 50%; trang bị ở ngày 40 thì là 100%.
+生存天数与 40 天倍率在装备瞬间记录；跨过 40 天后需重新装备才会刷新。固定减伤使用每次受伤时的当前天数。	Số ngày sống sót và hệ số mốc 40 ngày được ghi tại thời điểm trang bị; sau khi qua ngày 40 phải trang bị lại mới làm mới. Phần giảm cố định dùng số ngày hiện tại ở mỗi lần chịu thương.
+全局玩家伤害规则仍会强制保留约 1%的原始伤害，并按服务器难度额外增加极小下限，因此减伤达到或超过 100%时也不会稳定完全免伤。	Quy tắc sát thương người chơi toàn cục vẫn buộc giữ lại khoảng 1% sát thương gốc, và thêm một mức sàn cực nhỏ theo độ khó máy chủ, nên dù giảm sát thương đạt hoặc vượt 100% cũng không miễn thương hoàn toàn một cách ổn định.
+攻击成长	Tăng trưởng tấn công
+默认装备时开启“溃败”效果；在物品栏中右键使用可切换，重新装备会再次默认开启。	Mặc định khi trang bị sẽ bật hiệu ứng “Tan Rã”; nhấp chuột phải dùng trong kho đồ để chuyển, trang bị lại thì lại mặc định bật.
+开启后，佩戴者每次命中一个尚未带有溃败标记的目标，都会让该目标每 0.2 秒把最大生命与当前生命同步为当时的当前生命，但仅在当前生命至少为 100 时执行。效果没有持续时间，会一直保留到目标死亡或被移除。	Khi bật, mỗi lần người đeo đánh trúng một mục tiêu chưa mang dấu Tan Rã, mục tiêu đó cứ 0,2 giây sẽ đồng bộ máu tối đa và máu hiện tại theo máu hiện tại lúc đó, nhưng chỉ thực hiện khi máu hiện tại ít nhất 100. Hiệu ứng không có thời hạn, giữ đến khi mục tiêu chết hoặc bị gỡ.
+关闭开关只阻止新目标获得标记，已经被标记的目标仍会继续更新生命上限。目标受到治疗时当前生命上升，下一次同步也可能使最大生命随之回升；生命低于 100 后停止同步，但标记不会自动清除。	Tắt công tắc chỉ ngăn mục tiêu mới nhận dấu, mục tiêu đã bị đánh dấu vẫn tiếp tục cập nhật giới hạn máu. Khi mục tiêu được hồi máu, máu hiện tại tăng, lần đồng bộ sau cũng có thể làm máu tối đa tăng theo; máu dưới 100 thì ngừng đồng bộ, nhưng dấu không tự bị xóa.
+从第 20 天起，佩戴者命中具有常规吸收值的目标时还会永久降低其吸收值，降低量为 <0/>：	Từ ngày 20, người đeo đánh trúng mục tiêu có chỉ số hấp thụ thường còn giảm vĩnh viễn chỉ số hấp thụ của nó, lượng giảm là <0/>:
+第 20–120 天，每个目标只触发一次，例如第 20 天降低 4 个百分点，第 120 天降低 24 个百分点。	Ngày 20–120, mỗi mục tiêu chỉ kích hoạt một lần, ví dụ ngày 20 giảm 4 điểm phần trăm, ngày 120 giảm 24 điểm phần trăm.
+第 121 天起不会写入防重复标记，每次命中都会继续降低同样数值。吸收值可被降到 0 以下，进而放大目标后续承受的伤害。	Từ ngày 121 không ghi dấu chống lặp nữa, mỗi lần trúng đều tiếp tục giảm cùng lượng. Chỉ số hấp thụ có thể giảm xuống dưới 0, từ đó khuếch đại sát thương mục tiêu phải chịu về sau.
+天数节点与未生效机制	Mốc ngày và cơ chế chưa có hiệu lực
+第 40 天：动态缺血减伤倍率从 1 倍提高到 2 倍；另启动的 30 秒周期任务为空，不提供其他效果。	Ngày 40: hệ số giảm sát thương động theo máu đã mất tăng từ 1 lần lên 2 lần; tác vụ chu kỳ 30 giây được khởi động thêm thì rỗng, không cho hiệu ứng nào khác.
+第 60 天：物品会设置一个 60 秒充能状态并监听“死亡拦截”事件，但当前版本没有任何代码发送该事件，因此没有实际防死或复活效果，充能也不会正常消耗。	Ngày 60: vật phẩm đặt một trạng thái nạp 60 giây và lắng nghe sự kiện “chặn tử vong”, nhưng phiên bản hiện tại không có đoạn mã nào phát sự kiện này, nên không có hiệu ứng chống chết hay hồi sinh thực tế, phần nạp cũng không bị tiêu bình thường.
+第 100 天：获得受击不进入硬直状态的效果。	Ngày 100: nhận hiệu ứng bị đánh không vào trạng thái khựng.
+这些门槛均按当前世界天数判断，不是角色个人存活时长。除固定减伤外，门槛能力在装备时决定；跨过节点后重新装备即可刷新。	Các mốc này đều xét theo số ngày thế giới hiện tại, không phải thời gian sống riêng của nhân vật. Trừ phần giảm cố định, năng lực theo mốc được quyết định lúc trang bị; qua mốc thì trang bị lại là làm mới.
+一把通过方向节奏挑战逐级提高伤害并获得派生攻击的近战武器。它没有耐久限制，攻击距离为 1.5、命中判定距离为 10，装备时移速变为 1.25 倍。	Vũ khí cận chiến nâng dần sát thương qua thử thách nhịp phím hướng và nhận đòn phái sinh. Nó không giới hạn độ bền, tầm đánh 1,5, khoảng cách xét trúng 10, khi trang bị tốc độ chạy thành 1,25 lần.
+每名玩家累计完成 100 次 <0/>寄居蟹隐士捕鱼委托后，可在任务面板手动领取一次里程碑礼包，礼包固定包含符文之歌×1。	Sau khi mỗi người chơi hoàn thành cộng dồn 100 ủy thác câu cá của <0/>Cua Ẩn Sĩ, có thể nhận thủ công một lần gói quà mốc ở bảng nhiệm vụ, gói quà cố định gồm Khúc Ca Phù Văn×1.
+每名玩家每天最多完成 1 次委托，进度按玩家分别记录并随世界存档；从零开始至少需要跨 100 个世界日。达到里程碑不会自动发放，需主动领取，且同一玩家只能领取一次。	Mỗi người chơi mỗi ngày hoàn thành tối đa 1 ủy thác, tiến độ ghi riêng từng người và lưu cùng bản lưu thế giới; bắt đầu từ 0 thì cần ít nhất trải qua 100 ngày thế giới. Đạt mốc không tự phát thưởng, phải chủ động nhận, và cùng một người chơi chỉ nhận được một lần.
+节奏挑战	Thử thách nhịp điệu
+装备约 0.5 秒后开始第一轮挑战。界面会在角色下方显示一串方向，使用方向键或数字键盘 8、2、4、6按顺序输入；每轮结束约 0.75 秒后自动开始下一轮，与是否攻击无关。	Khoảng 0,5 giây sau khi trang bị bắt đầu vòng thử thách đầu. Giao diện hiện một chuỗi hướng phía dưới nhân vật, dùng phím mũi tên hoặc phím số 8, 2, 4, 6 trên bàn phím số để nhập theo thứ tự; khoảng 0,75 giây sau khi mỗi vòng kết thúc sẽ tự bắt đầu vòng kế, không liên quan đến việc có tấn công hay không.
+阶段	Giai đoạn
+方向数量	Số hướng
+完成时限	Thời hạn
+失声	Mất Tiếng
+3.6–4.7 秒	3,6–4,7 giây
+起调	Khởi Điệu
+3.7–5.4 秒	3,7–5,4 giây
+合奏	Hợp Tấu
+4–4.62 秒	4–4,62 giây
+神奏	Thần Tấu
+3.39–4.71 秒	3,39–4,71 giây
+在时限内完成序列会升到下一阶段，第四阶段成功后仍保持第四阶段。超时未完成会回到第一阶段；第一、二阶段错按会被忽略，第三、四阶段错按立即失败。卸下武器也会取消挑战并重置为第一阶段，进度不会存档。	Hoàn thành chuỗi trong thời hạn thì lên giai đoạn kế, thành công ở giai đoạn bốn vẫn giữ giai đoạn bốn. Hết giờ chưa xong thì về giai đoạn một; bấm sai ở giai đoạn một, hai được bỏ qua, bấm sai ở giai đoạn ba, bốn thất bại ngay. Tháo vũ khí cũng hủy thử thách và đặt lại về giai đoạn một, tiến độ không được lưu.
+派生攻击	Đòn phái sinh
+各阶段的普通攻击使用表中基础伤害，并按角色常规战斗倍率与目标防御结算：	Đòn đánh thường ở mỗi giai đoạn dùng sát thương cơ bản trong bảng, tính theo hệ số chiến đấu thường của nhân vật và phòng thủ của mục tiêu:
+<0>失声</0>：没有额外攻击。	<0>Mất Tiếng</0>: không có đòn thêm.
+<0>起调</0>：每第 3 次攻击在 0.16 秒后追加 1 次相当于本次战斗伤害 30%的回响。	<0>Khởi Điệu</0>: cứ đòn thứ 3, sau 0,16 giây thêm 1 lần dư âm bằng 30% sát thương chiến đấu của đòn đó.
+<0>合奏</0>：每第 2 次攻击分别在 0.12 秒和 0.3 秒后追加 2 次 25%回响；0.32 秒后再对主目标周围 3 距离内的其他敌人造成 25%共鸣伤害。	<0>Hợp Tấu</0>: cứ đòn thứ 2, sau 0,12 giây và 0,3 giây lần lượt thêm 2 lần dư âm 25%; sau 0,32 giây còn gây sát thương cộng hưởng 25% lên các kẻ địch khác trong khoảng cách 3 quanh mục tiêu chính.
+<0>神奏</0>：每次攻击分别在 0.08、0.22 和 0.36 秒后追加 3 次 20%回响；0.38 秒后对主目标周围 4.5 距离内的其他敌人造成 40%共鸣伤害。	<0>Thần Tấu</0>: mỗi đòn, sau 0,08, 0,22 và 0,36 giây lần lượt thêm 3 lần dư âm 20%; sau 0,38 giây gây sát thương cộng hưởng 40% lên các kẻ địch khác trong khoảng cách 4,5 quanh mục tiêu chính.
+回响仍经过目标常规防御，但在计算时会把角色外部伤害倍率重复乘算一次；存在此类增伤时，回响会高于表面百分比。范围共鸣把普通伤害与特殊伤害合并后直接扣除生命，绕过常规吸收，但仍受无敌、生命层限伤和其他全局规则影响；主目标不承受范围共鸣。	Dư âm vẫn qua phòng thủ thường của mục tiêu, nhưng khi tính sẽ nhân lặp thêm một lần hệ số sát thương bên ngoài của nhân vật; khi có loại tăng thương này, dư âm sẽ cao hơn phần trăm bề mặt. Cộng hưởng phạm vi gộp sát thương thường và sát thương đặc biệt rồi trừ thẳng máu, bỏ qua hấp thụ thường, nhưng vẫn chịu ảnh hưởng của bất tử, giới hạn sát thương theo tầng máu và các quy tắc toàn cục khác; mục tiêu chính không chịu cộng hưởng phạm vi.
+切换阶段时攻击计数归零，因此升调或失败后的下一击重新从该阶段第 1 次攻击开始计算。	Khi chuyển giai đoạn, bộ đếm đòn đánh về 0, nên đòn kế sau khi lên bậc hoặc thất bại tính lại từ đòn thứ 1 của giai đoạn đó.
+神奏免疫	Miễn nhiễm Thần Tấu
+每次成功完成第四阶段挑战会获得 1 次伤害免疫，最多储存 6 次，并以环绕光球显示。每次免疫可完全阻止一笔非持续、有明确攻击来源、且未要求忽略无敌的伤害。	Mỗi lần hoàn thành thử thách giai đoạn bốn nhận 1 lượt miễn sát thương, tích tối đa 6 lượt, hiển thị bằng các quả cầu sáng bay quanh. Mỗi lượt miễn có thể chặn hoàn toàn một phát sát thương không duy trì, có nguồn tấn công rõ ràng và không yêu cầu bỏ qua bất tử.
+环境伤害、无攻击来源的伤害、持续伤害及明确穿透无敌的伤害不会消耗免疫次数，也不会被阻止。	Sát thương môi trường, sát thương không có nguồn tấn công, sát thương duy trì và sát thương xuyên bất tử rõ ràng không tốn lượt miễn, cũng không bị chặn.
+当前实现卸下符文之歌时不会清除已获得的免疫次数或光球，因此免疫可在换用其他装备后继续生效；重新装备只会重置武器阶段，不会清空免疫。免疫次数不写入存档，重新进入世界后消失。	Bản hiện thực hiện tại khi tháo Khúc Ca Phù Văn không xóa số lượt miễn đã có hay quả cầu sáng, nên lượt miễn vẫn có hiệu lực sau khi đổi sang trang bị khác; trang bị lại chỉ đặt lại giai đoạn vũ khí, không xóa lượt miễn. Số lượt miễn không ghi vào bản lưu, vào lại thế giới thì mất.
+一件降低敌人主动选中概率，并提供伤害与暴击加成的饰品。装备于专用饰品栏，没有耐久限制。	Phụ kiện giảm xác suất bị kẻ địch chủ động chọn, đồng thời tăng sát thương và chí mạng. Đeo ở ô phụ kiện chuyên dụng, không giới hạn độ bền.
+靠近工匠作坊时，使用 <0/>水球×1、<1/>触手皮×5、<2/>腐烂物×20和 <3/>粪肥×10制作。	Đứng gần Xưởng Thủ Công, dùng <0/>Bóng Nước×1, <1/>Đốm Xúc Tu×5, <2/>Thối×20 và <3/>Phân×10 để chế tạo.
+装备效果	Hiệu ứng trang bị
+装备后，角色通过常规战斗公式造成的伤害变为 1.05 倍，并获得 5%暴击率。暴击命中时默认造成 2 倍伤害；暴击率和暴击伤害仍会与其他相关效果共同结算。	Sau khi đeo, sát thương nhân vật gây ra qua công thức chiến đấu thường thành 1,05 lần, và nhận 5% tỉ lệ chí mạng. Đòn chí mạng mặc định gây 2 lần sát thương; tỉ lệ chí mạng và sát thương chí mạng vẫn được tính chung với các hiệu ứng liên quan khác.
+当敌人准备把佩戴者作为新目标时，会进行一次回避判定：	Khi kẻ địch chuẩn bị lấy người đeo làm mục tiêu mới, sẽ xét né một lần:
+有 80%概率拒绝选择佩戴者，并在接下来 10 秒内继续拒绝该敌人发起的新目标建议。	Có 80% xác suất từ chối chọn người đeo, và trong 10 giây tiếp theo tiếp tục từ chối đề xuất mục tiêu mới của kẻ địch đó.
+有 20%概率允许正常选中；失败不会产生 10 秒保护，敌人下一次建议目标时可再次判定。	Có 20% xác suất cho phép chọn bình thường; thất bại không tạo bảo vệ 10 giây, lần sau kẻ địch đề xuất mục tiêu thì xét lại.
+已经锁定佩戴者的敌人不会放弃当前目标。	Kẻ địch đã khóa người đeo sẽ không bỏ mục tiêu hiện tại.
+若佩戴者在最近 10 秒内主动攻击过该敌人，则不进行回避判定，敌人可正常反击。	Nếu người đeo đã chủ động tấn công kẻ địch đó trong 10 giây gần nhất thì không xét né, kẻ địch phản công bình thường.
+该效果只作用于经过常规“建议目标”流程的新仇恨选择。脚本直接设置目标、范围伤害、环境伤害或无需锁定目标的攻击仍可命中。	Hiệu ứng này chỉ tác dụng lên việc chọn thù hận mới qua quy trình “đề xuất mục tiêu” thông thường. Đặt mục tiêu trực tiếp bằng script, sát thương phạm vi, sát thương môi trường hoặc đòn không cần khóa mục tiêu vẫn trúng được.
+腐香囊可放入<0>恶魔之心</0>并由其代理装备效果，也可参与饰品重铸；默认最多拥有 1 条重铸词条，服务器可将上限调整为 1–10 条。	Túi Hương Thối cho vào <0>Trái Tim Ác Quỷ</0> được và được nó đại diện hiệu ứng trang bị, cũng tham gia được rèn đúc phụ kiện; mặc định có tối đa 1 dòng rèn đúc, máy chủ có thể chỉnh giới hạn thành 1–10 dòng.
+新月召唤	Triệu hồi trăng non
+装备腐香囊并打开物品栏后，可右键“使用”。只有当前为新月且世界中没有存活的蛾怪时才会成功：蛾怪会在玩家周围随机 12–18 距离生成，腐香囊随即被整个消耗。	Sau khi đeo Túi Hương Thối và mở kho đồ, có thể nhấp chuột phải “Sử dụng”. Chỉ thành công khi hiện là trăng non và thế giới không có Yêu Ngài còn sống: Yêu Ngài sinh ở khoảng cách ngẫu nhiên 12–18 quanh người chơi, Túi Hương Thối bị tiêu cả món ngay sau đó.
+成功召唤会把世界锁定为新月和全天黑夜，并每 3 秒重新施加一次。蛾怪死亡时解除锁定；若蛾怪通过非死亡方式被移除，锁定标记不会自动清理，世界可能持续保持新月与全天黑夜。	Triệu hồi thành công sẽ khóa thế giới ở trăng non và đêm suốt ngày, áp lại mỗi 3 giây. Yêu Ngài chết thì gỡ khóa; nếu Yêu Ngài bị gỡ bằng cách không phải chết, dấu khóa không tự được dọn, thế giới có thể tiếp tục giữ trăng non và đêm suốt ngày.
+不是新月、场上已有蛾怪或生成失败时，使用不会消耗腐香囊。	Không phải trăng non, trên sân đã có Yêu Ngài hoặc sinh thất bại thì việc sử dụng không tiêu Túi Hương Thối.
+一件提高常规战斗伤害的饰品。装备于专用饰品栏后，角色通过常规战斗公式造成的伤害变为 1.4 倍；没有耐久限制。	Phụ kiện tăng sát thương chiến đấu thường. Sau khi đeo ở ô phụ kiện chuyên dụng, sát thương nhân vật gây ra qua công thức chiến đấu thường thành 1,4 lần; không giới hạn độ bền.
+靠近工匠作坊时，可从以下四套配方中任选一套。每套都会产出同一件复仇者徽章：	Đứng gần Xưởng Thủ Công, có thể chọn một trong bốn bộ công thức sau. Bộ nào cũng cho ra cùng một Huy Hiệu Báo Thù:
+职业勋章	Huân chương nghề
+共同材料	Nguyên liệu chung
+四个配方名称只是制作栏中的替代入口，不会产出不同形态或保留原职业勋章的效果。	Bốn tên công thức chỉ là lối vào thay thế trong thanh chế tạo, không cho ra hình dạng khác hay giữ lại hiệu ứng huân chương nghề ban đầu.
+其他	Khác
+复仇者徽章可放入<0>恶魔之心</0>并由其代理装备效果，也可参与饰品重铸；默认最多拥有 1 条重铸词条，服务器可将上限调整为 1–10 条。	Huy Hiệu Báo Thù cho vào <0>Trái Tim Ác Quỷ</0> được và được nó đại diện hiệu ứng trang bị, cũng tham gia được rèn đúc phụ kiện; mặc định có tối đa 1 dòng rèn đúc, máy chủ có thể chỉnh giới hạn thành 1–10 dòng.
+一件提供自动拾取、额外概率掉落和交易奖励复制的颈部装备。装备时移速变为 1.25 倍，并打开 9 格容器；没有耐久限制。	Trang bị cổ cung cấp tự động nhặt đồ, rơi thêm theo xác suất và nhân đôi thưởng giao dịch. Khi trang bị tốc độ chạy thành 1,25 lần, và mở hộp 9 ô; không giới hạn độ bền.
+靠近 <0/>炼金引擎时，使用 <1/>金块×88和 <2><3/></2><4>金矿</4>×88制作。	Đứng gần <0/>Máy giả kim, dùng <1/>Vàng Thỏi×88 và <2><3/></2><4>Quặng Vàng</4>×88 để chế tạo.
+样本自动拾取	Tự động nhặt theo mẫu
+容器使用 3×3 的 9 格布局。装备且容器界面保持打开时，每秒扫描一次佩戴者 8 距离内的地面物品，并把与容器内任一现有物品同种的物品自动放入容器。	Hộp dùng bố cục 9 ô dạng 3×3. Khi đã trang bị và giao diện hộp vẫn mở, mỗi giây quét một lần đồ dưới đất trong khoảng cách 8 quanh người đeo, và tự cho vào hộp những món cùng loại với bất kỳ món nào đang có trong hộp.
+容器内的物品相当于拾取样本。例如先放入 1 个金块，附近地面上的金块就会被收取；放入多种物品后，可同时收取这些类型。空容器不会自动拾取任何物品。	Đồ trong hộp đóng vai trò mẫu nhặt. Ví dụ cho vào trước 1 Vàng Thỏi thì Vàng Thỏi dưới đất gần đó sẽ được thu; cho nhiều loại thì thu được đồng thời các loại đó. Hộp rỗng không tự nhặt gì.
+自动拾取还受以下限制：	Tự động nhặt còn bị giới hạn như sau:
+只处理未被持有、可进入普通容器的地面物品；可捕捉生物、火焰类对象和不可点击对象不会被收取。	Chỉ xử lý đồ dưới đất không bị ai cầm và cho vào hộp chứa thường được; sinh vật bắt được, đối tượng loại lửa và đối tượng không nhấp được sẽ không bị thu.
+会尝试放入整个地面物品或堆叠；可堆叠物会优先补入已有堆叠，无法容纳的剩余部分留在地面。	Sẽ thử cho vào cả món hoặc cả chồng dưới đất; vật xếp chồng được ưu tiên bù vào chồng có sẵn, phần không chứa được còn lại dưới đất.
+手动关闭容器界面会暂停自动拾取；重新装备可再次打开。卸下时关闭容器并停止扫描，但已有内容会保留并存档。	Đóng giao diện hộp bằng tay sẽ tạm dừng tự động nhặt; trang bị lại thì mở lại được. Khi tháo thì đóng hộp và ngừng quét, nhưng nội dung đã có được giữ và lưu.
+击杀额外掉落	Rơi thêm khi giết
+佩戴者击杀带有独立概率掉落表或共享概率掉落表的目标时，有 10%概率额外生成表中基础概率数值最低的一项。若多项并列最低，则选择表中最先出现的一项。	Khi người đeo giết mục tiêu có bảng rơi đồ xác suất độc lập hoặc bảng rơi đồ xác suất dùng chung, có 10% xác suất sinh thêm món có xác suất cơ bản thấp nhất trong bảng. Nếu nhiều món cùng thấp nhất thì chọn món xuất hiện đầu tiên trong bảng.
+该效果不检查固定掉落、随机权重池或配方返还物；目标只有这些掉落时不会生成额外物品。10%触发判定和最终直接生成都不读取幸运值，因此不会被马蹄铁等幸运来源提高。	Hiệu ứng này không xét vật rơi cố định, hồ trọng số ngẫu nhiên hay vật hoàn trả theo công thức; mục tiêu chỉ có các loại rơi đó thì không sinh đồ thêm. Lượt xét kích hoạt 10% và việc sinh trực tiếp cuối cùng đều không đọc giá trị may mắn, nên không được các nguồn may mắn như móng ngựa tăng lên.
+额外物品由目标的掉落位置抛出，仍可被已设置对应样本的富贵铜钱自动收取。	Món thêm được ném ra từ vị trí rơi đồ của mục tiêu, vẫn có thể được Đồng Tiền Phú Quý đã đặt mẫu tương ứng tự thu.
+交易奖励复制	Nhân đôi thưởng giao dịch
+佩戴者向具有常规交易功能的对象成功交付物品后，有 66%概率把该对象的“接受礼物”处理再执行一次，但不会再次消耗交付物。	Sau khi người đeo giao thành công vật phẩm cho đối tượng có chức năng giao dịch thông thường, có 66% xác suất thực hiện lại thêm một lần phần xử lý “nhận quà” của đối tượng đó, nhưng không tiêu thêm vật giao.
+多数以该处理直接发放奖励的交易会因此再获得一份奖励；但它复制的是交易对象的处理逻辑，而不是统一复制已经生成的物品。若某个交易包含状态变化、计数、随机分支或其他副作用，这些也可能再次执行，最终结果不一定是两份完全相同的奖励。	Đa số giao dịch phát thưởng trực tiếp trong phần xử lý này sẽ nhờ đó nhận thêm một phần thưởng; nhưng thứ được sao chép là logic xử lý của đối tượng giao dịch, không phải thống nhất sao chép vật phẩm đã sinh. Nếu một giao dịch có thay đổi trạng thái, đếm số, nhánh ngẫu nhiên hoặc tác dụng phụ khác, chúng cũng có thể chạy lại, kết quả cuối không nhất thiết là hai phần thưởng giống hệt nhau.
+10%击杀判定与 66%交易判定均为直接随机判定，不受幸运值影响。	Lượt xét 10% khi giết và 66% khi giao dịch đều là ngẫu nhiên trực tiếp, không chịu ảnh hưởng của may mắn.
+一把兼具武器、斧和镐功能的双用工具。攻击造成 51 点基础伤害；砍伐和采矿每次相当于 8 次普通工具工作，并能处理要求坚硬工具的目标。没有耐久限制。	Công cụ hai công dụng kiêm vũ khí, rìu và cuốc. Tấn công gây 51 sát thương cơ bản; mỗi lần chặt và đào tương đương 8 lần làm việc của công cụ thường, và xử lý được mục tiêu đòi hỏi công cụ cứng. Không giới hạn độ bền.
+靠近 <0/>科学机器时，使用 <1><2/></1><3>神圣锭</3>×18、<4><5/></4><6>恐惧之魂</6>×5、<7><8/></7><9>力量之魂</9>×5和 <10><11/></10><12>视域之魂</12>×5制作。	Đứng gần <0/>Máy Khoa Học, dùng <1><2/></1><3>Thỏi Thần Thánh</3>×18, <4><5/></4><6>Linh Hồn Sợ Hãi</6>×5, <7><8/></7><9>Linh Hồn Sức Mạnh</9>×5 và <10><11/></10><12>Linh Hồn Thị Giới</12>×5 để chế tạo.
+范围工作	Làm việc phạm vi
+用镐斧完成一次砍伐或采矿后，会以刚完成的目标为中心，搜索 4 距离内所有可继续处理、且工作类型相同的目标，并对每个目标施加相当于 8 次普通工具工作的效果。	Sau khi dùng Cuốc Rìu hoàn thành một lần chặt hoặc đào, sẽ lấy mục tiêu vừa xong làm tâm, tìm mọi mục tiêu còn xử lý được và cùng loại công việc trong khoảng cách 4, rồi áp lên mỗi mục tiêu hiệu quả tương đương 8 lần làm việc của công cụ thường.
+范围效果只在主目标真正完成时触发。完成砍伐只连锁砍伐目标，完成采矿只连锁采矿目标；玩家、随从、墙和不可点击对象会被排除。范围内目标即使因此完成，也不会继续向外触发下一轮范围工作。	Hiệu ứng phạm vi chỉ kích hoạt khi mục tiêu chính thực sự hoàn thành. Chặt xong chỉ nối chuỗi sang mục tiêu chặt, đào xong chỉ nối sang mục tiêu đào; người chơi, tùy tùng, tường và đối tượng không nhấp được bị loại trừ. Mục tiêu trong phạm vi dù nhờ đó mà xong cũng không kích hoạt tiếp vòng làm việc phạm vi kế.
+每个邻近目标在承受范围工作前，若仍需超过 1 次普通工作，有 20%概率被直接压缩到只剩最后一次，因此会被本次范围效果立即完成。该 20%判定为直接随机，不受幸运值影响。	Trước khi mỗi mục tiêu lân cận chịu việc phạm vi, nếu còn cần hơn 1 lần làm việc thường, có 20% xác suất bị ép thẳng xuống chỉ còn lần cuối, nên sẽ được hiệu ứng phạm vi lần này làm xong ngay. Lượt xét 20% này là ngẫu nhiên trực tiếp, không chịu ảnh hưởng của may mắn.
+额外产物	Sản phẩm thêm
+主目标完成后，镐斧会对主目标以及本次处理的每个邻近目标分别进行一次 33%判定。成功时重新生成该目标的一组正常掉落候选，并从实际生成出的候选中等概率额外产出 1 项。	Sau khi mục tiêu chính hoàn thành, Cuốc Rìu xét riêng một lượt 33% cho mục tiêu chính và cho mỗi mục tiêu lân cận được xử lý lần này. Thành công thì sinh lại một bộ ứng viên rơi đồ bình thường của mục tiêu đó, và từ các ứng viên thực sự sinh ra, chọn đều xác suất 1 món để cho thêm.
+候选可以包含固定掉落、随机池结果、概率掉落和配方返还物；同一物品在候选中出现多次时，被选中的机会也会相应增加。概率掉落必须先通过自身判定才能进入候选，因此这部分仍会读取最后工作者的幸运值；外层 33%判定和最终抽取不受幸运值影响。	Ứng viên có thể gồm vật rơi cố định, kết quả hồ ngẫu nhiên, vật rơi theo xác suất và vật hoàn trả theo công thức; cùng một vật xuất hiện nhiều lần trong ứng viên thì cơ hội được chọn cũng tăng tương ứng. Vật rơi theo xác suất phải qua lượt xét của chính nó mới vào ứng viên, nên phần này vẫn đọc may mắn của người làm việc cuối; lượt xét ngoài 33% và lượt rút cuối không chịu ảnh hưởng của may mắn.
+额外产物检查发生在工作完成之后，并要求原目标实体仍然存在。常见树木或岩石若完成时已经移除原实体，主目标和被范围效果完成的邻近目标通常不会获得额外产物；尚未被 8 次工作完成、仍留在场上的邻近目标反而可以触发该判定。	Việc kiểm tra sản phẩm thêm diễn ra sau khi công việc hoàn thành, và yêu cầu thực thể mục tiêu gốc vẫn tồn tại. Cây hoặc đá thông thường nếu lúc hoàn thành đã gỡ thực thể gốc thì mục tiêu chính và các mục tiêu lân cận được hiệu ứng phạm vi làm xong thường không nhận sản phẩm thêm; ngược lại mục tiêu lân cận chưa bị 8 lần làm việc làm xong, còn ở lại trên sân, lại kích hoạt được lượt xét này.
+当前实现边界	Giới hạn của bản hiện thực hiện tại
+设计中的“砍伐与采矿动画变为 3 倍速”和“当前手动工作目标有 20%概率直接完成”依赖工作开始时的动作类型，但当前工作事件没有提供该信息，因此这两项实际不生效。	“Hoạt ảnh chặt và đào nhanh gấp 3” và “mục tiêu đang làm thủ công có 20% xác suất hoàn thành ngay” trong thiết kế phụ thuộc vào loại động tác lúc bắt đầu làm việc, nhưng sự kiện làm việc hiện tại không cung cấp thông tin đó, nên hai mục này thực tế không có hiệu lực.
+20%直接完成只在主目标完成后处理邻近目标时运行；镐斧每次相当于 8 次普通工具工作的效果和 4 距离范围连锁仍正常生效。	Hoàn thành ngay 20% chỉ chạy khi xử lý mục tiêu lân cận sau lúc mục tiêu chính hoàn thành; hiệu quả mỗi lần tương đương 8 lần làm việc của công cụ thường và chuỗi phạm vi khoảng cách 4 của Cuốc Rìu vẫn hoạt động bình thường.
+镐斧还是<0>棱晶工匠</0>的制作材料。靠近激活探测器或充能探测器制作时会消耗镐斧×1，另需<1>棱晶石</1>×1和<2>神圣锭</2>×500。	Cuốc Rìu còn là nguyên liệu chế tạo <0>Thợ Lăng Tinh</0>. Khi chế tạo gần Máy Dò Đã Kích Hoạt hoặc Máy Dò Nạp Năng Lượng sẽ tốn Cuốc Rìu×1, cần thêm <1>Đá Lăng Tinh</1>×1 và <2>Thỏi Thần Thánh</2>×500.
+一件把多数标准击飞改为贴地击退的饰品。装备于专用饰品栏，没有耐久限制；本身不提供护甲、减伤或伤害加成。	Phụ kiện đổi phần lớn đòn hất tung tiêu chuẩn thành đẩy lùi sát đất. Đeo ở ô phụ kiện chuyên dụng, không giới hạn độ bền; bản thân không cho giáp, giảm sát thương hay tăng sát thương.
+靠近工匠作坊时，使用 <0/>蓝宝石×6和 <1/>燧石×8制作。	Đứng gần Xưởng Thủ Công, dùng <0/>Ngọc Lam×6 và <1/>Đá Lửa×8 để chế tạo.
+抗击飞	Chống hất tung
+装备后，玩家受到标准击退事件时会保持落地并进入地面击退状态，而不是被抛向空中。仍会发生水平位移和短暂硬直，因此不是完全免疫击退。	Sau khi đeo, khi người chơi nhận sự kiện đẩy lùi tiêu chuẩn sẽ vẫn bám đất và vào trạng thái đẩy lùi trên mặt đất, thay vì bị ném lên không. Vẫn có dịch chuyển ngang và khựng ngắn, nên không phải miễn đẩy lùi hoàn toàn.
+部分扇形或范围攻击会把佩戴者视为重型目标，改用攻击自身设定的重型击退倍率；这通常会减小位移，但实际强度由具体攻击决定，并非固定比例。	Một số đòn hình quạt hoặc đòn phạm vi coi người đeo là mục tiêu nặng, chuyển sang dùng hệ số đẩy lùi hạng nặng do chính đòn đó đặt; thường sẽ giảm quãng bị đẩy, nhưng cường độ thực tế do từng đòn quyết định, không phải tỉ lệ cố định.
+该效果存在以下边界：	Hiệu ứng này có các giới hạn sau:
+攻击本身已经要求强制落地时，与未装备相比可能没有额外变化。	Khi bản thân đòn đánh đã yêu cầu buộc tiếp đất, có thể không khác gì so với lúc không đeo.
+不经过标准击退事件、直接移动或控制角色的特殊机制不会自动被钴护盾抵消。	Cơ chế đặc biệt không đi qua sự kiện đẩy lùi tiêu chuẩn, trực tiếp di chuyển hoặc điều khiển nhân vật, không tự bị Khiên Coban triệt tiêu.
+钴护盾没有生命吸收、火焰抗性或其他防御数值；受到的伤害不因该基础效果降低。	Khiên Coban không có hút máu, kháng lửa hay chỉ số phòng thủ khác; sát thương nhận vào không giảm nhờ hiệu ứng cơ bản này.
+钴护盾可放入<0>恶魔之心</0>并由其代理装备效果，也可参与饰品重铸；默认最多拥有 1 条重铸词条，服务器可将上限调整为 1–10 条。	Khiên Coban cho vào <0>Trái Tim Ác Quỷ</0> được và được nó đại diện hiệu ứng trang bị, cũng tham gia được rèn đúc phụ kiện; mặc định có tối đa 1 dòng rèn đúc, máy chủ có thể chỉnh giới hạn thành 1–10 dòng.
+提供破甲与位面伤害的饰品，无耐久。装备于有效饰品栏后，增加 0.30 破甲，并给佩戴者增加 50 点位面伤害；卸下后分别撤销。	Phụ kiện cung cấp phá giáp và sát thương vị diện, không giới hạn độ bền. Sau khi đeo ở ô phụ kiện hợp lệ, tăng 0,30 phá giáp và cho người đeo thêm 50 điểm sát thương vị diện; tháo ra thì hủy riêng từng phần.
+靠近工匠作坊，消耗<0>破障</0>×1、<1/>纯粹辉煌×24和 <2><3/></2><4>光明之魂</4>×12制作。	Đứng gần Xưởng Thủ Công, tốn <0>Phá Chướng</0>×1, <1/>Quang Thạch Tinh Khiết×24 và <2><3/></2><4>Linh Hồn Ánh Sáng</4>×12 để chế tạo.
+穿透效果	Hiệu ứng xuyên giáp
+常规攻击结算时，目标的基础生命吸收降低最多 30 个百分点，最低降至 0。例如目标原有 60% 基础生命吸收，本次按 30% 结算；不高于 30% 时，这一层完全被穿透。	Khi tính đòn đánh thường, mức hấp thụ máu cơ bản của mục tiêu giảm tối đa 30 điểm phần trăm, thấp nhất về 0. Ví dụ mục tiêu vốn có 60% hấp thụ cơ bản thì lần này tính theo 30%; không quá 30% thì tầng này bị xuyên hoàn toàn.
+召唤物通过统一召唤战斗链结算时也会读取主人的破甲。装备护甲、外部减伤、位面防御、闪避或无敌不会自动被这 30% 抵消。新增的 50 点位面伤害属于佩戴者，不能直接视为每只召唤物也增加 50 点。	Vật triệu hồi khi tính qua chuỗi chiến đấu triệu hồi chung cũng đọc phá giáp của chủ. Giáp trang bị, giảm sát thương bên ngoài, phòng thủ vị diện, né tránh hay bất tử không tự bị 30% này triệt tiêu. 50 điểm sát thương vị diện thêm vào thuộc về người đeo, không thể coi là mỗi vật triệu hồi cũng được thêm 50 điểm.
+辉耀可由<0>恶魔之心</0>代理装备效果，也支持饰品重铸，默认最多 1 条词条，配置范围为 1–10 条。	Huy Diệu được <0>Trái Tim Ác Quỷ</0> đại diện hiệu ứng trang bị, cũng hỗ trợ rèn đúc phụ kiện, mặc định tối đa 1 dòng, phạm vi cấu hình 1–10 dòng.
+一把用于召唤宇宙之灵的权限武器。装备时移速变为 1.45 倍，并每分钟恢复 45 点理智；本体普通攻击伤害为 0，没有耐久限制。	Vũ khí quyền hạn dùng để triệu hồi Linh Hồn Vũ Trụ. Khi trang bị tốc độ chạy thành 1,45 lần và hồi 45 tinh thần mỗi phút; sát thương đánh thường của bản thân là 0, không giới hạn độ bền.
+服务器保持默认的“沉浸模式：关闭”时，拥有对应制作权的玩家无需科技站即可制作。材料由“星流系列武器制作配方”配置决定，默认采用普通配方：	Khi máy chủ giữ mặc định “Chế độ nhập vai: Tắt”, người chơi có quyền chế tạo tương ứng chế tạo được mà không cần trạm khoa học. Nguyên liệu do cấu hình “Công thức chế tạo vũ khí dòng Tinh Lưu” quyết định, mặc định dùng công thức thường:
+配方难度	Độ khó công thức
+简易	Đơn giản
+普通（默认）	Thường (mặc định)
+蜘蛛法杖×1、<0><1/></0><2>神圣锭</2>×45	Trượng Nhện×1, <0><1/></0><2>Thỏi Thần Thánh</2>×45
+困难	Khó
+蜘蛛法杖×1、<0><1/></0><2>神圣锭</2>×45、<3/>充能火花柜×15	Trượng Nhện×1, <0><1/></0><2>Thỏi Thần Thánh</2>×45, <3/>Hòm Thu Tia Sáng×15
+困难配方为蜘蛛法杖配置了错误的物品栏图标，但实际检查和消耗的仍是蜘蛛法杖。开启沉浸模式后，归墟之灵配方不会注册。	Công thức khó cấu hình sai biểu tượng kho đồ cho Trượng Nhện, nhưng thứ thực sự được kiểm tra và tiêu vẫn là Trượng Nhện. Bật chế độ nhập vai thì công thức Linh Hồn Quy Khư không được đăng ký.
+游戏内未获得制作权时会提示通过群积分或等级获取。正常制作会写入合法制作状态；绕过配方直接生成、缺少该状态的物品在首次装备时会被删除。合法成品若由当前无权限的账号装备，会在约 0.1 秒后被强制丢下。	Khi chưa được quyền chế tạo trong game, sẽ có thông báo nhận qua điểm nhóm hoặc theo cấp độ. Chế tạo bình thường sẽ ghi trạng thái chế tạo hợp lệ; món sinh trực tiếp bỏ qua công thức, thiếu trạng thái này sẽ bị xóa khi đeo lần đầu. Thành phẩm hợp lệ nếu được tài khoản hiện không có quyền trang bị sẽ bị buộc vứt xuống sau khoảng 0,1 giây.
+装备后获得 45%移速加成和每分钟 45 点理智恢复。武器攻击距离为 8，最大命中距离为 15，但基础伤害为 0，普通攻击本身不造成伤害。	Sau khi trang bị nhận 45% tăng tốc độ chạy và hồi 45 tinh thần mỗi phút. Tầm đánh của vũ khí là 8, khoảng cách trúng tối đa 15, nhưng sát thương cơ bản 0, đánh thường không gây sát thương.
+归墟之灵实际没有耐久，普通攻击、施法和召唤都不会使物品损耗。	Linh Hồn Quy Khư thực tế không có độ bền, đánh thường, thi triển và triệu hồi đều không làm hao vật phẩm.
+装备后可右键地面或水面施法，在目标附近召唤 1 个宇宙之灵。施法不消耗魔力、耐久或其他材料，也没有冷却；宇宙之灵占用 1 个通用召唤栏。	Sau khi trang bị có thể nhấp chuột phải xuống đất hoặc mặt nước để thi triển, triệu hồi 1 Linh Hồn Vũ Trụ gần mục tiêu. Thi triển không tốn ma lực, độ bền hay nguyên liệu khác, cũng không hồi chiêu; Linh Hồn Vũ Trụ chiếm 1 ô triệu hồi chung.
+每名玩家同时只能通过归墟之灵维持 1 个宇宙之灵。	Mỗi người chơi cùng lúc chỉ duy trì được 1 Linh Hồn Vũ Trụ qua Linh Hồn Quy Khư.
+卸下、丢弃或更换归墟之灵不会移除已召出的随从。	Tháo, vứt hoặc thay Linh Hồn Quy Khư không gỡ tùy tùng đã gọi ra.
+玩家死亡、点击随从清除按钮、离开世界或随从实体被移除时，宇宙之灵会消失；它不会保存到存档。	Người chơi chết, bấm nút xóa tùy tùng, rời thế giới hoặc thực thể tùy tùng bị gỡ thì Linh Hồn Vũ Trụ biến mất; nó không được lưu vào bản lưu.
+点击随从清除按钮会同时重置召唤许可，之后可以再次施法。	Bấm nút xóa tùy tùng sẽ đồng thời đặt lại quyền triệu hồi, sau đó thi triển lại được.
+召唤栏已满时不会生成宇宙之灵，但当前实现仍会把玩家标记为“已经召唤”，导致腾出栏位后也无法再次施法。宇宙之灵因玩家死亡或其他方式消失时，该标记同样不会自动清除；复活后需点击一次随从清除按钮才能恢复召唤。重新进入世界会随玩家实体重建而恢复。	Khi ô triệu hồi đã đầy thì không sinh Linh Hồn Vũ Trụ, nhưng bản hiện thực hiện tại vẫn đánh dấu người chơi là “đã triệu hồi”, khiến dù giải phóng ô cũng không thi triển lại được. Khi Linh Hồn Vũ Trụ biến mất do người chơi chết hoặc cách khác, dấu này cũng không tự bị xóa; sau khi hồi sinh phải bấm nút xóa tùy tùng một lần mới khôi phục việc triệu hồi. Vào lại thế giới sẽ khôi phục do thực thể người chơi được dựng lại.
+无敌的飞行随从，移动速度为 9，提供半径 3 的照明，并每 0.5 秒随机改变一次颜色。	Tùy tùng bay bất tử, tốc độ chạy 9, chiếu sáng bán kính 3, và đổi màu ngẫu nhiên mỗi 0,5 giây.
+宇宙之灵名义最大生命为 999999，每秒恢复 99999 生命，同时处于无敌状态。它会优先攻击主人正在攻击、最近 10 秒内被主人攻击，或正在攻击主人/自身的目标；寻敌范围为 30，基础攻击距离为 12。	Linh Hồn Vũ Trụ có máu tối đa trên danh nghĩa 999999, hồi 99999 máu mỗi giây, đồng thời ở trạng thái bất tử. Nó ưu tiên tấn công mục tiêu chủ đang đánh, mục tiêu chủ đã đánh trong 10 giây gần nhất, hoặc mục tiêu đang tấn công chủ hay chính nó; phạm vi tìm địch 30, tầm đánh cơ bản 12.
+每次攻击先发射 1 枚主弹，再在接下来 1 秒内发射 9 枚同类弹体，共 10 枚。弹体不追踪，速度为 22，最大飞行距离为 30，因此移动中的目标可能躲开部分弹体。	Mỗi đòn trước tiên bắn 1 đạn chính, rồi trong 1 giây tiếp theo bắn thêm 9 đạn cùng loại, tổng 10 viên. Đạn không truy đuổi, tốc độ 22, khoảng cách bay tối đa 30, nên mục tiêu đang di chuyển có thể né một phần đạn.

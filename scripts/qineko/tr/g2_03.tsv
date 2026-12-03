@@ -1,0 +1,153 @@
+每枚命中分为两段：	Mỗi viên trúng chia làm hai đoạn:
+先造成 10 点常规武器伤害，进入主人的召唤倍率、召唤栏成长、召唤暴击和目标防御结算。	Trước tiên gây 10 sát thương vũ khí thông thường, tính qua hệ số triệu hồi của chủ, mức tăng theo ô triệu hồi, chí mạng triệu hồi và phòng thủ của mục tiêu.
+随后直接扣除 <0/> 点生命，其中 <1/> 为该枚弹体命中时目标的当前生命。此段绕过常规吸收，但仍受无敌、生命重定向与全局限伤规则影响；每枚弹体都会重新读取 <2/>。	Sau đó trừ trực tiếp <0/> máu, trong đó <1/> là máu hiện tại của mục tiêu khi viên đạn đó trúng. Đoạn này bỏ qua hấp thụ thường, nhưng vẫn chịu ảnh hưởng của bất tử, chuyển hướng máu và quy tắc giới hạn sát thương toàn cục; mỗi viên đạn đều đọc lại <2/>.
+宇宙之灵命中具有战斗目标能力的敌人时，会强制让该敌人把主人设为攻击目标，因此随从输出会把仇恨引向玩家，而不是替玩家承受仇恨。	Khi Linh Hồn Vũ Trụ đánh trúng kẻ địch có khả năng có mục tiêu chiến đấu, sẽ buộc kẻ địch đó đặt chủ làm mục tiêu tấn công, nên đầu ra của tùy tùng sẽ kéo thù hận về người chơi, chứ không gánh thù hận thay người chơi.
+重铸	Rèn đúc
+默认“仅兼容武器重铸”配置下，归墟之灵不在兼容名单中，不能重铸。启用“让所有武器可重铸”后，它会参与武器重铸；默认最多拥有 1 条词条，服务器可将上限调整为 1–10 条。	Với cấu hình mặc định “Chỉ rèn đúc vũ khí tương thích”, Linh Hồn Quy Khư không nằm trong danh sách tương thích, không rèn đúc được. Bật “Cho mọi vũ khí rèn đúc được” thì nó tham gia rèn đúc vũ khí; mặc định có tối đa 1 dòng, máy chủ có thể chỉnh giới hạn thành 1–10 dòng.
+一把召唤狗狗跟班的召唤武器。基础伤害为 0，攻击距离为 8、最大命中距离为 10；拥有 350 点耐久。	Vũ khí triệu hồi gọi Chó Theo Đuôi. Sát thương cơ bản 0, tầm đánh 8, khoảng cách trúng tối đa 10; có 350 độ bền.
+击杀 <0/>猎犬时，有 1%基础概率掉落 1 把。	Khi giết <0/>Chó Săn, có 1% xác suất cơ bản rơi 1 cái.
+击杀 <0/>座狼时，有 30%基础概率掉落 1 把。	Khi giết <0/>Chó Sói, có 30% xác suất cơ bản rơi 1 cái.
+两项都通过概率掉落系统判定，会读取击杀者的幸运值。设基础概率为 <0/>、总幸运值为 <1/>：当 <2/> 时，最终概率为 <3/>；当 <4/> 时保持基础概率。猎犬与座狼分别代入 <5/> 和 <6/>。	Cả hai đều xét qua hệ thống rơi đồ theo xác suất, đọc giá trị may mắn của người giết. Đặt xác suất cơ bản là <0/>, tổng may mắn là <1/>: khi <2/>, xác suất cuối là <3/>; khi <4/> giữ nguyên xác suất cơ bản. Chó Săn và Chó Sói lần lượt thay <5/> và <6/>.
+装备后可右键地面或水面，在目标附近召唤 1 只狗狗跟班。每次施法固定消耗 5 点耐久，没有魔力消耗或冷却；满耐久理论上可施法 70 次。	Sau khi trang bị có thể nhấp chuột phải xuống đất hoặc mặt nước để triệu hồi 1 Chó Theo Đuôi gần mục tiêu. Mỗi lần thi triển tốn cố định 5 độ bền, không tốn ma lực, không hồi chiêu; độ bền đầy thì trên lý thuyết thi triển được 70 lần.
+狗狗跟班占用 1 个通用召唤栏。召唤栏已满时不会生成随从，但法杖仍会扣除 5 点耐久。	Chó Theo Đuôi chiếm 1 ô triệu hồi chung. Khi ô triệu hồi đầy thì không sinh tùy tùng, nhưng trượng vẫn bị trừ 5 độ bền.
+当前每次施法始终生成普通狗狗跟班，不会生成冰猎犬跟班；后者虽有完整实体，但没有可触发的召唤分支。	Hiện tại mỗi lần thi triển luôn sinh Chó Theo Đuôi thường, không sinh Chó Săn Băng Theo Đuôi; con sau tuy có thực thể đầy đủ nhưng không có nhánh triệu hồi nào kích hoạt được.
+狗狗跟班名义最大生命为 1，但处于无敌状态；基础伤害为 40，并进入主人的召唤倍率、召唤栏成长、召唤暴击和目标防御结算。它可以在陆地和海面移动，会攻击主人正在攻击、最近 10 秒内被主人攻击，或正在攻击主人/自身的目标。	Chó Theo Đuôi có máu tối đa trên danh nghĩa là 1, nhưng ở trạng thái bất tử; sát thương cơ bản 40, tính qua hệ số triệu hồi của chủ, mức tăng theo ô triệu hồi, chí mạng triệu hồi và phòng thủ của mục tiêu. Nó đi được trên đất liền và mặt biển, tấn công mục tiêu chủ đang đánh, mục tiêu chủ đã đánh trong 10 giây gần nhất, hoặc mục tiêu đang tấn công chủ hay chính nó.
+命中具有战斗目标能力的敌人时，会强制让该敌人把主人设为攻击目标，因此随从会把仇恨引向玩家。	Khi đánh trúng kẻ địch có khả năng có mục tiêu chiến đấu, sẽ buộc kẻ địch đó đặt chủ làm mục tiêu tấn công, nên tùy tùng kéo thù hận về người chơi.
+召唤系统会给狗狗跟班启动一个 30 秒计时，但狗狗跟班没有监听该计时结束事件，因此不会在 30 秒后自动消失。它实际持续到玩家死亡、主动清除随从、离开世界或实体被移除；不会保存到存档。	Hệ thống triệu hồi khởi động cho Chó Theo Đuôi một đồng hồ 30 giây, nhưng Chó Theo Đuôi không lắng nghe sự kiện hết giờ này, nên không tự biến mất sau 30 giây. Thực tế nó tồn tại đến khi người chơi chết, chủ động xóa tùy tùng, rời thế giới hoặc thực thể bị gỡ; không được lưu vào bản lưu.
+普通攻击与耐久	Đánh thường và độ bền
+法杖普通攻击造成 0 伤害，但成功执行攻击仍会消耗 1 点耐久。若攻击目标恰好是狗狗跟班或未正常启用的冰猎犬跟班，会直接移除该目标；由玩家召出的随从通常不可选中，不会被常规攻击误删。	Đòn đánh thường của trượng gây 0 sát thương, nhưng thực hiện đòn thành công vẫn tốn 1 độ bền. Nếu mục tiêu tấn công đúng là Chó Theo Đuôi hoặc Chó Săn Băng Theo Đuôi (chưa được bật bình thường) thì mục tiêu đó bị gỡ trực tiếp; tùy tùng do người chơi gọi ra thường không chọn làm mục tiêu được nên không bị đòn thường xóa nhầm.
+耐久降至 0 时法杖消失。施法和普通攻击共用同一耐久值。	Độ bền giảm về 0 thì trượng biến mất. Thi triển và đánh thường dùng chung một giá trị độ bền.
+海盗法杖在默认兼容武器名单中，可参与武器重铸并获得召唤武器专属词条；默认最多拥有 1 条重铸词条，服务器可将上限调整为 1–10 条。	Trượng Hải Tặc nằm trong danh sách vũ khí tương thích mặc định, tham gia được rèn đúc vũ khí và nhận dòng riêng của vũ khí triệu hồi; mặc định có tối đa 1 dòng rèn đúc, máy chủ có thể chỉnh giới hạn thành 1–10 dòng.
+一件让佩戴者在地表海面行走的饰品。装备于专用饰品栏，没有耐久限制；不提供移速、防水、减伤或其他属性加成。	Phụ kiện cho người đeo đi trên mặt biển ở mặt đất. Đeo ở ô phụ kiện chuyên dụng, không giới hạn độ bền; không cho tốc độ chạy, chống thấm, giảm sát thương hay phần thưởng thuộc tính nào khác.
+靠近 <0/>工匠作坊时，使用 <1><2/></1>被杀害的彩虹水母×10和 <3/>外壳碎片×12制作。	Đứng gần <0/>Xưởng Thủ Công, dùng <1><2/></1>Sứa Cầu Vồng Chết×10 và <3/>Vỏ Bể×12 để chế tạo.
+踏水	Đạp nước
+在地表世界装备约 0.1 秒后，佩戴者会忽略海岸线阻挡并停止触发落水判定，可以直接从陆地走上海面。水面移动时约每 0.5 秒生成一次脚下水花。	Khoảng 0,1 giây sau khi đeo ở thế giới mặt đất, người đeo sẽ bỏ qua việc bị đường bờ biển chặn và ngừng kích hoạt xét rơi nước, có thể đi thẳng từ đất liền ra mặt biển. Khi di chuyển trên mặt nước, khoảng mỗi 0,5 giây sinh một lần bọt nước dưới chân.
+踏水仍保留与障碍物、小型障碍物、角色和巨型生物的碰撞，不会让佩戴者穿过这些对象。跳出传送点等会重设角色碰撞的动作结束后，踏水碰撞会自动恢复。	Đạp nước vẫn giữ va chạm với vật cản, vật cản nhỏ, nhân vật và sinh vật khổng lồ, không cho người đeo đi xuyên các đối tượng này. Sau khi các động tác đặt lại va chạm nhân vật như nhảy ra khỏi điểm dịch chuyển kết thúc, va chạm đạp nước tự khôi phục.
+海神贝壳只在带有地表标记且非洞穴的世界启用；洞穴中装备不会改变落水判定或碰撞。它也不会清除潮湿度，站在船或其他平台上时仍按平台规则行动。	Vỏ Sò Hải Thần chỉ bật ở thế giới có nhãn mặt đất và không phải hang động; đeo trong hang không đổi việc xét rơi nước hay va chạm. Nó cũng không xóa độ ẩm, khi đứng trên thuyền hoặc nền tảng khác vẫn theo quy tắc nền tảng.
+多个踏水或飞行来源会共享计数。卸下海神贝壳时，如果仍有其他来源生效，会继续保留踏水；卸下最后一个来源时恢复海岸线碰撞与落水判定。	Nhiều nguồn đạp nước hoặc bay dùng chung bộ đếm. Khi tháo Vỏ Sò Hải Thần, nếu còn nguồn khác đang hiệu lực thì vẫn giữ đạp nước; tháo nguồn cuối cùng thì khôi phục va chạm bờ biển và xét rơi nước.
+在海面上卸下最后一个踏水来源后会重新满足落水条件，随后按原版落水流程处理，因此应先回到陆地、船只或其他安全平台。	Tháo nguồn đạp nước cuối cùng khi đang trên mặt biển sẽ lại thỏa điều kiện rơi nước, sau đó xử lý theo quy trình rơi nước của game gốc, nên cần quay về đất liền, thuyền hoặc nền tảng an toàn khác trước.
+组合与升级	Tổ hợp và nâng cấp
+海神贝壳可放入<0>恶魔之心</0>并由其代理装备效果，也可参与饰品重铸；默认最多拥有 1 条重铸词条，服务器可将上限调整为 1–10 条。	Vỏ Sò Hải Thần cho vào <0>Trái Tim Ác Quỷ</0> được và được nó đại diện hiệu ứng trang bị, cũng tham gia được rèn đúc phụ kiện; mặc định có tối đa 1 dòng rèn đúc, máy chủ có thể chỉnh giới hạn thành 1–10 dòng.
+靠近工匠作坊时，使用海神贝壳×1和月光护身符×1可以制作 <0/>月亮贝壳。月亮贝壳继承踏水，并在黄昏和夜晚提供额外增益；海神贝壳自身没有这些时段增益。	Đứng gần Xưởng Thủ Công, dùng Vỏ Sò Hải Thần×1 và Bùa Hộ Mệnh Ánh Trăng×1 có thể chế tạo <0/>Vỏ Sò Mặt Trăng. Vỏ Sò Mặt Trăng thừa hưởng đạp nước và cho thêm tăng ích vào hoàng hôn và ban đêm; bản thân Vỏ Sò Hải Thần không có tăng ích theo thời điểm này.
+沉没之海中的中立水生生物，拥有 50 点生命和半径 1.5 的变色光源。它不会主动攻击，移动速度为 3。	Sinh vật thủy sinh trung lập ở Biển Chìm, có 50 máu và nguồn sáng đổi màu bán kính 1,5. Nó không chủ động tấn công, tốc độ chạy 3.
+模式选择不改变最大生命，但会改变它受到普通伤害时的减免：旅行0%、普通18%、专家36%、大师54%、天顶90%。	Việc chọn chế độ không đổi máu tối đa, nhưng đổi mức giảm sát thương thường nó nhận: du lịch 0%, thường 18%, chuyên gia 36%, bậc thầy 54%, thiên đỉnh 90%.
+出现与捕获	Xuất hiện và bắt
+沉没之海分布有海之柱。每根海之柱首次在约 3 秒后检查，此后每 8 分钟检查一次；检查发生在非白天时，会在原地生成 1 只彩虹水母。	Biển Chìm phân bố các Cột Biển. Mỗi Cột Biển kiểm tra lần đầu sau khoảng 3 giây, sau đó mỗi 8 phút kiểm tra một lần; nếu lần kiểm tra không phải ban ngày thì sinh 1 Sứa Cầu Vồng tại chỗ.
+新生成的彩虹水母会在 8–12 分钟后检查附近玩家。25 距离内无人时消失；有人时每 10 秒重新检查，直至附近无人。	Sứa Cầu Vồng mới sinh sẽ kiểm tra người chơi gần đó sau 8–12 phút. Không có ai trong khoảng cách 25 thì biến mất; có người thì cứ 10 giây kiểm tra lại đến khi quanh đó không còn ai.
+使用 <0/>捕虫网捕获会直接获得 1 只活体，不触发死亡掉落。活体不能直接食用，也不能堆叠；放到海面会重新变为游动的彩虹水母。	Dùng <0/>Lưới Côn Trùng bắt sẽ nhận trực tiếp 1 con sống, không kích hoạt rơi đồ khi chết. Con sống không ăn trực tiếp được, cũng không xếp chồng; thả xuống mặt biển sẽ lại thành Sứa Cầu Vồng bơi.
+活体会在 1.5 天后腐败为 1 个<0>被杀害的彩虹水母</0>，也可在火源上烹饪为<1>熟彩虹水母</1>。活体可交给 <2/>猪王换取 1 个 <3/>金块。	Con sống sau 1,5 ngày sẽ thối thành 1 <0>Sứa Cầu Vồng Chết</0>, cũng có thể nướng trên nguồn lửa thành <1>Sứa Cầu Vồng Chín</1>. Con sống đưa được cho <2/>Vua Lợn đổi 1 <3/>Vàng Thỏi.
+击杀掉落	Rơi đồ khi giết
+击杀必定掉落 1 个被杀害的彩虹水母；这项固定掉落不受幸运值影响。	Giết chắc chắn rơi 1 Sứa Cầu Vồng Chết; lượt rơi cố định này không chịu ảnh hưởng của may mắn.
+同时独立判定以下三项掉落：	Đồng thời xét độc lập ba lượt rơi sau:
+生命胶质：基础概率 1%。	Keo Sinh Mệnh: xác suất cơ bản 1%.
+活力胶质：基础概率 1%。	Keo Sinh Lực: xác suất cơ bản 1%.
+<0>纯净胶质</0>：基础概率 1%。	<0>Keo Tinh Khiết</0>: xác suất cơ bản 1%.
+三项 1% 判定均会读取击杀者的幸运值；正幸运会提高实际概率，固定尸体掉落仍保持 1 个。用捕虫网捕获时不会进行这些判定。	Cả ba lượt xét 1% đều đọc giá trị may mắn của người giết; may mắn dương tăng xác suất thực tế, xác chết rơi cố định vẫn là 1. Bắt bằng Lưới Côn Trùng thì không xét các lượt này.
+一种可食用、烹饪和入锅的鱼类材料，也是制作<0>海神贝壳</0>的材料。	Nguyên liệu loại cá ăn được, nướng và cho vào nồi được, cũng là nguyên liệu chế tạo <0>Vỏ Sò Hải Thần</0>.
+击杀<0>彩虹水母</0>固定掉落 1 个；这项固定掉落不受幸运值影响。捕获后的活体保存 1.5 天也会腐败为 1 个。	Giết <0>Sứa Cầu Vồng</0> chắc chắn rơi 1 cái; lượt rơi cố định này không chịu ảnh hưởng của may mắn. Con sống bắt được để 1,5 ngày cũng thối thành 1 cái.
+食用与保存	Ăn và bảo quản
+新鲜时直接食用恢复 <0/>生命 10、<1/>饥饿 10，理智不变。食用后角色获得 90 秒变色照明，光照半径为 3；再次食用会刷新该照明时间。	Khi còn tươi ăn trực tiếp hồi <0/>máu 10, <1/>độ no 10, tinh thần không đổi. Ăn xong nhân vật được chiếu sáng đổi màu 90 giây, bán kính sáng 3; ăn lại sẽ làm mới thời gian chiếu sáng.
+最多堆叠 20 个，6 天后腐败为腐烂食物。也可交给 <0/>猪王换取 1 个 <1/>金块。	Xếp chồng tối đa 20, sau 6 ngày thối thành Thối. Cũng đưa được cho <0/>Vua Lợn đổi 1 <1/>Vàng Thỏi.
+加工	Chế biến
+在火源上烹饪会得到<0>熟彩虹水母</0>。作为烹饪锅食材时提供 0.5 鱼度和 0.5 肉度。	Nướng trên nguồn lửa được <0>Sứa Cầu Vồng Chín</0>. Làm nguyên liệu Nồi Hầm cho 0,5 giá trị cá và 0,5 giá trị thịt.
+它可以挂上 <0/>晾肉架，标称晾晒时间为 1 天，但当前版本把产物指向了未注册对象。晾晒完成后收取不会得到任何物品，原料仍会被清除，因此不要用它进行晾晒。	Nó treo được lên <0/>Giá Phơi, thời gian phơi ghi là 1 ngày, nhưng bản hiện tại trỏ sản phẩm tới đối tượng chưa đăng ký. Phơi xong thu hoạch sẽ không nhận được gì, nguyên liệu vẫn bị xóa, nên đừng dùng nó để phơi.
+靠近工匠作坊时，可使用以下材料制作海神贝壳：	Đứng gần Xưởng Thủ Công, có thể dùng các nguyên liệu sau để chế tạo Vỏ Sò Hải Thần:
+被杀害的彩虹水母×10。	Sứa Cầu Vồng Chết×10.
+<0/>外壳碎片×12。	<0/>Vỏ Bể×12.
+将<0>彩虹水母</0>活体或<1>被杀害的彩虹水母</1>放在火源上烹饪后获得的食物。	Thức ăn nhận được khi nướng <0>Sứa Cầu Vồng</0> sống hoặc <1>Sứa Cầu Vồng Chết</1> trên nguồn lửa.
+新鲜时食用恢复 <0/>生命 10、<1/>饥饿 18.75，理智不变。它不会提供被杀害的彩虹水母具有的变色照明。	Khi còn tươi ăn hồi <0/>máu 10, <1/>độ no 18,75, tinh thần không đổi. Nó không cho hiệu ứng chiếu sáng đổi màu như Sứa Cầu Vồng Chết.
+最多堆叠 20 个，10 天后腐败为腐烂食物。也可交给 <0/>猪王换取 1 个 <1/>金块。	Xếp chồng tối đa 20, sau 10 ngày thối thành Thối. Cũng đưa được cho <0/>Vua Lợn đổi 1 <1/>Vàng Thỏi.
+作为烹饪锅食材时提供 0.5 鱼度和 0.5 肉度。	Làm nguyên liệu Nồi Hầm cho 0,5 giá trị cá và 0,5 giá trị thịt.
+一把基础伤害为 56 的近战武器，仅能在<0>虚空回廊</0>中正常获得和使用。	Vũ khí cận chiến sát thương cơ bản 56, chỉ nhận và dùng bình thường được trong <0>Hành Lang Hư Không</0>.
+每完成 5 个战斗波次会进入商店阶段。海神三叉戟位于通用武器池，可占据武器商店前两个通用武器位；每次商店出现它的概率约为 6.83%。	Cứ hoàn thành 5 đợt chiến đấu thì vào giai đoạn cửa hàng. Đinh Ba Hải Thần thuộc hồ vũ khí chung, có thể chiếm hai ô vũ khí chung đầu của cửa hàng vũ khí; xác suất nó xuất hiện mỗi lần vào cửa hàng khoảng 6,83%.
+它的基础售价为 56 回廊金块。契约造成的商店价格倍率会作用于售价并向上取整；武器栏出现的同一件三叉戟只能由一名队员购买。也可花费逐次增加的刷新费用重抽武器栏。	Giá bán cơ bản của nó là 56 Tiền Vàng Hành Lang. Hệ số giá cửa hàng do khế ước tạo ra tác động lên giá bán và làm tròn lên; cùng một cây đinh ba xuất hiện ở hàng vũ khí chỉ một đồng đội mua được. Cũng có thể trả phí làm mới tăng dần để rút lại hàng vũ khí.
+伤害：56。	Sát thương: 56.
+攻击距离：普通近战距离。	Tầm đánh: tầm cận chiến thường.
+耐久：虚空回廊商店生成和购买时会移除耐久限制，可无限次攻击。	Độ bền: khi cửa hàng Hành Lang Hư Không sinh ra và khi mua sẽ gỡ giới hạn độ bền, đánh vô hạn lần.
+武器离开回廊时会随本轮临时物品一起清除，不能带回普通世界。当前没有配方、常规掉落或其他普通世界获取入口。	Vũ khí khi rời hành lang sẽ bị dọn cùng các vật phẩm tạm của lượt này, không mang về thế giới thường được. Hiện không có công thức, rơi đồ thông thường hay lối nhận nào khác ở thế giới thường.
+武器内部保留了“攻击旋风海豹时额外造成 10 点伤害”的处理，但该处理没有接入实际攻击流程，因此当前版本不会触发这项额外伤害。	Bên trong vũ khí còn giữ phần xử lý “đánh Hải Cẩu Lốc Xoáy gây thêm 10 sát thương”, nhưng phần này chưa nối vào quy trình tấn công thực tế, nên bản hiện tại không kích hoạt sát thương thêm này.
+一件用于防止过热并免疫火焰伤害的饰品，装备在专用饰品栏，没有耐久限制。	Phụ kiện chống quá nóng và miễn sát thương lửa, đeo ở ô phụ kiện chuyên dụng, không giới hạn độ bền.
+靠近 <0/>工匠作坊时，使用以下材料制作：	Đứng gần <0/>Xưởng Thủ Công, dùng các nguyên liệu sau để chế tạo:
+<0/>寒冰护符×1。	<0/>Bùa Lạnh×1.
+<0/>蓝宝石×2。	<0/>Ngọc Lam×2.
+装备后每 3 秒检查一次体温。检查时体温严格大于 60，会直接重置为 35；体温恰好为 60 时不会触发。刚装备后首次检查需等待约 3 秒，因此极快升温时仍可能在两次检查之间短暂超过阈值。	Sau khi đeo, mỗi 3 giây kiểm tra thân nhiệt một lần. Khi kiểm tra mà thân nhiệt lớn hơn hẳn 60 thì đặt lại thẳng về 35; thân nhiệt đúng bằng 60 thì không kích hoạt. Lần kiểm tra đầu sau khi vừa đeo phải chờ khoảng 3 giây, nên khi nóng lên cực nhanh vẫn có thể vượt ngưỡng trong chốc lát giữa hai lần kiểm tra.
+装备期间，角色受到的常规火焰伤害倍率变为 0，即免疫燃烧和其他走火焰伤害结算的生命损失。它不会主动扑灭角色身上的火，也不免疫不属于火焰伤害的普通攻击、位面伤害或其他伤害类型。	Trong thời gian đeo, hệ số sát thương lửa thường nhân vật nhận thành 0, tức miễn cháy và các mất máu khác tính theo sát thương lửa. Nó không chủ động dập lửa trên người nhân vật, cũng không miễn đòn thường, sát thương vị diện hay loại sát thương khác không thuộc sát thương lửa.
+卸下后会停止体温检查，并恢复原有火焰伤害倍率。	Tháo ra sẽ ngừng kiểm tra thân nhiệt và khôi phục hệ số sát thương lửa ban đầu.
+寒霜符坠可与暖手宝各 1 个合成为阴阳文盘。它也可放入<0>恶魔之心</0>并由其代理装备效果，并支持饰品重铸。	Bùa Hàn Sương có thể hợp thành Bàn Văn Âm Dương cùng Túi Sưởi Tay, mỗi thứ 1 cái. Nó cũng cho vào <0>Trái Tim Ác Quỷ</0> được và được nó đại diện hiệu ứng trang bị, hỗ trợ rèn đúc phụ kiện.
+一件随持续移动逐级加速的饰品，装备在专用饰品栏，没有耐久限制。	Phụ kiện tăng tốc dần theo bậc khi di chuyển liên tục, đeo ở ô phụ kiện chuyên dụng, không giới hạn độ bền.
+<0/>猪皮×12。	<0/>Da Lợn×12.
+<0/>采下的芦苇×24。	<0/>Sậy cắt×24.
+<0/>蛙腿×20。	<0/>Đùi Ếch×20.
+加速	Tăng tốc
+装备本身提供 1.1 倍移速，并根据连续移动时间再乘以阶段倍率：	Bản thân khi đeo cho tốc độ chạy 1,1 lần, và nhân thêm hệ số theo giai đoạn dựa trên thời gian di chuyển liên tục:
+阶段倍率	Hệ số giai đoạn
+实际总移速倍率	Tổng hệ số tốc độ chạy thực tế
+装备后或停止移动	Sau khi đeo hoặc ngừng di chuyển
+连续移动满 3 秒	Di chuyển liên tục đủ 3 giây
+再连续移动满 2 秒	Di chuyển liên tục thêm đủ 2 giây
+停止移动会立即回到第一阶段；重新开始移动后重新累计 3 秒和 2 秒。上述倍率会与其他独立移速来源继续相乘。	Ngừng di chuyển thì về giai đoạn một ngay; di chuyển lại thì tích lại 3 giây và 2 giây. Các hệ số trên tiếp tục nhân với các nguồn tốc độ chạy độc lập khác.
+卸下时会移除全部移速加成，但不会取消已经启动的阶段计时。若在旧计时结束前重新装备，旧计时可能使本次加速提前进入下一阶段。	Khi tháo sẽ gỡ toàn bộ tăng tốc, nhưng không hủy đồng hồ giai đoạn đã khởi động. Nếu đeo lại trước khi đồng hồ cũ hết, đồng hồ cũ có thể làm lần tăng tốc này lên giai đoạn kế sớm.
+赫尔墨斯靴、疾风脚镯和金属带扣各 1 个可合成为闪电靴。它也可放入<0>恶魔之心</0>并由其代理完整加速效果，并支持饰品重铸。	Giày Hermes, Vòng Chân Cuồng Phong và Khóa Đai Kim Loại mỗi thứ 1 cái có thể hợp thành Giày Tia Chớp. Nó cũng cho vào <0>Trái Tim Ác Quỷ</0> được và được nó đại diện toàn bộ hiệu ứng tăng tốc, hỗ trợ rèn đúc phụ kiện.
+一件兼具贴地抗击退、火焰伤害免疫和减伤的饰品，装备在专用饰品栏，没有耐久限制。	Phụ kiện kiêm chống đẩy lùi sát đất, miễn sát thương lửa và giảm sát thương, đeo ở ô phụ kiện chuyên dụng, không giới hạn độ bền.
+靠近 <0/>工匠作坊时，使用<1>钴护盾</1>×1和<2>黑曜石骷髅</2>×1制作。	Đứng gần <0/>Xưởng Thủ Công, dùng <1>Khiên Coban</1>×1 và <2>Đầu Lâu Hắc Diệu Thạch</2>×1 để chế tạo.
+<0>减伤</0>：增加 15% 可吸收伤害减免。该数值会与其他同类外部减伤相加，最终结算不会把伤害降为负数。	<0>Giảm sát thương</0>: tăng 15% giảm sát thương hấp thụ được. Giá trị này cộng với các giảm sát thương bên ngoài cùng loại, tính cuối cùng không làm sát thương xuống số âm.
+<0>火焰免疫</0>：常规火焰伤害倍率变为 0，免疫燃烧和其他走火焰伤害结算的生命损失；不会主动扑灭角色身上的火，也不免疫其他伤害类型。	<0>Miễn lửa</0>: hệ số sát thương lửa thường thành 0, miễn cháy và các mất máu khác tính theo sát thương lửa; không chủ động dập lửa trên người nhân vật, cũng không miễn loại sát thương khác.
+<0>贴地抗击退</0>：把支持重型目标判定的空中抛飞改为较弱的贴地击退。角色仍可能水平位移并进入受击硬直，不是完全免疫击退。	<0>Chống đẩy lùi sát đất</0>: đổi cú hất tung trên không, loại hỗ trợ xét mục tiêu nặng, thành đẩy lùi sát đất yếu hơn. Nhân vật vẫn có thể bị dịch ngang và vào trạng thái khựng khi bị đánh, không phải miễn đẩy lùi hoàn toàn.
+卸下后会移除上述三项效果。	Tháo ra sẽ gỡ cả ba hiệu ứng trên.
+组合	Tổ hợp
+黑曜石护盾可放入<0>恶魔之心</0>并由其代理装备效果，也支持饰品重铸。	Khiên Hắc Diệu Thạch cho vào <0>Trái Tim Ác Quỷ</0> được và được nó đại diện hiệu ứng trang bị, cũng hỗ trợ rèn đúc phụ kiện.
+若通过恶魔之心同时启用多个会赋予贴地抗击退的不同饰品，取出其中任意一个时会直接清除共享的重型目标状态；即使其他来源仍在，贴地抗击退也可能提前失效。重新触发剩余来源的装备效果后才会恢复。	Nếu qua Trái Tim Ác Quỷ bật cùng lúc nhiều phụ kiện khác nhau đều cho chống đẩy lùi sát đất, lấy ra bất kỳ cái nào sẽ xóa thẳng trạng thái mục tiêu nặng dùng chung; dù các nguồn khác vẫn còn, chống đẩy lùi sát đất có thể mất hiệu lực sớm. Chỉ khôi phục sau khi kích hoạt lại hiệu ứng trang bị của nguồn còn lại.
+一件提供火焰伤害免疫的饰品，装备在专用饰品栏，没有耐久限制。	Phụ kiện cho miễn sát thương lửa, đeo ở ô phụ kiện chuyên dụng, không giới hạn độ bền.
+靠近 <0/>工匠作坊时，使用<1>黑曜石</1>×40制作。	Đứng gần <0/>Xưởng Thủ Công, dùng <1>Hắc Diệu Thạch</1>×40 để chế tạo.
+装备期间，角色受到的常规火焰伤害倍率变为 0，即免疫燃烧和其他走火焰伤害结算的生命损失。它不会主动扑灭角色身上的火，也不提供普通减伤、抗击退或对其他伤害类型的免疫。	Trong thời gian đeo, hệ số sát thương lửa thường nhân vật nhận thành 0, tức miễn cháy và các mất máu khác tính theo sát thương lửa. Nó không chủ động dập lửa trên người nhân vật, cũng không cho giảm sát thương thường, chống đẩy lùi hay miễn loại sát thương khác.
+卸下后恢复原有火焰伤害倍率。	Tháo ra thì khôi phục hệ số sát thương lửa ban đầu.
+黑曜石骷髅可与<0>钴护盾</0>各 1 个合成为<1>黑曜石护盾</1>。	Đầu Lâu Hắc Diệu Thạch có thể hợp thành <1>Khiên Hắc Diệu Thạch</1> cùng <0>Khiên Coban</0>, mỗi thứ 1 cái.
+它也可放入<0>恶魔之心</0>并由其代理装备效果，并支持饰品重铸。	Nó cũng cho vào <0>Trái Tim Ác Quỷ</0> được và được nó đại diện hiệu ứng trang bị, hỗ trợ rèn đúc phụ kiện.
+一件提高治疗、持续降低潮湿度并周期性反转伤害的饰品，装备在专用饰品栏，没有耐久限制。	Phụ kiện tăng hồi phục, liên tục giảm độ ẩm và định kỳ đảo ngược sát thương, đeo ở ô phụ kiện chuyên dụng, không giới hạn độ bền.
+<0/>花朵金枪鱼×3。	<0/>Cá Ngừ Nở Vây×3.
+<0/>仙人掌花×15。	<0/>Hoa Xương Rồng×15.
+<0/>采下的芦苇×20。	<0/>Sậy cắt×20.
+所有正生命变化提高 10%。	Mọi thay đổi máu dương tăng 10%.
+每秒直接减少 1 点潮湿度，最低降至 0。该处理会更新潮湿数值，但不会立即重算“湿润”状态；湿润判定可能要等下一次正常潮湿变化后才同步。	Mỗi giây giảm trực tiếp 1 độ ẩm, thấp nhất về 0. Việc xử lý này cập nhật giá trị độ ẩm nhưng không tính lại ngay trạng thái “ướt”; việc xét ướt có thể phải đợi lần thay đổi độ ẩm bình thường kế tiếp mới đồng bộ.
+每 10 秒获得一次花精守护。充能存在时，下一次负生命变化会被反转为等额治疗，并消耗充能。	Mỗi 10 giây nhận một lần Hoa Tinh Bảo Hộ. Khi còn nạp, lần thay đổi máu âm kế tiếp bị đảo thành hồi phục bằng lượng đó, và tiêu mất phần nạp.
+花精守护在护甲和常规减伤结算前反转数值，因此恢复量按原始负生命变化计算，不按减伤后的数值计算，也不会再获得手帕自身的 10% 治疗加成。它不只响应攻击，也会响应饥饿、过热、寒冷、中毒等以负生命变化结算的效果。	Hoa Tinh Bảo Hộ đảo giá trị trước khi tính giáp và giảm sát thương thường, nên lượng hồi tính theo thay đổi máu âm gốc, không theo giá trị sau giảm sát thương, cũng không nhận thêm 10% tăng hồi phục của chính khăn. Nó không chỉ phản ứng với đòn tấn công mà cả các hiệu ứng tính bằng thay đổi máu âm như đói, quá nóng, lạnh, trúng độc.
+充能按固定的 10 秒节拍循环。若刚消耗时下一次节拍即将到来，可能很快再次充能；它不是从受击时重新等待 10 秒。	Việc nạp lặp theo nhịp cố định 10 giây. Nếu vừa tiêu mà nhịp kế sắp đến thì có thể được nạp lại rất nhanh; không phải chờ lại 10 giây tính từ lúc bị đánh.
+卸下边界	Giới hạn khi tháo
+卸下会停止 10% 治疗加成和每秒降潮湿，但当前版本不会停止花精守护计时，也不会清除已有充能。手帕首次装备后，即使卸下、留在物品栏或丢到地上，原持有者仍会继续每 10 秒获得花精守护，直到手帕被移除或重新绑定给其他角色。	Tháo sẽ ngừng 10% tăng hồi phục và việc giảm ẩm mỗi giây, nhưng bản hiện tại không dừng đồng hồ Hoa Tinh Bảo Hộ, cũng không xóa phần nạp đã có. Sau lần đeo khăn đầu tiên, dù đã tháo, để trong kho đồ hay vứt xuống đất, người giữ ban đầu vẫn tiếp tục nhận Hoa Tinh Bảo Hộ mỗi 10 giây, đến khi khăn bị gỡ hoặc được gắn lại cho nhân vật khác.
+新制作的手帕在生成时已启动首个 10 秒计时。若在该计时结束前装备，首次充能会沿用剩余时间，可能少于 10 秒。	Khăn mới chế tạo đã khởi động đồng hồ 10 giây đầu ngay khi sinh ra. Nếu đeo trước khi đồng hồ này hết, lần nạp đầu dùng thời gian còn lại, có thể ít hơn 10 giây.
+击败<0>史莱姆王</0>时，30 距离内每名可见玩家各获得 1 个。右键打开消耗 1 个袋子并获得以下固定内容，没有随机权重池，也不受幸运值影响。	Khi đánh bại <0>Vua Slime</0>, mỗi người chơi nhìn thấy được trong khoảng cách 30 nhận 1 cái. Nhấp chuột phải mở sẽ tốn 1 túi và nhận các nội dung cố định sau, không có hồ trọng số ngẫu nhiên, cũng không chịu ảnh hưởng của may mắn.
+内容	Nội dung
+袋子可以堆叠。奖励在开袋时生成，不必在击杀后立即打开。	Túi xếp chồng được. Phần thưởng sinh khi mở túi, không cần mở ngay sau khi giết.
+一件预期用于抵抗史莱姆的饰品，装备在专用饰品栏，没有耐久限制；但当前版本的抗伤效果没有接入实际战斗结算。	Phụ kiện dự định dùng để chống slime, đeo ở ô phụ kiện chuyên dụng, không giới hạn độ bền; nhưng hiệu ứng kháng thương của bản hiện tại chưa nối vào phần tính chiến đấu thực tế.
+打开<0>宝藏袋-史莱姆王</0>固定获得 1 个。该宝藏袋由史莱姆王固定掉落。	Mở <0>Túi Báu Vua Slime</0> chắc chắn nhận 1 cái. Túi Báu này do Vua Slime rơi cố định.
+装备时会把角色标记为史莱姆，并登记对史莱姆攻击来源的抗性；然而当前战斗结算不会读取这项旧式抗性数据。因此<0>小史莱姆</0>和史莱姆王仍会锁定、追逐并正常伤害佩戴者，皇家凝胶实际不提供伤害免疫或减伤。	Khi đeo sẽ đánh dấu nhân vật là slime và đăng ký kháng đối với nguồn tấn công slime; tuy nhiên phần tính chiến đấu hiện tại không đọc dữ liệu kháng kiểu cũ này. Vì vậy <0>Slime Nhỏ</0> và Vua Slime vẫn khóa, đuổi và gây sát thương bình thường cho người đeo, Gel Hoàng Gia thực tế không cho miễn hay giảm sát thương.
+佩戴者的史莱姆标记会参与部分阵营共享逻辑，但不会获得用于阻止史莱姆自然生成和仇恨的和平标记。	Dấu slime của người đeo tham gia một phần logic chia sẻ phe, nhưng không nhận dấu hòa bình dùng để ngăn slime sinh tự nhiên và thù hận.
+兼容边界	Giới hạn tương thích
+卸下时会直接移除角色的整个抗性模块，而不是只移除史莱姆抗性。若角色同时通过其他效果拥有不同抗性，这些抗性也可能一并失效。史莱姆标记同样没有来源计数；其他来源仍需要该标记时，卸下皇家凝胶也会提前清除它。	Khi tháo sẽ gỡ thẳng toàn bộ mô-đun kháng của nhân vật, không chỉ gỡ kháng slime. Nếu nhân vật đồng thời có các kháng khác nhờ hiệu ứng khác, những kháng đó cũng có thể mất theo. Dấu slime cũng không có đếm nguồn; khi nguồn khác vẫn cần dấu này, tháo Gel Hoàng Gia cũng xóa nó sớm.
+皇家凝胶可放入<0>恶魔之心</0>并由其代理装备流程，也支持饰品重铸；从恶魔之心取出时同样会触发上述整体移除行为。	Gel Hoàng Gia cho vào <0>Trái Tim Ác Quỷ</0> được và được nó đại diện quy trình trang bị, cũng hỗ trợ rèn đúc phụ kiện; lấy ra khỏi Trái Tim Ác Quỷ cũng kích hoạt hành vi gỡ toàn bộ nói trên.
+一把向地面或水面召唤<0>蜜蜂随从</0>的武器。普通世界版本拥有 350 点耐久，近战伤害为 0。	Vũ khí triệu hồi <0>Ong Hộ Vệ</0> xuống đất hoặc mặt nước. Bản ở thế giới thường có 350 độ bền, sát thương cận chiến là 0.
+靠近 <0/>暗影操控器时，使用以下材料制作：	Đứng gần <0/>Tay Máy Bóng Tối, dùng các nguyên liệu sau để chế tạo:
+<0/>蜜蜂×4。	<0/>Ong×4.
+<0/>蜂蜜×20。	<0/>Mật Ong×20.
+开启<0><1/></0><2>蜂王宝藏袋</2>时，有 66% 概率获得 1 把黄蜂法杖。袋子由 <3/>蜂王死亡时发给 30 距离内每名有效且可见的玩家；开袋才抽取，不受幸运值影响。	Khi mở <0><1/></0><2>Túi Báu Ong Chúa</2>, có 66% xác suất nhận 1 Trượng Ong. Túi được phát cho mỗi người chơi hợp lệ và nhìn thấy được trong phạm vi 30 khi <3/>Ong Chúa chết; mở túi mới rút, không chịu ảnh hưởng của may mắn.
+启用“海洋传说”联动后，完成击杀蜂王的四星悬赏也会获得 1 把。进入<0>虚空回廊</0>并选择召唤师职业时，会得到一把仅限本轮使用的无限耐久版本。	Sau khi bật liên kết “Truyền Thuyết Đại Dương”, hoàn thành treo thưởng bốn sao giết Ong Chúa cũng nhận 1 cái. Vào <0>Hành Lang Hư Không</0> và chọn nghề triệu hồi sư sẽ được một bản độ bền vô hạn chỉ dùng trong lượt này.
+装备后右键地面或水面施法。每次施法执行 4 次召唤检查，但只有第 1、3 次会尝试生成<0>蜜蜂随从</0>，另外两次不会生成对象；4 次检查仍各消耗 5 点耐久，因此每次固定消耗 20 点。	Sau khi trang bị, nhấp chuột phải xuống đất hoặc mặt nước để thi triển. Mỗi lần thi triển thực hiện 4 lần kiểm tra triệu hồi, nhưng chỉ lần 1 và 3 thử sinh <0>Ong Hộ Vệ</0>, hai lần còn lại không sinh đối tượng; cả 4 lần kiểm tra vẫn mỗi lần tốn 5 độ bền, nên mỗi lần thi triển tốn cố định 20.
+默认召唤栏上限为 1，首次施法通常只能生成 1 只；将世界配置中的初始召唤栏调为 2 或 3，且有足够空位时，一次最多生成 2 只。召唤栏已满时不会生成随从，但仍会消耗全部 20 点耐久。	Giới hạn ô triệu hồi mặc định là 1, lần thi triển đầu thường chỉ sinh được 1 con; chỉnh ô triệu hồi ban đầu trong cấu hình thế giới thành 2 hoặc 3 và có đủ chỗ trống thì một lần sinh tối đa 2 con. Khi ô triệu hồi đầy thì không sinh tùy tùng, nhưng vẫn tốn đủ 20 độ bền.
+满耐久可完整施法 17 次并剩余 10 点；第 18 次施法会在分段扣除耐久的过程中耗尽并移除法杖。虚空回廊版本移除了耐久组件，不受此限制。	Độ bền đầy thi triển trọn được 17 lần và còn dư 10; lần thứ 18 sẽ cạn trong quá trình trừ độ bền theo từng đoạn và trượng bị gỡ. Bản trong Hành Lang Hư Không đã gỡ thành phần độ bền, không bị giới hạn này.
+<0>蜜蜂随从</0>占用 1 个召唤栏，基础伤害为 24，实际伤害继续乘以主人的召唤伤害倍率。它拥有 1 点生命但处于无敌状态，会跟随主人，并优先攻击主人正在攻击或正在攻击主人的目标。	<0>Ong Hộ Vệ</0> chiếm 1 ô triệu hồi, sát thương cơ bản 24, sát thương thực tế nhân tiếp với hệ số sát thương triệu hồi của chủ. Nó có 1 máu nhưng ở trạng thái bất tử, đi theo chủ và ưu tiên tấn công mục tiêu chủ đang đánh hoặc đang tấn công chủ.
+召唤时会启动 30 秒消失计时，但当前随从没有处理该计时结束的逻辑，因此不会自动消失。主人死亡时会清除全部召唤物；需要主动释放召唤栏时，应使用模组界面的“清除随从”按钮。法杖内部虽定义了攻击命中蜜蜂随从时直接移除目标，但随从的不可点击状态使正常玩家操作无法可靠触发这条路径。	Khi triệu hồi sẽ khởi động đồng hồ biến mất 30 giây, nhưng tùy tùng hiện tại không có logic xử lý lúc hết giờ nên không tự biến mất. Chủ chết thì mọi vật triệu hồi bị xóa; khi cần chủ động giải phóng ô triệu hồi, hãy dùng nút “Xóa tùy tùng” trên giao diện mod. Bên trong trượng tuy có định nghĩa việc đánh trúng Ong Hộ Vệ thì gỡ thẳng mục tiêu, nhưng trạng thái không nhấp được của tùy tùng khiến thao tác người chơi bình thường không kích hoạt được đường này một cách ổn định.
+随从保留了变为膨胀形态并提高至 60 基础伤害的处理，但正常召唤与作战流程不会触发该入口，因此当前不会获得这项增伤。	Tùy tùng còn giữ phần xử lý biến thành dạng phình to và tăng lên 60 sát thương cơ bản, nhưng quy trình triệu hồi và chiến đấu bình thường không kích hoạt lối vào đó, nên hiện không nhận được mức tăng thương này.
+兑换与重铸	Đổi thưởng và rèn đúc
+将黄蜂法杖交给章鱼国王，会在常规交易奖励之外额外得到 1 个<0>蜂蜜瓶</0>。法杖也支持武器重铸。	Giao Trượng Ong cho Vua Bạch Tuộc, ngoài thưởng giao dịch thông thường còn được thêm 1 <0>Bình Mật Ong</0>. Trượng cũng hỗ trợ rèn đúc vũ khí.
+通过星衍-咒书召唤的临时元素随从，会跟随召唤者并以火球远程攻击敌对目标。	Tùy tùng nguyên tố tạm thời triệu hồi qua Tinh Diễn - Chú Thư, đi theo người triệu hồi và tấn công đánh xa mục tiêu thù địch bằng cầu lửa.
+手持星衍-咒书，从法术轮盘选择“灰烬之灵”并指定位置。召唤需要 180 魔力；魔力不足时不会生成随从。	Cầm Tinh Diễn - Chú Thư, chọn “Linh Hồn Tro Tàn” từ vòng phép và chỉ định vị trí. Triệu hồi cần 180 ma lực; không đủ ma lực thì không sinh tùy tùng.
+技能界面基础冷却为 60 秒，并按每 50 点知识储备缩短 5%，最多缩短 90%。成功召唤后还会获得持续 120 秒的独立限制状态，在该状态结束前不能再次召唤，因此正常情况下实际召唤间隔至少为 120 秒。	Hồi chiêu cơ bản trên giao diện kỹ năng là 60 giây, cứ 50 điểm tri thức dự trữ thì rút ngắn 5%, tối đa rút 90%. Triệu hồi thành công còn nhận một trạng thái giới hạn độc lập kéo dài 120 giây, trước khi trạng thái này kết thúc không triệu hồi lại được, nên bình thường giãn cách triệu hồi thực tế ít nhất 120 giây.
+魔力不足或 120 秒限制仍在时，召唤失败，但当前版本仍会重新启动技能界面的冷却。反复尝试可能延后下一次可点击时间。	Khi ma lực không đủ hoặc giới hạn 120 giây còn, triệu hồi thất bại, nhưng bản hiện tại vẫn khởi động lại hồi chiêu trên giao diện kỹ năng. Thử liên tục có thể đẩy lùi thời điểm bấm được tiếp theo.
+<0>寿命</0>：120 秒；到期时若正在攻击，会等待当前忙碌状态结束后死亡。	<0>Tuổi thọ</0>: 120 giây; khi hết hạn nếu đang tấn công thì chờ trạng thái bận hiện tại kết thúc rồi chết.
+<0>生命</0>：<1/> 向下取整，其中 <2/> 为召唤者当前知识储备。	<0>Máu</0>: <1/> làm tròn xuống, trong đó <2/> là điểm tri thức dự trữ hiện tại của người triệu hồi.
+<0>实际基础伤害</0>：25。	<0>Sát thương cơ bản thực tế</0>: 25.
+<0>攻击距离</0>：8。	<0>Tầm đánh</0>: 8.
+<0>移动速度</0>：10，可跨越海岸并在海面寻路。	<0>Tốc độ chạy</0>: 10, vượt được bờ biển và tìm đường trên mặt biển.
+灰烬之灵的远程武器在生成时固定记录 25 点伤害。召唤流程随后按难度和知识储备修改的本体攻击力不会同步到该武器，弹体自身的 150 点字段也不会覆盖发射武器伤害，因此实际基础伤害始终为 25。它也没有通用召唤物标记，不会获得召唤伤害倍率或召唤暴击加成。	Vũ khí đánh xa của Linh Hồn Tro Tàn ghi cố định 25 sát thương lúc sinh ra. Lực tấn công bản thể mà quy trình triệu hồi sau đó sửa theo độ khó và điểm tri thức dự trữ không đồng bộ sang vũ khí này, trường 150 điểm của chính đạn cũng không ghi đè sát thương vũ khí bắn, nên sát thương cơ bản thực tế luôn là 25. Nó cũng không có nhãn vật triệu hồi chung, không nhận hệ số sát thương triệu hồi hay chí mạng triệu hồi.
+灰烬之灵会在 12 距离内寻找可攻击目标，不主动攻击玩家、其他随从、墙、阿比盖尔、蜘蛛巢和蜂巢。它可以被敌人伤害，死亡时没有掉落物。	Linh Hồn Tro Tàn tìm mục tiêu tấn công được trong khoảng cách 12, không chủ động tấn công người chơi, tùy tùng khác, tường, Abigail, tổ nhện và tổ ong. Nó có thể bị kẻ địch gây sát thương, khi chết không có vật rơi.
+首次成功召唤后，召唤者会进入灌注状态。此状态不会在召唤时被消耗，因此后续召唤通常均为灌注版本：攻击距离提高至 16，并每秒使 16 距离内正在攻击玩家的敌人改为攻击灰烬之灵。	Sau lần triệu hồi thành công đầu tiên, người triệu hồi vào trạng thái Rót Đầy. Trạng thái này không bị tiêu khi triệu hồi, nên các lần triệu hồi sau thường đều là bản Rót Đầy: tầm đánh tăng lên 16, và mỗi giây khiến kẻ địch đang tấn công người chơi trong khoảng cách 16 chuyển sang tấn công Linh Hồn Tro Tàn.

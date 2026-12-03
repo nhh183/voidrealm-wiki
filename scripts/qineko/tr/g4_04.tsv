@@ -1,0 +1,249 @@
+普通<0/>锤子锤击 1 次可拆除。容器内容先全部掉出，随后固定返还 1 个携带态盆栽熔岩球茎；返还不受幸运值影响。	Dùng <0/>Búa thường đập 1 lần là phá dỡ được. Nội dung hộp chứa rơi ra hết trước, sau đó hoàn cố định 1 Chậu Củ Dung Nham dạng mang theo; việc hoàn không chịu ảnh hưởng của may mắn.
+这是一种可部署的矿物生产盆栽。部署后成为 6 格容器建筑，并持续产出随机矿物。	Đây là chậu cảnh sản xuất khoáng triển khai được. Sau khi triển khai thành công trình hộp chứa 6 ô, và liên tục cho ra khoáng ngẫu nhiên.
+开启<0>黑曜石匣</0>时会从完整战利品池中抽取 1 件物品。盆栽岩浆棕榈的池内权重为 0.3：开匣者尚未掌握沙漠护目镜配方时，获得概率约为 2.36%；已经掌握时约为 2.24%。	Mở <0>Rương Hắc Diệu Thạch</0> sẽ rút 1 vật phẩm từ bể chiến lợi phẩm đầy đủ. Chậu Cọ Dung Nham có trọng số 0,3 trong bể: khi người mở rương chưa nắm công thức Kính Chắn Bụi, xác suất nhận khoảng 2,36%; khi đã nắm thì khoảng 2,24%.
+该抽取不受幸运值影响。携带态部署后会被消耗，并在原地生成生产建筑。	Lượt rút này không chịu ảnh hưởng của may mắn. Dạng mang theo sau khi triển khai bị tiêu, và sinh công trình sản xuất tại chỗ.
+矿物产出	Sản lượng khoáng
+每轮从以下完整矿物池中等概率生成 1 个：	Mỗi lượt sinh 1 khoáng với xác suất bằng nhau từ bể khoáng đầy đủ sau:
+夏季一轮为 240 秒，冬季为 360 秒，春季和秋季为 300 秒。周期在一轮开始时确定；中途换季不会改变当前轮剩余时间，下一轮才按新季节计时。当前轮剩余时间随存档保存。	Một lượt mùa hè là 240 giây, mùa đông 360 giây, mùa xuân và mùa thu 300 giây. Chu kỳ xác định lúc lượt bắt đầu; đổi mùa giữa chừng không thay đổi thời gian còn lại của lượt hiện tại, lượt sau mới tính giờ theo mùa mới. Thời gian còn lại của lượt hiện tại được lưu theo bản lưu.
+部署态有 6 格储物空间，可接收除“不可替代”物品外的其他物品。新产物会先尝试与同类堆叠，再使用空格；若容器无法接收，矿物会落在盆栽旁，生产循环不会停止。容器内容随存档保存。	Dạng triển khai có 6 ô trữ đồ, nhận được các vật khác ngoài vật “không thể thay thế”. Sản phẩm mới trước tiên thử gộp chồng với đồ cùng loại, rồi dùng ô trống; nếu hộp chứa không nhận được thì khoáng rơi cạnh chậu, vòng sản xuất không dừng. Nội dung hộp chứa được lưu theo bản lưu.
+使用普通<0/>锤子锤击 1 次即可拆除。容器内物品会全部掉出，同时固定返还 1 个携带态盆栽岩浆棕榈，可重新部署。返还不受幸运值影响。	Dùng <0/>Búa thường đập 1 lần là phá dỡ được. Vật phẩm trong hộp chứa rơi ra hết, đồng thời hoàn cố định 1 Chậu Cọ Dung Nham dạng mang theo, triển khai lại được. Việc hoàn không chịu ảnh hưởng của may mắn.
+这是一种可部署的矿物生产盆栽。放置后成为 6 格容器建筑，并按季节周期生成随机矿物。	Đây là chậu cảnh sản xuất khoáng triển khai được. Sau khi đặt thành công trình hộp chứa 6 ô, và sinh khoáng ngẫu nhiên theo chu kỳ mùa.
+开启<0>黑曜石匣</0>时只会从完整战利品池中抽取 1 件物品。盆栽余烬卷须的池内权重为 0.3：开匣者尚未掌握沙漠护目镜配方时，获得概率约为 2.36%；已经掌握时约为 2.24%。	Mở <0>Rương Hắc Diệu Thạch</0> chỉ rút 1 vật phẩm từ bể chiến lợi phẩm đầy đủ. Chậu Tua Cuốn Tàn Lửa có trọng số 0,3 trong bể: khi người mở rương chưa nắm công thức Kính Chắn Bụi, xác suất nhận khoảng 2,36%; khi đã nắm thì khoảng 2,24%.
+该抽取使用自定义权重池，不受幸运值影响。携带态部署后会被消耗，并在目标位置生成对应建筑。	Lượt rút này dùng bể trọng số tùy chỉnh, không chịu ảnh hưởng của may mắn. Dạng mang theo sau khi triển khai bị tiêu, và sinh công trình tương ứng tại vị trí mục tiêu.
+夏季每轮 240 秒，冬季每轮 360 秒，春季和秋季每轮 300 秒。周期在新一轮开始时按当季确定；轮次中途换季不会改变当前剩余时间，下一轮才采用新季节周期。当前轮剩余时间随存档保存。	Mùa hè mỗi lượt 240 giây, mùa đông mỗi lượt 360 giây, mùa xuân và mùa thu mỗi lượt 300 giây. Chu kỳ xác định theo mùa lúc lượt mới bắt đầu; đổi mùa giữa lượt không thay đổi thời gian còn lại, lượt sau mới dùng chu kỳ mùa mới. Thời gian còn lại của lượt hiện tại được lưu theo bản lưu.
+部署态具有 6 格容器，可放入除带有“不可替代”属性外的其他物品。新产物会先尝试与同类物品堆叠，再使用空格；无法放入时会掉在盆栽旁，下一轮生产仍会正常开始。容器内容随存档保存。	Dạng triển khai có hộp chứa 6 ô, bỏ được các vật khác ngoài vật có thuộc tính “không thể thay thế”. Sản phẩm mới trước tiên thử gộp chồng với đồ cùng loại, rồi dùng ô trống; khi không bỏ vào được thì rơi cạnh chậu, lượt sản xuất sau vẫn bắt đầu bình thường. Nội dung hộp chứa được lưu theo bản lưu.
+使用普通<0/>锤子锤击 1 次即可拆除。容器内物品会全部掉出，并固定返还 1 个携带态盆栽余烬卷须，可再次部署；该返还不受幸运值影响。	Dùng <0/>Búa thường đập 1 lần là phá dỡ được. Vật phẩm trong hộp chứa rơi ra hết, và hoàn cố định 1 Chậu Tua Cuốn Tàn Lửa dạng mang theo, triển khai lại được; việc hoàn này không chịu ảnh hưởng của may mắn.
+这是一种会在裂隙附近出现的发光飞行生物，也是召唤光之女皇的媒介。它只有 1 点生命，可以活捉、携带、放生或种成花。	Đây là sinh vật bay phát sáng xuất hiện gần khe nứt, cũng là vật trung gian triệu hồi Nữ Hoàng Ánh Sáng. Nó chỉ có 1 máu, có thể bắt sống, mang theo, thả ra hoặc trồng thành hoa.
+其最大生命仍为1；只有减伤后实际扣血达到1点时才会死亡并召唤光之女皇。	Máu tối đa của nó vẫn là 1; chỉ khi máu bị trừ thực tế sau giảm sát thương đạt 1 điểm thì mới chết và triệu hồi Nữ Hoàng Ánh Sáng.
+每个裂隙在黄昏和夜晚每 15 秒进行 1 次独立的 5% 生成判定，成功时在裂隙附近生成 1 只。单个裂隙连续 1 分钟内至少生成 1 只的概率约为 18.55%，平均每 300 秒成功 1 次。	Mỗi khe nứt vào hoàng hôn và ban đêm cứ 15 giây tiến hành 1 lần phán định sinh độc lập 5%, thành công thì sinh 1 con gần khe nứt. Xác suất một khe nứt sinh ít nhất 1 con trong 1 phút liên tục khoảng 18,55%, trung bình cứ 300 giây thành công 1 lần.
+该判定使用普通随机数，不受幸运值影响，也没有额外的数量上限。白天不会继续生成；未被捕捉过的野生个体会在白天到来时立即消失。	Phán định này dùng số ngẫu nhiên thường, không chịu ảnh hưởng của may mắn, cũng không có giới hạn số lượng thêm. Ban ngày không sinh tiếp; cá thể hoang dã chưa từng bị bắt sẽ biến mất ngay khi ban ngày đến.
+捕捉与携带	Bắt và mang theo
+使用<0/>捕虫网捕捉 1 次即可将活体收入物品栏。被捕捉后，它会成为可堆叠的小型活物：在物品栏或容器中经过 3 个游戏日会耗尽新鲜度，喂食会把新鲜度恢复至满值。	Dùng <0/>Lưới Côn Trùng bắt 1 lần là thu được cá thể sống vào kho đồ. Sau khi bị bắt, nó thành vật sống nhỏ xếp chồng được: trong kho đồ hoặc hộp chứa qua 3 ngày trong game sẽ cạn độ tươi, cho ăn sẽ khôi phục độ tươi đến đầy.
+将捕捉过的个体丢回地面可以放生。若此时为白天，它会在 15 秒后消失；黄昏或夜晚放生则不会启动这段白天倒计时。	Ném cá thể đã bắt trở lại mặt đất là thả được. Nếu lúc đó là ban ngày, nó biến mất sau 15 giây; thả vào hoàng hôn hoặc ban đêm thì không khởi động đếm ngược ban ngày này.
+行为	Hành vi
+地面上的七彩草蛉会在 18 距离内寻找<0/>种子或作物种子，每次吃掉 1 个；也会寻找附近的花并参与授粉。黄昏或夜晚遇到 30 距离内的花时，它会飞向花并离开世界。	Chuồn Chuồn Cỏ Cầu Vòng trên mặt đất sẽ tìm <0/>Hạt Giống hoặc hạt giống cây trồng trong khoảng cách 18, mỗi lần ăn 1 hạt; cũng tìm hoa gần đó và tham gia thụ phấn. Vào hoàng hôn hoặc ban đêm, khi gặp hoa trong khoảng cách 30, nó bay đến hoa rồi rời khỏi thế giới.
+把携带态作为植物种下会消耗 1 只，并在目标位置生成 1 朵普通花。该过程不是击杀，不会召唤首领。	Trồng dạng mang theo như một cái cây sẽ tốn 1 con, và sinh 1 bông hoa thường tại vị trí mục tiêu. Quá trình này không phải hạ gục, không triệu hồi boss.
+召唤光之女皇	Triệu hồi Nữ Hoàng Ánh Sáng
+七彩草蛉死亡时固定生成 1 个光之女皇，只有 1 点生命，因此任何有效伤害都足以触发召唤。该结果来自只有一个候选项的固定抽取，不受幸运值影响。	Khi Chuồn Chuồn Cỏ Cầu Vòng chết, sinh cố định 1 Nữ Hoàng Ánh Sáng; nó chỉ có 1 máu nên bất kỳ sát thương hiệu lực nào cũng đủ kích hoạt triệu hồi. Kết quả này đến từ lượt rút cố định chỉ có một ứng viên, không chịu ảnh hưởng của may mắn.
+携带态耗尽新鲜度时也会按死亡掉落处理：堆叠中的每只七彩草蛉都会分别生成 1 个光之女皇。若不准备开战，应及时喂食、种成花，或避免让它在物品栏和容器中耗尽新鲜度。	Khi dạng mang theo cạn độ tươi cũng được xử lý như rơi đồ khi chết: mỗi con Chuồn Chuồn Cỏ Cầu Vòng trong chồng sẽ sinh riêng 1 Nữ Hoàng Ánh Sáng. Nếu chưa định khai chiến thì nên cho ăn kịp thời, trồng thành hoa, hoặc tránh để nó cạn độ tươi trong kho đồ và hộp chứa.
+这是一座兼具科技解锁、装备重铸、直接烹饪和持续供热功能的建筑。它不需要添加燃料，默认配方在科学机器旁制作。	Đây là công trình vừa mở khóa khoa học, rèn đúc trang bị, nấu trực tiếp và cấp nhiệt liên tục. Nó không cần thêm nhiên liệu, công thức mặc định chế tạo cạnh Máy Khoa Học.
+制作与拆除	Chế tạo và phá dỡ
+制作需要 <0/>石砖×10、<1/>金块×3、<2/>木炭×5。	Chế tạo cần <0/>Đá Mài×10, <1/>Vàng Thỏi×3, <2/>Than×5.
+使用普通<0/>锤子锤击 1 次即可拆除。拆除不会返还制作材料或其他物品。	Dùng <0/>Búa thường đập 1 lần là phá dỡ được. Phá dỡ không hoàn nguyên liệu chế tạo hay vật phẩm khác.
+熔炉科技	Khoa học Lò Nung
+靠近后可在精炼栏使用以下 19 条现行配方。制作直接消耗材料并立即取得产物，不需要等待或额外燃料。	Đứng gần thì dùng được 19 công thức hiện hành sau ở thanh tinh luyện. Chế tạo tiêu nguyên liệu trực tiếp và nhận sản phẩm ngay, không cần chờ hay nhiên liệu thêm.
+输入	Đầu vào
+输出	Đầu ra
+<0/>红宝石×10 + <1/>告密的心×1	<0/>Ngọc Đỏ×10 + <1/>Tim Mách Lẻo×1
+<0/>黄宝石×10 + <1/>告密的心×1	<0/>Ngọc Vàng×10 + <1/>Tim Mách Lẻo×1
+<0/>紫宝石×10 + <1/>告密的心×1	<0/>Ngọc Tím×10 + <1/>Tim Mách Lẻo×1
+<0/>蓝宝石×10 + <1/>告密的心×1	<0/>Ngọc Lam×10 + <1/>Tim Mách Lẻo×1
+<0/>橙宝石×10 + <1/>告密的心×1	<0/>Ngọc Cam×10 + <1/>Tim Mách Lẻo×1
+<0/>绿宝石×10 + <1/>告密的心×1	<0/>Ngọc Lục×10 + <1/>Tim Mách Lẻo×1
+<0/>石头×10 + <1/>告密的心×1	<0/>Đá×10 + <1/>Tim Mách Lẻo×1
+<0/>石头×10 + <1/>噩梦燃料×10	<0/>Đá×10 + <1/>Nhiên Liệu Ác Mộng×10
+金锭曾被重复注册过一次错误输入，但后注册的“金矿×4”配方覆盖了前一条；游戏中实际生效的是表内版本。	Thỏi Vàng từng bị đăng ký lặp một lần với đầu vào sai, nhưng công thức “Quặng Vàng×4” đăng ký sau đã ghi đè bản trước; bản thực sự có hiệu lực trong game là bản trong bảng.
+烹饪与供热	Nấu nướng và cấp nhiệt
+可以像营火一样直接烹饪带有可烤形态的物品，每次立即把 1 个原料转为对应熟制品。熔炉没有燃料容量，烹饪不会消耗木炭，也不会熄灭。	Có thể nấu trực tiếp vật phẩm có dạng nướng được như Lửa Trại, mỗi lần lập tức chuyển 1 nguyên liệu thành đồ chín tương ứng. Lò Nung không có dung lượng nhiên liệu, nấu không tốn Than, cũng không tắt.
+它持续提供 150 点热量，可用于升温和满足孵化物对热源的需求；建筑本身没有照明能力。	Nó liên tục cung cấp 150 điểm nhiệt, dùng để sưởi ấm và đáp ứng nhu cầu nguồn nhiệt của vật ấp; bản thân công trình không có khả năng chiếu sáng.
+装备重铸	Rèn đúc trang bị
+右键选择“强化装备”后，会打开一个单格重铸槽。槽位只接受可重铸的饰品，或同时属于模组武器类别且具有武器能力的装备；物品还必须能够装备。离开目标超过 6 距离时界面自动关闭。	Chuột phải chọn “Cường hóa trang bị” sẽ mở một ô rèn đúc đơn. Ô chỉ nhận phụ kiện rèn đúc được, hoặc trang bị vừa thuộc loại vũ khí trong mod vừa có năng lực vũ khí; vật phẩm còn phải trang bị được. Cách mục tiêu quá 6 thì giao diện tự đóng.
+默认配置下，所有饰品与预设兼容清单中的武器可以重铸；普通武器不会自动加入。服务器可改为让所有武器可重铸。武器和饰品的词条上限分别可配置为 1–10，默认均为 1。	Ở cấu hình mặc định, mọi phụ kiện và vũ khí trong danh sách tương thích đặt sẵn đều rèn đúc được; vũ khí thường không tự được thêm vào. Máy chủ có thể đổi thành cho rèn đúc mọi vũ khí. Giới hạn dòng của vũ khí và phụ kiện cấu hình riêng được từ 1–10, mặc định đều là 1.
+首次重铸会新增词条，达到上限后会随机替换 1 条未锁定词条。重复词条允许出现，属性会相加。只有上限大于 1 时才能锁定词条；每锁定 1 条，当前重铸价格翻倍。全部词条都锁定后无法继续重铸。词条、锁定状态和改名结果随物品保存。	Lần rèn đúc đầu thêm mới một dòng, đạt giới hạn thì thay ngẫu nhiên 1 dòng chưa khóa. Dòng trùng được phép xuất hiện, thuộc tính cộng dồn. Chỉ khi giới hạn lớn hơn 1 mới khóa được dòng; cứ khóa 1 dòng, giá rèn đúc hiện tại tăng gấp đôi. Khóa hết mọi dòng thì không rèn đúc tiếp được. Dòng, trạng thái khóa và kết quả đổi tên được lưu theo vật phẩm.
+<0/>辉煌铁匠铺和 <1/>暗影术基座也能打开同一重铸界面，但不会提供本页的熔炉科技、直接烹饪或持续供热。	<0/>Quang Luyện và <1/>Giá Chế Tạo Bóng Đêm cũng mở được cùng giao diện rèn đúc, nhưng không cung cấp khoa học Lò Nung, nấu trực tiếp hay cấp nhiệt liên tục của trang này.
+费用	Chi phí
+所有费用在成功重铸后才扣除。常规世界使用玩家物品栏中的金块；虚空回廊启用成员虚拟金币时，会先把实体金块折算后从成员余额支付。	Mọi chi phí chỉ bị trừ sau khi rèn đúc thành công. Thế giới thường dùng Vàng Thỏi trong kho đồ người chơi; khi Hành Lang Hư Không bật tiền ảo thành viên, sẽ quy đổi Vàng Thỏi thực trước rồi trả từ số dư thành viên.
+没有现有词条的装备首次重铸固定消耗 1 个金块。	Trang bị chưa có dòng nào, lần rèn đúc đầu tốn cố định 1 Vàng Thỏi.
+饰品基础费用为现有每条词条费用贡献之和，再乘以 <0/>，最后向下取整且最低为 1。	Phí cơ bản của phụ kiện là tổng đóng góp phí của từng dòng hiện có, nhân với <0/>, cuối cùng làm tròn xuống và tối thiểu là 1.
+武器基础费用为 <0/>，再乘以 <1/>，最后向下取整且最低为 1。无法读取正数基础伤害时，锁定倍率计算前按 10 个金块处理。	Phí cơ bản của vũ khí là <0/>, nhân với <1/>, cuối cùng làm tròn xuống và tối thiểu là 1. Khi không đọc được sát thương cơ bản dương, trước khi tính hệ số khóa được xử lý như 10 Vàng Thỏi.
+饰品词条	Dòng phụ kiện
+饰品池总权重为 400。权重 25 的词条单次概率为 6.25%，权重 50 的词条单次概率为 12.5%。表中“费用贡献”用于计算获得该词条后的下一次重铸价格。	Tổng trọng số bể phụ kiện là 400. Dòng trọng số 25 có xác suất mỗi lần 6,25%, dòng trọng số 50 có xác suất mỗi lần 12,5%. “Đóng góp phí” trong bảng dùng để tính giá rèn đúc lần sau khi đã nhận dòng đó.
+词条	Dòng
+单次概率	Xác suất mỗi lần
+费用贡献	Đóng góp phí
+坚硬	Cứng Cáp
+免伤 +2%	Giảm sát thương +2%
+守护	Bảo Hộ
+免伤 +3%	Giảm sát thương +3%
+装甲	Bọc Giáp
+免伤 +4%	Giảm sát thương +4%
+护佑	Hộ Mệnh
+免伤 +6%	Giảm sát thương +6%
+精确	Chính Xác
+暴击率 +3%	Tỉ lệ chí mạng +3%
+幸运	May Mắn
+暴击率 +8%	Tỉ lệ chí mạng +8%
+锯齿	Răng Cưa
+伤害 +2%	Sát thương +2%
+尖刺	Gai Nhọn
+伤害 +3%	Sát thương +3%
+愤怒	Giận Dữ
+伤害 +4%	Sát thương +4%
+险恶	Hiểm Ác
+伤害 +8%	Sát thương +8%
+轻快	Lẹ Làng
+移速 +2%	Tốc độ chạy +2%
+快速	Nhanh
+移速 +3%	Tốc độ chạy +3%
+急速	Gấp Gáp
+移速 +4%	Tốc độ chạy +4%
+迅捷	Mau Lẹ
+移速 +8%	Tốc độ chạy +8%
+饰品词条在装备对应饰品时生效。免伤、伤害、移速与暴击率会和其他已装备重铸物品的同类数值相加；重铸暴击成功时，该次伤害变为 2 倍。	Dòng phụ kiện có hiệu lực khi trang bị phụ kiện tương ứng. Giảm sát thương, sát thương, tốc độ chạy và tỉ lệ chí mạng cộng với giá trị cùng loại của các vật rèn đúc khác đang trang bị; khi chí mạng rèn đúc thành công, sát thương lần đó thành 2 lần.
+武器通用词条	Dòng vũ khí chung
+以下 18 条对所有可重铸武器开放，权重均为 90。同一武器仅有通用池时，每条概率为 <0/>。	18 dòng sau mở cho mọi vũ khí rèn đúc được, trọng số đều là 90. Khi vũ khí chỉ có bể chung, xác suất mỗi dòng là <0/>.
+移速 +10%	Tốc độ chạy +10%
+灵巧	Khéo Léo
+移速 +20%	Tốc độ chạy +20%
+致命	Chí Mạng
+伤害 +10%，移速 +10%	Sát thương +10%, tốc độ chạy +10%
+灵活	Linh Hoạt
+暴击率 +3%，移速 +10%	Tỉ lệ chí mạng +3%, tốc độ chạy +10%
+暴击率 +25%	Tỉ lệ chí mạng +25%
+缓慢	Chậm Chạp
+移速 −15%	Tốc độ chạy −15%
+碎裂	Vỡ Nát
+伤害 −30%，移速 −20%	Sát thương −30%, tốc độ chạy −20%
+粗劣	Kém Cỏi
+伤害 −10%，攻击距离 −0.5	Sát thương −10%, tầm đánh −0,5
+惹恼	Khó Chịu
+伤害 −10%，移速 −10%	Sát thương −10%, tốc độ chạy −10%
+迟钝	Trì Trệ
+移速 −20%	Tốc độ chạy −20%
+呆滞	Đờ Đẫn
+移速 −8%	Tốc độ chạy −8%
+无情	Vô Tình
+伤害 +30%，移速 −10%，攻击距离 −0.5	Sát thương +30%, tốc độ chạy −10%, tầm đánh −0,5
+强力	Mạnh Mẽ
+攻击距离 +0.5	Tầm đánh +0,5
+残暴	Tàn Bạo
+伤害 +20%，暴击率 +3%	Sát thương +20%, tỉ lệ chí mạng +3%
+高端	Cao Cấp
+伤害 +10%，暴击率 +5%，攻击距离 +0.5	Sát thương +10%, tỉ lệ chí mạng +5%, tầm đánh +0,5
+恶魔	Ác Ma
+伤害 +15%，暴击率 +5%，攻击距离 +1	Sát thương +15%, tỉ lệ chí mạng +5%, tầm đánh +1
+凶险	Hung Hiểm
+伤害 +5%，移速 +10%，暴击率 +2%	Sát thương +5%, tốc độ chạy +10%, tỉ lệ chí mạng +2%
+神级	Thần Cấp
+伤害 +25%，移速 +15%，暴击率 +10%，攻击距离 +1	Sát thương +25%, tốc độ chạy +15%, tỉ lệ chí mạng +10%, tầm đánh +1
+伤害、移速与暴击率在装备武器时作用于玩家；攻击距离直接改变该武器的攻击距离。正负效果均可叠加，攻击距离最低不会低于 0.1。	Sát thương, tốc độ chạy và tỉ lệ chí mạng tác động lên người chơi khi trang bị vũ khí; tầm đánh sửa trực tiếp tầm đánh của vũ khí đó. Hiệu ứng dương lẫn âm đều cộng dồn được, tầm đánh thấp nhất không dưới 0,1.
+类型专属词条	Dòng riêng theo loại
+每条专属词条的权重同样为 90，并加入对应武器的通用池。仅额外开放近战、远程或魔法中的一种时，池内共有 19 条，每条概率约为 5.26%；召唤杖池共有 24 条，每条概率约为 4.17%。拥有多个类型标记时，各类型池会同时加入。	Trọng số mỗi dòng riêng cũng là 90, và được thêm vào bể chung của vũ khí tương ứng. Khi chỉ mở thêm một trong cận chiến, tầm xa hoặc ma thuật, bể có tổng 19 dòng, mỗi dòng khoảng 5,26%; bể trượng triệu hồi có tổng 24 dòng, mỗi dòng khoảng 4,17%. Khi có nhiều dấu phân loại, các bể theo loại cùng được thêm vào.
+适用类型	Loại áp dụng
+当前状态	Trạng thái hiện tại
+近战	Cận chiến
+传奇	Huyền Thoại
+伤害 +50%，移速 +25%，暴击率 +25%，攻击距离 +1.5	Sát thương +50%, tốc độ chạy +25%, tỉ lệ chí mạng +25%, tầm đánh +1,5
+生效	Có hiệu lực
+远程	Tầm xa
+虚幻	Hư Ảo
+伤害 +45%，移速 +15%，暴击率 +25%，攻击距离 +4	Sát thương +45%, tốc độ chạy +15%, tỉ lệ chí mạng +25%, tầm đánh +4
+魔法	Ma thuật
+神话	Thần Thoại
+伤害 +85%，移速 +10%，暴击率 +35%	Sát thương +85%, tốc độ chạy +10%, tỉ lệ chí mạng +35%
+召唤杖	Trượng triệu hồi
+英勇	Anh Dũng
+召唤伤害 +15%，召唤破甲 +8%	Sát thương triệu hồi +15%, xuyên giáp triệu hồi +8%
+当前不生效	Hiện không có hiệu lực
+热切	Hăng Hái
+召唤破甲 +25%	Xuyên giáp triệu hồi +25%
+狂暴	Cuồng Bạo
+召唤伤害 +10%	Sát thương triệu hồi +10%
+暴躁	Nóng Nảy
+召唤伤害 −5%，召唤破甲 +10%	Sát thương triệu hồi −5%, xuyên giáp triệu hồi +10%
+吝啬	Keo Kiệt
+召唤伤害 −30%	Sát thương triệu hồi −30%
+胆小	Nhát Gan
+召唤伤害 −15%	Sát thương triệu hồi −15%
+当前版本会保存并显示六条召唤杖词条，但战斗结算没有读取这些重铸数值，因此它们不会改变召唤物伤害或破甲。服务器若允许非兼容武器获得特殊词条，这类武器会被加入近战与魔法专属池；远程标记名称不一致，无法因此获得“虚幻”。	Phiên bản hiện tại lưu và hiển thị sáu dòng trượng triệu hồi, nhưng phần tính chiến đấu không đọc các giá trị rèn đúc này, nên chúng không thay đổi sát thương hay xuyên giáp của vật triệu hồi. Nếu máy chủ cho vũ khí không tương thích nhận dòng đặc biệt, loại vũ khí này sẽ được thêm vào bể riêng cận chiến và ma thuật; tên dấu tầm xa không khớp nên không thể nhờ đó nhận được “Hư Ảo”.
+所有重铸词条使用自定义权重抽取，不受幸运值影响。	Mọi dòng rèn đúc dùng lượt rút trọng số tùy chỉnh, không chịu ảnh hưởng của may mắn.
+这是一种会自行再生的矿点。完整矿堆可被开采，挖尽后变成不可交互的残渣，并在一段时间后恢复。	Đây là điểm khoáng tự tái sinh. Đống khoáng nguyên vẹn khai thác được, đào cạn thì thành tàn tích không tương tác được, và hồi phục sau một thời gian.
+新世界会在地表蚁狮沙漠的多个区块中随机分布沙石矿，新增的灾虫区块也会生成。洞穴远古迷宫区域会注入地下沙漠区块，其中同时存在完整矿堆和初始残渣。	Thế giới mới sẽ phân bố ngẫu nhiên Quặng Sa Thạch ở nhiều khu của sa mạc Kiến Sư Tử trên mặt đất, khu sâu tai họa mới thêm cũng sinh ra. Khu mê cung cổ đại trong hang sẽ được chèn khu sa mạc ngầm, trong đó có cả đống khoáng nguyên vẹn lẫn tàn tích ban đầu.
+旧世界补建会在地表沙漠区块固定加入 2 座完整矿堆；洞穴沙漠补建区则以加权分布同时加入完整矿堆和残渣。	Việc dựng bù cho thế giới cũ sẽ thêm cố định 2 đống khoáng nguyên vẹn vào khu sa mạc trên mặt đất; còn khu sa mạc dựng bù trong hang thì thêm cả đống nguyên vẹn lẫn tàn tích theo phân bố trọng số.
+开采与再生	Khai thác và tái sinh
+使用普通<0/>鹤嘴锄开采 16 次可挖尽完整矿堆。挖尽后原地生成残渣，残渣没有开采交互；1500 秒后会自动恢复为新的完整矿堆。计时随存档保存。	Dùng <0/>Cuốc Chim thường đào 16 lần thì cạn đống khoáng nguyên vẹn. Đào cạn xong sinh tàn tích tại chỗ, tàn tích không có tương tác khai thác; sau 1500 giây tự hồi thành đống khoáng nguyên vẹn mới. Bộ đếm được lưu theo bản lưu.
+世界生成时直接出现的残渣也遵循相同的 1500 秒恢复规则。	Tàn tích xuất hiện sẵn khi tạo thế giới cũng theo cùng quy tắc hồi phục 1500 giây.
+每次挖尽固定得到 2 个 <0/>石头，并进行以下彼此独立的概率判定：	Mỗi lần đào cạn nhận cố định 2 <0/>Đá, và tiến hành các phán định xác suất độc lập sau:
+是否受幸运值影响	Có chịu ảnh hưởng của may mắn không
+是	Có
+固定石头不受幸运值影响。概率判定读取最后一名采矿者的总幸运值；设基础概率为 <0/>、正幸运值为 <1/>，实际概率为 <2/>。当 <3/> 时保持基础概率，结果达到或超过 100% 时必定成功。	Đá cố định không chịu ảnh hưởng của may mắn. Phán định xác suất đọc tổng may mắn của người đào cuối cùng; gọi xác suất cơ bản là <0/>, may mắn dương là <1/>, xác suất thực là <2/>. Khi <3/> thì giữ xác suất cơ bản, kết quả đạt hoặc vượt 100% thì chắc chắn thành công.
+另有一次基础 10% 的掉落判定指向不存在的物品，因此无论判定结果如何都不会生成绿宝石。	Còn một phán định rơi cơ bản 10% trỏ đến vật phẩm không tồn tại, nên dù kết quả thế nào cũng không sinh Ngọc Lục.
+这是一种在特定首领进度完成后生成的发光球茎，也是召唤<0>世纪之花</0>的世界交互物。它不可拾取或搬运。	Đây là củ phát sáng sinh ra sau khi hoàn thành tiến độ boss nhất định, cũng là vật tương tác thế giới để triệu hồi <0>Hoa Thế Kỷ</0>. Nó không nhặt hay chuyển đi được.
+解锁与生成	Mở khóa và sinh ra
+地表和洞穴分别记录本分片的解锁进度。需要在同一分片内分别击败双子魔眼的两只个体、<0>毁灭者</0>和远古铁巨人；四项死亡记录全部完成后，生成器会尝试放置球茎。	Mặt đất và hang động ghi riêng tiến độ mở khóa của phân vùng mình. Cần hạ trong cùng phân vùng cả hai cá thể Song Sinh Ma Nhãn, <0>Kẻ Hủy Diệt</0> và Người Sắt Khổng Lồ Cổ Đại; khi bốn ghi nhận tử vong đều hoàn tất, bộ sinh sẽ thử đặt củ.
+每次生成会从该分片 10000 距离内的全部巨型洞穴树中随机选择 1 棵，再在其周围 4–8 距离的随机方向放置球茎。选址不额外检查地面是否可通行。	Mỗi lần sinh sẽ chọn ngẫu nhiên 1 cây trong toàn bộ cây hang khổng lồ trong khoảng cách 10000 của phân vùng đó, rồi đặt củ theo hướng ngẫu nhiên cách quanh cây 4–8. Việc chọn chỗ không kiểm tra thêm mặt đất có đi được không.
+首次满足条件时会公告“丛林变得焦躁不安...”。公告发生在选择巨型洞穴树之前：如果当前分片没有可用树木，仍会出现公告，但本次不会生成球茎。	Lần đầu thỏa điều kiện sẽ thông báo “Rừng rậm trở nên bồn chồn...”. Thông báo diễn ra trước khi chọn cây hang khổng lồ: nếu phân vùng hiện tại không có cây dùng được, thông báo vẫn xuất hiện, nhưng lần này không sinh củ.
+数量与补充	Số lượng và bổ sung
+生成器每隔 180–540 秒检查一次。解锁后，只要该分片 10000 距离内没有现存球茎，就会再次尝试生成；同一时间通常只保留 1 个。	Bộ sinh kiểm tra cách nhau 180–540 giây. Sau khi mở khóa, chỉ cần trong khoảng cách 10000 của phân vùng không có củ nào đang tồn tại thì sẽ thử sinh lại; cùng một thời điểm thường chỉ giữ 1 củ.
+球茎被铲除后，后续检查仍会补充新的球茎。检查不会确认世纪之花是否正在存活，因此首领战期间也可能再次生成。首领死亡进度、首次公告状态和初次解锁状态都会随存档保存；重新加载时会重新安排下一次 180–540 秒检查。	Củ bị xúc bỏ thì lần kiểm tra sau vẫn bổ sung củ mới. Việc kiểm tra không xác nhận Hoa Thế Kỷ có đang sống hay không, nên trong trận boss cũng có thể sinh lại. Tiến độ hạ boss, trạng thái thông báo lần đầu và trạng thái mở khóa ban đầu đều được lưu theo bản lưu; khi tải lại sẽ sắp lịch lại lần kiểm tra 180–540 giây tiếp theo.
+使用普通<0/>铲子挖掘 5 次会移除球茎，并在原地生成世纪之花第一阶段。球茎不会掉落物品，也不能被采集进物品栏。	Dùng <0/>Xẻng thường đào 5 lần sẽ gỡ củ và sinh Hoa Thế Kỷ giai đoạn một tại chỗ. Củ không rơi vật phẩm, cũng không thể hái vào kho đồ.
+球茎持续发出半径 1.5 的粉色光，可在黑暗中帮助识别位置。	Củ liên tục phát ánh sáng hồng bán kính 1,5, giúp nhận ra vị trí trong bóng tối.
+这是水晶矿被开采后的再生阶段，也会直接生成在洞穴水晶洞窟中。五种颜色外观具有相同机制，不可开采或拾取，经过一段时间后会成长为完整水晶矿。	Đây là giai đoạn tái sinh sau khi Quặng Pha Lê bị khai thác, cũng sinh trực tiếp trong hang động pha lê. Ngoại hình năm màu có cơ chế giống nhau, không khai thác hay nhặt được, sau một thời gian sẽ lớn thành Quặng Pha Lê hoàn chỉnh.
+新世界会在月亮蘑菇林区域注入 2 个普通水晶洞窟区块和 1 个带微光湖的水晶洞窟区块，五种尖簇均可在其中随机分布。旧世界洞穴补建的水晶区也会固定放置或随机分布五种尖簇。	Thế giới mới sẽ chèn vào khu rừng Nấm Lam Nguyệt 2 khu hang pha lê thường và 1 khu hang pha lê có Hồ Ánh Sáng Le Lói, cả năm loại cụm nhọn đều có thể phân bố ngẫu nhiên trong đó. Khu pha lê dựng bù trong hang của thế giới cũ cũng đặt cố định hoặc phân bố ngẫu nhiên năm loại cụm nhọn.
+完整水晶矿被挖尽时，会在原地等概率留下橙、黄、绿、青、紫五种尖簇之一，每种概率均为 20%。该抽取使用普通随机数，不受幸运值影响。	Khi Quặng Pha Lê hoàn chỉnh bị đào cạn, tại chỗ để lại một trong năm loại cụm nhọn cam, vàng, lục, xanh lơ, tím với xác suất bằng nhau, mỗi loại 20%. Lượt rút này dùng số ngẫu nhiên thường, không chịu ảnh hưởng của may mắn.
+橙色外观用于目录主图，其余四种如下；外观颜色不决定之后长成的水晶矿颜色。	Ngoại hình màu cam dùng làm hình chính của mục lục, bốn loại còn lại như sau; màu ngoại hình không quyết định màu Quặng Pha Lê lớn lên sau này.
+图像	Hình ảnh
+黄色	Màu vàng
+绿色	Màu lục
+青色	Màu xanh lơ
+紫色	Màu tím
+黄色水晶尖簇	Cụm Pha Lê Nhọn màu vàng
+绿色水晶尖簇	Cụm Pha Lê Nhọn màu lục
+青色水晶尖簇	Cụm Pha Lê Nhọn màu xanh lơ
+紫色水晶尖簇	Cụm Pha Lê Nhọn màu tím
+成长	Sinh trưởng
+每个尖簇生成时开始 14400 秒计时，约为 30 个游戏日。计时结束后，尖簇会原地变为红、黄、橙、蓝、绿、紫六种完整水晶矿之一，每种概率均为 <0/>。	Mỗi cụm nhọn khi sinh ra bắt đầu đếm 14400 giây, khoảng 30 ngày trong game. Hết giờ, cụm nhọn biến tại chỗ thành một trong sáu loại Quặng Pha Lê hoàn chỉnh đỏ, vàng, cam, lam, lục, tím, xác suất mỗi loại đều là <0/>.
+计时随存档保存。尖簇没有采掘交互，保留它即可让矿点完成再生；成长时不会检查周围阻挡，也不会产出额外物品。	Bộ đếm được lưu theo bản lưu. Cụm nhọn không có tương tác khai thác, cứ giữ nó là điểm khoáng hoàn tất tái sinh; khi lớn lên không kiểm tra vật cản xung quanh, cũng không sinh vật phẩm thêm.
+这是一种可循环开采的六色宝石矿点。颜色决定掉落的宝石种类，矿体造型不影响数值；挖尽后会立即变为<0>水晶尖簇</0>。	Đây là điểm khoáng đá quý sáu màu khai thác tuần hoàn được. Màu quyết định loại đá quý rơi ra, kiểu dáng thân quặng không ảnh hưởng chỉ số; đào cạn sẽ lập tức thành <0>Cụm Pha Lê Nhọn</0>.
+新世界会在月亮蘑菇林区域注入 2 个普通水晶洞窟区块和 1 个带微光湖的水晶洞窟区块，红、黄、橙、蓝、绿、紫六色水晶矿均可在其中随机分布。旧世界洞穴补建的水晶区也会固定放置或随机分布六色矿体。	Thế giới mới sẽ chèn vào khu rừng Nấm Lam Nguyệt 2 khu hang pha lê thường và 1 khu hang pha lê có Hồ Ánh Sáng Le Lói, Quặng Pha Lê sáu màu đỏ, vàng, cam, lam, lục, tím đều có thể phân bố ngẫu nhiên trong đó. Khu pha lê dựng bù trong hang của thế giới cũ cũng đặt cố định hoặc phân bố ngẫu nhiên thân quặng sáu màu.
+每个矿体生成时还会从 3 种造型中等概率选择 1 种，因此颜色与造型彼此独立。不同造型只有外观差异。	Mỗi thân quặng khi sinh còn chọn 1 trong 3 kiểu dáng với xác suất bằng nhau, nên màu và kiểu dáng độc lập nhau. Các kiểu dáng chỉ khác ngoại hình.
+使用普通<0/>鹤嘴锄开采 36 次可挖尽。剩余开采次数降至 24 和 12 时，矿体外观会分别切换为中度破损和严重破损状态。	Dùng <0/>Cuốc Chim thường đào 36 lần thì cạn. Khi số lần đào còn lại giảm tới 24 và 12, ngoại hình thân quặng lần lượt chuyển sang trạng thái hư hại vừa và hư hại nặng.
+挖尽后会均匀随机掉落 3、4 或 5 颗与矿体颜色对应的宝石，三种数量概率均为 <0/>，平均掉落 4 颗：	Đào cạn sẽ rơi ngẫu nhiên đều 3, 4 hoặc 5 viên đá quý tương ứng màu thân quặng, xác suất ba số lượng đều là <0/>, trung bình rơi 4 viên:
+矿体颜色	Màu thân quặng
+红色	Đỏ
+<0/>红宝石×3–5	<0/>Ngọc Đỏ×3–5
+<0/>黄宝石×3–5	<0/>Ngọc Vàng×3–5
+橙色	Cam
+<0/>橙宝石×3–5	<0/>Ngọc Cam×3–5
+蓝色	Lam
+<0/>蓝宝石×3–5	<0/>Ngọc Lam×3–5
+<0/>绿宝石×3–5	<0/>Ngọc Lục×3–5
+<0/>紫宝石×3–5	<0/>Ngọc Tím×3–5
+宝石数量通过普通随机数决定，并直接生成对应宝石，不受幸运值影响。	Số đá quý quyết định bằng số ngẫu nhiên thường và sinh trực tiếp đá quý tương ứng, không chịu ảnh hưởng của may mắn.
+再生循环	Vòng tái sinh
+挖尽时会在原地等概率生成橙、黄、绿、青、紫五种水晶尖簇之一，每种概率为 20%。尖簇经过 14400 秒后，再等概率成长为六色完整水晶矿之一，因此下一轮颜色不继承上一轮矿体。	Khi đào cạn sẽ sinh tại chỗ một trong năm loại cụm pha lê nhọn cam, vàng, lục, xanh lơ, tím với xác suất bằng nhau, mỗi loại 20%. Cụm nhọn qua 14400 giây rồi lại lớn thành một trong sáu loại Quặng Pha Lê hoàn chỉnh với xác suất bằng nhau, nên màu vòng sau không kế thừa thân quặng vòng trước.
+完整矿体持续发出半径 3 的粉色光，光色不会随宝石颜色变化。	Thân quặng hoàn chỉnh liên tục phát ánh sáng hồng bán kính 3, màu ánh sáng không đổi theo màu đá quý.
+这是一种可堆叠、可部署的移植材料，用于种出<0>太阳花</0>植株。每组最多堆叠 40 个。	Đây là vật liệu cấy ghép xếp chồng và triển khai được, dùng để trồng cây <0>Hoa Mặt Trời</0>. Mỗi chồng tối đa 40 cái.
+采摘成熟太阳花植株时，有 5% 概率在植株旁生成 1 个小苗。该判定使用普通随机数，不受幸运值影响。	Khi hái cây Hoa Mặt Trời chín, có 5% xác suất sinh 1 cây con cạnh cây. Phán định này dùng số ngẫu nhiên thường, không chịu ảnh hưởng của may mắn.
+使用普通<0/>铲子铲除太阳花植株时，固定返还 1 个小苗；若植株当时已经成熟，还会额外掉落 1 个太阳花。未成熟植株只返还小苗。	Dùng <0/>Xẻng thường xúc bỏ cây Hoa Mặt Trời sẽ hoàn cố định 1 cây con; nếu lúc đó cây đã chín thì còn rơi thêm 1 Hoa Mặt Trời. Cây chưa chín chỉ hoàn cây con.
+开启<0>绿洲匣</0>时，小苗在加权池中的权重为 1。开启者未掌握沙漠护目镜配方时，最终概率约为 3.79%；已经掌握时约为 3.69%。该权重抽取不受幸运值影响。	Khi mở <0>Rương Ốc Đảo</0>, cây con có trọng số 1 trong bể trọng số. Khi người mở chưa nắm công thức Kính Chắn Bụi, xác suất cuối khoảng 3,79%; khi đã nắm thì khoảng 3,69%. Lượt rút trọng số này không chịu ảnh hưởng của may mắn.
+种植	Trồng
+部署 1 个小苗会消耗该物品，并在目标位置生成未成熟太阳花植株。2.4.2 起部署间距为 1.5。	Triển khai 1 cây con sẽ tiêu vật phẩm đó và sinh cây Hoa Mặt Trời chưa chín tại vị trí mục tiêu. Từ 2.4.2, khoảng cách triển khai là 1,5.
+植株经过 1200 秒成熟，约为 2.5 个游戏日；成熟后可采摘 1 个太阳花。采摘会再次开始 1200 秒生长周期，并重新进行 5% 小苗判定。	Cây chín sau 1200 giây, khoảng 2,5 ngày trong game; chín rồi hái được 1 Hoa Mặt Trời. Hái xong lại bắt đầu chu kỳ sinh trưởng 1200 giây và phán định cây con 5% lần nữa.
+对未成熟且未枯萎的植株使用任意有效肥料，会立即完成本轮生长并恢复为可采摘状态。	Dùng phân bón hiệu lực bất kỳ lên cây chưa chín và chưa héo sẽ hoàn thành ngay lượt sinh trưởng này, khôi phục trạng thái hái được.
+这是一座可安装压缩模块并合并多种科技等级的科技站。刚建成时提供 1 级科学科技，安装模块后可在同一位置使用多套科技。	Đây là trạm khoa học lắp được mô-đun nén và gộp nhiều cấp khoa học. Mới xây xong cung cấp khoa học cấp 1, lắp mô-đun rồi thì dùng được nhiều bộ khoa học tại cùng một vị trí.
+在<0/>科学机器旁使用 <1/>废料×8、<2/>金块×3、<3/>电子元件×5 制作。	Chế tạo cạnh <0/>Máy Khoa Học bằng <1/>Sắt Vụn×8, <2/>Vàng Thỏi×3, <3/>Doodad Điện×5.
+每次完成建造时，工作台旁会额外生成 1 个<0>压缩模块</0>。该模块是可重复使用的科技站扫描器，可把附近科技站转换为对应模块。	Mỗi lần xây xong, cạnh bàn làm việc sinh thêm 1 <0>Mô-đun Nén</0>. Mô-đun này là máy quét trạm khoa học dùng lặp lại được, chuyển được trạm khoa học gần đó thành mô-đun tương ứng.
+安装模块	Lắp mô-đun
+把模块交给工作台会消耗该物品，并把它记录的科技等级并入工作台。每个科技分支只保留现有等级与新模块等级中的较高值，不会相加。	Giao mô-đun cho bàn làm việc sẽ tiêu vật phẩm đó, và gộp cấp khoa học nó ghi nhận vào bàn. Mỗi nhánh khoa học chỉ giữ giá trị cao hơn giữa cấp hiện có và cấp của mô-đun mới, không cộng dồn.
+模块	Mô-đun
+接入科技	Khoa học nhận được
+重复限制	Giới hạn lặp
+科学 2	Khoa học 2
+最多安装 1 个	Lắp tối đa 1 cái
+祭坛 2	Tế đàn 2
+魔法 3	Ma thuật 3
+远古 4	Cổ đại 4
+<0>通用压缩模块</0>	<0>Mô-đun Nén Đa Năng</0>
+原科技站全部大于 0 的科技等级	Mọi cấp khoa học lớn hơn 0 của trạm khoa học gốc
+每种原建筑最多安装 1 个	Mỗi loại công trình gốc lắp tối đa 1 cái
+安装信息会显示在工作台的检查描述中。启用“鼠标悬停信息面板”（默认开启）时，指向工作台会以“天基工作台”为标题，逐项列出已接入的科技站及其图标；尚未安装模块时显示“未接入任何压缩模块”。	Thông tin lắp đặt hiển thị trong mô tả kiểm tra của bàn làm việc. Khi bật “bảng thông tin khi rê chuột” (mặc định bật), trỏ vào bàn làm việc sẽ lấy “Bàn Làm Việc Thiên Cơ” làm tiêu đề, liệt kê từng trạm khoa học đã nối cùng biểu tượng; khi chưa lắp mô-đun nào thì hiện “chưa nối mô-đun nén nào”.
+固定模块按<0/>炼金引擎、<1>恶魔祭坛</1>、<2/>暗影操控器、<3/>远古伪科学站的顺序显示，通用模块随后按安装顺序显示。关闭悬停面板后仍使用原有名称与检查提示。	Mô-đun cố định hiển thị theo thứ tự <0/>Máy giả kim, <1>Tế Đàn Ác Quỷ</1>, <2/>Tay Máy Bóng Tối, <3/>Đài Giả Khoa Cổ Đại, sau đó mô-đun đa năng hiển thị theo thứ tự lắp. Tắt bảng rê chuột thì vẫn dùng tên và gợi ý kiểm tra cũ.
+使用范围	Phạm vi sử dụng
+所有玩家在工作台 60 距离内可使用它当前合并的全部科技。模块安装后会刷新范围内玩家的制作能力；离开使用范围后不再享有工作台提供的科技。	Mọi người chơi trong khoảng cách 60 quanh bàn làm việc dùng được toàn bộ khoa học nó đang gộp. Lắp mô-đun xong sẽ làm mới khả năng chế tạo của người chơi trong phạm vi; rời phạm vi thì không còn hưởng khoa học của bàn.
+压缩后的科技与其他附近科技站共同参与配方判断，不需要依赖随身科技物品。	Khoa học đã nén cùng tham gia phán định công thức với các trạm khoa học gần khác, không cần dựa vào vật phẩm khoa học mang theo người.
+已安装的固定模块、通用模块来源、显示名称与科技等级都会随存档保存。	Mô-đun cố định đã lắp, nguồn của mô-đun đa năng, tên hiển thị và cấp khoa học đều được lưu theo bản lưu.
+使用普通<0/>锤击 5 次可拆除工作台。拆除不会返还废料、金块或电子元件，但会分别返还所有已安装的固定模块，并按原来源与科技等级重建全部通用模块。	Dùng <0/>Búa thường đập 5 lần là phá dỡ được bàn làm việc. Phá dỡ không hoàn Sắt Vụn, Vàng Thỏi hay Doodad Điện, nhưng trả lại riêng mọi mô-đun cố định đã lắp, và dựng lại toàn bộ mô-đun đa năng theo nguồn gốc và cấp khoa học cũ.
+建造时附赠但尚未安装的扫描模块是独立地面物品，不随工作台拆除处理。	Mô-đun quét được tặng khi xây nhưng chưa lắp là vật phẩm độc lập trên đất, không được xử lý theo việc phá bàn làm việc.
+这是一件可部署、可收回的两槽环境控制装置。部署态会自动灭火、恢复枯萎植物并灌溉农田，还可通过“魔杖 + 宝石”组合控制天气或月相。	Đây là thiết bị điều khiển môi trường hai ô, triển khai và thu hồi được. Dạng triển khai tự dập lửa, phục hồi cây héo và tưới ruộng, còn điều khiển được thời tiết hoặc pha trăng bằng tổ hợp “Đũa Phép + đá quý”.
+击败荒漠灾虫时固定掉落 1 个，不受幸运值影响。	Hạ Sâu Tai Họa Sa Mạc rơi cố định 1 cái, không chịu ảnh hưởng của may mắn.
